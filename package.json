@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "scripts": {
     "codegen": "tsx scripts/content-index/index.ts",
@@ -77,6 +77,9 @@
     "vitest": "5.1.2"
   },
   "overrides": {
+    "@typescript-eslint/typescript-estree": {
+      "@typescript/native": "$@typescript/native"
+    },
     "eslint-plugin-jsx-a11y": {
       "eslint": "$eslint"
     }

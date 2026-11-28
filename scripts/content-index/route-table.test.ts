@@ -1,11 +1,13 @@
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 import { describe, expect, it } from 'vitest';
 
 import { emitRouteHtml, escapeHtml, renderRouteHtml } from '../emit-route-html';
+import { albums } from '../../src/public/albums';
 
+import { loadSongs } from './load';
 import {
   DESCRIPTION_MAX,
   TITLE_MAX,
@@ -18,6 +20,8 @@ import {
 
 const repoRoot = join(import.meta.dirname, '../..');
 const routes = buildRouteTable(repoRoot);
+const hubRoutes = routes.filter((route) => route.path.startsWith('/show/'));
+const publicRoutes = routes.filter((route) => !route.path.startsWith('/show/'));
 
 describe('route table', () => {
   it('has no duplicate paths, titles, descriptions or canonicals', () => {
@@ -40,7 +44,8 @@ describe('route table', () => {
   });
 
   it('keeps titles and descriptions within unfurl limits', () => {
-    for (const route of routes) {
+    // The shell's head is hand-written in index.html until the front page is generated.
+    for (const route of routes.filter((r) => !r.shell)) {
       expect(route.title.length, route.title).toBeLessThanOrEqual(TITLE_MAX);
       expect(route.description.length, route.description).toBeLessThanOrEqual(DESCRIPTION_MAX);
       expect(route.description.length).toBeGreaterThan(20);
@@ -48,11 +53,32 @@ describe('route table', () => {
   });
 
   it('never canonicalises a deep link to the home page', () => {
-    const home = routes[0]!.canonical;
+    const home = hubRoutes[0]!.canonical;
     expect(home).toBe('https://ford442.github.io/weeks_on_fire/show/');
-    for (const route of routes.slice(1)) {
+    for (const route of hubRoutes.slice(1)) {
       expect(route.canonical).not.toBe(home);
       expect(route.canonical).toMatch(/^https:\/\/ford442\.github\.io\/weeks_on_fire\/show\/.+\/$/);
+    }
+  });
+
+  it('lists the public site: the shell, its pages, every track and every album', () => {
+    const shell = publicRoutes.filter((route) => route.shell);
+    expect(shell.map((route) => route.canonical)).toEqual([
+      'https://ford442.github.io/weeks_on_fire/',
+    ]);
+    const paths = new Set(publicRoutes.map((route) => route.path));
+    for (const path of ['/listen/', '/albums/', '/lace-waterfall/', '/recipes/', '/errands/']) {
+      expect(paths).toContain(path);
+    }
+    const songIds = loadSongs(repoRoot).map((song) => song.id);
+    for (const id of songIds) expect(paths).toContain(`/listen/${id}/`);
+    for (const album of albums) expect(paths).toContain(`/albums/${album.id}/`);
+    expect(publicRoutes).toHaveLength(1 + 5 + albums.length + songIds.length);
+  });
+
+  it('gives public pages their own canonical, never the hub', () => {
+    for (const route of publicRoutes) {
+      expect(route.canonical).toBe(`https://ford442.github.io/weeks_on_fire${route.path}`);
     }
   });
 
@@ -153,6 +179,42 @@ describe('emit-route-html', () => {
         '/weeks_on_fire/',
       ),
     ).toThrow(/found 2/);
+  });
+
+  it("writes a page for every route but the shell, with that route's own head", () => {
+    const dist = mkdtempSync(join(tmpdir(), 'all-routes-'));
+    try {
+      writeFileSync(join(dist, 'index.html'), fixture);
+      emitRouteHtml(repoRoot, dist, '/weeks_on_fire/');
+      for (const route of routes) {
+        const file = join(dist, ...route.path.split('/').filter(Boolean), 'index.html');
+        if (route.shell) {
+          // `/` is dist/index.html itself and keeps the shell's own head.
+          expect(readFileSync(join(dist, 'index.html'), 'utf8'), route.path).toBe(fixture);
+          continue;
+        }
+        const html = readFileSync(file, 'utf8');
+        expect(html, route.path).toContain(`<link rel="canonical" href="${route.canonical}" />`);
+        expect(html, route.path).toContain(`<title>${escapeHtml(route.title)}</title>`);
+      }
+    } finally {
+      rmSync(dist, { recursive: true, force: true });
+    }
+  });
+
+  it('writes only the crew page under a relative base', () => {
+    const dist = mkdtempSync(join(tmpdir(), 'relative-routes-'));
+    try {
+      writeFileSync(
+        join(dist, 'index.html'),
+        fixture.replace(/\/weeks_on_fire\/assets\//g, './assets/'),
+      );
+      emitRouteHtml(repoRoot, dist, './');
+      expect(existsSync(join(dist, 'show/crew/index.html'))).toBe(true);
+      expect(existsSync(join(dist, 'listen/index.html'))).toBe(false);
+    } finally {
+      rmSync(dist, { recursive: true, force: true });
+    }
   });
 
   it.each([

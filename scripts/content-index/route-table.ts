@@ -1,3 +1,8 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+import { albums } from '../../src/public/albums';
+
 import {
   loadCartoons,
   loadCharacters,
@@ -10,8 +15,9 @@ import {
 import { SITE_BASE, siteViews } from './views';
 
 /**
- * One row per crawlable hub URL. Feeds `emit-route-html.ts` (per-route `<head>`),
- * sitemap.xml and llms.txt, so the three outputs cannot drift.
+ * One row per crawlable URL: the hub under `/show` and the public site that owns `/`. Feeds
+ * `emit-route-html.ts` (per-route `<head>`), sitemap.xml and llms.txt, so the three outputs
+ * cannot drift. Router paths are checked against it by `src/routes/routeCoverage.test.ts`.
  *
  * Reads `content/` through `load.ts`, not `src/data/generated/` (whose `.jpg`
  * imports do not resolve under tsx).
@@ -19,7 +25,19 @@ import { SITE_BASE, siteViews } from './views';
 export interface RouteEntry {
   /** Router path under the site base, always with a trailing slash: `/show/songs/x/`. */
   path: string;
-  kind: 'view' | 'song' | 'episode' | 'scene' | 'cartoon' | 'sequence' | 'suggestion' | 'character';
+  kind:
+    | 'view'
+    | 'song'
+    | 'episode'
+    | 'scene'
+    | 'cartoon'
+    | 'sequence'
+    | 'suggestion'
+    | 'character'
+    // The public site (`/`, `/listen`, `/albums`, ...).
+    | 'public'
+    | 'listen'
+    | 'album';
   title: string;
   description: string;
   /** Absolute URL, trailing slash (what Pages serves with a 200). */
@@ -30,6 +48,11 @@ export interface RouteEntry {
   /** Index routes only: nav label and the longer view summary used by llms.txt. */
   label?: string;
   summary?: string;
+  /**
+   * The page is `index.html` itself: its `<head>` is hand-written there and the emitter leaves
+   * it alone (Phase B of the front-page work moves it into codegen).
+   */
+  shell?: boolean;
 }
 
 export const BRAND = 'Weeks on Fire';
@@ -106,6 +129,35 @@ const viewCopy: Record<string, { title: string; description: string }> = {
   },
 };
 
+/** The public site's fixed pages. `/` is the shell and takes its head from `index.html`. */
+const publicPages: Record<string, { title: string; description: string }> = {
+  '/listen': {
+    title: `Listen — ${BRAND}`,
+    description:
+      'Every track from the show, playable in the page. Rock, techno and worse. Sound on.',
+  },
+  '/albums': {
+    title: `Music — ${BRAND}`,
+    description: `Music projects from the show: ${albums.map((album) => album.title).join(' and ')}. Sound on.`,
+  },
+  '/lace-waterfall': {
+    // A song is also called Lace Waterfall: its hub page has the bare title.
+    title: `Lace Waterfall (the band) — ${BRAND}`,
+    description:
+      'Lillith and Rubella. Two voices, one band, no one else. The fictional band from the show.',
+  },
+  '/recipes': {
+    title: `Lillith’s Recipes — ${BRAND}`,
+    description:
+      'Real food, tested on a two-burner stove and one folding table in the laundry room.',
+  },
+  '/errands': {
+    title: `Errands — ${BRAND}`,
+    description:
+      'A driving game. Vivienne drives, Liliane reads the list: a few things from three stores, all of it back to the laundry-room door.',
+  },
+};
+
 /** `/show/songs` → `/show/songs/`. */
 export function routePath(path: string): string {
   return path.endsWith('/') ? path : `${path}/`;
@@ -167,6 +219,56 @@ function entry(
     path,
     canonical: routeUrl(path),
   };
+}
+
+/** `<title>` and description of the shell, read from `index.html` so `/` has one source. */
+function shellHead(repoRoot: string): { title: string; description: string } {
+  const html = readFileSync(join(repoRoot, 'index.html'), 'utf8');
+  const title = /<title>([\s\S]*?)<\/title>/i.exec(html)?.[1]?.trim();
+  const description = /<meta\s+name="description"\s+content="([^"]*)"/i.exec(html)?.[1]?.trim();
+  if (!title || !description)
+    throw new Error('route-table: index.html has no title or description');
+  return { title, description };
+}
+
+/** The public site: `/`, its fixed pages, and one page per track and per music project. */
+function buildPublicRoutes(repoRoot: string): RouteEntry[] {
+  const home = entry({
+    path: '/',
+    kind: 'public',
+    ogType: 'website',
+    shell: true,
+    ...shellHead(repoRoot),
+  });
+
+  const pages = Object.entries(publicPages).map(([path, copy]) =>
+    entry({ path, kind: 'public', ogType: 'website', ...copy }),
+  );
+
+  const listen = loadSongs(repoRoot).map((song) =>
+    entry({
+      path: `/listen/${song.id}`,
+      kind: 'listen',
+      ogType: 'music.song',
+      title: titled(song.title, '(listen)'),
+      description: describe(
+        `${song.subgenre ?? song.genre}. ${withPeriod(firstSentence(song.description))}`,
+        'Listen in the browser. Sound on.',
+      ),
+    }),
+  );
+
+  const albumPages = albums.map((album) =>
+    entry({
+      path: `/albums/${album.id}`,
+      kind: 'album',
+      ogType: 'website',
+      title: titled(album.title, '(music)'),
+      description: describe(album.description, 'Tracks from the show.'),
+    }),
+  );
+
+  return [home, ...pages, ...albumPages, ...listen];
 }
 
 export function buildRouteTable(repoRoot: string): RouteEntry[] {
@@ -270,6 +372,7 @@ export function buildRouteTable(repoRoot: string): RouteEntry[] {
   );
 
   return [
+    ...buildPublicRoutes(repoRoot),
     ...views,
     ...songs,
     ...episodes,

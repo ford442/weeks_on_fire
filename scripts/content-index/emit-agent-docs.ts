@@ -413,28 +413,26 @@ ${edges.map((line) => `    ${line}`).join(',\n')}
 `;
 }
 
-function emitSitemap(routes: RouteEntry[], episodes: EpisodeSummary[]): string {
-  const spaUrls = routes.map((route, index) => ({
+/** Only this site's own URLs: the shell, public pages, hub pages and the machine-readable files. */
+function emitSitemap(routes: RouteEntry[]): string {
+  const priorityFor = (route: RouteEntry): string => {
+    if (route.path === '/') return '1.0';
+    if (route.kind === 'view') return '0.8';
+    return route.kind === 'public' ? '0.7' : '0.6';
+  };
+  const pageUrls = routes.map((route) => ({
     loc: route.canonical,
-    changefreq: route.kind === 'view' ? 'weekly' : 'monthly',
-    priority: index === 0 ? '1.0' : route.kind === 'view' ? '0.8' : '0.6',
+    changefreq: route.kind === 'view' || route.path === '/' ? 'weekly' : 'monthly',
+    priority: priorityFor(route),
   }));
 
   const staticUrls = [
     { loc: `${SITE_BASE}/llms.txt`, changefreq: 'monthly', priority: '0.6' },
     { loc: `${SITE_BASE}/llms-full.txt`, changefreq: 'monthly', priority: '0.5' },
     { loc: `${SITE_BASE}/catalog-graph.json`, changefreq: 'weekly', priority: '0.5' },
-    { loc: REPO_BASE, changefreq: 'weekly', priority: '0.8' },
-    { loc: `${REPO_BASE}/tree/main/episodes`, changefreq: 'weekly', priority: '0.7' },
   ];
 
-  const episodeUrls = episodes.map((ep) => ({
-    loc: episodeBlob(ep.number, 'synopsis.md'),
-    changefreq: 'monthly',
-    priority: ep.number === '03' ? '0.7' : '0.6',
-  }));
-
-  const urls = [...spaUrls, ...staticUrls, ...episodeUrls];
+  const urls = [...pageUrls, ...staticUrls];
 
   const body = urls
     .map(
@@ -491,7 +489,7 @@ function main() {
       graph,
       loadSchedule(repoRoot),
     ),
-    'sitemap.xml': emitSitemap(routes, episodes),
+    'sitemap.xml': emitSitemap(routes),
     'catalog-graph.json': emitCatalogGraphJson(graph),
   };
 

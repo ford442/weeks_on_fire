@@ -19,25 +19,25 @@ export interface WhatsNewEntry {
 /** Newest first. */
 export const whatsNew: WhatsNewEntry[] = [
   {
+    kind: "song",
+    id: "coat-check",
+    title: "Coat Check",
+    blurb: "Rubella waits at a club coat-check rail with ticket 47.",
+    added: "2026-11-28",
+  },
+  {
+    kind: "song",
+    id: "downward-dog",
+    title: "Downward Dog",
+    blurb: "Rubella teaches a calm yoga class, and every pose she calls becomes the real thing: a mountain through the floor, a…",
+    added: "2026-11-28",
+  },
+  {
     kind: "sequence",
     id: "elephant-trampoline",
     title: "Everyone Else Bounces",
     blurb: "An elephant bounces on a backyard trampoline.",
     added: "2026-11-21",
-  },
-  {
-    kind: "song",
-    id: "box-box-hat",
-    title: "Box, Box, Hat",
-    blurb: "A flat voice sings a 32-second Saturday-morning errand: box, box, hat.",
-    added: "2026-11-08",
-  },
-  {
-    kind: "song",
-    id: "eleven-stops-since-thursday",
-    title: "Eleven Stops Since Thursday",
-    blurb: "A sleek 2020s breakup anthem sung straight inside a raccoon on a night bus, about a dumpster.",
-    added: "2026-11-08",
   },
   {
     kind: "suggestion",

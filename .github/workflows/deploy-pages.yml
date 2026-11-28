@@ -68,7 +68,7 @@ jobs:
       # vite-imagetools re-encodes every card still (AVIF/WebP x 3 widths); cold that is ~2 CPU
       # minutes. Its cache is content-addressed, so a restored older cache is always safe.
       - name: Restore image variant cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: .cache/imagetools
           key: imagetools-${{ hashFiles('images/**', 'characters/**', 'ideas/**', 'episodes/**', 'scripts/content-index/image-variants.ts') }}
@@ -92,7 +92,7 @@ jobs:
 
       - name: Upload Lighthouse reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: lighthouse-reports
           path: .lighthouseci/reports
@@ -109,7 +109,7 @@ jobs:
 
       - name: Upload e2e report
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: playwright-report
           path: |

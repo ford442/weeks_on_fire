@@ -5,6 +5,12 @@ updates:
     schedule:
       interval: weekly
     groups:
+      typescript-toolchain:
+        patterns:
+          - typescript
+          - '@typescript/native'
+          - typescript-eslint
+          - '@typescript-eslint/*'
       minor-and-patch:
         update-types: [minor, patch]
     open-pull-requests-limit: 5

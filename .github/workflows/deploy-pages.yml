@@ -180,3 +180,31 @@ jobs:
           done
           echo "Checked $count routes, $failed failed"
           [ "$failed" -eq 0 ]
+
+  report-failure:
+    needs: [build, deploy]
+    if: >-
+      always() &&
+      github.event_name == 'push' &&
+      github.ref == 'refs/heads/main' &&
+      (needs.build.result == 'failure' || needs.deploy.result == 'failure')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Open or update Pages failure issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Pages deploy failure"
+          body=$(printf 'The Pages workflow failed on `%s`.\n\nRun: %s/%s/actions/runs/%s' "$GITHUB_SHA" "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID")
+          issue=$(gh issue list --state all --search "$title in:title" --json number,title,state --jq 'map(select(.title == "Pages deploy failure")) | sort_by(.number) | last // empty')
+          if [ -n "$issue" ]; then
+            number=$(jq -r '.number' <<< "$issue")
+            state=$(jq -r '.state' <<< "$issue")
+            if [ "$state" = "CLOSED" ]; then gh issue reopen "$number"; fi
+            gh issue comment "$number" --body "$body"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi

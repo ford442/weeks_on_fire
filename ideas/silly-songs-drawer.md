@@ -38,6 +38,8 @@ Tenant mug (#6).
 
 ## 1. There's a Cloud in the Dryer
 
+> **Rewritten 2026-11-28 → [`../songs/_drawer/Theres_a_Cloud_in_the_Dryer.md`](../songs/_drawer/Theres_a_Cloud_in_the_Dryer.md).** That file has the MiniMax-ready STYLE (one paragraph, ~1.9k chars), lyrics with official section tags only (no speaker labels, no parenthetical echoes, no `[Bridge]`/`[Verse 3]`), a bar-locked video use map and a drop map. The card below is kept as the original pitch.
+
 | field | value |
 |---|---|
 | premise | A real rain cloud lives in the basement dryer. |

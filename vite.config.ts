@@ -7,7 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { imagetools } from 'vite-imagetools';
 import { VitePWA } from 'vite-plugin-pwa';
 
-import { servedAudioName } from './scripts/content-index/audio-names';
+import { servedAudioName } from './scripts/content-index/audio-names.ts';
 
 const songsDir = join(import.meta.dirname, 'songs');
 

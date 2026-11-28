@@ -1,14 +1,16 @@
 ---
 stream: songs
-status: draft
+status: promoted
 created: 2026-11-26
-reviewed:
+reviewed: 2026-11-28
 generated:
 links: [songs/_drawer/Softcore.md, songs/Big_City.md, characters/bible/animals-and-bots.md, notes/callback-bank.md, ideas/literal-idioms-drawer.md]
 notes: "Wordy joke anthem. Kid-silly: literal-phrase engine (every yoga pose becomes the real thing). Lace Waterfall: Rubella sings as the instructor; Lillith plays electric sitar-guitar in the corner. No new canon. The yoga studio and its eight students are one-off extras for this video, not cast. Rubella teaching yoga is a costume, not a bio fact, so the Lore Keeper logs nothing. Callback: Biscuit steals the MacGuffin. She is one of the dogs on the downward-dog drop, and she trots off with Rubella's mat (one object per scene, never from a hand, never called back). Her bandana is plain or undyed: nothing glows here. Dedupe: ideas/big-city-hair-incidents.md has a one-line 'yoga, floor pose' hair gag, which is a different premise. Literal-idioms drawer has no yoga. Animals stay calm and unharmed; the cobra is a gentle swayer, not a threat. No pose names appear as on-screen text."
 ---
 
 # Downward Dog
+
+> **Promoted 2026-11-28 → [`songs/Downward_Dog.md`](../../songs/Downward_Dog.md).** That file is the source of truth (hardened STYLE, bar-locked video use map). This draft is kept for history; do not edit it.
 
 **Genre collision:** full-on psytrance (145 BPM, rolling sixteenth-note bass, acid squelches, cosmic risers) × spa-and-yoga ambient (singing bowls, ocean wash, breathy bamboo flute) × electric sitar. It's a meditation tape that wandered onto a festival main stage at 5 AM.
 

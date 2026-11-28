@@ -10,6 +10,7 @@
     "noUncheckedIndexedAccess": true,
     "verbatimModuleSyntax": true,
     "noImplicitOverride": true,
+    "allowImportingTsExtensions": true,
     "noEmit": true
   },
   "include": ["vite.config.ts", "vitest.config.ts"]

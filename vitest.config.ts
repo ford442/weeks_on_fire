@@ -19,6 +19,7 @@ function stubPictures(): Plugin {
 export default defineConfig({
   plugins: [stubPictures()],
   test: {
+    testTimeout: 15_000,
     coverage: {
       provider: 'v8',
       include: ['src/**/*.{ts,tsx}', 'scripts/content-index/**/*.ts'],

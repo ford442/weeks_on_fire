@@ -1,21 +1,10 @@
 import { linkedAudioFilenames, songs } from '../data/songs';
 
+import { albums } from './albums';
+
 import type { SongSummary as Song } from '../data/types';
 
-export const albums = [
-  {
-    id: 'lace-waterfall',
-    title: 'Lace Waterfall',
-    artist: 'Lace Waterfall',
-    description: 'Rock and metal from Lillith and Rubella, the fictional band from the show.',
-  },
-  {
-    id: 'night-side',
-    title: 'Night Side',
-    artist: 'Nova Chen',
-    description: 'Instrumental techno, house, and trance for late-night listening.',
-  },
-] as const;
+export { albums };
 
 export function belongsToAlbum(song: Song, albumId: string): boolean {
   return song.episode === albumId || song.tags.includes(albumId);

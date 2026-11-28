@@ -5,10 +5,15 @@ import { pathToFileURL } from 'node:url';
 import { buildRouteTable, type RouteEntry } from './content-index/route-table';
 
 /**
- * Post-build head swap. GitHub Pages has no rewrites, so every hub deep link used to be
+ * Post-build head swap. GitHub Pages has no rewrites, so every deep link used to be
  * served by 404.html (HTTP 404, home-page meta). This copies dist/index.html to
- * dist/show/<route>/index.html and rewrites only <head>; the body stays client-rendered.
- * Run after check-index-encoding.ts.
+ * dist/<route>/index.html (hub pages under show/, public pages under listen/, albums/, ...) and
+ * rewrites only <head>; the body stays client-rendered. `/` is index.html itself and is not
+ * rewritten. Run after check-index-encoding.ts.
+ *
+ * Bare creator paths from before the hub moved under /show (/songs, /episodes, ...) are dropped:
+ * Pages answers them with 404.html, whose client redirect still sends visitors to /show/...
+ * (isLegacyCrewPath). Only /crew/ keeps a real redirect page, because it was published.
  */
 
 export function escapeHtml(value: string): string {
@@ -118,6 +123,8 @@ export function emitRouteHtml(repoRoot: string, distDir: string, base: string): 
     assetBase = '../../';
     template = template.replace(/(\s(?:href|src))="\.\//g, `$1="${assetBase}`);
   }
+  // The shell is index.html itself: nothing to write for `/`.
+  routes = routes.filter((route) => !route.shell);
   let bytes = 0;
   for (const route of routes) {
     const html = renderRouteHtml(template, route, assetBase);
@@ -127,7 +134,7 @@ export function emitRouteHtml(repoRoot: string, distDir: string, base: string): 
     bytes += Buffer.byteLength(html);
   }
   console.log(
-    `emit-route-html: wrote ${routes.length} route pages (${(bytes / 1024).toFixed(0)} KB) under dist/show/`,
+    `emit-route-html: wrote ${routes.length} route pages (${(bytes / 1024).toFixed(0)} KB)`,
   );
 }
 

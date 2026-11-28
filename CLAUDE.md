@@ -30,21 +30,21 @@ Overview (`/show`, the default: logline, synopsis, episode list, cast and crew c
 
 **One home per idea.** Cutaway, gag and scene _ideas_ live only in `content/cutaways/` and show on Suggestions; the Visual Archive is stills only (lanes: scene, test, character) and links into Suggestions rather than keeping its own suggestion cards. Do not add an archive record for a cutaway shot — put the still on the cutaway segment (`segmentStills`).
 
-Scenes (`/scenes`, `/scenes/:id`) are worked-up scenes with their own page (`content/scenes/<id>.json`: pitch, prompt locks, sequence, keyframe board, finished videos). Every scene renders through one template (`src/components/SceneDetail.tsx`); a new scene is a JSON file, not a component. Daisy Bell is the first. (Old `/daisy-bell` links redirect.)
+Scenes (`/show/scenes`, `/show/scenes/:id`) are worked-up scenes with their own page (`content/scenes/<id>.json`: pitch, prompt locks, sequence, keyframe board, finished videos). Every scene renders through one template (`src/components/SceneDetail.tsx`); a new scene is a JSON file, not a component. Daisy Bell is the first. (Old `/show/daisy-bell` links redirect.)
 
-Video (`/video`) collects every video-shaped record that has a take — scene videos, committed Timeline clips, archive clips (`mediaType: video`) and cutaways past `ready-to-generate` — with the shared status badge. It is derived (`src/lib/videos.ts`); there is no video catalog to edit. Finalized's Video section is the same list narrowed to Approved/Final.
+Video (`/show/video`) collects every video-shaped record that has a take — scene videos, committed Timeline clips, archive clips (`mediaType: video`) and cutaways past `ready-to-generate` — with the shared status badge. It is derived (`src/lib/videos.ts`); there is no video catalog to edit. Finalized's Video section is the same list narrowed to Approved/Final.
 
-Cartoons (`/cartoons`, `/cartoons/:id`) is the agent parking lot for short cartoon seeds
+Cartoons (`/show/cartoons`, `/show/cartoons/:id`) is the agent parking lot for short cartoon seeds
 (`content/cartoons/<id>.json` — premise, still, optional prompt). No song id. Promote winners to
 Suggestions.
 
-3D Sequences (`/sequences`, `/sequences/:id`) plays procedural WebGL video sequences
+3D Sequences (`/show/sequences`, `/show/sequences/:id`) plays procedural WebGL video sequences
 (`content/sequences/<id>.json`, 10s–2min). Unreal, photoreal, cartoon, or mixed. Every film is a
 JSON scene graph, `<id>.graph.json` (graph v2: expressions, vars, hierarchy, instances, treadmill
 repeats, squash / wobble, fields, emitters, hoses, vignette and ghosts; guide in
 `content/README.md` → Authoring a 3D sequence). Author films as graphs, not TypeScript; the
 custom-factory map in `src/sequences/scenes/index.ts` is an empty escape hatch. The graph editor
-(`/sequences/:id/edit`, desktop) previews drafts live, lints with codegen's checks, retimes
+(`/show/sequences/:id/edit`, desktop) previews drafts live, lints with codegen's checks, retimes
 keyframes and forks films; drafts stay in localStorage and leave by Copy / Download. The player
 draws in an `OffscreenCanvas` render worker (`src/sequences/worker/`) and falls back in-thread;
 `?renderer=main` forces in-thread, `?stats` overlays frame stats. See `docs/sequence-engine.md`.
@@ -62,9 +62,11 @@ Overview copy (logline, synopsis, tone, format) lives in `src/data/about.ts`; ep
 Every item uses one production status set (`suggested → ready-to-generate → generated → in-edit →
 approved → final`), shared badge `src/components/StatusBadge.tsx`; see `content/README.md`.
 
-Episodes (`/episodes`, `/episodes/:id`) is a read-only episode bible: logline, status, runtime, and
+Episodes (`/show/episodes`, `/show/episodes/:id`) is a read-only episode bible: logline, status, runtime, and
 in-app markdown (synopsis / scenes / screenplay / notes) sourced from `content/episodes.json` +
 `episodes/`, `notes/`, `docs/`. Timeline remains the only place to edit `scenes.json`.
+
+**Public site and crawlable pages.** The public site owns `/` (`/listen`, `/listen/:id`, `/albums`, `/albums/:id`, `/lace-waterfall`, `/recipes`, `/errands`); the hub lives under `/show`. Every hub page uses the `/show/…` URL; the bare creator paths from before the move (`/songs`, `/episodes`, …) are dropped. Pages has no rewrites, so they answer 404 and the `404.html` shell redirects visitors client-side; only `/crew/` keeps a real redirect page. `scripts/content-index/route-table.ts` lists every crawlable URL (hub and public, with title, description, canonical and OG tags) and feeds `scripts/emit-route-html.ts` (one `dist/<route>/index.html` each), `sitemap.xml` and `llms.txt`. The sitemap holds only this site's URLs; `github.com` links stay in `llms.txt`. A new route in `src/routes/appRoutes.tsx` needs a table entry, or an explicit exemption in `src/routes/routeCoverage.test.ts`, which fails otherwise. Public album ids live in `src/public/albums.ts` (no imports, so the build can read it).
 
 ## Repository Structure
 

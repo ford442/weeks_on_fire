@@ -1,14 +1,16 @@
 ---
 stream: songs
-status: draft
+status: promoted
 created: 2026-11-26
-reviewed:
+reviewed: 2026-11-28
 generated:
 links: [songs/Big_City.md, ideas/literal-idioms-drawer.md, notes/callback-bank.md, characters/bible/rubella-vale.md]
 notes: "Wordy joke anthem, a club banger. Kid-silly: literal phrases (coat of arms, coat of paint) plus rule of three with a wrong third (a bear). Lace Waterfall: Rubella sings at the coat-check counter; Lillith plays guitar in the DJ booth. No new canon. The club and its coat-check rail are a one-off place. Nobody works the counter on screen; the rail delivers by itself, so no new character is added. Callbacks: 47 as the ticket number (portable form, never explained), and Rubella's plain dark work coat from her bible paste block as the coat she is trying to get back. Dedupe: ideas/big-city-hair-incidents.md has a one-line 'coat check' hair gag and big-city-cutaway.md a cloakroom beat with the guitar case. Both are hair jokes in the Glamora world; no hair, no Glamora, no Kenji here. Literal-idioms drawer has no coat idioms. The bear is calm, polite and never scary."
 ---
 
 # Coat Check
+
+> **Promoted 2026-11-28 → [`songs/Coat_Check.md`](../../songs/Coat_Check.md).** That file is the source of truth (hardened STYLE, bar-locked video use map). This draft is kept for history; do not edit it.
 
 **Genre collision:** bass house (126 BPM, wobbling mid-bass, chopped vocal stabs, big claps) × 1940s supper-club swing (muted trumpets, a walking upright bass, a hotel desk bell). A coat-check bell that becomes the hi-hat.
 

@@ -1,10 +1,12 @@
 /// <reference types="node" />
 // The route table reads content/ from disk, so this test needs Node types the app config lacks.
 
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { describe, expect, it } from 'vitest';
 
+import { routeFile } from '../../scripts/emit-route-html';
 import {
   loadCartoons,
   loadCharacters,
@@ -28,6 +30,7 @@ import type { RouteObject } from 'react-router-dom';
  */
 
 const repoRoot = join(import.meta.dirname, '../..');
+const distDir = join(repoRoot, 'dist');
 const table = buildRouteTable(repoRoot);
 
 /** Router patterns that are deliberately not pages, each with the reason. */
@@ -76,6 +79,13 @@ const tablePaths = new Set(table.map((route) => route.path));
 const withSlash = (path: string) => (path.endsWith('/') ? path : `${path}/`);
 
 describe('router ↔ emitted pages', () => {
+  it.skipIf(!existsSync(distDir))('emits HTML for every route-table path', () => {
+    const missing = table
+      .filter((route) => !existsSync(routeFile(distDir, route.path)))
+      .map((route) => route.path);
+    expect(missing, `Missing emitted route HTML: ${missing.join(', ')}`).toEqual([]);
+  });
+
   it('finds the routes it is meant to check', () => {
     expect(routerPatterns).toEqual(
       expect.arrayContaining(['/', '/listen', '/listen/:id', '/show', '/show/songs/:id']),

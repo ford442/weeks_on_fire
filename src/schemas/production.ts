@@ -134,6 +134,11 @@ export const PRODUCTION_STORAGE_SCHEMA_VERSION = 1 as const;
 export const StoredProductionSchema = z.object({
   schemaVersion: z.literal(PRODUCTION_STORAGE_SCHEMA_VERSION),
   savedAt: z.string(),
+  /**
+   * Fingerprint of the committed `scenes.json` this copy was edited against (`hashProduction`).
+   * Optional, so a copy saved before it existed still reads; its base is then unknown.
+   */
+  baseHash: z.string().optional(),
   production: EpisodeProductionSchema,
 });
 export type StoredProduction = z.infer<typeof StoredProductionSchema>;

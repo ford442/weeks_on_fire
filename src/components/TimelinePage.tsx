@@ -3,8 +3,10 @@ import { Download, RefreshCw, Upload } from 'lucide-react';
 
 import { useEditMode } from '../hooks/useEditMode';
 import { useEpisodeProduction } from '../hooks/useEpisodeProduction';
+import { useUrlParam } from '../hooks/useUrlState';
 import { pluralize } from '../lib/plural';
 import {
+  AVAILABLE_EPISODES,
   clipStackerToProduction,
   countSessionMedia,
   createEmptyScene,
@@ -15,6 +17,7 @@ import {
 
 import SceneTimeline from './SceneTimeline';
 import SceneEditorModal from './SceneEditorModal';
+import TimelineNotices from './TimelineNotices';
 
 import type { ProductionScene } from '../data/production';
 
@@ -37,17 +40,28 @@ export default function TimelinePage() {
   const [importMessage, setImportMessage] = useState<string | null>(null);
   const clipStackerInputRef = useRef<HTMLInputElement>(null);
 
+  // The episode is in the URL (`?episode=04`), so a link or a reload lands on the same one.
+  const [episodeId, switchEpisode] = useUrlParam(
+    'episode',
+    AVAILABLE_EPISODES[0] ?? '01',
+    AVAILABLE_EPISODES,
+  );
   const {
-    episodeId,
     availableEpisodes,
     production,
     committed,
     isLoading,
+    loadError,
+    retryLoad,
     syncStatus,
-    switchEpisode,
+    baseStatus,
+    saveError,
     setProduction,
     resetToCommitted,
-  } = useEpisodeProduction('01');
+    keepLocalCopy,
+  } = useEpisodeProduction(episodeId);
+  // Exporting a copy built on an older scenes.json would write over newer committed work.
+  const exportBlocked = baseStatus !== 'current';
 
   const handleEditScene = (scene: ProductionScene) => {
     setIsNewScene(false);
@@ -97,13 +111,13 @@ export default function TimelinePage() {
   };
 
   const handleExportJSON = () => {
-    if (!production) return;
+    if (!production || exportBlocked) return;
     downloadJson(withoutSessionMedia(production), `episode-${production.episode}-scenes.json`);
     noteSessionTakes();
   };
 
   const handleExportToClipStacker = () => {
-    if (!production) return;
+    if (!production || exportBlocked) return;
     downloadJson(exportToClipStacker(production), `clip-stacker-${production.episode}.json`);
     noteSessionTakes();
   };
@@ -177,9 +191,13 @@ export default function TimelinePage() {
               <button
                 type="button"
                 onClick={handleExportToClipStacker}
-                disabled={!production || isLoading}
+                disabled={!production || isLoading || exportBlocked}
                 className="flex items-center gap-1.5 rounded border border-zinc-700 bg-zinc-950 px-2.5 py-1 text-orange-300 transition hover:bg-zinc-900 disabled:opacity-50"
-                title="Export starter data for clip_stacker"
+                title={
+                  exportBlocked
+                    ? 'Choose what to do with the changed scenes.json first'
+                    : 'Export starter data for clip_stacker'
+                }
               >
                 <Download size={14} /> Export to clip_stacker
               </button>
@@ -193,6 +211,17 @@ export default function TimelinePage() {
           </p>
         )}
 
+        {editMode && (
+          <TimelineNotices
+            baseStatus={baseStatus}
+            production={production}
+            committed={committed}
+            saveError={saveError}
+            onKeepLocal={keepLocalCopy}
+            onTakeCommitted={resetToCommitted}
+          />
+        )}
+
         <SceneTimeline
           production={production}
           episodeId={episodeId}
@@ -200,6 +229,9 @@ export default function TimelinePage() {
           onEpisodeChange={switchEpisode}
           syncStatus={syncStatus}
           isLoading={isLoading}
+          loadError={loadError}
+          onRetry={retryLoad}
+          exportDisabled={exportBlocked}
           onEditScene={handleEditScene}
           onAddScene={handleAddScene}
           onExport={handleExportJSON}

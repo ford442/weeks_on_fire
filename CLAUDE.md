@@ -68,6 +68,12 @@ in-app markdown (synopsis / scenes / screenplay / notes) sourced from `content/e
 
 **Public site and crawlable pages.** The public site owns `/` (`/listen`, `/listen/:id`, `/albums`, `/albums/:id`, `/lace-waterfall`, `/recipes`, `/errands`); the hub lives under `/show`. Every hub page uses the `/show/…` URL; the bare creator paths from before the move (`/songs`, `/episodes`, …) are dropped. Pages has no rewrites, so they answer 404 and the `404.html` shell redirects visitors client-side; only `/crew/` keeps a real redirect page. `scripts/content-index/route-table.ts` lists every crawlable URL (hub and public, with title, description, canonical and OG tags) and feeds `scripts/emit-route-html.ts` (one `dist/<route>/index.html` each), `sitemap.xml` and `llms.txt`. The sitemap holds only this site's URLs; `github.com` links stay in `llms.txt`. A new route in `src/routes/appRoutes.tsx` needs a table entry, or an explicit exemption in `src/routes/routeCoverage.test.ts`, which fails otherwise. Public album ids live in `src/public/albums.ts` (no imports, so the build can read it).
 
+## Canvas and animation
+
+Every canvas runs on one stage, `src/lib/canvasStage.ts` (`useCanvasStage` for components): a DPR-capped buffer from a `ResizeObserver` (so a container-only reflow redraws a paused canvas), a display-density watcher, a pause for a hidden tab and for a canvas scrolled out of view (never during a take), the reduced-motion preference, and a loop. The public games (`LaserSnakes`, `EggTable`, `ErrandsGame`) step in a **fixed 60 Hz accumulator** (`src/lib/fixedStep.ts`): speeds, delays, lifetimes and random chances are per step, so tuned constants stay as they are and a 144 Hz display plays at the same speed. Never advance game state once per `requestAnimationFrame`. Seed `Math.random` (or pass an `Rng` to `spawnSnake` / `stepSnake`) to replay a game; `src/test/frameDriver.ts` drives frames at any display rate. `SequencePlayer` is split into `components/sequence/` (renderer lifecycle, recording, stats overlay) and keeps its buffer size at the layout size rounded like `clientWidth` (`devicePixelBox: false`), because the e2e frame fixtures were captured at that size.
+
+**Timeline local copies.** `useEpisodeProduction` keeps this browser's edits in `localStorage` beside a hash of the committed `scenes.json` they started from. When the file has changed since (or the copy predates the hash), edit mode says so and blocks export until the viewer chooses keep / take committed / compare. Storage refusals show "Not saved"; a failed episode import shows an error with Retry. Productions are compared by value (`src/lib/productionCompare.ts`), never by `JSON.stringify`, since Zod re-orders keys. The episode list comes from the `scenes.json` files themselves and the selected episode is `?episode=NN`.
+
 ## Repository Structure
 
 **`src/`** — React app. Thin `src/data/*.ts` shims re-export generated modules.  
@@ -91,7 +97,7 @@ npm run agent-docs       # public/llms*.txt + sitemap.xml
 npm run codegen:check    # read-only drift check (also: agent-docs:check)
 npm run lint             # type-aware ESLint: src/, scripts/, e2e/
 npm run format
-npm run test             # Vitest (node for libs, jsdom for src/components/**)
+npm run test             # Vitest (node for libs, jsdom for src/components/**, src/hooks/**, src/public/**)
 npm run test:coverage    # v8 coverage, no threshold yet
 npm run test:py          # Python helpers (scripts/tests, stdlib unittest, no key needed)
 npm run test:e2e         # real-GL frame harness (Playwright + Chromium, software GL)

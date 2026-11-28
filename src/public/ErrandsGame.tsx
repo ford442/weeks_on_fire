@@ -1,4 +1,6 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+
+import { useCanvasStage, type StageSetup } from '../hooks/useCanvasStage';
 
 import {
   arrive,
@@ -38,12 +40,18 @@ import {
   type Walker,
 } from './errands';
 import { home, items, lines, stores } from './errandsCopy';
-import { drawSnake, prefersReducedMotion, spawnSnake, stepSnake, type Snake } from './laserSnake';
+import { drawSnake, spawnSnake, stepSnake, type Snake } from './laserSnake';
+
+import type { CanvasStage, StageConfig } from '../lib/canvasStage';
 
 /**
  * Errands: drive the Two's silver Lamborghini around the block, pick up the list, bring it home.
  * Vanilla canvas over the pure engine in `errands.ts`; arrows / WASD to drive, or click anywhere
  * (or a place in the panel) to drive there. No fail state, no persistence.
+ *
+ * Runs on the shared canvas stage: the whole game (car, walker, gate, snakes, their delays and the
+ * pulse) advances in fixed 60 Hz steps, so it plays the same on a 144 Hz display and the halves
+ * never drift apart. The stage pauses for a hidden tab or a scrolled-away canvas.
  *
  * Under `prefers-reduced-motion` (or with no canvas) nothing moves: the panel's places teleport
  * the car and the snakes are drawn once, resting.
@@ -321,6 +329,11 @@ function drawCar(ctx: CanvasRenderingContext2D, car: Car, frame: number) {
 
 type Api = { goTo: (id: string) => void; reset: () => void };
 
+/** The stage is a fixed 720x480; CSS scales it. */
+const STAGE: StageConfig = { logicalSize: { width: W, height: H } };
+/** One fixed 60 Hz step, in the engine's "frames at 60 Hz" unit. */
+const DT = 1;
+
 export default function ErrandsGame() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const api = useRef<Api | null>(null);
@@ -347,18 +360,15 @@ export default function ErrandsGame() {
     return () => window.clearInterval(id);
   }, [started, finished]);
 
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    const ctx = canvas?.getContext('2d') ?? null;
-    if (canvas && ctx) {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = W * dpr;
-      canvas.height = H * dpr;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
+  const setup = useCallback((stage: CanvasStage, canvas: HTMLCanvasElement): StageSetup => {
+    // The streets repaint every pixel each frame, so the canvas needs no alpha channel.
+    const ctx = canvas.getContext('2d', { alpha: false });
+    const applyTransform = ({ dpr }: { dpr: number }) => ctx?.setTransform(dpr, 0, 0, dpr, 0, 0);
+    applyTransform(stage.size);
 
-    let reduced = !ctx || prefersReducedMotion();
-    setStill(reduced);
+    /** Nothing moves: reduced motion, or no 2D context to draw on. */
+    const isStill = () => !ctx || stage.reducedMotion;
+    setStill(isStill());
 
     let car = parkedCar();
     let path: Vec[] | null = null;
@@ -388,7 +398,7 @@ export default function ErrandsGame() {
         return s;
       });
     };
-    if (reduced) freeze();
+    if (isStill()) freeze();
 
     const say = (text: string) => setToast(text);
     const markStart = () => {
@@ -458,14 +468,14 @@ export default function ErrandsGame() {
       const place = PLACES.find((p) => p.id === id);
       if (!place) return;
       markStart();
-      if (reduced) {
+      if (isStill()) {
         car = parkedCar(place.lot);
         path = null;
         dest = null;
         parked = id;
         setHeading(null);
         applyArrival(id);
-        render();
+        stage.request();
         return;
       }
       if (parked === id) {
@@ -475,6 +485,7 @@ export default function ErrandsGame() {
       dest = id;
       path = route(car, place.lot.spot, gate.closed);
       setHeading(id);
+      stage.request();
     };
 
     const reset = () => {
@@ -490,7 +501,7 @@ export default function ErrandsGame() {
       setFinished(null);
       setHeading(null);
       setToast('');
-      render();
+      stage.request();
     };
     api.current = { goTo, reset };
 
@@ -588,27 +599,6 @@ export default function ErrandsGame() {
           }
     };
 
-    let raf = 0;
-    let running = false;
-    let last = 0;
-    const frame = (ts: number) => {
-      const dt = last ? Math.min(3, (ts - last) / (1000 / 60)) : 1;
-      last = ts;
-      step(dt);
-      render();
-      raf = requestAnimationFrame(frame);
-    };
-    const start = () => {
-      if (running || reduced || !ctx || document.hidden) return;
-      running = true;
-      last = 0;
-      raf = requestAnimationFrame(frame);
-    };
-    const stop = () => {
-      running = false;
-      cancelAnimationFrame(raf);
-    };
-
     const KEYS: Record<string, string> = {
       ArrowUp: 'up',
       ArrowDown: 'down',
@@ -625,10 +615,11 @@ export default function ErrandsGame() {
     };
     const onKeyDown = (ev: KeyboardEvent) => {
       const k = KEYS[ev.key];
-      if (!k || reduced) return;
+      if (!k || isStill()) return;
       ev.preventDefault();
       unlockAudio();
       keys.add(k);
+      stage.request();
     };
     const onKeyUp = (ev: KeyboardEvent) => {
       const k = KEYS[ev.key];
@@ -636,7 +627,6 @@ export default function ErrandsGame() {
     };
     const onBlur = () => keys.clear();
     const onPointer = (ev: PointerEvent) => {
-      if (!canvas) return;
       unlockAudio();
       const r = canvas.getBoundingClientRect();
       const p = {
@@ -648,47 +638,43 @@ export default function ErrandsGame() {
           inside(p, pl.lot.block, 4) || Math.hypot(p.x - pl.lot.spot.x, p.y - pl.lot.spot.y) < 26,
       );
       if (place) return goTo(place.id);
-      if (reduced) return;
+      if (isStill()) return;
       markStart();
       dest = null;
       path = route(car, p, gate.closed);
       setHeading(null);
+      stage.request();
     };
 
-    render();
-    start();
+    canvas.addEventListener('keydown', onKeyDown);
+    canvas.addEventListener('keyup', onKeyUp);
+    canvas.addEventListener('blur', onBlur);
+    canvas.addEventListener('pointerdown', onPointer);
 
-    const onVisibility = () => (document.hidden ? stop() : start());
-    const mq = window.matchMedia?.('(prefers-reduced-motion: reduce)');
-    const onMotion = () => {
-      reduced = !ctx || !!mq?.matches;
-      setStill(reduced);
-      keys.clear();
-      if (reduced) {
-        stop();
-        path = null;
-        car.speed = 0;
-        freeze();
-        render();
-      } else start();
-    };
-    canvas?.addEventListener('keydown', onKeyDown);
-    canvas?.addEventListener('keyup', onKeyUp);
-    canvas?.addEventListener('blur', onBlur);
-    canvas?.addEventListener('pointerdown', onPointer);
-    document.addEventListener('visibilitychange', onVisibility);
-    mq?.addEventListener?.('change', onMotion);
-    return () => {
-      stop();
-      api.current = null;
-      canvas?.removeEventListener('keydown', onKeyDown);
-      canvas?.removeEventListener('keyup', onKeyUp);
-      canvas?.removeEventListener('blur', onBlur);
-      canvas?.removeEventListener('pointerdown', onPointer);
-      document.removeEventListener('visibilitychange', onVisibility);
-      mq?.removeEventListener?.('change', onMotion);
+    return {
+      step: () => step(DT),
+      draw: render,
+      animate: () => !isStill(),
+      onResize: applyTransform,
+      onReducedMotionChange() {
+        setStill(isStill());
+        keys.clear();
+        if (isStill()) {
+          path = null;
+          car.speed = 0;
+          freeze();
+        }
+      },
+      cleanup() {
+        api.current = null;
+        canvas.removeEventListener('keydown', onKeyDown);
+        canvas.removeEventListener('keyup', onKeyUp);
+        canvas.removeEventListener('blur', onBlur);
+        canvas.removeEventListener('pointerdown', onPointer);
+      },
     };
   }, []);
+  useCanvasStage(canvasRef, STAGE, setup);
 
   const entries = Object.entries(list);
   const done = entries.filter(([, s]) => s === 'home').length;

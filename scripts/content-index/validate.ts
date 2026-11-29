@@ -239,6 +239,33 @@ export function validateCharacters(repoRoot: string, characters: SeriesCharacter
   }
 }
 
+/** Files in `characters/bible/` that are guides, not cast sheets. */
+const BIBLE_NON_SHEETS = new Set(['README.md', 'relationship-map.md']);
+
+/**
+ * Warn-only cross-check between `content/characters.json` cards and `characters/bible/*.md`:
+ * cards with no `bibleSheet`, and bible sheets no card points at. Never throws; the caller prints.
+ */
+export function characterBibleWarnings(
+  repoRoot: string,
+  characters: SeriesCharacterRecord[],
+): string[] {
+  const warnings: string[] = [];
+  const linked = new Set<string>();
+  for (const character of characters) {
+    if (character.bibleSheet) linked.add(character.bibleSheet);
+    else warnings.push(`Character card "${character.id}" has no bible sheet (bibleSheet unset)`);
+  }
+  const dir = join(repoRoot, 'characters/bible');
+  if (!existsSync(dir)) return warnings;
+  for (const file of readdirSync(dir).sort()) {
+    if (!file.endsWith('.md') || BIBLE_NON_SHEETS.has(file)) continue;
+    const path = `characters/bible/${file}`;
+    if (!linked.has(path)) warnings.push(`Bible sheet ${path} has no character card pointing at it`);
+  }
+  return warnings;
+}
+
 /**
  * Scene boards (`content/scenes/<id>.json`): every id a board points at must exist, so the page
  * can render any board without a null check. Treatment ids are the board's own vocabulary.

@@ -25,6 +25,7 @@ import {
   validateCatalogLinks,
   validateContent,
   validateCartoons,
+  characterBibleWarnings,
   validateCharacters,
   validateSceneBoards,
   validateScenes,
@@ -239,6 +240,24 @@ describe('validateCharacters', () => {
     expect(() =>
       validateCharacters('/tmp', [makeCharacter({ imagePath: 'characters/nope.webp' })]),
     ).toThrow(/imagePath not found: characters\/nope\.webp/);
+  });
+});
+
+describe('characterBibleWarnings', () => {
+  it('lists cards without a sheet and sheets without a card, never throwing', () => {
+    const root = mkdtempSync(join(tmpdir(), 'bible-'));
+    mkdirSync(join(root, 'characters/bible'), { recursive: true });
+    for (const f of ['README.md', 'relationship-map.md', 'linked.md', 'orphan.md']) {
+      writeFileSync(join(root, 'characters/bible', f), '# x');
+    }
+    const warnings = characterBibleWarnings(root, [
+      makeCharacter({ id: 'a', bibleSheet: 'characters/bible/linked.md' }),
+      makeCharacter({ id: 'scarlet' }),
+    ]);
+    expect(warnings).toEqual([
+      'Character card "scarlet" has no bible sheet (bibleSheet unset)',
+      'Bible sheet characters/bible/orphan.md has no character card pointing at it',
+    ]);
   });
 });
 

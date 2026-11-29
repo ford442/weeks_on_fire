@@ -22,6 +22,7 @@ import {
   validateEpisodes,
   validateCartoons,
   validateCharacters,
+  characterBibleWarnings,
   validateSequences,
   validateScenes,
   validateSceneBoards,
@@ -81,6 +82,9 @@ function main() {
   validateCartoons(repoRoot, cartoons);
   validateSceneBoards(repoRoot, sceneBoards, new Set(songs.map((song) => song.id)));
   validateCharacters(repoRoot, characters);
+  for (const warning of characterBibleWarnings(repoRoot, characters)) {
+    console.warn(`warning: ${warning}`);
+  }
   validateSchedule(schedule, new Set(cutaways.map((cutaway) => cutaway.id)));
   validateSequences(repoRoot, sequences, loadCustomRendererIds(repoRoot));
   validateScenes(productions, {

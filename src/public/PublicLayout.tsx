@@ -18,6 +18,7 @@ const titles: Record<string, string> = {
   '/albums': 'Music · Weeks of Fire',
   '/lace-waterfall': 'Lace Waterfall · Weeks of Fire',
   '/recipes': 'Lillith’s Recipes · Weeks of Fire',
+  '/interview': 'The Capital W · Weeks of Fire',
   '/errands': 'Errands · Weeks of Fire',
 };
 

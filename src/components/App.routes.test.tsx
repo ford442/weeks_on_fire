@@ -531,3 +531,11 @@ describe('public site', () => {
     );
   });
 });
+
+describe('public interview page', () => {
+  it('/interview renders the placeholder Q&As', async () => {
+    renderRoute('/interview');
+    expect(await screen.findByRole('heading', { level: 1, name: 'The Capital W' })).toBeTruthy();
+    expect(screen.getAllByRole('term')).toHaveLength(3);
+  });
+});

@@ -229,3 +229,53 @@ describe('SceneEditorModal catalog picker', () => {
     expect(saved(onSave).history).toHaveLength(0);
   });
 });
+
+describe('Timeline load failure', () => {
+  it('shows the error with a Retry, instead of loading forever', async () => {
+    const onRetry = vi.fn();
+    render(
+      <MemoryRouter initialEntries={['/show/timeline']}>
+        <SceneTimeline
+          production={null}
+          episodeId="02"
+          availableEpisodes={AVAILABLE_EPISODES}
+          onEpisodeChange={() => undefined}
+          syncStatus="synced"
+          isLoading={false}
+          loadError="Episode 02 could not be loaded (offline)."
+          onRetry={onRetry}
+          onEditScene={() => undefined}
+          onAddScene={() => undefined}
+          onExport={() => undefined}
+          editMode={false}
+        />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByRole('alert').textContent).toContain('Episode 02 could not be loaded');
+    expect(screen.queryByText(/Loading episode/)).toBeNull();
+    await userEvent.click(screen.getByRole('button', { name: /Retry/ }));
+    expect(onRetry).toHaveBeenCalledTimes(1);
+  });
+
+  it('still shows "Loading" while a load is in flight', () => {
+    render(
+      <MemoryRouter>
+        <SceneTimeline
+          production={null}
+          episodeId="02"
+          availableEpisodes={AVAILABLE_EPISODES}
+          onEpisodeChange={() => undefined}
+          syncStatus="loading"
+          isLoading
+          loadError={null}
+          onEditScene={() => undefined}
+          onAddScene={() => undefined}
+          onExport={() => undefined}
+          editMode={false}
+        />
+      </MemoryRouter>,
+    );
+    expect(screen.getByText(/Loading episode 02/)).toBeTruthy();
+  });
+});

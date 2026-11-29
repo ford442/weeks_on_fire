@@ -67,13 +67,20 @@ describe('route table', () => {
       'https://ford442.github.io/weeks_on_fire/',
     ]);
     const paths = new Set(publicRoutes.map((route) => route.path));
-    for (const path of ['/listen/', '/albums/', '/lace-waterfall/', '/recipes/', '/errands/']) {
+    for (const path of [
+      '/listen/',
+      '/albums/',
+      '/lace-waterfall/',
+      '/recipes/',
+      '/interview/',
+      '/errands/',
+    ]) {
       expect(paths).toContain(path);
     }
     const songIds = loadSongs(repoRoot).map((song) => song.id);
     for (const id of songIds) expect(paths).toContain(`/listen/${id}/`);
     for (const album of albums) expect(paths).toContain(`/albums/${album.id}/`);
-    expect(publicRoutes).toHaveLength(1 + 5 + albums.length + songIds.length);
+    expect(publicRoutes).toHaveLength(1 + 6 + albums.length + songIds.length);
   });
 
   it('gives public pages their own canonical, never the hub', () => {

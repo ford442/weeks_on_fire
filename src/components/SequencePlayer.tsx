@@ -3,38 +3,18 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { useMediaCoordinator } from '../contexts/MediaSessionContext';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
-import { captureUnsupportedReason } from '../lib/capture/support';
-import { addTake } from '../lib/capture/takes';
-import { shouldAnimate } from '../lib/webgl/loop';
 import { PlaybackClock } from '../lib/playbackClock';
 import { formatTimecode } from '../lib/timecode';
-import { createInThreadHost } from '../sequences/render/inThreadHost';
-import { FrameStatsWindow, type StatsSummary } from '../sequences/render/stats';
-import {
-  canRenderInWorker,
-  createWorkerHost,
-  markWorkerUnavailable,
-} from '../sequences/render/workerHost';
 
+import StatsOverlay from './sequence/StatsOverlay';
+import { useTakeBridge } from './sequence/takeBridge';
+import { useSequenceRecording, type RecordState } from './sequence/useSequenceRecording';
+import { useSequenceRenderer, type RendererPreference } from './sequence/useSequenceRenderer';
 import TakeShelf from './capture/TakeShelf';
 
 import type { SequenceRecord } from '../data/sequences';
-import type { CanvasTake } from '../lib/capture/canvasTake';
-import type {
-  RendererCallbacks,
-  RendererHost,
-  RendererInfo,
-  RendererMode,
-} from '../sequences/render/host';
 
-/** `auto` draws in the render worker where the browser can; `main` forces the in-thread path. */
-export type RendererPreference = 'auto' | 'worker' | 'main';
-
-/**
- * Recording a take: `preparing` rebuilds the renderer in-thread with a preserved drawing buffer,
- * `recording` runs one full pass (loop off) into MediaRecorder, `finishing` writes the file.
- */
-type RecordState = 'idle' | 'preparing' | 'recording' | 'finishing';
+export type { RendererPreference };
 
 interface SequencePlayerProps {
   sequence: SequenceRecord;
@@ -50,39 +30,11 @@ interface SequencePlayerProps {
   seekRequest?: { timeSec: number };
 }
 
-function preferredMode(preference: RendererPreference): RendererMode {
-  return preference !== 'main' && canRenderInWorker() ? 'worker' : 'main';
-}
-
-function createPlayerCanvas(title: string, mode: RendererMode): HTMLCanvasElement {
-  const canvas = document.createElement('canvas');
-  canvas.className = 'block h-full w-full';
-  canvas.setAttribute('role', 'img');
-  canvas.setAttribute('aria-label', `${title} 3D sequence`);
-  canvas.dataset.renderer = mode;
-  return canvas;
-}
-
-/** Takes are drawn at the offline assembler's frame width (`scripts/assemble-cutaway.py`), not at screen size. */
-const TAKE_WIDTH = 1280;
-
-function takeSize(aspect: SequenceRecord['aspect']) {
-  return {
-    dpr: 1,
-    width: TAKE_WIDTH,
-    height: Math.round(TAKE_WIDTH / (aspect === '4:3' ? 4 / 3 : 16 / 9)),
-  };
-}
-
-function backingSize(canvas: HTMLCanvasElement) {
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  return {
-    dpr,
-    width: Math.max(1, Math.floor(canvas.clientWidth * dpr)),
-    height: Math.max(1, Math.floor(canvas.clientHeight * dpr)),
-  };
-}
-
+/**
+ * The transport for one film: the clock, play / pause / seek / loop, the media-session hookup and
+ * the layout. Drawing lives in `useSequenceRenderer` (canvas, host, shared `CanvasStage`) and
+ * recording a take in `useSequenceRecording`.
+ */
 export default function SequencePlayer({
   sequence,
   capture = false,
@@ -92,16 +44,10 @@ export default function SequencePlayer({
   seekRequest,
 }: SequencePlayerProps) {
   const stageRef = useRef<HTMLDivElement>(null);
-  const lastUiRef = useRef(0);
-  const lastStatsUiRef = useRef(0);
-  const wakeRef = useRef<(() => void) | null>(null);
-  // The next frame does not follow the last one (seek, restart): tell the renderer.
-  const jumpRef = useRef(true);
-  const statsWindowRef = useRef(new FrameStatsWindow());
-  // Read by the frame loop, so turning the overlay on does not restart the renderer.
-  const statsRef = useRef(stats);
   const reducedMotion = usePrefersReducedMotion();
   const reducedMotionRef = useRef(reducedMotion);
+  const bridge = useTakeBridge();
+  const { takeRef } = bridge;
 
   const [clock] = useState(
     () => new PlaybackClock({ durationSec: sequence.durationSec, playing: !reducedMotion }),
@@ -109,45 +55,53 @@ export default function SequencePlayer({
   const [playing, setPlaying] = useState(!reducedMotion);
   const [loop, setLoop] = useState(true);
   const [uiTime, setUiTime] = useState(0);
-  const [unsupported, setUnsupported] = useState(false);
-  const [contextLost, setContextLost] = useState(false);
-  // Why the renderer failed, if it did, and what it reported once it was up.
-  const [failure, setFailure] = useState<string | null>(null);
-  const [info, setInfo] = useState<RendererInfo | null>(null);
-  const [summary, setSummary] = useState<StatsSummary | null>(null);
-  // The film (and capture setting) whose worker failed, so this player draws it in-thread.
-  const [fellBackFor, setFellBackFor] = useState<string | null>(null);
   const [recordState, setRecordState] = useState<RecordState>('idle');
-  const [recordError, setRecordError] = useState<string | null>(null);
-  const [unsupportedCapture] = useState(() => captureUnsupportedReason());
-  // The renderer session whose context is up, so a take starts only on the canvas it records.
-  const [readyFor, setReadyFor] = useState<string | null>(null);
-  const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const takeRef = useRef<CanvasTake | null>(null);
-  // Called by the frame loop when a take's pass reaches the end.
-  const onTakeEndRef = useRef<(() => void) | null>(null);
-  // The drawing-buffer size while a take is on; null draws at screen size.
-  const takeSizeRef = useRef<ReturnType<typeof takeSize> | null>(null);
 
   const coordinator = useMediaCoordinator();
   const duration = sequence.durationSec;
   const mediaId = `sequence:${sequence.id}`;
   const recording = recordState !== 'idle';
-  // A take records the in-thread canvas with a preserved drawing buffer: what MediaRecorder reads
-  // is then the canvas the context draws into, on every engine (a transferred canvas is not).
-  const preserveBuffer = capture || recording;
-  const sessionKey = `${sequence.id}|${preserveBuffer ? 'capture' : 'play'}`;
-  const mode: RendererMode =
-    recording || fellBackFor === sessionKey ? 'main' : preferredMode(renderer);
-  const rendererKey = `${sessionKey}|${mode}`;
+
+  const handleEnded = useCallback(() => {
+    setPlaying(false);
+    coordinator.deactivate(mediaId);
+  }, [coordinator, mediaId]);
+
+  const view = useSequenceRenderer({
+    stageRef,
+    sequence,
+    clock,
+    capture,
+    renderer,
+    stats,
+    recording,
+    bridge,
+    setUiTime,
+    onEnded: handleEnded,
+  });
+  const { mode, wake, markJump } = view;
+
+  const take = useSequenceRecording({
+    sequence,
+    clock,
+    loop,
+    recordState,
+    setRecordState,
+    bridge,
+    canvasRef: view.canvasRef,
+    rendererReady: view.ready,
+    rendererFailed: view.unsupported,
+    setUiTime,
+    setPlaying,
+    wake,
+    markJump,
+  });
+  const { dropTake, finishRecording, startRecording, recordError, unsupportedCapture } = take;
+  const { unsupported, contextLost, failure } = view;
 
   useEffect(() => {
-    wakeRef.current?.();
-  }, [playing]);
-
-  useEffect(() => {
-    statsRef.current = stats;
-  }, [stats]);
+    wake();
+  }, [playing, wake]);
 
   useEffect(() => {
     onTimeUpdate?.(uiTime);
@@ -157,10 +111,10 @@ export default function SequencePlayer({
     if (!seekRequest) return;
     const now = performance.now();
     clock.seek(seekRequest.timeSec, now);
-    jumpRef.current = true;
+    markJump();
     setUiTime(clock.peek(now));
-    wakeRef.current?.();
-  }, [clock, seekRequest]);
+    wake();
+  }, [clock, markJump, seekRequest, wake]);
 
   useEffect(() => {
     reducedMotionRef.current = reducedMotion;
@@ -175,199 +129,14 @@ export default function SequencePlayer({
   }, [clock, loop]);
 
   useEffect(() => {
-    takeRef.current?.cancel();
-    takeRef.current = null;
-    onTakeEndRef.current = null;
+    dropTake();
     setRecordState('idle');
     const start = !reducedMotionRef.current;
     clock.reset(duration, start, performance.now());
-    lastUiRef.current = 0;
-    jumpRef.current = true;
+    markJump();
     setUiTime(0);
     setPlaying(start);
-  }, [clock, duration, sequence.id]);
-
-  useEffect(() => {
-    const stage = stageRef.current;
-    if (!stage) return;
-
-    // One canvas per renderer: a canvas handed to a worker can never be drawn on here again.
-    const canvas = createPlayerCanvas(sequence.title, mode);
-    stage.replaceChildren(canvas);
-    canvasRef.current = canvas;
-    setReadyFor(null);
-    setUnsupported(false);
-    setContextLost(false);
-    setFailure(null);
-    setInfo(null);
-    setSummary(null);
-    statsWindowRef.current.clear();
-
-    let host: RendererHost | null = null;
-    let disposed = false;
-    let failed = false;
-    let lost = false;
-    let hidden = document.hidden;
-    let lastTimeSec = -1;
-    let raf = 0;
-
-    // The film clock is held while nothing can be drawn (hidden tab, lost context) so it does
-    // not jump ahead when drawing resumes.
-    const syncClockHold = (now: number) => {
-      if (hidden || lost) clock.freeze(now);
-      else clock.thaw(now);
-      // A take pauses with the picture, so it stays as long as the film.
-      takeRef.current?.setPaused(!clock.playing || clock.isFrozen);
-    };
-
-    const draw = (now: number) => {
-      if (!host) return;
-      const { dpr, width, height } = takeSizeRef.current ?? backingSize(canvas);
-      host.resize(width, height, dpr);
-      const { timeSec, ended } = clock.tick(now);
-      if (ended) {
-        setPlaying(false);
-        coordinator.deactivate(mediaId);
-      }
-      // Seeks, restarts and loop wraps are jumps; everything else follows the previous frame.
-      const continuous = !jumpRef.current && timeSec >= lastTimeSec;
-      jumpRef.current = false;
-      lastTimeSec = timeSec;
-      host.frame(timeSec, continuous);
-      // A take closes after its last frame is drawn, and otherwise pauses with the picture.
-      if (ended && onTakeEndRef.current) onTakeEndRef.current();
-      else takeRef.current?.setPaused(!clock.playing || clock.isFrozen);
-      if (now - lastUiRef.current > 80) {
-        lastUiRef.current = now;
-        setUiTime(timeSec);
-      }
-      if (statsRef.current && now - lastStatsUiRef.current > 250) {
-        lastStatsUiRef.current = now;
-        setSummary(statsWindowRef.current.summary());
-      }
-    };
-
-    // The loop only keeps ticking while playing and visible. Paused players draw single frames
-    // on demand (seek, resize, resume) through `wake`.
-    const frame = (now: number) => {
-      raf = 0;
-      draw(now);
-      if (shouldAnimate({ playing: clock.playing, documentHidden: hidden, contextLost: lost })) {
-        raf = requestAnimationFrame(frame);
-      }
-    };
-    const wake = () => {
-      if (raf === 0 && host && !failed && !lost && !hidden) raf = requestAnimationFrame(frame);
-    };
-
-    const callbacks: RendererCallbacks = {
-      onReady(ready) {
-        if (disposed) return;
-        canvas.dataset.gl = ready.kind;
-        canvas.dataset.preserveDrawingBuffer = String(ready.preserveDrawingBuffer);
-        if (ready.renderer) canvas.dataset.glRenderer = ready.renderer;
-        canvas.dataset.kernel = ready.kernel;
-        setInfo(ready);
-        setReadyFor(rendererKey);
-      },
-      onFailure(reported) {
-        if (disposed) return;
-        failed = true;
-        cancelAnimationFrame(raf);
-        raf = 0;
-        if (reported.recoverable) {
-          console.warn(
-            `SequencePlayer: the render worker could not draw "${sequence.id}"; drawing in-thread.`,
-            reported.reason ?? '',
-          );
-          // No context in the worker (or no worker): later players skip it.
-          if (reported.kind === 'none') markWorkerUnavailable();
-          setFellBackFor(sessionKey);
-          return;
-        }
-        canvas.dataset.gl = reported.kind;
-        setFailure(reported.reason);
-        setUnsupported(true);
-        if (takeRef.current || onTakeEndRef.current) {
-          takeRef.current?.cancel();
-          takeRef.current = null;
-          onTakeEndRef.current = null;
-          setRecordError('The renderer stopped, so the take was dropped.');
-        }
-        setRecordState('idle');
-      },
-      onContextLost() {
-        if (disposed) return;
-        lost = true;
-        cancelAnimationFrame(raf);
-        raf = 0;
-        syncClockHold(performance.now());
-        setContextLost(true);
-      },
-      onContextRestored() {
-        if (disposed) return;
-        lost = false;
-        jumpRef.current = true;
-        syncClockHold(performance.now());
-        setContextLost(false);
-        wake();
-      },
-      onFrame(frameStats) {
-        // Capture loads publish which moment is on screen, so a reader can wait for its frame.
-        if (preserveBuffer) canvas.dataset.frameTime = String(frameStats.timeSec);
-        statsWindowRef.current.push(frameStats, performance.now());
-      },
-    };
-
-    const options = {
-      source: { id: sequence.id, graph: sequence.graph },
-      durationSec: duration,
-      capture: preserveBuffer,
-    };
-    host =
-      mode === 'worker'
-        ? createWorkerHost(canvas, { ...options, ...backingSize(canvas) }, callbacks)
-        : createInThreadHost(canvas, options, callbacks);
-
-    wakeRef.current = wake;
-    syncClockHold(performance.now());
-    wake();
-
-    const onVisibility = () => {
-      hidden = document.hidden;
-      if (hidden) {
-        cancelAnimationFrame(raf);
-        raf = 0;
-      }
-      syncClockHold(performance.now());
-      wake();
-    };
-    const onResize = () => wake();
-    window.addEventListener('resize', onResize);
-    document.addEventListener('visibilitychange', onVisibility);
-
-    return () => {
-      disposed = true;
-      cancelAnimationFrame(raf);
-      wakeRef.current = null;
-      window.removeEventListener('resize', onResize);
-      document.removeEventListener('visibilitychange', onVisibility);
-      host?.dispose();
-      host = null;
-      canvas.remove();
-      if (canvasRef.current === canvas) canvasRef.current = null;
-    };
-  }, [
-    clock,
-    coordinator,
-    duration,
-    mediaId,
-    mode,
-    preserveBuffer,
-    rendererKey,
-    sequence,
-    sessionKey,
-  ]);
+  }, [clock, dropTake, duration, markJump, sequence.id]);
 
   useEffect(() => {
     if (!playing) {
@@ -394,91 +163,7 @@ export default function SequencePlayer({
       },
     );
     return () => coordinator.deactivate(mediaId);
-  }, [clock, coordinator, mediaId, playing, recording, sequence.title]);
-
-  const finishRecording = useCallback(async () => {
-    const take = takeRef.current;
-    if (!take) return;
-    takeRef.current = null;
-    onTakeEndRef.current = null;
-    setRecordState('finishing');
-    const now = performance.now();
-    if (clock.playing) {
-      clock.pause(now);
-      setPlaying(false);
-    }
-    clock.setLoop(loop);
-    try {
-      const result = await take.finish();
-      addTake({
-        kind: 'sequence',
-        sourceId: sequence.id,
-        title: sequence.title,
-        blob: result.blob,
-        extension: result.format.extension,
-        durationSec: result.durationSec,
-        expectedDurationSec: duration,
-      });
-    } catch (error) {
-      setRecordError(error instanceof Error ? error.message : 'The take could not be saved.');
-    } finally {
-      setRecordState('idle');
-    }
-  }, [clock, duration, loop, sequence.id, sequence.title]);
-
-  // Once the in-thread renderer for the take is up, run one full pass (loop off) into the recorder.
-  useEffect(() => {
-    if (recordState !== 'preparing' || readyFor !== rendererKey) return;
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    let cancelled = false;
-    const fail = (error: unknown) => {
-      clock.setLoop(loop);
-      setRecordError(error instanceof Error ? error.message : 'Recording could not start.');
-      setRecordState('idle');
-    };
-    import('../lib/capture/canvasTake').then(({ startCanvasTake }) => {
-      if (cancelled) return;
-      try {
-        takeRef.current = startCanvasTake(canvas, { onError: setRecordError });
-      } catch (error) {
-        fail(error);
-        return;
-      }
-      clock.setLoop(false);
-      clock.reset(duration, true, performance.now());
-      jumpRef.current = true;
-      onTakeEndRef.current = () => void finishRecording();
-      setUiTime(0);
-      setPlaying(true);
-      setRecordState('recording');
-      wakeRef.current?.();
-    }, fail);
-    return () => {
-      cancelled = true;
-    };
-  }, [clock, duration, finishRecording, loop, readyFor, recordState, rendererKey]);
-
-  useEffect(() => {
-    takeSizeRef.current = recording ? takeSize(sequence.aspect) : null;
-    wakeRef.current?.();
-  }, [recording, sequence.aspect]);
-
-  // Leaving the page mid-take drops it.
-  useEffect(
-    () => () => {
-      takeRef.current?.cancel();
-      takeRef.current = null;
-      onTakeEndRef.current = null;
-    },
-    [],
-  );
-
-  const startRecording = () => {
-    if (recording || unsupportedCapture) return;
-    setRecordError(null);
-    setRecordState('preparing');
-  };
+  }, [clock, coordinator, mediaId, playing, recording, sequence.title, takeRef]);
 
   const togglePlay = () => {
     const now = performance.now();
@@ -490,17 +175,17 @@ export default function SequencePlayer({
 
   const restart = () => {
     clock.restart(performance.now());
-    jumpRef.current = true;
+    markJump();
     setUiTime(0);
     setPlaying(true);
-    wakeRef.current?.();
+    wake();
   };
 
   const seek = (next: number) => {
     clock.seek(next, performance.now());
-    jumpRef.current = true;
+    markJump();
     setUiTime(clock.peek(performance.now()));
-    wakeRef.current?.();
+    wake();
   };
 
   const aspectClass = sequence.aspect === '4:3' ? 'aspect-[4/3]' : 'aspect-video';
@@ -510,7 +195,7 @@ export default function SequencePlayer({
       <div className={`relative ${aspectClass} bg-black`}>
         {/* The renderer's <canvas> is created per session in the effect above. */}
         <div ref={stageRef} className="h-full w-full" />
-        {stats ? <StatsOverlay mode={mode} info={info} summary={summary} /> : null}
+        {stats ? <StatsOverlay mode={mode} info={view.info} summary={view.summary} /> : null}
         {unsupported ? (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 p-4 text-center text-sm text-zinc-400">
             <p>WebGL is unavailable in this browser, so the in-hub player cannot run.</p>
@@ -626,45 +311,5 @@ export default function SequencePlayer({
       </div>
       <TakeShelf kind="sequence" sourceId={sequence.id} />
     </div>
-  );
-}
-
-interface StatsOverlayProps {
-  mode: RendererMode;
-  info: RendererInfo | null;
-  summary: StatsSummary | null;
-}
-
-/** `?stats=1`: what drew the last frames and how much it cost, over the last 60 frames. */
-function StatsOverlay({ mode, info, summary }: StatsOverlayProps) {
-  const rows: [string, string][] = [
-    ['thread', mode === 'worker' ? 'worker' : 'main'],
-    ['context', info?.kind ?? '…'],
-    ['kernel', info?.kernel ?? '…'],
-  ];
-  if (summary) {
-    rows.push(
-      ['buffer', `${summary.width}×${summary.height}`],
-      ['cpu', `${summary.cpuMsAvg.toFixed(2)} ms avg · ${summary.cpuMsMax.toFixed(2)} max`],
-      ['fps', summary.fps.toFixed(0)],
-      ['draws', `${summary.drawCalls} (${summary.instances} objects)`],
-      ['uniforms', String(summary.uniformCalls)],
-      ['uploads', String(summary.bufferUploads)],
-    );
-  }
-  return (
-    <aside
-      aria-label="Renderer stats"
-      className="pointer-events-none absolute left-2 top-2 rounded bg-black/75 px-2 py-1 font-mono text-[10px] leading-4 text-lime-300"
-    >
-      <dl className="grid grid-cols-[auto_auto] gap-x-2">
-        {rows.map(([label, value]) => (
-          <div key={label} className="contents">
-            <dt className="text-zinc-400">{label}</dt>
-            <dd>{value}</dd>
-          </div>
-        ))}
-      </dl>
-    </aside>
   );
 }

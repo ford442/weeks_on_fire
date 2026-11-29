@@ -8,6 +8,7 @@ import { useMediaCoordinator } from '../contexts/MediaSessionContext';
 import MediaSessionProvider from '../contexts/MediaSessionProvider';
 import { sequences, type SequenceRecord } from '../data/sequences';
 import { getTakes, resetTakesForTest } from '../lib/capture/takes';
+import { installObservers } from '../test/observers';
 import { createSequenceGl } from '../lib/webgl/context';
 import { resetWorkerAvailability } from '../sequences/render/workerHost';
 import { createScene } from '../sequences/scenes';
@@ -132,6 +133,7 @@ describe('SequencePlayer with a stubbed GL context', () => {
 
   afterEach(() => {
     setHidden(false);
+    vi.unstubAllGlobals();
     vi.useRealTimers();
   });
 
@@ -240,6 +242,43 @@ describe('SequencePlayer with a stubbed GL context', () => {
     setHidden(false);
     advance(100);
     expect(lastDrawTime(scene)).toBeLessThan(3);
+  });
+
+  it('draws no frames while scrolled out of view, and the film waits for the viewer', () => {
+    const observers = installObservers();
+    renderPlayer();
+    advance(2000);
+
+    observers.intersection()?.report(false);
+    const drawn = scene.draw.mock.calls.length;
+    advance(30_000);
+    expect(scene.draw.mock.calls.length).toBe(drawn);
+
+    observers.intersection()?.report(true);
+    advance(100);
+    expect(scene.draw.mock.calls.length).toBeGreaterThan(drawn);
+    // The 30 s offscreen were not played: the film picks up where it left off.
+    expect(lastDrawTime(scene)).toBeLessThan(3);
+    expect(screen.getByRole('button', { name: 'Pause' })).toBeTruthy();
+  });
+
+  it('draws a paused film at the new size after a container-only resize', () => {
+    const observers = installObservers();
+    renderPlayer();
+    fireEvent.click(screen.getByRole('button', { name: 'Pause' }));
+    advance(100);
+    const canvas = screen.getByRole<HTMLCanvasElement>('img');
+    const drawn = scene.draw.mock.calls.length;
+
+    observers.resize()?.report({ width: 480, height: 270 });
+    advance(32);
+
+    expect(canvas.width).toBe(480);
+    expect(canvas.height).toBe(270);
+    expect(scene.draw.mock.calls.length).toBe(drawn + 1);
+    // And it is still paused.
+    advance(5000);
+    expect(scene.draw.mock.calls.length).toBe(drawn + 1);
   });
 
   it('shows a status on context loss and resumes on restore without losing time', () => {
@@ -425,13 +464,34 @@ describe('SequencePlayer in the render worker', () => {
   });
 
   it('tells the worker about a new drawing-buffer size', () => {
+    const observers = installObservers();
     renderPlayer();
-    vi.spyOn(HTMLElement.prototype, 'clientWidth', 'get').mockReturnValue(640);
-    vi.spyOn(HTMLElement.prototype, 'clientHeight', 'get').mockReturnValue(360);
+    observers.resize()?.report({ width: 640, height: 360 });
     advance(16);
     expect(worker().posted).toContainEqual(
       expect.objectContaining({ type: 'resize', width: 640, height: 360 }),
     );
+  });
+
+  it('redraws a paused film at the new size after a container-only resize', () => {
+    const observers = installObservers();
+    renderPlayer();
+    advance(16);
+    worker().reply({ type: 'frameStats', stats: frameStats });
+    fireEvent.click(screen.getByRole('button', { name: 'Pause' }));
+    advance(16);
+    worker().reply({ type: 'frameStats', stats: frameStats });
+    advance(100);
+    const before = worker().frames().length;
+
+    // The element's box changed; the window did not.
+    observers.resize()?.report({ width: 800, height: 450 });
+    advance(16);
+
+    expect(worker().posted).toContainEqual(
+      expect.objectContaining({ type: 'resize', width: 800, height: 450 }),
+    );
+    expect(worker().frames().length).toBe(before + 1);
   });
 
   it('falls back in-thread on a fresh canvas when the worker has no GL', () => {
@@ -720,6 +780,37 @@ describe('SequencePlayer recording a take', () => {
     // Paused for the hidden span only; the end of the film closes the take.
     expect(recorder().calls).toEqual(['start', 'pause', 'resume', 'stop']);
     expect(Math.abs((getTakes()[0]?.durationSec ?? 0) - 10)).toBeLessThan(0.1);
+  });
+
+  it('keeps drawing while scrolled out of view during a take', async () => {
+    const observers = installObservers();
+    renderPlayer();
+    await startTake();
+    advance(1000);
+
+    observers.intersection()?.report(false);
+    const drawn = scene.draw.mock.calls.length;
+    advance(2000);
+    // A take that stopped with the picture would come out shorter than the film.
+    expect(scene.draw.mock.calls.length).toBeGreaterThan(drawn + 60);
+    expect(lastDrawTime(scene)).toBeGreaterThan(2.5);
+
+    advance(7500);
+    await waitFor(() => expect(getTakes()).toHaveLength(1));
+    expect(Math.abs((getTakes()[0]?.durationSec ?? 0) - 10)).toBeLessThan(0.1);
+  });
+
+  it('starts a take that was asked for while the film was offscreen', async () => {
+    const observers = installObservers();
+    renderPlayer();
+    advance(500);
+    observers.intersection()?.report(false);
+    await startTake();
+    // The take's renderer is on a new canvas; the browser reports it offscreen too.
+    observers.intersection()?.report(false);
+    const drawn = scene.draw.mock.calls.length;
+    advance(1000);
+    expect(scene.draw.mock.calls.length).toBeGreaterThan(drawn + 30);
   });
 
   it('Stop keeps what was recorded so far', async () => {

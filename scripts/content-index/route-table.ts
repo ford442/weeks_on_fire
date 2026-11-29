@@ -151,6 +151,10 @@ const publicPages: Record<string, { title: string; description: string }> = {
     description:
       'Real food, tested on a two-burner stove and one folding table in the laundry room.',
   },
+  '/interview': {
+    title: `The Capital W — ${BRAND}`,
+    description: 'An interview with the capital W from the show title. It answers deadpan.',
+  },
   '/errands': {
     title: `Errands — ${BRAND}`,
     description:

@@ -33,12 +33,17 @@ export type {
   SceneStatus,
 };
 
-export const AVAILABLE_EPISODES = ['01', '02', '03', '04'] as const;
-export type EpisodeId = (typeof AVAILABLE_EPISODES)[number];
-
 const episodeLoaders = import.meta.glob<{ default: EpisodeProduction }>(
   '../../episodes/episode-*/scenes.json',
 );
+
+/** An episode number as `episodes/episode-NN/` names it. */
+export type EpisodeId = string;
+
+/** Every episode with a `scenes.json`, read from the files themselves (a new episode needs no list to edit). */
+export const AVAILABLE_EPISODES: readonly EpisodeId[] = Object.keys(episodeLoaders)
+  .flatMap((path) => /episode-([^/]+)\/scenes\.json$/.exec(path)?.[1] ?? [])
+  .sort();
 
 const committedCache = new Map<string, EpisodeProduction>();
 

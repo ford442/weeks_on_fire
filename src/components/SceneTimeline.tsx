@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Clock, Edit2, Film, Loader2, Plus, Download } from 'lucide-react';
+import { Clock, Edit2, Film, Loader2, Plus, Download, RefreshCw } from 'lucide-react';
 
 import { flattenTimeline } from '../data/production';
 import { PRODUCTION_STATUSES, productionStatusMeta } from '../lib/status';
@@ -23,6 +23,11 @@ interface SceneTimelineProps {
   onEpisodeChange: (episode: EpisodeId) => void;
   syncStatus: SyncStatus;
   isLoading: boolean;
+  /** Why the episode could not be loaded, if it could not; shown with a Retry button. */
+  loadError?: string | null;
+  onRetry?: () => void;
+  /** Turn Export JSON off (the browser's copy may undo newer committed work). */
+  exportDisabled?: boolean;
   onEditScene: (scene: ProductionScene) => void;
   onAddScene: () => void;
   onExport: () => void;
@@ -36,6 +41,9 @@ export default function SceneTimeline({
   onEpisodeChange,
   syncStatus,
   isLoading,
+  loadError = null,
+  onRetry,
+  exportDisabled = false,
   onEditScene,
   onAddScene,
   onExport,
@@ -43,6 +51,40 @@ export default function SceneTimeline({
 }: SceneTimelineProps) {
   const [filterStatus, setFilterStatus] = useState<'all' | SceneStatus>('all');
   const [sortMode, setSortMode] = useState<'chronological' | 'recent'>('recent');
+
+  if (loadError && !isLoading) {
+    return (
+      <div
+        role="alert"
+        className="flex flex-col items-center justify-center gap-3 rounded-lg border border-red-900/60 bg-red-950/20 px-4 py-12 text-center text-sm text-red-200"
+      >
+        <p className="max-w-xl">{loadError}</p>
+        <div className="flex flex-wrap justify-center gap-2">
+          {onRetry && (
+            <button
+              type="button"
+              onClick={onRetry}
+              className="flex items-center gap-1.5 rounded border border-red-800 px-3 py-1.5 text-xs font-semibold text-red-100 transition hover:bg-red-900/40 focus:outline-none focus:ring-2 focus:ring-red-300"
+            >
+              <RefreshCw size={14} aria-hidden="true" /> Retry
+            </button>
+          )}
+          <select
+            aria-label="Episode"
+            value={episodeId}
+            onChange={(event) => onEpisodeChange(event.target.value)}
+            className="rounded-md border border-zinc-800 bg-zinc-950 px-2 py-1 text-xs text-white outline-none focus:border-orange-400"
+          >
+            {availableEpisodes.map((episode) => (
+              <option key={episode} value={episode}>
+                Episode {episode}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+    );
+  }
 
   if (isLoading || !production) {
     return (
@@ -107,7 +149,7 @@ export default function SceneTimeline({
             <Film size={16} />
             <select
               value={episodeId}
-              onChange={(event) => onEpisodeChange(event.target.value as EpisodeId)}
+              onChange={(event) => onEpisodeChange(event.target.value)}
               className="rounded-md border border-zinc-800 bg-zinc-950 px-2 py-1 text-sm text-white outline-none focus:border-orange-400"
             >
               {availableEpisodes.map((episode) => (
@@ -161,7 +203,13 @@ export default function SceneTimeline({
               <button
                 type="button"
                 onClick={onExport}
-                className="flex items-center gap-1.5 rounded-md border border-zinc-700 px-3 py-1.5 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-900 hover:text-orange-200"
+                disabled={exportDisabled}
+                title={
+                  exportDisabled
+                    ? 'Choose what to do with the changed scenes.json first'
+                    : 'Download this episode as scenes.json'
+                }
+                className="flex items-center gap-1.5 rounded-md border border-zinc-700 px-3 py-1.5 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-900 hover:text-orange-200 disabled:cursor-not-allowed disabled:opacity-50"
               >
                 <Download size={14} /> Export JSON
               </button>

@@ -125,6 +125,7 @@ describe('router ↔ emitted pages', () => {
       '/albums/',
       '/lace-waterfall/',
       '/recipes/',
+      '/interview/',
       '/errands/',
     ]) {
       expect(tablePaths, path).toContain(path);

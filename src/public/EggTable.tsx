@@ -1,12 +1,20 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 
-import { drawSnake, prefersReducedMotion, spawnSnake, stepSnake, type Snake } from './laserSnake';
+import { useCanvasStage, type StageSetup } from '../hooks/useCanvasStage';
+import { STEP_MS } from '../lib/fixedStep';
+
+import { drawSnake, spawnSnake, stepSnake, type Snake } from './laserSnake';
+
+import type { CanvasStage, StageConfig } from '../lib/canvasStage';
 
 /**
  * The laundry-room table: drag or flick the eggs, keep them on the table while laser snakes
  * crawl across and knock them about. Vanilla canvas, no dependencies, no win state.
  *
- * Under `prefers-reduced-motion` the snakes are drawn once and stay put, and they never knock.
+ * Runs on the shared canvas stage: physics and snakes advance in fixed 60 Hz steps (so the table
+ * plays the same on a 144 Hz display), and the stage pauses for a hidden tab or a scrolled-away
+ * canvas. Under `prefers-reduced-motion` the snakes are drawn once and stay put, and they never
+ * knock.
  */
 
 type Egg = {
@@ -15,9 +23,9 @@ type Egg = {
   vx: number;
   vy: number;
   angle: number;
-  /** >0 while falling off the table: frames left in the fall. */
+  /** >0 while falling off the table: steps left in the fall. */
   falling: number;
-  /** Frames until a lost egg is put back. */
+  /** Steps until a lost egg is put back. */
   respawn: number;
 };
 
@@ -30,6 +38,8 @@ const EGG_RY = 20;
 const FRICTION = 0.965;
 const BOUNCE = 0.6;
 const EGG_COUNT = 4;
+/** The stage is a fixed 720x440; CSS scales it. */
+const STAGE: StageConfig = { logicalSize: { width: W, height: H } };
 
 function homeEgg(i: number): Egg {
   return {
@@ -115,17 +125,14 @@ export default function EggTable() {
   const [lost, setLost] = useState(0);
   const [still, setStill] = useState(false);
 
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    const ctx = canvas?.getContext('2d');
-    if (!canvas || !ctx) return;
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = W * dpr;
-    canvas.height = H * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const setup = useCallback((stage: CanvasStage, canvas: HTMLCanvasElement): StageSetup | null => {
+    // The room repaints every pixel each frame, so the canvas needs no alpha channel.
+    const ctx = canvas.getContext('2d', { alpha: false });
+    if (!ctx) return null;
+    const applyTransform = ({ dpr }: { dpr: number }) => ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    applyTransform(stage.size);
 
-    let reduced = prefersReducedMotion();
-    setStill(reduced);
+    setStill(stage.reducedMotion);
     const eggs = Array.from({ length: EGG_COUNT }, (_, i) => homeEgg(i));
     const makeSnake = () => {
       const s = spawnSnake(W, H);
@@ -144,7 +151,7 @@ export default function EggTable() {
         return s;
       });
     };
-    if (reduced) freeze();
+    if (stage.reducedMotion) freeze();
 
     let drag: {
       egg: Egg;
@@ -152,12 +159,13 @@ export default function EggTable() {
       dy: number;
       hist: { x: number; y: number; t: number }[];
     } | null = null;
-    let raf = 0;
-    let running = false;
 
     const toStage = (ev: PointerEvent) => {
       const r = canvas.getBoundingClientRect();
-      return { x: ((ev.clientX - r.left) / r.width) * W, y: ((ev.clientY - r.top) / r.height) * H };
+      return {
+        x: ((ev.clientX - r.left) / r.width) * W,
+        y: ((ev.clientY - r.top) / r.height) * H,
+      };
     };
 
     const onDown = (ev: PointerEvent) => {
@@ -178,7 +186,7 @@ export default function EggTable() {
       drag.egg.y = p.y + drag.dy;
       drag.hist.push({ ...p, t: ev.timeStamp });
       if (drag.hist.length > 5) drag.hist.shift();
-      if (!running) render();
+      stage.request();
     };
     const onUp = (ev: PointerEvent) => {
       if (!drag) return;
@@ -186,13 +194,13 @@ export default function EggTable() {
       const a = h[0]!;
       const b = h[h.length - 1]!;
       const dt = Math.max(16, b.t - a.t);
-      // px per ms → px per frame (~16ms), capped so a flick can't teleport.
+      // px per ms → px per 60 Hz step, capped so a flick can't teleport.
       const cap = 28;
-      drag.egg.vx = Math.max(-cap, Math.min(cap, ((b.x - a.x) / dt) * 16));
-      drag.egg.vy = Math.max(-cap, Math.min(cap, ((b.y - a.y) / dt) * 16));
+      drag.egg.vx = Math.max(-cap, Math.min(cap, ((b.x - a.x) / dt) * STEP_MS));
+      drag.egg.vy = Math.max(-cap, Math.min(cap, ((b.y - a.y) / dt) * STEP_MS));
       drag = null;
       canvas.releasePointerCapture?.(ev.pointerId);
-      start();
+      stage.request();
     };
 
     const physics = () => {
@@ -289,67 +297,44 @@ export default function EggTable() {
       });
     };
 
-    const render = () => {
-      ctx.clearRect(0, 0, W, H);
-      drawRoom(ctx);
-      for (const e of eggs) drawEgg(ctx, e);
-      ctx.globalCompositeOperation = 'lighter';
-      for (const s of snakes) if (s.age >= 0) drawSnake(ctx, s, 1.8);
-      ctx.globalCompositeOperation = 'source-over';
-    };
-
-    const frame = () => {
-      physics();
-      if (!reduced) snakesStep();
-      render();
-      // Reduced motion: stop once every egg has settled; drags restart it.
-      const settled = eggs.every(
-        (e) => !e.falling && !e.respawn && Math.hypot(e.vx, e.vy) < 0.05 && drag?.egg !== e,
-      );
-      if (reduced && settled) {
-        running = false;
-        return;
-      }
-      raf = requestAnimationFrame(frame);
-    };
-    const start = () => {
-      if (running || document.hidden) return;
-      running = true;
-      raf = requestAnimationFrame(frame);
-    };
-    const stop = () => {
-      running = false;
-      cancelAnimationFrame(raf);
-    };
-
-    render();
-    start();
-
-    const onVisibility = () => (document.hidden ? stop() : start());
-    const mq = window.matchMedia?.('(prefers-reduced-motion: reduce)');
-    const onMotion = () => {
-      reduced = !!mq?.matches;
-      setStill(reduced);
-      if (reduced) freeze();
-      render();
-      start();
-    };
     canvas.addEventListener('pointerdown', onDown);
     canvas.addEventListener('pointermove', onMove);
     canvas.addEventListener('pointerup', onUp);
     canvas.addEventListener('pointercancel', onUp);
-    document.addEventListener('visibilitychange', onVisibility);
-    mq?.addEventListener?.('change', onMotion);
-    return () => {
-      stop();
-      canvas.removeEventListener('pointerdown', onDown);
-      canvas.removeEventListener('pointermove', onMove);
-      canvas.removeEventListener('pointerup', onUp);
-      canvas.removeEventListener('pointercancel', onUp);
-      document.removeEventListener('visibilitychange', onVisibility);
-      mq?.removeEventListener?.('change', onMotion);
+
+    return {
+      step() {
+        physics();
+        if (!stage.reducedMotion) snakesStep();
+      },
+      draw() {
+        ctx.clearRect(0, 0, W, H);
+        drawRoom(ctx);
+        for (const e of eggs) drawEgg(ctx, e);
+        ctx.globalCompositeOperation = 'lighter';
+        for (const s of snakes) if (s.age >= 0) drawSnake(ctx, s, 1.8);
+        ctx.globalCompositeOperation = 'source-over';
+      },
+      // Reduced motion: stop once every egg has settled; a drag restarts it.
+      animate: () =>
+        !stage.reducedMotion ||
+        !eggs.every(
+          (e) => !e.falling && !e.respawn && Math.hypot(e.vx, e.vy) < 0.05 && drag?.egg !== e,
+        ),
+      onResize: applyTransform,
+      onReducedMotionChange(reduced) {
+        setStill(reduced);
+        if (reduced) freeze();
+      },
+      cleanup() {
+        canvas.removeEventListener('pointerdown', onDown);
+        canvas.removeEventListener('pointermove', onMove);
+        canvas.removeEventListener('pointerup', onUp);
+        canvas.removeEventListener('pointercancel', onUp);
+      },
     };
   }, []);
+  useCanvasStage(canvasRef, STAGE, setup);
 
   return (
     <figure className="rounded-2xl border border-fuchsia-900/50 bg-zinc-950 p-3">

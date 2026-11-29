@@ -114,7 +114,7 @@ export default function EpisodeDetail({ id }: EpisodeDetailProps) {
   if (!episode) return null;
 
   const status = episodeStatusMeta[episode.status];
-  const hasTimelineData = (AVAILABLE_EPISODES as readonly string[]).includes(episode.id);
+  const hasTimelineData = AVAILABLE_EPISODES.includes(episode.id);
   const fileEntries = Object.entries(episode.files) as Array<[keyof EpisodeFiles, string]>;
 
   return (
@@ -160,12 +160,12 @@ export default function EpisodeDetail({ id }: EpisodeDetailProps) {
           <p className="mt-4 text-sm text-zinc-400">
             Scene-by-scene production tracking lives in{' '}
             <Link
-              to={crewPath('/timeline')}
+              to={`${crewPath('/timeline')}?episode=${encodeURIComponent(episode.id)}`}
               className="text-orange-300 underline underline-offset-2"
             >
               Timeline
             </Link>{' '}
-            — select this episode there to edit it.
+            — it opens on this episode.
           </p>
         ) : null}
       </header>

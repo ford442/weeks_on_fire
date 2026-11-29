@@ -1,8 +1,14 @@
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
 
-import { drawSnake, prefersReducedMotion, spawnSnake, stepSnake, type Snake } from './laserSnake';
+import { useCanvasStage, type StageSetup } from '../hooks/useCanvasStage';
+
+import { drawSnake, spawnSnake, stepSnake, type Snake } from './laserSnake';
+
+import type { CanvasStage, StageConfig } from '../lib/canvasStage';
 
 const SNAKE_COUNT = 4;
+/** Follows the viewport-sized element. */
+const STAGE: StageConfig = {};
 
 /**
  * Laser snakes — Episode 3 language for the public shell.
@@ -10,36 +16,29 @@ const SNAKE_COUNT = 4;
  * polylines (green/cyan halo, orange core) crawl on noise-ish sine paths,
  * fade out and respawn so they never pile up.
  *
- * Respects `prefers-reduced-motion` (renders nothing), pauses while the tab is
- * hidden, caps DPR at 2. No dependencies.
+ * Runs on the shared canvas stage: a fixed 60 Hz step (the same speed on every display), DPR
+ * capped at 2, paused while the tab is hidden. Respects `prefers-reduced-motion` (renders
+ * nothing). No dependencies.
  */
 
-export default function LaserSnakes() {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
+function setupLaserSnakes(stage: CanvasStage, canvas: HTMLCanvasElement): StageSetup | null {
+  // This canvas floats over the page, so it keeps its alpha channel.
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
 
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    const ctx = canvas?.getContext('2d');
-    if (!canvas || !ctx) return;
+  const applyTransform = ({ dpr }: { dpr: number }) => ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  applyTransform(stage.size);
 
-    let raf = 0;
-    let w = 0;
-    let h = 0;
-    let snakes: Snake[] = [];
-    let running = false;
+  let snakes: Snake[] = Array.from({ length: SNAKE_COUNT }, () => {
+    const s = spawnSnake(stage.size.cssWidth, stage.size.cssHeight);
+    // Stagger so they don't all arrive together.
+    s.age = -Math.floor(Math.random() * 240);
+    return s;
+  });
 
-    const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      w = window.innerWidth;
-      h = window.innerHeight;
-      canvas.width = Math.floor(w * dpr);
-      canvas.height = Math.floor(h * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    };
-
-    const frame = () => {
-      ctx.clearRect(0, 0, w, h);
-      ctx.globalCompositeOperation = 'lighter';
+  return {
+    step() {
+      const { cssWidth: w, cssHeight: h } = stage.size;
       snakes = snakes.map((s) => {
         const margin = 80;
         const out = s.x < -margin || s.x > w + margin || s.y < -margin || s.y > h + margin;
@@ -49,47 +48,24 @@ export default function LaserSnakes() {
         }
         if (s.age > s.life || (out && s.age > 60)) return spawnSnake(w, h);
         stepSnake(s);
-        drawSnake(ctx, s);
         return s;
       });
+    },
+    draw({ size }) {
+      ctx.clearRect(0, 0, size.cssWidth, size.cssHeight);
+      if (stage.reducedMotion) return;
+      ctx.globalCompositeOperation = 'lighter';
+      for (const s of snakes) if (s.age >= 0) drawSnake(ctx, s);
       ctx.globalCompositeOperation = 'source-over';
-      raf = requestAnimationFrame(frame);
-    };
+    },
+    animate: () => !stage.reducedMotion,
+    onResize: applyTransform,
+  };
+}
 
-    const start = () => {
-      if (running || document.hidden || prefersReducedMotion()) return;
-      running = true;
-      raf = requestAnimationFrame(frame);
-    };
-    const stop = () => {
-      running = false;
-      cancelAnimationFrame(raf);
-      ctx.clearRect(0, 0, w, h);
-    };
-
-    resize();
-    snakes = Array.from({ length: SNAKE_COUNT }, () => {
-      const s = spawnSnake(w, h);
-      // Stagger so they don't all arrive together.
-      s.age = -Math.floor(Math.random() * 240);
-      return s;
-    });
-    start();
-
-    const onVisibility = () => (document.hidden ? stop() : start());
-    const mq = window.matchMedia?.('(prefers-reduced-motion: reduce)');
-    const onMotion = () => (mq?.matches ? stop() : start());
-    window.addEventListener('resize', resize);
-    document.addEventListener('visibilitychange', onVisibility);
-    mq?.addEventListener?.('change', onMotion);
-
-    return () => {
-      stop();
-      window.removeEventListener('resize', resize);
-      document.removeEventListener('visibilitychange', onVisibility);
-      mq?.removeEventListener?.('change', onMotion);
-    };
-  }, []);
+export default function LaserSnakes() {
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  useCanvasStage(canvasRef, STAGE, setupLaserSnakes);
 
   return (
     <canvas

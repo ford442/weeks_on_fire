@@ -20,16 +20,16 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "coat-check",
-    title: "Coat Check",
-    blurb: "Rubella waits at a club coat-check rail with ticket 47.",
-    added: "2026-11-28",
+    id: "ten-pins",
+    title: "Ten Pins",
+    blurb: "No people.",
+    added: "2026-11-30",
   },
   {
     kind: "song",
-    id: "downward-dog",
-    title: "Downward Dog",
-    blurb: "Rubella teaches a calm yoga class, and every pose she calls becomes the real thing: a mountain through the floor, a…",
+    id: "coat-check",
+    title: "Coat Check",
+    blurb: "Rubella waits at a club coat-check rail with ticket 47.",
     added: "2026-11-28",
   },
   {

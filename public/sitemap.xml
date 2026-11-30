@@ -501,6 +501,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/ten-pins/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/terms-and-conditions/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1152,6 +1157,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/temp-love/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/ten-pins/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

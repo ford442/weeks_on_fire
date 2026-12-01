@@ -117,6 +117,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:studio-huddle-dialog", type: "song", id: "studio-huddle-dialog", title: "Studio Huddle (Dialog)", path: "/show/songs/studio-huddle-dialog" },
     { key: "song:tattarrattat", type: "song", id: "tattarrattat", title: "Tattarrattat", path: "/show/songs/tattarrattat" },
     { key: "song:temp-love", type: "song", id: "temp-love", title: "Temp Love", path: "/show/songs/temp-love" },
+    { key: "song:ten-pins", type: "song", id: "ten-pins", title: "Ten Pins", path: "/show/songs/ten-pins" },
     { key: "song:terms-and-conditions", type: "song", id: "terms-and-conditions", title: "Terms and Conditions (Complete Recording)", path: "/show/songs/terms-and-conditions" },
     { key: "song:thank-you-for-the-lava", type: "song", id: "thank-you-for-the-lava", title: "Thank You for the Lava", path: "/show/songs/thank-you-for-the-lava" },
     { key: "song:the-clause", type: "song", id: "the-clause", title: "The Clause", path: "/show/songs/the-clause" },

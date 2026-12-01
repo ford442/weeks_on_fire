@@ -96,6 +96,7 @@ export const songRefs: CatalogRef[] = [
   { id: "studio-huddle-dialog", title: "Studio Huddle (Dialog)" },
   { id: "tattarrattat", title: "Tattarrattat" },
   { id: "temp-love", title: "Temp Love" },
+  { id: "ten-pins", title: "Ten Pins" },
   { id: "terms-and-conditions", title: "Terms and Conditions (Complete Recording)" },
   { id: "thank-you-for-the-lava", title: "Thank You for the Lava" },
   { id: "the-clause", title: "The Clause" },

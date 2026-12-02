@@ -2,41 +2,42 @@
 
 ## Today's focus
 
-**2026-11-25 · Fix First.** The Pages deploy has failed on every main push since Dependabot #211 (runs 276, 280, 285; last green: run 274 on 2026-11-21). `npm ci` exits EUSAGE: "Missing: @typescript/native@7.1.0-dev.20261125.1 from lock file". The bumped typescript-eslint packages declare an optional peer `@typescript/native: npm:typescript@>=7.1.0-dev.20261009.1 || >=7.1.0-beta <7.1.0-dev`, which root's pin `npm:typescript@7.0.2` doesn't satisfy, so npm wants a fresh nightly that the lock never has. The live hub is frozen at 2026-11-21: Errands (#215) and the EyeWash handoff (#217) never shipped, and `wof-pipeline` PR #213 is red for the same reason.
+**2026-12-02 · User Idea mode.** Owner idea: "Tie long-form segment prompt docs into a first-class "long-form" view rather than forcing a cutaway link." `content/standalone-prompts.json` is now a growing allowlist of long-form docs with nowhere to show on the hub, and this week added another long piece (`ideas/double-double-macbeth.md`, 1:30, nine 10s segments, `links: [standalone]`). Build is green, deploy green, last week's Fix First (#245 pin, #246 route check) landed, so there's nothing to fix first.
 
 ## Show desk
 
-**Lens (2026-11-25): cast & characters** (previous: promotion & audience).
+**Lens (2026-12-02): writing craft** (previous: cast & characters).
 
-1. The 2026-11-24 packet's only song, *Hic, Up He Goes*, is an animal short with no recurring cast. Give the kid block a host: The Black Cat (`characters/bible/animals-and-bots.md`) as the silent viewer who sits through each kid short and does the single end reaction. That gives you one recurring face across Egg Xylophone / Hic / Eight Arms / Last Down the Slide at no cost to their one-reaction rule.
-2. The Ep3 ensemble (Justine, Jackalyn, Madelin, Qing Rao) has bible sheets, but only Daisy Bell and The Long Way Up have scene boards. Make the next `content/scenes/` board an Ep3 pairing from `relationship-map.md` written to its own test: two incompatible methods, same event, both right.
-3. `content/characters.json` lists Scarlet, who has no sheet in `characters/bible/`, while the HOA and EyeWash staff have sheets but no characters.json card. Proposal only: decide whether Scarlet gets a sheet or the card is cut, and give Oz (EyeWash) a card now that the station schedule is a hub view.
+1. **Double, Double (`ideas/double-double-macbeth.md`)**: the joke only works if the cauldron escalates and the faces don't, so the writing has to put the escalation in the picture beats and not in the lines. Write each of the nine segments with one escalation step only (steam, then glow, then overflow, then eruption), and keep segment 9 for the anticlimax: a single measured pinch after the pot has blown. Both drops land on "Double, double", so the 0:20 drop needs a smaller payoff than the 1:00 drop, or the second one has nothing left to top.
+2. **Title-not-sung keeps coming back.** It hit 2 of 3 drafts on 11-19, and the 11-26 review had to clear it again with a writer pass. Add one line to the Monday create brief: the title is sung in the first chorus, or the draft goes in as `hold`. Check *Sidewalks* and *Wrong Partner* (`ideas/songs/2026-12-02-*.md`) against it Thursday before they go anywhere near a packet.
+3. **The kid block needs a comic shape, not just more shorts.** Packet 2026-12-01 holds four songs, three of them kid-silly (*Last Down the Slide*, *Egg Xylophone*, *Eight Arms, Two Mittens*). Every one ends on a single pop or reveal. Next pass, write one short where the payoff is *withheld* (the expected pop never comes, and the cut lands on the silence). *Count the People* (`songs/_drawer/Count_the_People.md`) is the natural candidate, because the sheep counting people can simply stop at a number short.
 
 **Pipeline steering**
-- Mon songs: one non-kid song for an existing adult cast member (Rubella/Lillith building pair), video first. The drawer already has 4 kid-silly songs; quota met.
-- Thu review: Egg Xylophone and Eight Arms, Two Mittens have been on hold since 2026-11-19 for the same note (the title isn't sung). Run the wof-writer pass, or cut one this Thursday. Also review All the Way Down and Last Down the Slide.
-- Fire **WoF · Lore create**, appending: "Lore for The Black Cat as the silent host of the kid-silly block: where it sits, what it watches, its one allowed reaction per short. Proposal for characters/bible/animals-and-bots.md, no edits."
+- Mon songs: one non-kid song for Rubella/Lillith, video first (carried over: still not written). No kid-silly this week; there are 5+ in the drawer and ideas/songs.
+- Thu review: decide *Works Till Morning* and *Count the People* (drafts since 11-30), title-check *Sidewalks* / *Wrong Partner*, and release *Log Drum* from hold or cut it.
+- Fire **WoF · Picture ideas create**, appending: "Clip plan for ideas/double-double-macbeth.md: nine 10s Grok Imagine segments, one escalation step per segment, faces locked flat, Madelin's grin unchanged, segment 9 is the anticlimax pinch. Use the Rubella and Lillith imagine refs merged in #254/#256."
 
 ## Ideas
 
-- Tie long-form segment prompt docs into a first-class "long-form" view rather than forcing a cutaway link.
-- Lock `@typescript/native` and other optional peers with Dependabot grouping or ignore rules so a bump can't break `npm ci` again.
-
+- Tie long-form segment prompt docs into a first-class "long-form" view rather than forcing a cutaway link. [in progress — 2026-12-02]
+- Kid-block host: The Black Cat as the silent viewer across the kid shorts (from the 11-25 Show desk; proposal only).
+- Pipeline stream counter on the hub: show the weekly-pipeline items table (draft / queued / hold) as a read-only strip on Overview.
 ## Backlog
 
-- [Fix First] `npm ci` lockfile drift from #211; deploy red since 2026-11-21.
-- Crew lives at `/show/crew/` (200, emitted). Bare `/crew/` 404s; CLAUDE.md still documents `/crew`, so either fix the doc or add a redirect.
-- Errands (#215) and the EyeWash handoff (#217) are merged but undeployed.
-- Egg Xylophone and Eight Arms, Two Mittens have been held since 2026-11-19 (title not sung).
+- `routeCoverage.test.ts` "emits HTML for every route-table path" fails locally after a plain `npm run build` (relative base emits only 1 route page), while CI passes only because tests run before the build. This is issue B for this week.
+- Egg Xylophone / Eight Arms, Two Mittens / Last Down the Slide / All the Way Down were packeted 2026-12-01; they're waiting on MiniMax generation by Noah.
+- Log Drum held since 11-26.
+- No Rubella/Lillith adult song written yet (asked for 11-25).
+- `notes/lace-waterfall-lore.md` still absent; the lore stream has been empty for 3+ weeks.
 
-## Done
+
 
 - 2026-11-25: per-route HTML for deep links (cdd5c4a), standalone prompt allowlist (4cd1e0a, last week's Fix First), Overview + Finalized views (#191/#192), sequence graph v2 + editor (#210), capture/Record (#209), Errands (#215, undeployed). Packet 2026-11-24 shipped one song (Hic, Up He Goes). The wof-pipeline branch was recreated (#213).
 - 2026-11-18: #176 WoF pipeline (rolling) merged; #178 music projects page, #179 Well Fall/Mountain Lion long-form prompts, #180 French cabaret ideas, #181 fire girls idea bank merged.
 
 ## Last run
 
-- 2026-11-25 · mode: Fix First · focus: repair package-lock drift from Dependabot #211 so `npm ci` and the Pages deploy pass.
-- Issue B: "Assert every routed view has emitted HTML; redirect or drop the legacy /crew path".
-- Lens: cast & characters. Next: writing craft.
-- Next run, check first: the deploy conclusion on main, whether Errands is live, and whether Egg Xylophone / Eight Arms were promoted or cut.
+- 2026-12-02 · mode: User Idea · focus: first-class long-form view for standalone prompt docs.
+- Issue B: "routeCoverage emitted-HTML test fails after a relative-base build".
+- Lens: writing craft. Next: directing & editing craft.
+- Next run, check first: whether the long-form PR opened/merged, whether packet 2026-12-01 songs were generated and promoted to songs/, and whether a Rubella/Lillith adult song finally exists.

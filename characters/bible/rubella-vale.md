@@ -34,6 +34,10 @@ room is the joke; it is never explained and it never turns the scene into a gala
 
 > Rubella in the same modern black lace long-sleeve dress, no coat, long dark hair, blood-red lipstick, at the right-hand microphone, dry and slightly raspy, singing without belting, eyes half-lidded, standing still while the organ swells
 
+**Grok Imagine character reference description (2026-12-02):**
+
+> Rubella Vale, glamorous exhausted woman with long dark hair worn down, blood-red lipstick never reapplied on camera, modern black lace long-sleeve evening dress (one stop darker than Lillith's in shared frames), plain dark work coat over the lace in building scenes, World's Okayest Tenant mug three-quarters full in one hand, laundry basket at her hip with unlabeled detergent bottle standing in it like a trophy (never used), expression of patient resignation with lids slightly low, heels on every surface, she does not laugh or flinch above the waist, no corset, no century costume, no ballroom props (no chandelier, no champagne flute, no paddle). Building: fluorescent laundry room or hallway. Stage: same lace no coat, at the mic, eyes half-lidded. Photoreal cinematic, Grok Imagine style.
+
 - Long dark hair, worn down. Not styled for an occasion. (Big City is the only exception: a giant sideways metal mane she did not ask for.)
 - Blood-red lipstick, never reapplied on camera
 - **Modern black lace long-sleeve dress.** In a shared frame her lace reads **one stop darker** than Lillith's

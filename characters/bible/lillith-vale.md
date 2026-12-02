@@ -35,6 +35,10 @@ wardrobe is black lace anyway, and the lace is never explained.
 
 > Lillith in the same modern black lace dress, long dark hair, flawless mascara, at the left-hand microphone, bright face, leaning slightly toward the mic as she starts the chant, a Hammond organ and tape-echo guitar glowing warm behind her
 
+**Grok Imagine character reference description (2026-12-02):**
+
+> Lillith Vale, glamorous woman with long dark hair worn down, modern black lace dress (one stop lighter than Rubella's in shared frames), flawless never-smudged mascara, bright conspiratorial half-smile aimed at a noise nobody else has noticed, safety glasses pushed up into her hair never once used, coil of speaker wire over one shoulder, soldering iron in a hip pocket, pocket of salvaged parts, heels on every surface, she never slips, no corset, no century costume, no champagne flute, no ping-pong paddle, no pendant. Building: dim corridor mid-repair on neon, sparks in the wrong colors, full red fire extinguisher standing by. Stage: same lace, at the left-hand mic, leaning in to start the chant. Photoreal cinematic, Grok Imagine style.
+
 - Long dark hair, worn down. Safety glasses live in it, **pushed up, never once used**. (Big City is the exception: a jet-black crimped hair tower with a magenta streak. The hair is her project.)
 - **Flawless, never-smudged mascara**, in any weather, in any disaster. Remarked on once per scene at most, and only when earned
 - **Modern black lace dress.** In a shared frame her lace reads one stop lighter than Rubella's

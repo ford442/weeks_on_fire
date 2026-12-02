@@ -261,7 +261,8 @@ export function characterBibleWarnings(
   for (const file of readdirSync(dir).sort()) {
     if (!file.endsWith('.md') || BIBLE_NON_SHEETS.has(file)) continue;
     const path = `characters/bible/${file}`;
-    if (!linked.has(path)) warnings.push(`Bible sheet ${path} has no character card pointing at it`);
+    if (!linked.has(path))
+      warnings.push(`Bible sheet ${path} has no character card pointing at it`);
   }
   return warnings;
 }

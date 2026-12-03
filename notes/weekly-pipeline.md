@@ -45,7 +45,7 @@ The Items table is the live status source; digests are dated snapshots, so later
 
 ### 2026-12-03
 
-- **Counts:** songs 15 (draft 1, reviewed 4, queued 9, generated 0, cut 1); video 0; images 0; lore 0 (`notes/lace-waterfall-lore.md` still absent — 4th week empty).
+- **Counts:** songs 14 (draft 1, reviewed 4, queued 8, generated 0, cut 1); video 0; images 0; lore 0 (`notes/lace-waterfall-lore.md` still absent — 4th week empty).
 - **Ready to generate:** songs → MiniMax Tue 2026-12-08: *Works Till Morning*, *Count the People*, *There's a Cloud in the Dryer* or *Sidewalks* (not both in one packet); plus the queued *Downward Dog*, *Coat Check*, *Ten Pins* if not yet packeted. Pictures → Grok Imagine: Works Till Morning clips A–D, Count the People clips A/B; Double, Double clip plan still unwritten.
 - **Stuck:** *Log Drum* (held 2 passes) — cut. *Wrong Partner* held once, for scheduling only.
 - **Best three:** 1) *Works Till Morning* — adult A/B with *Wrong Partner* later; 2) *Count the People* — withheld payoff, closes the kid block after Egg Xylophone / Eight Arms / Last Down the Slide; 3) *Sidewalks* — suburb → city → suburb hopscotch.

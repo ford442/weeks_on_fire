@@ -27,7 +27,7 @@ Picture length = song length.
 
 `laugh:` A rain cloud moved into the dryer, and it grew until it carried the whole building away.
 `drop:` **Appears** (chorus 1: the dryer door swings open and a fat white cloud billows out). **Multiplies** (chorus 2: the cloud fills the room and rains). **Transforms** (final chorus: the whole building lifts off its lot on the cloud and floats over town).
-`end reaction:` Rubella, in the outro, opens the notes app on her phone and types one word. Spent once.
+`end reaction:` Rubella, in the outro, pours the mug of rain back into dryer forty-seven and shuts the door. Spent once.
 `do-not:` give the cloud a face; show a readable label on any dryer (the number 47 is said, never shown); let anyone run, scream or open an umbrella; put a Glam bottle in the laundry room; let Qing sing; let the detergent be used.
 `promote?:` no.
 
@@ -51,13 +51,13 @@ Picture length = song length.
 | 4 | 0:41.4–0:45.5 | Pre-Chorus | A close-up of the dryer glass: the cloud tumbling round and round. |
 | 5 | 0:45.5–1:02.1 | **Chorus 1: DROP** | **Appears:** the door swings open and a fat white cloud billows out into the room and hangs at ceiling height. Rubella arrives with her basket and mug and looks up at it. |
 | 6 | 1:02.1–1:18.6 | Verse 2, lines 1–4 | Rubella pulls her socks out of the dryer; water pours out of them. She puts a towel in, and a tiny thunderclap flashes inside the drum. |
-| 7 | 1:18.6–1:35.2 | Verse 2, lines 5–8 | A small lightning bolt dries a sweater on the line in one flash. A rainbow arcs over the floor drain. Rubella says something polite to the cloud, and it spins up into a small, tidy hurricane in the middle of the room. |
+| 7 | 1:18.6–1:35.2 | Verse 2, lines 5–8 | Rubella says something polite to the cloud, and it spins up into a small, tidy hurricane in the middle of the room. (Review 2026-12-03: the sweater-lightning and rainbow shots are cut; the lyric lists them, the picture spends the segment on the hurricane only.) |
 | 8 | 1:35.2–1:39.3 | Pre-Chorus | The mug on the dryer lid, three-quarters full, rain falling into it. |
 | 9 | 1:39.3–1:55.9 | **Chorus 2: DROP** | **Multiplies:** the cloud fills the room to the ceiling and rains steadily. Towels on the line, the basket, Rubella: all getting wet. The detergent bottle stands in the basket, untouched. |
 | 10 | 1:55.9–2:12.4 | Breakdown | Lillith, damp, at the chart, calling the review; each arrow lights as she points. Rubella stands in the rain, holding the basket. |
 | 11 | 2:12.4–2:29.0 | Instrumental | The cloud pours out of the laundry room: up the stairwell, through the lobby, out of the windows. |
 | 12 | 2:29.0–2:45.5 | **Final Chorus: DROP** (up a step) | **Transforms:** exterior wide: the whole apartment building lifts off its lot on a giant cloud and floats over the town, raining gently on the street below. Cut inside: Rubella and Lillith in the laundry room, now in the clouds, singing. |
-| 13 | 2:45.5–2:53.8 | Outro (spoken) | Rubella, soaked, mug now full of rain, says "I'll file it under weather." **End reaction:** she takes out her phone and types one word. Last chime. |
+| 13 | 2:45.5–2:53.8 | Outro (spoken) | Rubella, soaked, mug now full of rain, says "I'll file it under weather." **End reaction:** she opens dryer forty-seven, pours the mug of rain in, and shuts the door. Face unchanged. Last chime. |
 
 ## Callbacks spent
 
@@ -69,7 +69,7 @@ The detergent and the mug appear as props per Rubella's bible: the detergent is 
 
 STYLE:
 
-1960s classroom filmstrip jingle colliding with space-age Moog weather-bureau electronics, 116 BPM locked, C major with a whole-step key change up into the final chorus, 4/4, about two minutes fifty-four, no tempo drift. Filmstrip side: bright xylophone and glockenspiel doubling the vocal melody, plucked upright bass, brushed snare, a small muted brass section with cheerful stabs on every chorus downbeat, a children's choir that sings only the echo line of each chorus, one clean filmstrip page-turn chime at the top of every section, same pitch every time. Space-age side: bubbling analog Moog arpeggios like a weather map, soft theremin glides on the chorus, a burbling synth rain pattern on the offbeats that gets denser each section. Form: four-bar spoken intro over one held organ chord, no beat; sixteen-bar first verse; two-bar pre-chorus; eight-bar chorus; sixteen-bar second verse; two-bar pre-chorus; eight-bar chorus; eight-bar breakdown on glockenspiel alone, call and response with the children's choir; eight-bar instrumental where the Moog rain swells and a single theremin plays the chorus melody; eight-bar final chorus up a whole step with everything; four-bar spoken outro over one held organ chord and a last chime. Voices: the intro is spoken by a calm, precise, measured female voice, dry; the first verse is sung by a bright, teacherly, conspiratorial female voice; the second verse by a dry, slightly raspy, low, flat female voice; the final chorus by both together; the outro is spoken by the dry voice, flat, close-mic, no reverb. No belting, no vibrato, no ad-libs, no male voice, no laugh track, no crowd, no comedy sound effects, no thunder samples, no real rain recording. Tape-warm, mono-leaning 1960s educational sound with clean synth on top. Earnest, educational, completely sincere, never winking. Use Lillith, Rubella and Qing Rao voices.
+1960s classroom filmstrip jingle colliding with space-age Moog weather electronics, 116 BPM locked, C major, whole-step key change up into the final chorus, 4/4, about two minutes fifty-four, bright xylophone and glockenspiel doubling the melody, plucked upright bass, brushed snare, small muted brass with cheerful stabs on chorus downbeats, one filmstrip page-turn chime at the top of every section, bubbling analog Moog arpeggios, soft theremin glides on the chorus, burbling synth rain on the offbeats getting denser each section, spoken intro and spoken outro over one held organ chord with no beat, breakdown on glockenspiel alone with a children's choir answering, instrumental where a single theremin plays the chorus melody, children's choir sings only the echo lines, intro spoken by a calm precise dry female voice, first verse sung by a bright teacherly conspiratorial female voice, second verse by a dry slightly raspy low flat female voice, final chorus by both together, outro spoken by the dry voice close-mic, no belting, no vibrato, no ad-libs, no male voice, no crowd, no comedy sound effects, no thunder samples, tape-warm mono-leaning 1960s educational sound, earnest and completely sincere, never winking, use Lillith, Rubella and Qing Rao voices
 
 LYRICS:
 
@@ -157,6 +157,12 @@ NOTES:
 - **Echo lines are their own lines:** "A cloud in the dryer" (choir), and "Up", "Down", "Round and round" in the breakdown (choir). No parentheses anywhere, so MiniMax sings exactly what is written.
 - **Voice map** (lyrics carry no labels; MiniMax assigns from the STYLE order): intro = Qing Rao (spoken) · verse 1 + breakdown calls = Lillith · verse 2 = Rubella · final chorus = both · outro = Rubella (spoken). If MiniMax gives the whole song to one voice, regenerate with the voice map moved to the front of the STYLE.
 - **Not** *Rinse Cycle*, *The Laundromat Saints* (the 24-hour laundromat is a different place), or *Le Parapluie* (`ideas/songs/2026-11-15-le-parapluie.md`, a personal rain system on a Paris street; this one is a cloud that moves house).
-- STYLE is one paragraph, ~1,880 characters, under the 2,000 ceiling.
+- STYLE is one comma line (review 2026-12-03: rewritten from a sentence paragraph; form now lives in the use map), about 1,300 characters.
+- Review 2026-12-03: **Promote.** End reaction changed from typing a word on a phone (needs a screen to land) to pouring the rain back into the dryer (mute-proof, picture-only).
+
+## Cross-links
+
+- **Same room as** [`Works_Till_Morning.md`](Works_Till_Morning.md): the building laundry room, Rubella with mug and basket, Lillith. Do not packet them together, and do not let both use the dryer as the escalation's first step in the same week. Cloud = kid-silly daytime; Works Till Morning = dry 4 AM.
+- **Same "grows till the whole building/city" shape as** [`../../ideas/songs/2026-12-02-sidewalks.md`](../../ideas/songs/2026-12-02-sidewalks.md): separate them by at least one packet.
 
 Farm: songs → #18/#33, picture pairing → #22, never #42

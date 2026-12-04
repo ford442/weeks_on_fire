@@ -44,7 +44,7 @@ Not *Neon Exit Sign* (Ep1 owns that chorus; the EXI sign is untouched here) and 
 - **Clips (chained; last frame of N = start still of N+1):**
   - **A — 15s, trims to 14.0** (0:00–0:14): laundry room, 4 AM. Lillith leans an ear on the dead cabinet, unwraps the tube from a dish towel like an egg, fits it, plugs in. Cabinet screen lights. Rubella stands by the dryer with her mug. A full red extinguisher stands upright on the floor beside the cabinet.
   - **B — 15s, trims to 14.0** (0:14–0:28): the dryer lights up and blinks along with the cabinet (0:14–0:16). **Drop 0:16.0:** cut to the building front at night: every window lights in pinball colours, two giant flippers swing where the front steps were, bumpers pop on the roof, a car-sized silver ball rolls out the front door and away down the street.
-  - **C — 15s, trims to 14.0** (0:28–0:42): back in the laundry room, the room flashing and bouncing with light. Lillith plays the cabinet, calm, pleased. Rubella folds one towel. Through the window, the ball rolls past the other way.
+  - **C — 15s, trims to 14.0** (0:28–0:42): back in the laundry room, the room flashing and bouncing with light. Lillith plays the cabinet, calm, pleased. Rubella folds one towel.
   - **D — 6s, used whole** (0:42–0:48): grey dawn. Every light dies at once, the cabinet included. Rubella takes one sip.
 - **Pattern:** verse-on-action, chorus-on-spectacle. Arpeggio enters on the plug-in, gated toms land on each light (cabinet, dryer, building).
 - **Breaks:** (1) **written silence 0:14.0–0:16.0, unscored**: band out, only the dryer and cabinet hum in fifths and one smoke-detector chirp off-screen; (2) full band on the transform at 0:16.0; (3) everything stops at 0:42.0 on the dawn blackout; 0:42–0:48 is room tone and the sip.
@@ -66,7 +66,7 @@ Not *Neon Exit Sign* (Ep1 owns that chorus; the EXI sign is untouched here) and 
 | 0:16.0 | 9 b1 | **DROP. Transforms.** Building = pinball machine. | Full band. Chorus. |
 | 0:16–0:28 | 9–14 | Flippers, bumpers, the ball rolls out and away. | Chorus; bumper pops on the snare. |
 | 0:28–0:36 | 15–18 | Laundry room flashing. Lillith plays. Rubella folds. | Verse 2, Rubella's voice; Lillith's on line 3. |
-| 0:36–0:42 | 19–21 | Ball rolls past the window the other way. | Final Chorus; last line Rubella, on a sigh. |
+| 0:36–0:42 | 19–21 | Same room, lights bouncing faster; Rubella sets the folded towel on the stack. | Final Chorus; last line Rubella, on a sigh. |
 | 0:42–0:48 | 22–24 | Dawn. Everything dark. One sip at 0:46. | Hard stop at 0:42. Room tone. |
 
 ## Callbacks spent
@@ -118,5 +118,14 @@ NOTES:
 - Hook = title, sung six times.
 - STYLE is one comma line, about 600 characters.
 - Open, left open: why the hum, and whether the building "wanted" it. Not adjudicated.
+
+## Review 2026-12-03
+
+- Promote. Title sung in the first chorus (four times), STYLE one comma line, lyrics tags only. This is the non-kid building-pair song the Show desk has asked for since 11-25.
+- Clip C trimmed to one joke: Lillith plays, Rubella folds; the ball rolling back past the window is cut (the ball already spent its exit at the drop). Verse 2 line 4 ("the ball is rolling west") still covers it in sound.
+
+## Cross-links
+
+- **Same room as** [`Theres_a_Cloud_in_the_Dryer.md`](Theres_a_Cloud_in_the_Dryer.md) (laundry room, dryer, mug, Lillith). Not the same packet. The dryer here only blinks along; it is not dryer forty-seven and it is not named.
 
 Farm: songs → #18/#33, picture pairing → #22, never #42

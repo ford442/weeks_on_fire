@@ -1,0 +1,142 @@
+{
+  "pack": "wof-kiosk-001",
+  "kind": "image",
+  "source": "ford442/weeks_on_fire",
+  "items": [
+    {
+      "id": "db-01-field-tandem",
+      "title": "Daisy Bell: field tandem",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/daisy-bell/db-01-field-tandem.webp",
+      "mime": "image/webp",
+      "tags": [
+        "daisy-bell"
+      ],
+      "bytes": 185670
+    },
+    {
+      "id": "db-02-first-grain",
+      "title": "Daisy Bell: first grain",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/daisy-bell/db-02-first-grain.webp",
+      "mime": "image/webp",
+      "tags": [
+        "daisy-bell",
+        "grain"
+      ],
+      "bytes": 172634
+    },
+    {
+      "id": "db-03-fleet-street",
+      "title": "Daisy Bell: Fleet Street",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/daisy-bell/db-03-fleet-street.webp",
+      "mime": "image/webp",
+      "tags": [
+        "daisy-bell",
+        "london"
+      ],
+      "bytes": 113608
+    },
+    {
+      "id": "db-04-victorian-hd",
+      "title": "Daisy Bell: Victorian HD",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/daisy-bell/db-04-victorian-hd.webp",
+      "mime": "image/webp",
+      "tags": [
+        "daisy-bell",
+        "london"
+      ],
+      "bytes": 162878
+    },
+    {
+      "id": "db-05-carriage-lyric",
+      "title": "Daisy Bell: carriage lyric",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/daisy-bell/db-05-carriage-lyric.webp",
+      "mime": "image/webp",
+      "tags": [
+        "daisy-bell"
+      ],
+      "bytes": 133064
+    },
+    {
+      "id": "db-07-stylish-glance",
+      "title": "Daisy Bell: stylish glance",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/daisy-bell/db-07-stylish-glance.webp",
+      "mime": "image/webp",
+      "tags": [
+        "daisy-bell"
+      ],
+      "bytes": 118500
+    },
+    {
+      "id": "db-x01-crowded-downtown",
+      "title": "Daisy Bell: crowded downtown",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/daisy-bell/db-x01-crowded-downtown.webp",
+      "mime": "image/webp",
+      "tags": [
+        "daisy-bell",
+        "city"
+      ],
+      "bytes": 144086
+    },
+    {
+      "id": "db-x02-city-thinning",
+      "title": "Daisy Bell: city thinning",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/daisy-bell/db-x02-city-thinning.webp",
+      "mime": "image/webp",
+      "tags": [
+        "daisy-bell",
+        "city"
+      ],
+      "bytes": 164412
+    },
+    {
+      "id": "db-x03-open-road-flowers",
+      "title": "Daisy Bell: open road flowers",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/daisy-bell/db-x03-open-road-flowers.webp",
+      "mime": "image/webp",
+      "tags": [
+        "daisy-bell"
+      ],
+      "bytes": 224848
+    },
+    {
+      "id": "psy-flower-engine",
+      "title": "Living Flower Engine",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/psychedelic/psy-flower-engine.jpg",
+      "mime": "image/jpeg",
+      "tags": [
+        "psychedelic"
+      ],
+      "bytes": 286110
+    },
+    {
+      "id": "psy-mobius-ribbon",
+      "title": "Mobius Ribbon",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/psychedelic/psy-mobius-ribbon.jpg",
+      "mime": "image/jpeg",
+      "tags": [
+        "psychedelic"
+      ],
+      "bytes": 335477
+    },
+    {
+      "id": "psy-tetrahedron-sea",
+      "title": "Tetrahedron Sea",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/psychedelic/psy-tetrahedron-sea.jpg",
+      "mime": "image/jpeg",
+      "tags": [
+        "psychedelic"
+      ],
+      "bytes": 294767
+    },
+    {
+      "id": "wf-a-lip",
+      "title": "Well Fall: the lip",
+      "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/images/well-fall/wf-a-lip.jpg",
+      "mime": "image/jpeg",
+      "tags": [
+        "well-fall"
+      ],
+      "bytes": 157995
+    }
+  ]
+}

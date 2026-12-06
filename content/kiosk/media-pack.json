@@ -1,6 +1,6 @@
 {
   "pack": "wof-kiosk-001",
-  "note": "Curated first media pack for the Pixelocity kiosk (weeks-on-fire.1ink.us). Short clips, stills and songs only; never full music videos or episode masters. Paths are repo-relative; scripts/emit-kiosk-manifests.py turns them into raw GitHub URLs.",
+  "note": "Curated first media pack for the Pixelocity kiosk (weeks-on-fire.1ink.us). Short clips, stills and songs only; never full music videos or episode masters. A repo file gets a `path`; a file hosted elsewhere gets a `url` (and `bytes`). Every video needs `duration` in seconds, 6-30. scripts/emit-kiosk-manifests.py turns this into public/wof/{images,videos,songs}.json; schema in docs/WOF_KIOSK.md.",
   "images": [
     { "id": "db-01-field-tandem", "path": "images/daisy-bell/db-01-field-tandem.webp", "title": "Daisy Bell: field tandem", "tags": ["daisy-bell"] },
     { "id": "db-02-first-grain", "path": "images/daisy-bell/db-02-first-grain.webp", "title": "Daisy Bell: first grain", "tags": ["daisy-bell", "grain"] },

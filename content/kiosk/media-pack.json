@@ -1,0 +1,27 @@
+{
+  "pack": "wof-kiosk-001",
+  "note": "Curated first media pack for the Pixelocity kiosk (weeks-on-fire.1ink.us). Short clips, stills and songs only; never full music videos or episode masters. Paths are repo-relative; scripts/emit-kiosk-manifests.py turns them into raw GitHub URLs.",
+  "images": [
+    { "id": "db-01-field-tandem", "path": "images/daisy-bell/db-01-field-tandem.webp", "title": "Daisy Bell: field tandem", "tags": ["daisy-bell"] },
+    { "id": "db-02-first-grain", "path": "images/daisy-bell/db-02-first-grain.webp", "title": "Daisy Bell: first grain", "tags": ["daisy-bell", "grain"] },
+    { "id": "db-03-fleet-street", "path": "images/daisy-bell/db-03-fleet-street.webp", "title": "Daisy Bell: Fleet Street", "tags": ["daisy-bell", "london"] },
+    { "id": "db-04-victorian-hd", "path": "images/daisy-bell/db-04-victorian-hd.webp", "title": "Daisy Bell: Victorian HD", "tags": ["daisy-bell", "london"] },
+    { "id": "db-05-carriage-lyric", "path": "images/daisy-bell/db-05-carriage-lyric.webp", "title": "Daisy Bell: carriage lyric", "tags": ["daisy-bell"] },
+    { "id": "db-07-stylish-glance", "path": "images/daisy-bell/db-07-stylish-glance.webp", "title": "Daisy Bell: stylish glance", "tags": ["daisy-bell"] },
+    { "id": "db-x01-crowded-downtown", "path": "images/daisy-bell/db-x01-crowded-downtown.webp", "title": "Daisy Bell: crowded downtown", "tags": ["daisy-bell", "city"] },
+    { "id": "db-x02-city-thinning", "path": "images/daisy-bell/db-x02-city-thinning.webp", "title": "Daisy Bell: city thinning", "tags": ["daisy-bell", "city"] },
+    { "id": "db-x03-open-road-flowers", "path": "images/daisy-bell/db-x03-open-road-flowers.webp", "title": "Daisy Bell: open road flowers", "tags": ["daisy-bell"] },
+    { "id": "psy-flower-engine", "path": "images/psychedelic/psy-flower-engine.jpg", "title": "Living Flower Engine", "tags": ["psychedelic"] },
+    { "id": "psy-mobius-ribbon", "path": "images/psychedelic/psy-mobius-ribbon.jpg", "title": "Mobius Ribbon", "tags": ["psychedelic"] },
+    { "id": "psy-tetrahedron-sea", "path": "images/psychedelic/psy-tetrahedron-sea.jpg", "title": "Tetrahedron Sea", "tags": ["psychedelic"] },
+    { "id": "wf-a-lip", "path": "images/well-fall/wf-a-lip.jpg", "title": "Well Fall: the lip", "tags": ["well-fall"] }
+  ],
+  "videos": [],
+  "audio": [
+    { "id": "daisy-bell", "path": "songs/Daisy+Bell.mp3", "title": "Daisy Bell", "tags": ["daisy-bell", "duet"] },
+    { "id": "twilight-time", "path": "songs/Twilight+Time.mp3", "title": "Twilight Time", "tags": [] },
+    { "id": "les-ondes-courtes", "path": "songs/Les+Ondes+Courtes.mp3", "title": "Les Ondes Courtes", "tags": [] },
+    { "id": "orb-background", "path": "songs/Orb+background.mp3", "title": "Orb background", "tags": ["ambient"] },
+    { "id": "whatever-lets-us-be", "path": "songs/Whatever+Lets+Us+Be.mp3", "title": "Whatever Lets Us Be", "tags": [] }
+  ]
+}

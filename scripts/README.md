@@ -28,6 +28,7 @@ ESLint configs (generated files under `src/data/generated/` stay ignored).
 | `xai-generate.py`             | One xAI Grok Imagine image (`XAI_API_KEY`); resolution / quality / format     |
 | `xai-batch.py`                | Every segment of one cutaway → stills in `images/<name>/`, or `--video` clips |
 | `xai_api.py`                  | Shared client for the two above (retries, cost, video poll); not a CLI        |
+| `emit-kiosk-manifests.py`     | `content/kiosk/media-pack.json` → `public/kiosk/wof_*_manifest.json` (Pixelocity kiosk; `--check`) |
 | `xai-api-spec.json`           | The request values xAI accepts; read by `xai_api.py` and the codegen schema   |
 | `assemble-daisy-slideshow.py` | ffmpeg slideshow over `songs/Daisy+Bell.mp3`                                  |
 | `assemble-cutaway.py`         | Any cutaway's stills + song → timed MP4 preview in `videos/` (needs ffmpeg)   |

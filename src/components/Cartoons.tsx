@@ -3,12 +3,12 @@ import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Check, Copy, PenLine, Search, Sparkles } from 'lucide-react';
 
 import {
-  cartoonClipSrc,
   cartoons,
   cartoonStatusMeta,
   type CartoonRecord,
   type CartoonStatus,
 } from '../data/cartoons';
+import { publicPath } from '../lib/basePath';
 import { crewPath } from '../routes/paths';
 import { useCopyToClipboard } from '../hooks/useCopyToClipboard';
 import { useUrlParam } from '../hooks/useUrlState';
@@ -287,16 +287,15 @@ interface CartoonDetailProps {
 function CartoonMedia({ cartoon }: { cartoon: CartoonRecord }) {
   const [clipFailed, setClipFailed] = useState(false);
 
-  useEffect(() => {
-    setClipFailed(false);
-  }, [cartoon.id]);
-
-  if (!clipFailed) {
+  if (cartoon.clipUrl && !clipFailed) {
     return (
       <video
-        key={cartoon.id}
         className="mt-3 w-full rounded-md border border-zinc-800 bg-black"
-        src={cartoonClipSrc(cartoon.id)}
+        src={
+          cartoon.clipUrl.startsWith('/') && !cartoon.clipUrl.startsWith('//')
+            ? publicPath(cartoon.clipUrl)
+            : cartoon.clipUrl
+        }
         poster={cartoon.stillUrl}
         autoPlay
         muted
@@ -338,7 +337,7 @@ function CartoonDetail({ cartoon, copiedKey, onCopy }: CartoonDetailProps) {
           </span>
         </div>
         <h2 className="mt-2 text-2xl font-semibold leading-tight text-white">{cartoon.title}</h2>
-        <CartoonMedia cartoon={cartoon} />
+        <CartoonMedia key={`${cartoon.id}:${cartoon.clipUrl ?? ''}`} cartoon={cartoon} />
         {cartoon.characterLean ? (
           <p className="mt-2 text-sm text-zinc-400">{cartoon.characterLean}</p>
         ) : null}

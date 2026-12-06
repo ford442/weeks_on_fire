@@ -116,8 +116,7 @@ export function createRenderWorkerRuntime(
         });
         return;
       }
-      case 'tick':
-      case 'seek':
+      case 'frame':
         scope.post({ type: 'frameStats', stats: draw(message.timeSec) });
         return;
       case 'resize':

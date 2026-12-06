@@ -31,9 +31,10 @@ vi.mock('../lib/webgl/engine', () => ({
 }));
 vi.mock('../sequences/scenes', () => ({ createScene: vi.fn() }));
 
-/** A GL context stub: enough for the in-thread host, which only reads the attributes back. */
+/** A GL context stub for the in-thread host. */
 const stubGl = {
   getContextAttributes: () => ({ preserveDrawingBuffer: false }),
+  getExtension: () => null,
 } as unknown as ReturnType<typeof createSequenceGl>;
 
 const base = sequences[0];
@@ -355,7 +356,7 @@ class FakeWorker {
   }
 
   frames() {
-    return this.posted.filter((m) => m.type === 'tick' || m.type === 'seek');
+    return this.posted.filter((m) => m.type === 'frame');
   }
 }
 
@@ -440,17 +441,17 @@ describe('SequencePlayer in the render worker', () => {
   it('keeps one frame in flight and sends the latest time when the worker answers', () => {
     renderPlayer();
     advance(200);
-    // The first frame is a seek (nothing came before it); later ones wait for its reply.
+    // Later frames wait for the first frame's reply.
     expect(worker().frames()).toHaveLength(1);
-    expect(worker().frames()[0]?.type).toBe('seek');
+    expect(worker().frames()[0]?.type).toBe('frame');
 
     worker().reply({ type: 'frameStats', stats: frameStats });
     const [, next] = worker().frames();
-    expect(next?.type).toBe('tick');
+    expect(next?.type).toBe('frame');
     expect((next as { timeSec: number }).timeSec).toBeGreaterThan(0.1);
   });
 
-  it('sends a seek, not a tick, after the slider moves', () => {
+  it('sends a frame at the new time after the slider moves', () => {
     renderPlayer();
     advance(16);
     worker().reply({ type: 'frameStats', stats: frameStats });
@@ -459,7 +460,7 @@ describe('SequencePlayer in the render worker', () => {
     advance(16);
     worker().reply({ type: 'frameStats', stats: frameStats });
     const last = worker().frames().at(-1);
-    expect(last).toMatchObject({ type: 'seek' });
+    expect(last).toMatchObject({ type: 'frame' });
     expect((last as { timeSec: number }).timeSec).toBeCloseTo(7, 1);
   });
 

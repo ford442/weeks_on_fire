@@ -35,14 +35,13 @@ function setup() {
       capture: false,
       width: 800,
       height: 450,
-      dpr: 2,
       createWorker: () => worker as unknown as Worker,
     },
     callbacks,
   );
   const reply = (message: WorkerToMainMessage | object) =>
     worker.onmessage?.({ data: message } as MessageEvent<unknown>);
-  const frames = () => posted.filter((m) => m.type === 'tick' || m.type === 'seek');
+  const frames = () => posted.filter((m) => m.type === 'frame');
   return { host, posted, worker, canvas, callbacks, reply, frames, offscreen };
 }
 
@@ -70,37 +69,37 @@ describe('createWorkerHost', () => {
       canvas: offscreen,
       width: 800,
       height: 450,
-      dpr: 2,
     });
+    expect(posted[0]).not.toHaveProperty('dpr');
   });
 
   it('drops intermediate frames while one is in flight, keeping the newest', () => {
     const { host, reply, frames } = setup();
-    host.frame(1, true);
-    host.frame(1.1, true);
-    host.frame(1.2, true);
-    expect(frames()).toEqual([{ type: 'tick', timeSec: 1 }]);
+    host.frame(1);
+    host.frame(1.1);
+    host.frame(1.2);
+    expect(frames()).toEqual([{ type: 'frame', timeSec: 1 }]);
     reply({ type: 'frameStats', stats });
     expect(frames()).toEqual([
-      { type: 'tick', timeSec: 1 },
-      { type: 'tick', timeSec: 1.2 },
+      { type: 'frame', timeSec: 1 },
+      { type: 'frame', timeSec: 1.2 },
     ]);
   });
 
-  it('keeps a dropped seek a seek, even if later frames were continuous', () => {
+  it('sends the latest frame after a backward seek, including time zero', () => {
     const { host, reply, frames } = setup();
-    host.frame(1, true);
-    host.frame(7, false);
-    host.frame(7.02, true);
+    host.frame(7);
+    host.frame(1);
+    host.frame(0);
     reply({ type: 'frameStats', stats: null });
-    expect(frames().at(-1)).toEqual({ type: 'seek', timeSec: 7.02 });
+    expect(frames().at(-1)).toEqual({ type: 'frame', timeSec: 0 });
   });
 
   it('passes drawn frames on, and not the empty replies', () => {
     const { host, reply, callbacks } = setup();
-    host.frame(0, false);
+    host.frame(0);
     reply({ type: 'frameStats', stats: null });
-    host.frame(0.1, true);
+    host.frame(0.1);
     reply({ type: 'frameStats', stats });
     expect(callbacks.onFrame).toHaveBeenCalledTimes(1);
     expect(callbacks.onFrame).toHaveBeenCalledWith(stats);
@@ -108,11 +107,11 @@ describe('createWorkerHost', () => {
 
   it('only posts a resize when the size changed', () => {
     const { host, posted } = setup();
-    host.resize(800, 450, 2);
-    host.resize(400, 225, 1);
-    host.resize(400, 225, 1);
+    host.resize(800, 450);
+    host.resize(400, 225);
+    host.resize(400, 225);
     expect(posted.filter((m) => m.type === 'resize')).toEqual([
-      { type: 'resize', width: 400, height: 225, dpr: 1 },
+      { type: 'resize', width: 400, height: 225 },
     ]);
   });
 
@@ -139,7 +138,7 @@ describe('createWorkerHost', () => {
     });
     expect(failed.worker.terminate).toHaveBeenCalled();
     // Nothing more is sent to a failed worker.
-    failed.host.frame(1, true);
+    failed.host.frame(1);
     expect(failed.frames()).toHaveLength(0);
 
     const unreadable = setup();
@@ -166,7 +165,6 @@ describe('createWorkerHost', () => {
         capture: false,
         width: 1,
         height: 1,
-        dpr: 1,
         createWorker,
       },
       callbacks,

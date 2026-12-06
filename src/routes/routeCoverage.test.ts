@@ -1,7 +1,7 @@
 /// <reference types="node" />
 // The route table reads content/ from disk, so this test needs Node types the app config lacks.
 
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { describe, expect, it } from 'vitest';
@@ -79,11 +79,28 @@ const tablePaths = new Set(table.map((route) => route.path));
 const withSlash = (path: string) => (path.endsWith('/') ? path : `${path}/`);
 
 describe('router ↔ emitted pages', () => {
-  it.skipIf(!existsSync(distDir))('emits HTML for every route-table path', () => {
-    const missing = table
+  it.skipIf(!existsSync(distDir))('emits the pages supported by the built base', () => {
+    const shell = readFileSync(join(distDir, 'index.html'), 'utf8');
+    const script = /<script\b[^>]*\bsrc="([^"]+)"/i.exec(shell)?.[1];
+    expect(script, 'The built shell must contain a module script').toBeDefined();
+    expect(script, 'The built script must use an absolute or relative base').toMatch(/^(\/|\.\/)/);
+    const absoluteBase = script!.startsWith('/');
+    // Relative builds intentionally emit only the shell and crew page; nested routes use the SPA.
+    const expected = absoluteBase
+      ? table
+      : table.filter((route) => route.shell || route.path === '/show/crew/');
+    const missing = expected
       .filter((route) => !existsSync(routeFile(distDir, route.path)))
       .map((route) => route.path);
     expect(missing, `Missing emitted route HTML: ${missing.join(', ')}`).toEqual([]);
+    if (!absoluteBase) {
+      const unexpected = table
+        .filter((route) => !expected.includes(route) && existsSync(routeFile(distDir, route.path)))
+        .map((route) => route.path);
+      expect(unexpected, `Unexpected relative-base route HTML: ${unexpected.join(', ')}`).toEqual(
+        [],
+      );
+    }
   });
 
   it('finds the routes it is meant to check', () => {

@@ -123,8 +123,8 @@ npm run codegen          # content/ + songs/ → src/data/generated/
 npm run codegen:check    # fail if generated files drifted (read-only, never writes)
 npm run agent-docs       # regenerate public/llms.txt, llms-full.txt, sitemap.xml
 npm run agent-docs:check # read-only drift check
-npm run lint             # type-aware ESLint (typescript-eslint, jsx-a11y, import-x) on src/, scripts/ and e2e/
-npm run format           # Prettier check on src/, scripts/ and e2e/
+npm run lint             # type-aware ESLint on src/, scripts/, e2e/ and root tool configs
+npm run format           # Prettier check on src/, scripts/, e2e/ and root tool configs
 npm run format:write
 npm run test             # Vitest: libs in node, src/components/** in jsdom
 npm run test:coverage    # same, with v8 coverage (no threshold yet)
@@ -143,7 +143,7 @@ Use Node 22 (`.nvmrc`), the version CI and Pages build with.
 
 Lint runs `recommendedTypeChecked` with `--max-warnings 0`. `import-x/no-cycle` keeps `data/`, `sequences/` and `lib/webgl` acyclic and `import-x/order` sorts imports. Do not add `eslint-disable` in `src/lib/webgl` or `src/sequences`. `npm install` needs the `overrides` entry in `package.json` because `eslint-plugin-jsx-a11y` has not declared ESLint 10 support yet.
 
-`tsc -b` typechecks **four** projects: `tsconfig.app.json` (src), `tsconfig.node.json` (vite.config.ts), `tsconfig.scripts.json` (`scripts/content-index` and the top-level `scripts/*.ts`: bundle checks, the sequence profiler, the kernel fixture emitter), `tsconfig.e2e.json` (`e2e/` and `playwright.config.ts`). App compiler flags include `strict`, `noUncheckedIndexedAccess`, `verbatimModuleSyntax`, and `noImplicitOverride`.
+`tsc -b` uses TypeScript 7 (`@typescript/native`) and typechecks **four** projects extending `tsconfig.base.json`: `tsconfig.app.json` (src), `tsconfig.node.json` (Vite and Vitest configs), `tsconfig.scripts.json` (`scripts/content-index` and the top-level `scripts/*.ts`: bundle checks, the sequence profiler, the kernel fixture emitter), `tsconfig.e2e.json` (`e2e/` and `playwright.config.ts`). The `typescript` package is TypeScript 6 for tools needing the JavaScript API. Shared flags include `strict`, `noUncheckedIndexedAccess`, `verbatimModuleSyntax`, and `noImplicitOverride`; the app also enables `noImplicitReturns` and `noFallthroughCasesInSwitch`.
 
 ### Python helpers (real files)
 

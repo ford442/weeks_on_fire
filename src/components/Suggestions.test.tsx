@@ -15,7 +15,6 @@ const CRT_KEY = 'wof:suggestions-crt';
 /** Renders the hub at `path` and waits for the Suggestions view (the station card) to arrive. */
 async function open(path: string) {
   renderApp(path);
-  await waitFor(() => expect(screen.queryByText('Loading…')).toBeNull(), { timeout: 5000 });
   await screen.findByRole('heading', { level: 2, name: 'EyeWash Station' });
 }
 
@@ -199,7 +198,7 @@ describe('deep links', () => {
     expect(row.closest('section')?.getAttribute('aria-labelledby')).toBe('block-unscheduled');
     // Its prompt board is in the panel: the cutaway's title also heads the segment detail.
     expect(screen.getAllByText('Marble Tick Tack').length).toBeGreaterThanOrEqual(2);
-    expect(screen.getByText('Grok Imagine prompt')).toBeTruthy();
+    expect(await screen.findByText('Grok Imagine prompt')).toBeTruthy();
   });
 
   it('opens the board as a bottom sheet on a phone', async () => {
@@ -306,7 +305,8 @@ describe('filters keep working in both views', () => {
     const writeText = vi.fn(() => Promise.resolve());
     Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true });
     await open(`${base}/gag-furnace-season`);
-    const copy = screen.getAllByRole('button', { name: /Copy/ })[0]!;
+    await screen.findByText('Grok Imagine prompt');
+    const copy = screen.getAllByRole('button', { name: 'Copy' })[0]!;
     fireEvent.click(copy);
     await waitFor(() => expect(writeText).toHaveBeenCalled());
   });
@@ -368,6 +368,6 @@ describe('CRT effect', () => {
     await open(`${base}/marble-tick-tack`);
     const search = screen.getByPlaceholderText('Search titles, songs, tags...');
     expect(search.closest('.crt-screen')).toBeNull();
-    expect(screen.getByText('Grok Imagine prompt').closest('.crt-screen')).toBeNull();
+    expect((await screen.findByText('Grok Imagine prompt')).closest('.crt-screen')).toBeNull();
   });
 });

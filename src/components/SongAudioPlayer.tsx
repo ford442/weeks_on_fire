@@ -1,8 +1,8 @@
-import { Loader2, Pause, Play } from 'lucide-react';
+import { Pause, Play } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 
 import { useCoordinatedAudio } from '../hooks/useCoordinatedAudio';
-import { useSongAudio } from '../hooks/useSongAudio';
+import { songAudioUrl } from '../lib/songAudio';
 
 interface SongAudioPlayerProps {
   audioFile: string;
@@ -19,15 +19,9 @@ export default function SongAudioPlayer({
 }: SongAudioPlayerProps) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
-  const { url, loading, load } = useSongAudio(audioFile);
+  const url = songAudioUrl(audioFile);
 
   useCoordinatedAudio(audioFile, audioRef, title);
-
-  useEffect(() => {
-    if (!compact) {
-      void load();
-    }
-  }, [compact, load]);
 
   useEffect(() => {
     const audio = audioRef.current;
@@ -46,18 +40,17 @@ export default function SongAudioPlayer({
       audio.removeEventListener('pause', onPause);
       audio.removeEventListener('ended', onEnded);
     };
-  }, [url]);
+  }, [compact]);
 
   const togglePlayback = async () => {
     const audio = audioRef.current;
     if (!audio) return;
 
     if (audio.paused) {
-      const resolvedUrl = url ?? (await load());
-      if (!resolvedUrl) return;
+      if (!url) return;
 
-      if (audio.src !== resolvedUrl) {
-        audio.src = resolvedUrl;
+      if (audio.getAttribute('src') !== url) {
+        audio.src = url;
       }
 
       try {
@@ -77,17 +70,11 @@ export default function SongAudioPlayer({
         <button
           type="button"
           onClick={() => void togglePlayback()}
-          disabled={loading}
+          disabled={!url}
           aria-label={isPlaying ? `Pause ${title}` : `Play ${title}`}
           className="inline-flex items-center justify-center rounded-md border border-orange-500/30 bg-orange-500/10 p-2 text-orange-200 transition hover:border-orange-400 hover:bg-orange-500/20 hover:text-orange-100 focus:outline-none focus:ring-2 focus:ring-orange-300 disabled:opacity-50"
         >
-          {loading ? (
-            <Loader2 size={16} className="animate-spin" />
-          ) : isPlaying ? (
-            <Pause size={16} />
-          ) : (
-            <Play size={16} />
-          )}
+          {isPlaying ? <Pause size={16} /> : <Play size={16} />}
         </button>
       </div>
     );
@@ -99,32 +86,22 @@ export default function SongAudioPlayer({
         <button
           type="button"
           onClick={() => void togglePlayback()}
-          disabled={loading && !url}
+          disabled={!url}
           aria-label={isPlaying ? `Pause ${title}` : `Play ${title}`}
           className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-orange-500/40 bg-orange-500/15 text-orange-200 transition hover:border-orange-400 hover:bg-orange-500/25 hover:text-orange-100 focus:outline-none focus:ring-2 focus:ring-orange-300 disabled:opacity-50"
         >
-          {loading && !url ? (
-            <Loader2 size={18} className="animate-spin" />
-          ) : isPlaying ? (
-            <Pause size={18} />
-          ) : (
-            <Play size={18} className="ml-0.5" />
-          )}
+          {isPlaying ? <Pause size={18} /> : <Play size={18} className="ml-0.5" />}
         </button>
         <div className="min-w-0 flex-1">
           <p className="text-sm font-medium text-zinc-200">
-            {loading && !url ? 'Loading audio…' : isPlaying ? 'Now playing' : 'Preview'}
+            {isPlaying ? 'Now playing' : 'Preview'}
           </p>
           <p className="truncate text-xs text-zinc-400">{title}</p>
         </div>
       </div>
-      {url ? (
-        <audio ref={audioRef} controls preload="none" className="w-full" src={url}>
-          Your browser does not support audio playback.
-        </audio>
-      ) : (
-        <audio ref={audioRef} preload="none" className="hidden" />
-      )}
+      <audio ref={audioRef} controls preload="none" className="w-full" src={url}>
+        Your browser does not support audio playback.
+      </audio>
     </section>
   );
 }

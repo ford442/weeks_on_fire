@@ -42,6 +42,7 @@ export function createInThreadHost(
 
   const startFailure = build();
   if (startFailure !== null) {
+    gl.getExtension('WEBGL_lose_context')?.loseContext();
     callbacks.onFailure({ kind, reason: startFailure, recoverable: false });
     return { mode: 'main', ...inert };
   }
@@ -57,6 +58,7 @@ export function createInThreadHost(
     if (disposed) return;
     const failure = build();
     if (failure !== null) {
+      dispose();
       callbacks.onFailure({ kind, reason: failure, recoverable: false });
       return;
     }
@@ -65,6 +67,16 @@ export function createInThreadHost(
   };
   canvas.addEventListener('webglcontextlost', onLost);
   canvas.addEventListener('webglcontextrestored', onRestored);
+
+  const dispose = () => {
+    if (disposed) return;
+    disposed = true;
+    canvas.removeEventListener('webglcontextlost', onLost);
+    canvas.removeEventListener('webglcontextrestored', onRestored);
+    core?.stop();
+    core = null;
+    gl.getExtension('WEBGL_lose_context')?.loseContext();
+  };
 
   callbacks.onReady({
     kind,
@@ -85,11 +97,7 @@ export function createInThreadHost(
       if (canvas.height !== height) canvas.height = height;
     },
     dispose() {
-      disposed = true;
-      canvas.removeEventListener('webglcontextlost', onLost);
-      canvas.removeEventListener('webglcontextrestored', onRestored);
-      core?.stop();
-      core = null;
+      dispose();
     },
   };
 }

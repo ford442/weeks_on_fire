@@ -11,7 +11,7 @@ kernel interface. The profile gate that decided against a C++/WASM kernel is in
 main thread                                          render worker
 ─────────────────────────────────────────            ──────────────────────────────────────
 SequencePlayer (React, transport, MediaSession)
-  PlaybackClock ── rAF ── host.frame(t) ── tick/seek ─▶ runtime.ts
+  PlaybackClock ── rAF ── host.frame(t) ── frame ─────▶ runtime.ts
                           host.resize(w, h) ─ resize ─▶   SequenceRenderCore
   overlays (lost context, ?stats)  ◀── frameStats ──      SequenceEngine + scene
                                    ◀── ready / failed / contextLost / contextRestored

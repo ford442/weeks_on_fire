@@ -1,0 +1,57 @@
+[
+  {
+    "id": "daisy-bell",
+    "type": "audio",
+    "title": "Daisy Bell",
+    "artist": "Weeks on Fire",
+    "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/songs/Daisy%2BBell.mp3",
+    "tags": [
+      "daisy-bell",
+      "duet"
+    ],
+    "mime": "audio/mpeg",
+    "bytes": 8329134
+  },
+  {
+    "id": "twilight-time",
+    "type": "audio",
+    "title": "Twilight Time",
+    "artist": "Weeks on Fire",
+    "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/songs/Twilight%2BTime.mp3",
+    "tags": [],
+    "mime": "audio/mpeg",
+    "bytes": 5890760
+  },
+  {
+    "id": "les-ondes-courtes",
+    "type": "audio",
+    "title": "Les Ondes Courtes",
+    "artist": "Weeks on Fire",
+    "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/songs/Les%2BOndes%2BCourtes.mp3",
+    "tags": [],
+    "mime": "audio/mpeg",
+    "bytes": 6745905
+  },
+  {
+    "id": "orb-background",
+    "type": "audio",
+    "title": "Orb background",
+    "artist": "Weeks on Fire",
+    "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/songs/Orb%2Bbackground.mp3",
+    "tags": [
+      "ambient"
+    ],
+    "mime": "audio/mpeg",
+    "bytes": 2337271
+  },
+  {
+    "id": "whatever-lets-us-be",
+    "type": "audio",
+    "title": "Whatever Lets Us Be",
+    "artist": "Weeks on Fire",
+    "url": "https://raw.githubusercontent.com/ford442/weeks_on_fire/main/songs/Whatever%2BLets%2BUs%2BBe.mp3",
+    "tags": [],
+    "mime": "audio/mpeg",
+    "bytes": 5168527
+  }
+]

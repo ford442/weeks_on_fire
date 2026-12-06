@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "lace-wet-enamel",
+      "name": "Lace / Wet Enamel",
+      "description": "Filigree mesh over crazed porcelain, wet with an oil-slick sheen.",
+      "chain": {
+        "v": 1,
+        "slots": [
+          {
+            "shaderId": "spectral-mesh"
+          },
+          {
+            "shaderId": "porcelain-fracture-glow"
+          },
+          {
+            "shaderId": "liquid-oil-iridescence"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gothic",
+      "name": "Gothic",
+      "description": "Cathedral arches and stained-glass refraction, vignetted into the dark.",
+      "chain": {
+        "v": 1,
+        "slots": [
+          {
+            "shaderId": "gen-vortex-cathedral"
+          },
+          {
+            "shaderId": "gen-depth-refracted-liquid-stained-glass"
+          },
+          {
+            "shaderId": "pp-vignette"
+          }
+        ]
+      }
+    },
+    {
+      "id": "time-slip",
+      "name": "Time-Slip",
+      "description": "Slit-scan smear and echoes under 35mm gate scratches, as if the footage slipped between eras.",
+      "chain": {
+        "v": 1,
+        "slots": [
+          {
+            "shaderId": "time-slit-scan"
+          },
+          {
+            "shaderId": "temporal-echo"
+          },
+          {
+            "shaderId": "film-gate-weave"
+          }
+        ]
+      }
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch",
+      "description": "RGB splits, datamosh smear and pixel-sort tears.",
+      "chain": {
+        "v": 1,
+        "slots": [
+          {
+            "shaderId": "rgb-split-glitch"
+          },
+          {
+            "shaderId": "datamosh"
+          },
+          {
+            "shaderId": "pixel-sort-glitch"
+          }
+        ]
+      }
+    },
+    {
+      "id": "liquid",
+      "name": "Liquid",
+      "description": "Prismatic liquid metal and reaction-diffusion flow, split again by a prism cascade.",
+      "chain": {
+        "v": 1,
+        "slots": [
+          {
+            "shaderId": "liquid-metal-prismatic"
+          },
+          {
+            "shaderId": "ambient-liquid"
+          },
+          {
+            "shaderId": "liquid-prism-cascade"
+          }
+        ]
+      }
+    },
+    {
+      "id": "volumetric",
+      "name": "Volumetric",
+      "description": "Layered fog lit by ray-marched god rays.",
+      "chain": {
+        "v": 1,
+        "slots": [
+          {
+            "shaderId": "atmos-fog-volumetric"
+          },
+          {
+            "shaderId": "volumetric-god-rays"
+          }
+        ]
+      }
+    }
+  ]
+}

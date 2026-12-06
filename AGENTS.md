@@ -157,6 +157,8 @@ Lint runs `recommendedTypeChecked` with `--max-warnings 0`. `import-x/no-cycle` 
 | `scripts/xai-api-spec.json`           | The request values xAI accepts (one source for CLIs and codegen)  |
 | `scripts/assemble-daisy-slideshow.py` | ffmpeg slideshow over `songs/Daisy+Bell.mp3`                      |
 | `scripts/assemble-cutaway.py`         | Any cutaway's stills + song → timed MP4 preview (needs ffmpeg)    |
+| `scripts/emit-kiosk-manifests.py`     | `content/kiosk/` → `public/wof/*.json` for the Pixelocity kiosk (`--check`) |
+| `scripts/validate-wof-manifests.py`   | Kiosk manifests vs the loader contract; clips 6-30s, no masters   |
 | `scripts/create_episode.py`           | Scaffold `episodes/episode-NN/` from templates                    |
 | `scripts/eyewash_idents_generator.py` | Scaffold EyeWash ident tables                                     |
 | `scripts/cat_pov_generator.py`        | Scaffold a cat-POV cutaway outline                                |

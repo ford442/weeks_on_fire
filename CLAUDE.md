@@ -149,6 +149,7 @@ python3 scripts/xai-batch.py <cutaway-id> --only A --video --dry-run   # a clip 
 python3 scripts/create_episode.py 05 "Title"
 python3 scripts/assemble-daisy-slideshow.py
 python3 scripts/assemble-cutaway.py --manifest content/cutaways/<id>.json --dry-run   # stills + song → videos/<id>-preview.mp4; needs ffmpeg; docs/cutaway-assembly.md
+python3 scripts/emit-kiosk-manifests.py   # content/kiosk/ → public/wof/*.json (never hand-edit); then validate-wof-manifests.py. Clips 6-30s only; docs/WOF_KIOSK.md
 ```
 
 ## Media

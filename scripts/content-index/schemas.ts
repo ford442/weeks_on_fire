@@ -403,6 +403,18 @@ export const EpisodeSchema = z.object({
 
 export const CartoonStatusSchema = z.enum(['seed', 'sketched', 'ready-to-generate', 'promoted']);
 
+const cartoonClipUrl = z.string().refine((value) => {
+  if (/[\s\\]/u.test(value)) return false;
+  if (/^\/(?!\/)[^?#]+/u.test(value)) return true;
+  if (!/^https?:\/\//iu.test(value)) return false;
+  try {
+    const url = new URL(value);
+    return !!url.hostname && !url.username && !url.password;
+  } catch {
+    return false;
+  }
+}, 'clipUrl must be an HTTP(S) URL without credentials or a root-relative local path');
+
 export const CartoonSchema = z.object({
   id: z.string().min(1),
   title: z.string().min(1),
@@ -420,6 +432,7 @@ export const CartoonSchema = z.object({
   notes: z.string().optional(),
   agent: z.string().optional(),
   stillImagePath: z.string().optional(),
+  clipUrl: cartoonClipUrl.optional(),
   /**
    * The Suggestions cutaway this seed was promoted to. Required when `status` is `promoted` (and
    * only then); the cutaway must point back with `promotedFromCartoonId`.

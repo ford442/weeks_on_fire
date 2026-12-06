@@ -80,8 +80,6 @@ export function useSequenceRenderer({
   const lastUiRef = useRef(0);
   const lastStatsUiRef = useRef(0);
   const wakeRef = useRef<(() => void) | null>(null);
-  // The next frame does not follow the last one (seek, restart): tell the renderer.
-  const jumpRef = useRef(true);
   const statsWindowRef = useRef(new FrameStatsWindow());
   const statsRef = useRef(stats);
   const recordingRef = useRef(recording);
@@ -112,11 +110,6 @@ export function useSequenceRenderer({
 
   /** Draw one frame now (a seek, a resume, a changed size) if the film is paused. */
   const wake = useCallback(() => wakeRef.current?.(), []);
-  /** The next frame is a seek or restart, not a continuation. */
-  const markJump = useCallback(() => {
-    jumpRef.current = true;
-  }, []);
-
   useEffect(() => {
     statsRef.current = stats;
   }, [stats]);
@@ -133,10 +126,9 @@ export function useSequenceRenderer({
     stageHandleRef.current?.evaluate();
   }, [recording]);
 
-  // A new film starts a new UI throttle and a jump.
+  // A new film starts a new UI throttle.
   useEffect(() => {
     lastUiRef.current = 0;
-    jumpRef.current = true;
   }, [clock, duration, sequence.id]);
 
   useEffect(() => {
@@ -165,7 +157,6 @@ export function useSequenceRenderer({
     let disposed = false;
     let failed = false;
     let lost = false;
-    let lastTimeSec = -1;
 
     // The film clock is held while nothing can be drawn (hidden or offscreen, lost context) so it
     // does not jump ahead when drawing resumes.
@@ -178,15 +169,11 @@ export function useSequenceRenderer({
 
     const draw = (now: number) => {
       if (!host || failed || lost) return;
-      const { dpr, width, height } = sizeRef.current ?? stage.size;
-      host.resize(width, height, dpr);
+      const { width, height } = sizeRef.current ?? stage.size;
+      host.resize(width, height);
       const { timeSec, ended } = clock.tick(now);
       if (ended) onEndedRef.current();
-      // Seeks, restarts and loop wraps are jumps; everything else follows the previous frame.
-      const continuous = !jumpRef.current && timeSec >= lastTimeSec;
-      jumpRef.current = false;
-      lastTimeSec = timeSec;
-      host.frame(timeSec, continuous);
+      host.frame(timeSec);
       // A take closes after its last frame is drawn, and otherwise pauses with the picture.
       if (ended && onEndRef.current) onEndRef.current();
       else takeRef.current?.setPaused(!clock.playing || clock.isFrozen);
@@ -242,7 +229,6 @@ export function useSequenceRenderer({
       onContextRestored() {
         if (disposed) return;
         lost = false;
-        jumpRef.current = true;
         syncClockHold(performance.now());
         setContextLost(false);
         wake();
@@ -259,10 +245,10 @@ export function useSequenceRenderer({
       durationSec: duration,
       capture: preserveBuffer,
     };
-    const { dpr, width, height } = stage.size;
+    const { width, height } = stage.size;
     host =
       mode === 'worker'
-        ? createWorkerHost(canvas, { ...options, dpr, width, height }, callbacks)
+        ? createWorkerHost(canvas, { ...options, width, height }, callbacks)
         : createInThreadHost(canvas, options, callbacks);
 
     wakeRef.current = wake;
@@ -316,6 +302,5 @@ export function useSequenceRenderer({
     info,
     summary,
     wake,
-    markJump,
   };
 }

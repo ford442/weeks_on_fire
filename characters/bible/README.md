@@ -26,6 +26,11 @@ A character graduates staging → bible when somebody needs to write three pages
 cannot afford to re-decide who they are. A character graduates bible → catalog when they
 have a portrait or an episode.
 
+Codegen warns about catalog cards without a sheet and unlinked bible sheets. The intentional
+exceptions for unlinked sheets are `animals-and-bots.md`, `christina.md`, `eyewash-staff.md`,
+`hoa-cast.md`, `jackalyn.md`, `liminal-cutaways.md`, and `strand.md`; maintain this list in
+`scripts/content-index/validate.ts` when that decision changes. Other unlinked sheets still warn.
+
 ---
 
 ## Status legend

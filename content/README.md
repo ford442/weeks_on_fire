@@ -309,7 +309,8 @@ The **Cartoons** hub view (`/cartoons`) is a parking lot for short cartoon seeds
   "motion": "optional 6–8s motion note",
   "notes": "optional production notes",
   "agent": "optional — which model/agent dropped this",
-  "stillImagePath": "optional — repo-relative still, e.g. images/cartoons/your-idea.jpg"
+  "stillImagePath": "optional — repo-relative still, e.g. images/cartoons/your-idea.jpg",
+  "clipUrl": "optional — direct video URL, e.g. https://example.com/your-idea.mp4"
 }
 ```
 
@@ -326,7 +327,12 @@ The **Cartoons** hub view (`/cartoons`) is a parking lot for short cartoon seeds
     - Kid-level gross only: a green cloud, a burp, polka-dot underwear.
     - Put the payoff on the music drop (third hiccup, the POP, the BWAAAMP).
 - Do not reuse the locked gags listed in `notes/one-panel-gags.md`.
-- Optional `stillImagePath` is shown on the Cartoons view. Local 6–8s I2V loops may live at `public/cartoons/<id>.mp4` (gitignored).
+- Optional `stillImagePath` is shown on the Cartoons view. Set `clipUrl` to a direct HTTP(S)
+  video URL without credentials or a root-relative local path to play a 6–8s loop; without it
+  no video is requested. Other protocols, protocol-relative URLs, whitespace and backslashes are
+  rejected (URL-encode spaces). For a local loop at
+  `public/cartoons/<id>.mp4` (gitignored), set `clipUrl` to `/cartoons/<id>.mp4`; the app
+  resolves that path against its deployment base. If the clip fails, the still is shown instead.
 - When a seed is ready, promote it to `content/cutaways/` (Suggestions) and record the link on
   **both** files, so the cartoon page and the Suggestions board link to each other:
   - cartoon: `"status": "promoted"` and `"promotedToCutawayId": "<cutaway-id>"` (the parking lot

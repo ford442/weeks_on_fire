@@ -242,9 +242,20 @@ export function validateCharacters(repoRoot: string, characters: SeriesCharacter
 /** Files in `characters/bible/` that are guides, not cast sheets. */
 const BIBLE_NON_SHEETS = new Set(['README.md', 'relationship-map.md']);
 
+/** Committed sheets intentionally not represented by individual catalog cards. */
+const BIBLE_UNLINKED_SHEETS = new Set([
+  'animals-and-bots.md',
+  'christina.md',
+  'eyewash-staff.md',
+  'hoa-cast.md',
+  'jackalyn.md',
+  'liminal-cutaways.md',
+  'strand.md',
+]);
+
 /**
  * Warn-only cross-check between `content/characters.json` cards and `characters/bible/*.md`:
- * cards with no `bibleSheet`, and bible sheets no card points at. Never throws; the caller prints.
+ * cards with no `bibleSheet`, and unexpected bible sheets no card points at.
  */
 export function characterBibleWarnings(
   repoRoot: string,
@@ -259,7 +270,8 @@ export function characterBibleWarnings(
   const dir = join(repoRoot, 'characters/bible');
   if (!existsSync(dir)) return warnings;
   for (const file of readdirSync(dir).sort()) {
-    if (!file.endsWith('.md') || BIBLE_NON_SHEETS.has(file)) continue;
+    if (!file.endsWith('.md') || BIBLE_NON_SHEETS.has(file) || BIBLE_UNLINKED_SHEETS.has(file))
+      continue;
     const path = `characters/bible/${file}`;
     if (!linked.has(path))
       warnings.push(`Bible sheet ${path} has no character card pointing at it`);

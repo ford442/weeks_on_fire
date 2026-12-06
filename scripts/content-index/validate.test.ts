@@ -244,9 +244,18 @@ describe('validateCharacters', () => {
 });
 
 describe('characterBibleWarnings', () => {
-  it('lists cards without a sheet and sheets without a card, never throwing', () => {
-    const root = mkdtempSync(join(tmpdir(), 'bible-'));
+  let root: string;
+
+  beforeEach(() => {
+    root = mkdtempSync(join(tmpdir(), 'bible-'));
     mkdirSync(join(root, 'characters/bible'), { recursive: true });
+  });
+
+  afterEach(() => {
+    rmSync(root, { recursive: true, force: true });
+  });
+
+  it('lists cards without a sheet and sheets without a card, never throwing', () => {
     for (const f of ['README.md', 'relationship-map.md', 'linked.md', 'orphan.md']) {
       writeFileSync(join(root, 'characters/bible', f), '# x');
     }
@@ -257,6 +266,26 @@ describe('characterBibleWarnings', () => {
     expect(warnings).toEqual([
       'Character card "scarlet" has no bible sheet (bibleSheet unset)',
       'Bible sheet characters/bible/orphan.md has no character card pointing at it',
+    ]);
+  });
+
+  it('allows only the seven intentionally unlinked sheets, not similarly named files', () => {
+    for (const file of [
+      'animals-and-bots.md',
+      'christina.md',
+      'eyewash-staff.md',
+      'hoa-cast.md',
+      'jackalyn.md',
+      'liminal-cutaways.md',
+      'strand.md',
+      'hoa-cast-extra.md',
+    ]) {
+      writeFileSync(join(root, 'characters/bible', file), '# x');
+    }
+
+    expect(characterBibleWarnings(root, [makeCharacter({ id: 'scarlet' })])).toEqual([
+      'Character card "scarlet" has no bible sheet (bibleSheet unset)',
+      'Bible sheet characters/bible/hoa-cast-extra.md has no character card pointing at it',
     ]);
   });
 });

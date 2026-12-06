@@ -119,7 +119,10 @@ that sets `preserveDrawingBuffer`; the player publishes what it got as `data-gl`
 `data-preserve-drawing-buffer`. Vitest (jsdom) cannot run a shader, so this is the only check that
 does. CI runs it on every pull request.
 
-`tsc -b` includes `tsconfig.scripts.json` so codegen is typechecked. App `tsconfig` enables `noUncheckedIndexedAccess` and `verbatimModuleSyntax`.
+`tsc -b` uses TypeScript 7's native compiler (`@typescript/native`) and includes `tsconfig.scripts.json`
+so codegen is typechecked. The `typescript` package is TypeScript 6, retained for tooling that needs
+the JavaScript compiler API. The four projects extend `tsconfig.base.json`; the app additionally
+enables `noImplicitReturns` and `noFallthroughCasesInSwitch`.
 
 ## Adding catalog content
 

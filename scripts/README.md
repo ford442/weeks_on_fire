@@ -15,7 +15,8 @@ TypeScript codegen for the React hub, plus stdlib Python helpers for prompts and
 | `trace-sequences.ts`               | `npm run perf:trace -- --target …`        | Sequence engine profile: GL calls per frame, kernel CPU share    |
 | `emit-kernel-fixtures.ts`          | `npx tsx scripts/emit-kernel-fixtures.ts` | Rewrite `src/lib/webgl/kernel.fixtures.json` from the TS kernel  |
 
-ESLint and Prettier cover `scripts/` (generated files under `src/data/generated/` stay ignored).
+ESLint and Prettier cover `scripts/`, `src/`, `e2e/` and the root Playwright, Vite, Vitest and
+ESLint configs (generated files under `src/data/generated/` stay ignored).
 
 ## Python (stdlib only)
 

@@ -9,7 +9,6 @@ export interface WorkerHostOptions extends RendererHostOptions {
   /** Initial drawing-buffer size, set on the canvas before it is transferred. */
   width: number;
   height: number;
-  dpr: number;
   /** Test seam; defaults to the bundled render worker. */
   createWorker?: () => Worker;
 }
@@ -82,16 +81,16 @@ export function createWorkerHost(
 
   let done = false;
   let inFlight = false;
-  let pending: { timeSec: number; continuous: boolean } | null = null;
+  let pending: number | null = null;
   let size = { width: options.width, height: options.height };
 
   const post = (message: MainToWorkerMessage, transfer: Transferable[] = []) => {
     worker.postMessage(message, transfer);
   };
 
-  const send = (timeSec: number, continuous: boolean) => {
+  const send = (timeSec: number) => {
     inFlight = true;
-    post({ type: continuous ? 'tick' : 'seek', timeSec });
+    post({ type: 'frame', timeSec });
   };
 
   const fail = (failure: { kind: 'none' | 'webgl' | 'webgl2'; reason: string | null }) => {
@@ -128,7 +127,7 @@ export function createWorkerHost(
         if (message.stats) callbacks.onFrame(message.stats);
         const next = pending;
         pending = null;
-        if (next) send(next.timeSec, next.continuous);
+        if (next !== null) send(next);
         return;
       }
     }
@@ -148,7 +147,6 @@ export function createWorkerHost(
       sequenceId: options.source.id,
       graph: options.source.graph,
       durationSec: options.durationSec,
-      dpr: options.dpr,
       width: options.width,
       height: options.height,
       capture: options.capture,
@@ -159,19 +157,18 @@ export function createWorkerHost(
 
   return {
     mode: 'worker',
-    frame(timeSec, continuous) {
+    frame(timeSec) {
       if (done) return;
       if (inFlight) {
-        // A seek anywhere in the dropped run still breaks continuity.
-        pending = { timeSec, continuous: (pending?.continuous ?? true) && continuous };
+        pending = timeSec;
         return;
       }
-      send(timeSec, continuous);
+      send(timeSec);
     },
-    resize(width, height, dpr) {
+    resize(width, height) {
       if (done || (width === size.width && height === size.height)) return;
       size = { width, height };
-      post({ type: 'resize', width, height, dpr });
+      post({ type: 'resize', width, height });
     },
     dispose() {
       if (done) return;

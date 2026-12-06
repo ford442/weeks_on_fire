@@ -28,9 +28,8 @@ interface UseSequenceRecordingOptions {
   rendererFailed: boolean;
   setUiTime: (timeSec: number) => void;
   setPlaying: (playing: boolean) => void;
-  /** Draw a frame now, and flag the next one as a jump. */
+  /** Draw a frame now. */
   wake: () => void;
-  markJump: () => void;
 }
 
 /**
@@ -51,7 +50,6 @@ export function useSequenceRecording({
   setUiTime,
   setPlaying,
   wake,
-  markJump,
 }: UseSequenceRecordingOptions) {
   const { takeRef, onEndRef, sizeRef } = bridge;
   const [recordError, setRecordError] = useState<string | null>(null);
@@ -127,7 +125,6 @@ export function useSequenceRecording({
       }
       clock.setLoop(false);
       clock.reset(duration, true, performance.now());
-      markJump();
       onEndRef.current = () => void finishRecording();
       setUiTime(0);
       setPlaying(true);
@@ -143,7 +140,6 @@ export function useSequenceRecording({
     duration,
     finishRecording,
     loop,
-    markJump,
     onEndRef,
     recordState,
     rendererReady,

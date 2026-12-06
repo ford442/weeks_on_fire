@@ -48,7 +48,6 @@ function start(overrides: { capture?: boolean } = {}) {
     canvas: canvas as unknown as OffscreenCanvas,
     sequenceId: 'lattice-hymn',
     durationSec: 16,
-    dpr: 2,
     width: 640,
     height: 360,
     capture: overrides.capture ?? false,
@@ -118,10 +117,10 @@ describe('render worker runtime', () => {
     ]);
   });
 
-  it('answers every tick and seek with frame stats measured in the worker', () => {
+  it('answers frames at arbitrary film times with stats measured in the worker', () => {
     const { posted, handle } = start();
-    handle({ type: 'tick', timeSec: 4 });
-    handle({ type: 'seek', timeSec: 12 });
+    handle({ type: 'frame', timeSec: 4 });
+    handle({ type: 'frame', timeSec: 12 });
     const frames = posted.filter((m) => m.type === 'frameStats');
     expect(frames).toHaveLength(2);
     expect(frames[0]).toMatchObject({
@@ -137,8 +136,8 @@ describe('render worker runtime', () => {
 
   it('draws at the size from the latest resize', () => {
     const { handle, canvas } = start();
-    handle({ type: 'resize', width: 320, height: 240, dpr: 1 });
-    handle({ type: 'tick', timeSec: 1 });
+    handle({ type: 'resize', width: 320, height: 240 });
+    handle({ type: 'frame', timeSec: 1 });
     expect([canvas.width, canvas.height]).toEqual([320, 240]);
     expect(scene.draw.mock.lastCall?.[0]).toMatchObject({ aspect: 320 / 240 });
   });
@@ -149,7 +148,7 @@ describe('render worker runtime', () => {
     canvas.dispatchEvent(lost);
     expect(lost.defaultPrevented).toBe(true);
     expect(scene.dispose).toHaveBeenCalled();
-    handle({ type: 'tick', timeSec: 2 });
+    handle({ type: 'frame', timeSec: 2 });
     expect(posted.slice(-2)).toEqual([
       { type: 'contextLost' },
       { type: 'frameStats', stats: null },
@@ -158,7 +157,7 @@ describe('render worker runtime', () => {
     canvas.dispatchEvent(new Event('webglcontextrestored'));
     expect(posted.at(-1)).toEqual({ type: 'contextRestored' });
     expect(vi.mocked(createScene)).toHaveBeenCalledTimes(2);
-    handle({ type: 'tick', timeSec: 3 });
+    handle({ type: 'frame', timeSec: 3 });
     expect(posted.at(-1)).toMatchObject({ type: 'frameStats', stats: { timeSec: 3 } });
   });
 
@@ -168,7 +167,7 @@ describe('render worker runtime', () => {
     scene.draw.mockImplementation(() => {
       throw new Error('bad frame');
     });
-    handle({ type: 'tick', timeSec: 1 });
+    handle({ type: 'frame', timeSec: 1 });
     expect(posted.slice(-2)).toEqual([
       { type: 'failed', kind: 'webgl', stage: 'scene', reason: 'bad frame' },
       { type: 'frameStats', stats: null },
@@ -190,7 +189,7 @@ describe('render worker runtime', () => {
 
   it('only ever posts messages the main thread recognises', () => {
     const { posted, handle } = start();
-    handle({ type: 'tick', timeSec: 1 });
+    handle({ type: 'frame', timeSec: 1 });
     for (const message of posted) expect(isWorkerToMainMessage(message)).toBe(true);
   });
 });
@@ -199,7 +198,7 @@ describe('isWorkerToMainMessage', () => {
   it('rejects anything that is not one of the worker replies', () => {
     expect(isWorkerToMainMessage(null)).toBe(false);
     expect(isWorkerToMainMessage('ready')).toBe(false);
-    expect(isWorkerToMainMessage({ type: 'tick', timeSec: 1 })).toBe(false);
+    expect(isWorkerToMainMessage({ type: 'frame', timeSec: 1 })).toBe(false);
     expect(isWorkerToMainMessage({ type: 'frameStats', stats: null })).toBe(true);
   });
 });

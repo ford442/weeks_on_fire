@@ -25,6 +25,12 @@ export default defineConfig({
       include: ['src/**/*.{ts,tsx}', 'scripts/content-index/**/*.ts'],
       exclude: ['**/*.test.{ts,tsx}', 'src/data/generated/**', 'src/test/**'],
       reporter: ['text-summary', 'json-summary', 'lcov'],
+      thresholds: {
+        statements: 74.47,
+        branches: 66.15,
+        functions: 72.04,
+        lines: 76.09,
+      },
     },
     projects: [
       {

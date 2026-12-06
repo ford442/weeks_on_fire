@@ -4,8 +4,11 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 
 import { appRoutes } from './routes/appRoutes';
 import { routerBasename } from './lib/basePath';
+import { registerPreloadRecovery } from './lib/preloadRecovery';
 import { registerServiceWorker } from './lib/serviceWorker';
 import './styles.css';
+
+registerPreloadRecovery();
 
 const router = createBrowserRouter(appRoutes, { basename: routerBasename() });
 

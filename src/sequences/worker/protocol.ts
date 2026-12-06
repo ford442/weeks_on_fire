@@ -7,7 +7,7 @@
  * canvas). Kept as a hand-written discriminated union: both ends are this repo, so there is no
  * untrusted input to validate.
  *
- * Flow: `init` → `ready` | `failed`. Then one `frameStats` reply per `tick` / `seek`, so the main
+ * Flow: `init` → `ready` | `failed`. Then one `frameStats` reply per `frame`, so the main
  * thread can hold back the next frame until the worker has drawn the last one (no queue builds up
  * on a slow device). `contextLost` / `contextRestored` arrive whenever the browser says so.
  */
@@ -24,8 +24,6 @@ export interface InitMessage {
   /** Graph-backed films send their graph, so the worker never imports the catalog. */
   graph?: SequenceGraph;
   durationSec: number;
-  /** Device pixel ratio the backing size was computed with (capped at 2 by the player). */
-  dpr: number;
   /** Drawing-buffer size; the canvas arrives already sized to it. */
   width: number;
   height: number;
@@ -35,19 +33,9 @@ export interface InitMessage {
   env: ContextEnv;
 }
 
-/** Draws the next frame of continuous playback. */
-export interface TickMessage {
-  type: 'tick';
-  timeSec: number;
-}
-
-/**
- * Draws a frame that does not follow the last one (slider seek, restart, loop wrap, first frame).
- * Today's scenes are pure functions of time, so it draws exactly like `tick`; a scene that
- * integrates state (particles, hose IK) must reset it here instead of integrating across the jump.
- */
-export interface SeekMessage {
-  type: 'seek';
+/** Draws the scene at the given film time, including after seeks and loop wraps. */
+export interface FrameMessage {
+  type: 'frame';
   timeSec: number;
 }
 
@@ -56,7 +44,6 @@ export interface ResizeMessage {
   type: 'resize';
   width: number;
   height: number;
-  dpr: number;
 }
 
 /** Frees the scene, engine and context, then closes the worker. */
@@ -64,8 +51,7 @@ export interface DisposeMessage {
   type: 'dispose';
 }
 
-export type MainToWorkerMessage =
-  InitMessage | TickMessage | SeekMessage | ResizeMessage | DisposeMessage;
+export type MainToWorkerMessage = InitMessage | FrameMessage | ResizeMessage | DisposeMessage;
 
 /** The context and scene are up; frames may follow. */
 export interface ReadyMessage {
@@ -99,7 +85,7 @@ export interface ContextRestoredMessage {
 }
 
 /**
- * Reply to every `tick` / `seek`, drawn or not, so the main thread's one-frame-in-flight window
+ * Reply to every `frame`, drawn or not, so the main thread's one-frame-in-flight window
  * always reopens. `stats` is absent when nothing was drawn (context lost, zero-size canvas).
  */
 export interface FrameStatsMessage {

@@ -48,12 +48,9 @@ export interface RendererCallbacks {
 /** The player's handle on whichever thread draws. The film clock stays with the player. */
 export interface RendererHost {
   readonly mode: RendererMode;
-  /**
-   * Draws `timeSec`. `continuous` is false after a seek, restart or loop wrap, so a scene that
-   * integrates state knows not to integrate across the jump.
-   */
-  frame(timeSec: number, continuous: boolean): void;
-  /** Drawing-buffer size; `dpr` is what the player used to compute it. */
-  resize(width: number, height: number, dpr: number): void;
+  /** Draws the scene at `timeSec`. */
+  frame(timeSec: number): void;
+  /** Drawing-buffer size in pixels. */
+  resize(width: number, height: number): void;
   dispose(): void;
 }

@@ -79,7 +79,7 @@ export default function SequencePlayer({
     setUiTime,
     onEnded: handleEnded,
   });
-  const { mode, wake, markJump } = view;
+  const { mode, wake } = view;
 
   const take = useSequenceRecording({
     sequence,
@@ -94,7 +94,6 @@ export default function SequencePlayer({
     setUiTime,
     setPlaying,
     wake,
-    markJump,
   });
   const { dropTake, finishRecording, startRecording, recordError, unsupportedCapture } = take;
   const { unsupported, contextLost, failure } = view;
@@ -111,10 +110,9 @@ export default function SequencePlayer({
     if (!seekRequest) return;
     const now = performance.now();
     clock.seek(seekRequest.timeSec, now);
-    markJump();
     setUiTime(clock.peek(now));
     wake();
-  }, [clock, markJump, seekRequest, wake]);
+  }, [clock, seekRequest, wake]);
 
   useEffect(() => {
     reducedMotionRef.current = reducedMotion;
@@ -133,10 +131,9 @@ export default function SequencePlayer({
     setRecordState('idle');
     const start = !reducedMotionRef.current;
     clock.reset(duration, start, performance.now());
-    markJump();
     setUiTime(0);
     setPlaying(start);
-  }, [clock, dropTake, duration, markJump, sequence.id]);
+  }, [clock, dropTake, duration, sequence.id]);
 
   useEffect(() => {
     if (!playing) {
@@ -175,7 +172,6 @@ export default function SequencePlayer({
 
   const restart = () => {
     clock.restart(performance.now());
-    markJump();
     setUiTime(0);
     setPlaying(true);
     wake();
@@ -183,7 +179,6 @@ export default function SequencePlayer({
 
   const seek = (next: number) => {
     clock.seek(next, performance.now());
-    markJump();
     setUiTime(clock.peek(performance.now()));
     wake();
   };

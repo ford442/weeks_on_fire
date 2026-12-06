@@ -4,10 +4,13 @@ import { registerPreloadRecovery } from './preloadRecovery';
 
 afterEach(() => {
   vi.unstubAllGlobals();
+  vi.useRealTimers();
 });
 
 describe('preload recovery', () => {
-  it('reloads once per app version and allows a failed retry to surface', () => {
+  it('suppresses immediate retries but permits recovery from a later failure', () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(100_000);
     const target = new EventTarget();
     const reload = vi.fn();
     const values = new Map<string, string>();
@@ -29,6 +32,9 @@ describe('preload recovery', () => {
     expect(reload).toHaveBeenCalledTimes(1);
 
     expect([...values.keys()][0]).toMatch(/^wof:preload-reload:/);
+    vi.advanceTimersByTime(5 * 60_000);
+    target.dispatchEvent(new Event('vite:preloadError', { cancelable: true }));
+    expect(reload).toHaveBeenCalledTimes(2);
   });
 
   it('does not reload when session storage is unavailable', () => {

@@ -20,17 +20,30 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "ten-pins",
-    title: "Ten Pins",
-    blurb: "No people.",
-    added: "2026-11-30",
+    id: "helium",
+    title: "Helium",
+    blurb: "One red balloon in the basement laundry room.",
   },
   {
     kind: "song",
-    id: "coat-check",
-    title: "Coat Check",
-    blurb: "Rubella waits at a club coat-check rail with ticket 47.",
-    added: "2026-11-28",
+    id: "blow-them-out",
+    title: "Blow Them Out",
+    blurb: "Lillith builds a cake and Rubella blows out the candles.",
+    added: "2026-12-07",
+  },
+  {
+    kind: "song",
+ claude/sweet-volta-0givho
+    id: "one-hamsterpower",
+    title: "One Hamsterpower",
+    blurb: "The power is out in the building.",
+  },
+  {
+    kind: "song",
+    id: "catch-and-release",
+    title: "Catch and Release",
+    blurb: "Lillith goes fishing off the roof, straight up into the night sky.",
+    added: "2026-12-07",
   },
   {
     kind: "sequence",

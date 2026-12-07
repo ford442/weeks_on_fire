@@ -49,7 +49,7 @@ export function MusicProjects() {
     <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
       <h1 className="text-4xl font-black text-white sm:text-5xl">Music projects</h1>
       <p className="mb-8 mt-4 text-lg text-zinc-300">
-        Browse albums and playlists from Weeks of Fire.
+        Browse albums and playlists from Weeks on Fire.
       </p>
       <AlbumCards />
     </div>
@@ -65,7 +65,7 @@ export function PublicHome() {
           A comedy series
         </p>
         <h1 className="mt-2 text-4xl font-black leading-tight text-white sm:text-6xl">
-          Weeks of Fire
+          Weeks on Fire
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-zinc-300">
           Ten-second moments, set to music, played completely straight. Starring Lillith and
@@ -91,6 +91,36 @@ export function PublicHome() {
             About the show
           </Link>
         </div>
+      </section>
+
+      <section className="mb-12">
+        <h2 className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-zinc-400">
+          Featured stills
+        </h2>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <img
+            src="/episodes/episode-03/image.jpg"
+            alt="Laser Serpent Awakening"
+            className="h-40 w-full rounded-xl object-cover border border-zinc-800"
+          />
+          <img
+            src="/episodes/episode-03/image_004.jpg"
+            alt="Rubella Signal"
+            className="h-40 w-full rounded-xl object-cover border border-zinc-800"
+          />
+          <img
+            src="/characters/image_001.webp"
+            alt="The Two"
+            className="h-40 w-full rounded-xl object-cover border border-zinc-800"
+          />
+        </div>
+        <p className="mt-3 text-sm text-zinc-500">
+          From the Visual Archive — more in the{' '}
+          <Link to="/show" className="text-orange-300 hover:underline">
+            crew hub
+          </Link>
+          .
+        </p>
       </section>
 
       <section className="mb-12">

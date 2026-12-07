@@ -93,7 +93,7 @@ Two callbacks only, on purpose (a 20s short; Eight Arms was held for three).
 
 STYLE:
 
-Cheerful 1950s kids-TV ragtime piano with a small jug band, 4/4 at 120 BPM, about twenty seconds, bouncy stride piano, kazoo, washboard, jug bass, a slide whistle going up on each flip, three bars of total silence before the drop, then the full jug band jumps in, simple happy cartoon energy, one plain male lead vocal, cheerful but flat and unexcited like a calm cooking-show host, no belting, no choir, no ad-libs, no spoken lines, ends on one sung word with no final chord and no fade
+Cheerful 1950s kids-TV ragtime piano with a small jug band, 4/4 at 120 BPM, about sixteen seconds of music then four seconds of silence, bouncy stride piano, kazoo, washboard, jug bass, a slide whistle going up on each flip, a bar and a half of total silence before the drop, then the full jug band jumps in, simple happy cartoon energy, one plain male lead vocal, cheerful but flat and unexcited like a calm cooking-show host, no belting, no choir, no ad-libs, no spoken lines, ends on one sung word with no final chord and no fade
 
 LYRICS:
 

@@ -85,7 +85,7 @@ one fold, deadpan. The other woman watches, pleased. Rubella blinks once."
 |---|---|---|---|
 | 0:00–0:02 | 1 | Both at their tables. | Strings, harp, intro. |
 | 0:02–0:10 | 2–5 | Shirt folded, set down. Lillith's goes fine too. | Verse 1, Lillith's voice; Rubella's voice on line 4. |
-| 0:10–0:14 | 6–7 | Towel folded, set on the shirt. | Verse 2. |
+| 0:10–0:14 | 6–7 | Towel folded, set on the shirt. | Verse 2, Lillith's voice; Rubella's voice on the last line. |
 | 0:14–0:20 | 8–10 | Lillith lifts the fitted sheet. | Chorus: title sung. |
 | 0:20–0:22 | 11 | The sheet changes hands at chest height. | **Silence.** Dryer hum. |
 | 0:22.0 | 12 | **DROP. Transforms.** The sheet folds her. | Orchestra hit, one accordion squeeze. |
@@ -136,8 +136,8 @@ NOTES:
 
 - Hook = title, sung in the first chorus (twice). Title rule ✔ (Show desk 2026-12-02 item 2).
 - Voice split lives in STYLE and the drop map, not in LYRICS (MiniMax-clean: sung words and allowed
-  tags only). Intended split: Lillith's voice Verse 1 lines 1–3, Verse 2, Chorus lines 1–2;
-  Rubella's voice "That one's through", "It folds you", and the whole Final Chorus. If MiniMax gives
+  tags only). Intended split: Lillith's voice Verse 1 lines 1–3, Verse 2 line 1, Chorus lines 1–2;
+  Rubella's voice "That one's through", "Towel on the shirt, it's true", "It folds you", and the whole Final Chorus. If MiniMax gives
   one voice throughout, keep the take; the picture carries it.
 - "Filed" is Rubella vocabulary (bible voice guide) and the last sung word; cut the take there.
 - STYLE is one comma line, about 640 characters.

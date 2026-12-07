@@ -23,13 +23,26 @@ export const whatsNew: WhatsNewEntry[] = [
     id: "helium",
     title: "Helium",
     blurb: "One red balloon in the basement laundry room.",
+  },
+  {
+    kind: "song",
+    id: "blow-them-out",
+    title: "Blow Them Out",
+    blurb: "Lillith builds a cake and Rubella blows out the candles.",
     added: "2026-12-07",
   },
   {
     kind: "song",
+ claude/sweet-volta-0givho
     id: "one-hamsterpower",
     title: "One Hamsterpower",
     blurb: "The power is out in the building.",
+  },
+  {
+    kind: "song",
+    id: "catch-and-release",
+    title: "Catch and Release",
+    blurb: "Lillith goes fishing off the roof, straight up into the night sky.",
     added: "2026-12-07",
   },
   {

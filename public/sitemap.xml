@@ -66,6 +66,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/blow-them-out/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/both-coats/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -82,6 +87,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/call-forty-seven/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/catch-and-release/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -182,6 +192,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/first-light-salt-flats/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/flying-south/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -591,6 +606,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/top-of-the-tree/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/triphthong-table/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -602,6 +622,7 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/twenty-fireplaces/</loc>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/turn-the-rope/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -751,6 +772,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/blow-them-out/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/both-coats/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -767,6 +793,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/call-forty-seven/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/catch-and-release/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -867,6 +898,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/first-light-salt-flats/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/flying-south/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1276,6 +1312,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/top-of-the-tree/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/triphthong-table/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1287,6 +1328,7 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/twenty-fireplaces/</loc>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/turn-the-rope/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

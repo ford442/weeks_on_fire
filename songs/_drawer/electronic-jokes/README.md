@@ -18,6 +18,7 @@ Shape matches [`../wet-enamel.md`](../wet-enamel.md): frontmatter, field table (
 | [`Less.md`](Less.md) | Berlin minimal techno | wordplay + structure | Rubella | she keeps taking things out of the song until there's nothing left |
 | [`Through_the_Wall.md`](Through_the_Wall.md) | French-touch filter house | the filter is a door | Rubella, Lillith | the party's muffled because it's behind the door |
 | [`Brain_Freeze.md`](Brain_Freeze.md) | 2010s dubstep | whole subject | Lillith, Rubella | every brain freeze makes the music wobble |
+| [`Blueberry_Crush.md`](Blueberry_Crush.md) | late-2010s future bass × 1950s doo-wop (sequel to Brain Freeze) | whole subject + wordplay (a crush you can drink) | Lillith, Rubella | she sips slowly so there's no brain freeze, but everything turns blue, even the sun |
 | [`Blueberry_Crush.md`](Blueberry_Crush.md) | late-2010s kawaii future bass × 1950s doo-wop | whole subject + wordplay | Lillith, Rubella | she sips a medium slowly; no brain freeze, but everything turns blue, even the sun |
 | [`Midnight_Run.md`](Midnight_Run.md) | synthwave / outrun | whole subject | Lillith, Rubella | a race-car song about a robot vacuum |
 | [`Second_Step.md`](Second_Step.md) | UK garage / 2-step | wordplay + serious tone | Rubella, Lillith | the same stair creaks every time, right on the beat |

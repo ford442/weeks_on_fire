@@ -41,7 +41,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 ## Search and catalog graph
 
 - **Search**: https://ford442.github.io/weeks_on_fire/show/search/?q=<terms> (also the header search, `/` or Ctrl/⌘-K). Indexes titles, tags, summaries and linked character names across every catalog; lyrics and Grok prompts are not indexed.
-- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 286 records and 147 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
+- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 291 records and 147 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
 - Links are authored as ids in `content/` (`characterIds`, `episodeId`, `promotedFromCartoonId` / `promotedToCutawayId`, `sequenceInsertIds`, `relatedCutawayIds`) and Timeline `scenes.json` refs; codegen fails on an unknown id.
 
 ## Episode index
@@ -105,10 +105,12 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | aria-thirty-night | Aria Thirty (Night) | Techno & house | Night Side |
 | article-seven | Article Seven | Soul, funk & hip-hop | Episode 3 |
 | big-city | Big City | Metal | Musical cutaway |
+| blow-them-out | Blow Them Out | Dance & disco | Building cast |
 | both-coats | Both Coats | Rock | Lace Waterfall |
 | box-box-hat | Box, Box, Hat | Jazz, lounge & torch | Musical cutaway |
 | caffeinated-melon | Caffeinated Melon | Cabaret & chamber | Musical cutaway |
 | call-forty-seven | Call Forty-Seven | Spoken & dialog | Episode 4 |
+| catch-and-release | Catch and Release | Techno & house | Building cast |
 | choose-your-basalt | Choose Your Basalt | Cabaret & chamber | Musical cutaway |
 | closed-since-ninety-eight | Closed Since Ninety-Eight | Pop & synth-pop | Musical cutaway |
 | closed-for-cosmic-reasons | Closed for Cosmic Reasons | Ambient & downtempo | One-panel gag |
@@ -129,6 +131,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | end-card-holds | End Card Holds | Techno & house | Night Side |
 | exhibit-a | Exhibit A | Soul, funk & hip-hop | Musical cutaway |
 | first-light-salt-flats | First Light Salt Flats | Ambient & downtempo | Musical cutaway |
+| flying-south | Flying South | Techno & house | Musical cutaway |
 | from-the-west | From the West | Classical & chant | Episode 5 candidate |
 | g-train-fluorescent | G Train Fluorescent | Techno & house | Night Side |
 | ghost-in-the-reverb | Ghost in the Reverb | Ambient & downtempo | Musical cutaway |
@@ -207,7 +210,9 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | third-shift-porcelain | Third Shift Porcelain | Dance & disco | One-panel gag |
 | this-program-contains-dialogue | This Program Contains Dialogue | Jazz, lounge & torch | EyeWash Station |
 | through-the-lace | Through the Lace | Rock | Lace Waterfall |
+| top-of-the-tree | Top of the Tree | Dance & disco | Building cast |
 | triphthong-table | Triphthong Table | Cabaret & chamber | Musical cutaway |
+| turn-the-rope | Turn the Rope | Dance & disco | Building cast |
 | twilight-time | Twilight Time | Dance & disco | Character archive |
 | two-chairs-one-mirror | Two Chairs, One Mirror | Jazz, lounge & torch | Musical cutaway |
 | two-left | Two Left | Soul, funk & hip-hop | Musical cutaway |

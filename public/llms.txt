@@ -77,8 +77,8 @@ Every in-hub 3D film is a JSON scene graph, `content/sequences/<id>.graph.json`,
 - Aria Thirty (Night) (Melodic techno, instrumental)
 - Article Seven (Dusty union lounge / paused funk)
 - Big City (Late-80s glam strut)
+- Blow Them Out (Hardcore-trance crossover (hands-up happy hardcore))
 - Both Coats (1970s spy-riff heavy rock)
-- Box, Box, Hat (Jump-swing cartoon walking tune)
 
 ## How to cite
 

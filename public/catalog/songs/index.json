@@ -2374,6 +2374,30 @@
     "sourceFile": "Triphthong_Table.md"
   },
   {
+    "id": "turn-the-rope",
+    "title": "Turn the Rope",
+    "added": "2026-12-07",
+    "genre": "Dance & disco",
+    "subgenre": "Happy hardcore",
+    "description": "Rubella and Lillith turn a long jump rope on the sidewalk. A pigeon jumps in. Then all forty folding chairs from the curb jump in. Then the city bus jumps in. The Pizza Guy walks straight through it.",
+    "episode": "building",
+    "slot": "Sidewalk outside the building",
+    "tags": [
+      "happy-hardcore",
+      "rubella",
+      "lillith",
+      "pizza-guy",
+      "building",
+      "kid-silly",
+      "rule-of-three",
+      "folding-chairs",
+      "170bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "Turn_the_Rope.md"
+  },
+  {
     "id": "twenty-four-doors",
     "title": "Twenty-Four Doors",
     "added": "2026-12-07",
@@ -2428,28 +2452,6 @@
     "instrumental": false,
     "status": "ready-to-generate",
     "sourceFile": "Twenty_Fireplaces.md"
-    "id": "turn-the-rope",
-    "title": "Turn the Rope",
-    "added": "2026-12-07",
-    "genre": "Dance & disco",
-    "subgenre": "Happy hardcore",
-    "description": "Rubella and Lillith turn a long jump rope on the sidewalk. A pigeon jumps in. Then all forty folding chairs from the curb jump in. Then the city bus jumps in. The Pizza Guy walks straight through it.",
-    "episode": "building",
-    "slot": "Sidewalk outside the building",
-    "tags": [
-      "happy-hardcore",
-      "rubella",
-      "lillith",
-      "pizza-guy",
-      "building",
-      "kid-silly",
-      "rule-of-three",
-      "folding-chairs",
-      "170bpm"
-    ],
-    "instrumental": false,
-    "status": "ready-to-generate",
-    "sourceFile": "Turn_the_Rope.md"
   },
   {
     "id": "twilight-time",

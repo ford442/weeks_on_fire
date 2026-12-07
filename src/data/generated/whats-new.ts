@@ -20,23 +20,10 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "helium",
-    title: "Helium",
-    blurb: "One red balloon in the basement laundry room.",
-  },
-  {
-    kind: "song",
     id: "blow-them-out",
     title: "Blow Them Out",
     blurb: "Lillith builds a cake and Rubella blows out the candles.",
     added: "2026-12-07",
-  },
-  {
-    kind: "song",
- claude/sweet-volta-0givho
-    id: "one-hamsterpower",
-    title: "One Hamsterpower",
-    blurb: "The power is out in the building.",
   },
   {
     kind: "song",

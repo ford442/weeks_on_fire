@@ -13,17 +13,17 @@ const nav = [
 ];
 
 const titles: Record<string, string> = {
-  '/': 'Weeks of Fire',
-  '/listen': 'Listen · Weeks of Fire',
-  '/albums': 'Music · Weeks of Fire',
-  '/lace-waterfall': 'Lace Waterfall · Weeks of Fire',
-  '/recipes': 'Lillith’s Recipes · Weeks of Fire',
-  '/interview': 'The Capital W · Weeks of Fire',
-  '/errands': 'Errands · Weeks of Fire',
+  '/': 'Weeks on Fire',
+  '/listen': 'Listen · Weeks on Fire',
+  '/albums': 'Music · Weeks on Fire',
+  '/lace-waterfall': 'Lace Waterfall · Weeks on Fire',
+  '/recipes': 'Lillith’s Recipes · Weeks on Fire',
+  '/interview': 'The Capital W · Weeks on Fire',
+  '/errands': 'Errands · Weeks on Fire',
 };
 
 export const DISCLOSURE =
-  'Weeks of Fire is a comedy series. Lace Waterfall is a fictional band from the show. Music and visuals are AI-generated.';
+  'Weeks on Fire is a comedy series. Lace Waterfall is a fictional band from the show. Music and visuals are AI-generated.';
 
 /** Routes that get the laser-snake background (home + music pages). */
 function showsLaserSnakes(pathname: string): boolean {
@@ -37,7 +37,7 @@ export default function PublicLayout() {
     const key = Object.keys(titles)
       .sort((a, b) => b.length - a.length)
       .find((path) => pathname.startsWith(path));
-    document.title = (key && titles[key]) ?? 'Weeks of Fire';
+    document.title = (key && titles[key]) ?? 'Weeks on Fire';
   }, [pathname]);
 
   return (
@@ -49,7 +49,7 @@ export default function PublicLayout() {
             to="/"
             className="text-lg font-black uppercase tracking-[0.2em] text-orange-300 focus:outline-none focus:ring-2 focus:ring-orange-300"
           >
-            Weeks of Fire
+            Weeks on Fire
           </Link>
           <nav aria-label="Public site" className="ml-auto">
             <ul className="flex gap-1">

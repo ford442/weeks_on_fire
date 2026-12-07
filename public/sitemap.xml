@@ -616,13 +616,17 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/turn-the-rope/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/twenty-four-doors/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/twenty-fireplaces/</loc>
-    <loc>https://ford442.github.io/weeks_on_fire/listen/turn-the-rope/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1322,13 +1326,17 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/turn-the-rope/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/twenty-four-doors/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/twenty-fireplaces/</loc>
-    <loc>https://ford442.github.io/weeks_on_fire/show/songs/turn-the-rope/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

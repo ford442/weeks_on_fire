@@ -20,17 +20,17 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "ten-pins",
-    title: "Ten Pins",
-    blurb: "No people.",
-    added: "2026-11-30",
+    id: "helium",
+    title: "Helium",
+    blurb: "One red balloon in the basement laundry room.",
+    added: "2026-12-07",
   },
   {
     kind: "song",
-    id: "coat-check",
-    title: "Coat Check",
-    blurb: "Rubella waits at a club coat-check rail with ticket 47.",
-    added: "2026-11-28",
+    id: "one-hamsterpower",
+    title: "One Hamsterpower",
+    blurb: "The power is out in the building.",
+    added: "2026-12-07",
   },
   {
     kind: "sequence",

@@ -2,7 +2,7 @@
 
 *Drawer. Text only. 2026-11-08. `promote?: no` on every song. Not codegen'd.*
 
-Ten joke songs in post-2000 electronic, pop and Euro genres, each played completely
+Eleven joke songs in post-2000 electronic, pop and Euro genres, each played completely
 sincerely. The jokes come three ways: **the whole subject** (a festival anthem about a robot
 vacuum), **wordplay** (2-step / the second step; minimal / less; the hardstyle kick), and **a
 serious song with a joke tone** (a silky garage love song to a creaky stair). Lillith goes
@@ -18,6 +18,7 @@ Shape matches [`../wet-enamel.md`](../wet-enamel.md): frontmatter, field table (
 | [`Less.md`](Less.md) | Berlin minimal techno | wordplay + structure | Rubella | she keeps taking things out of the song until there's nothing left |
 | [`Through_the_Wall.md`](Through_the_Wall.md) | French-touch filter house | the filter is a door | Rubella, Lillith | the party's muffled because it's behind the door |
 | [`Brain_Freeze.md`](Brain_Freeze.md) | 2010s dubstep | whole subject | Lillith, Rubella | every brain freeze makes the music wobble |
+| [`Blueberry_Crush.md`](Blueberry_Crush.md) | late-2010s kawaii future bass × 1950s doo-wop | whole subject + wordplay | Lillith, Rubella | she sips a medium slowly; no brain freeze, but everything turns blue, even the sun |
 | [`Midnight_Run.md`](Midnight_Run.md) | synthwave / outrun | whole subject | Lillith, Rubella | a race-car song about a robot vacuum |
 | [`Second_Step.md`](Second_Step.md) | UK garage / 2-step | wordplay + serious tone | Rubella, Lillith | the same stair creaks every time, right on the beat |
 | [`Holding_a_Position_Jump.md`](Holding_a_Position_Jump.md) | jumpstyle / hands-up | whole subject | Lillith, Rubella | the elevator's out, so they jump-dance up six floors |
@@ -36,7 +37,7 @@ Shape matches [`../wet-enamel.md`](../wet-enamel.md): frontmatter, field table (
 *G Train Fluorescent* (Nova's instrumental techno) · *Heart Rate Optimal* (spa-pop) ·
 *Mysterium* (Italo Christmas) · *Eleven Stops Since Thursday* (the night-bus breakup) ·
 `../lace-waterfall/modern/` (*Power Nap*, *Indoor Voice*: Lace Waterfall's own joke lane).
-These ten are Rubella and Lillith, not credited to the band.
+These eleven are Rubella and Lillith, not credited to the band.
 
 **Cut from this pass:** a night-bus garage love song (*Eleven Stops Since Thursday* owns the
 night bus), a dentist dubstep (swapped for the kid-friendlier brain freeze), and a

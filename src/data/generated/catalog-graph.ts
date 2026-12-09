@@ -27,6 +27,7 @@ export interface CatalogGraph {
 export const catalogGraph: CatalogGraph = {
   nodes: [
     { key: "song:after-is-a-floor", type: "song", id: "after-is-a-floor", title: "After Is a Floor", path: "/show/songs/after-is-a-floor" },
+    { key: "song:anybody-there", type: "song", id: "anybody-there", title: "Anybody There", path: "/show/songs/anybody-there" },
     { key: "song:aria-thirty-night", type: "song", id: "aria-thirty-night", title: "Aria Thirty (Night)", path: "/show/songs/aria-thirty-night" },
     { key: "song:article-seven", type: "song", id: "article-seven", title: "Article Seven", path: "/show/songs/article-seven" },
     { key: "song:big-city", type: "song", id: "big-city", title: "Big City", path: "/show/songs/big-city" },
@@ -65,6 +66,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:ultra-screech", type: "song", id: "ultra-screech", title: "Ultra Screech (Glam-Sham-Poo)", path: "/show/songs/ultra-screech" },
     { key: "song:groove-break-earned", type: "song", id: "groove-break-earned", title: "Groove Break (Earned)", path: "/show/songs/groove-break-earned" },
     { key: "song:ground-rent", type: "song", id: "ground-rent", title: "Ground Rent", path: "/show/songs/ground-rent" },
+    { key: "song:halfway", type: "song", id: "halfway", title: "Halfway", path: "/show/songs/halfway" },
     { key: "song:halloween-snake-battle", type: "song", id: "halloween-snake-battle", title: "Halloween Snake Battle", path: "/show/songs/halloween-snake-battle" },
     { key: "song:hallway-hum", type: "song", id: "hallway-hum", title: "Hallway Hum", path: "/show/songs/hallway-hum" },
     { key: "song:hanshaw-underscore", type: "song", id: "hanshaw-underscore", title: "Hanshaw Underscore (12-inch)", path: "/show/songs/hanshaw-underscore" },
@@ -113,6 +115,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:rinse-cycle", type: "song", id: "rinse-cycle", title: "Rinse Cycle (Fifteen Minutes, Do Not Blink)", path: "/show/songs/rinse-cycle" },
     { key: "song:rubella-stand-up", type: "song", id: "rubella-stand-up", title: "Rubella Stand-Up (Voice Bed)", path: "/show/songs/rubella-stand-up" },
     { key: "song:said-and-left", type: "song", id: "said-and-left", title: "Said and Left", path: "/show/songs/said-and-left" },
+    { key: "song:same-boat", type: "song", id: "same-boat", title: "Same Boat", path: "/show/songs/same-boat" },
     { key: "song:same-sentence", type: "song", id: "same-sentence", title: "Same Sentence", path: "/show/songs/same-sentence" },
     { key: "song:second-sun", type: "song", id: "second-sun", title: "Second Sun", path: "/show/songs/second-sun" },
     { key: "song:seoul-at-night", type: "song", id: "seoul-at-night", title: "서울의 밤", path: "/show/songs/seoul-at-night" },
@@ -157,6 +160,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:unspent", type: "song", id: "unspent", title: "Unspent", path: "/show/songs/unspent" },
     { key: "song:well-fall", type: "song", id: "well-fall", title: "Well Fall", path: "/show/songs/well-fall" },
     { key: "song:whatever-lets-us-be", type: "song", id: "whatever-lets-us-be", title: "Whatever Lets Us Be", path: "/show/songs/whatever-lets-us-be" },
+    { key: "song:which-came-first", type: "song", id: "which-came-first", title: "Which Came First", path: "/show/songs/which-came-first" },
     { key: "song:yacht-guitar-orchestra", type: "song", id: "yacht-guitar-orchestra", title: "Yacht Guitar Orchestra", path: "/show/songs/yacht-guitar-orchestra" },
     { key: "song:zero-g-click", type: "song", id: "zero-g-click", title: "Zero-G Click", path: "/show/songs/zero-g-click" },
     { key: "cutaway:911-wrong-shade", type: "cutaway", id: "911-wrong-shade", title: "911 for the Wrong Shade of Blue", path: "/show/suggestions/911-wrong-shade" },

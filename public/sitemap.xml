@@ -51,6 +51,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/anybody-there/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/aria-thirty-night/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -237,6 +242,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/ground-rent/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/halfway/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -481,6 +491,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/same-boat/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/same-sentence/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -701,6 +716,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/which-came-first/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/yacht-guitar-orchestra/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -782,6 +802,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/after-is-a-floor/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/anybody-there/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -972,6 +997,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/ground-rent/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/halfway/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1216,6 +1246,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/same-boat/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/same-sentence/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1432,6 +1467,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/whatever-lets-us-be/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/which-came-first/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

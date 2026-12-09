@@ -19,6 +19,12 @@ export interface WhatsNewEntry {
 /** Newest first. */
 export const whatsNew: WhatsNewEntry[] = [
   {
+    kind: "song",
+    id: "anybody-there",
+    title: "Anybody There",
+    blurb: "If a tree falls in the forest and nobody is there, does it make a sound?",
+  },
+  {
     kind: "sequence",
     id: "honeycomb-lantern",
     title: "Honeycomb Lantern",
@@ -34,6 +40,11 @@ export const whatsNew: WhatsNewEntry[] = [
   },
   {
     kind: "song",
+    id: "halfway",
+    title: "Halfway",
+    blurb: "Rubella steps off the elevator with her laundry.",
+  },
+  {
     id: "build-it-back",
     title: "Build It Back",
     blurb: "Madelin builds one small sandcastle at sunset.",

@@ -335,7 +335,7 @@ ${cartoonLines}
 
 ## 3D sequences (in-hub players)
 
-Playable procedural WebGL sequences, 10 seconds to 2 minutes. Author the record in \`content/sequences/<id>.json\` (id: lowercase hyphenated slug) and the film in \`content/sequences/<id>.graph.json\`. No song id.
+Playable procedural WebGL sequences, 10 seconds to 10 minutes. Author the record in \`content/sequences/<id>.json\` (id: lowercase hyphenated slug) and the film in \`content/sequences/<id>.graph.json\`. No song id.
 
 ${SEQUENCE_GRAPH_CONTRACT}
 

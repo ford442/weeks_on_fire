@@ -1,0 +1,25 @@
+{
+  "id": "sunflower-clock",
+  "added": "2026-12-09",
+  "title": "Sunflower Clock",
+  "medium": "unreal",
+  "runtime": "~6 minutes",
+  "durationSec": 360,
+  "aspect": "16:9",
+  "register": "botanical, mathematical, slow",
+  "premise": "A thousand florets grow at the golden angle into a sunflower head, keep time by lighting up their own spiral arms, lose the angle and find it again, roll up into a seed ball, stretch into a cone, and unroll back into nothing.",
+  "visual": "Deep green-black. A head of a thousand small glossy florets, umber in the middle to gold at the rim, two rings of curled yellow and orange petals (34 and 21), a green stem and two leaves, pollen drifting upward. One family of spiral arms (8, 13, 21, 34 or 55 of them) glows cream and steps round on the beat; a bright ring ripples outward every bar. No faces.",
+  "motion": "I. Germinate 0:00–0:45 at 56 BPM: florets appear one at a time from the centre, seen from above. II. Bloom 0:45–1:50 at 72: petals unfold; the 21 then 34 arms light up and march. III. Drift 1:50–2:50 at 80: the divergence angle drifts off 137.5°, the arms turn into straight spokes and back, and the head cups into a bowl. IV. Close 2:50–4:00 at 66: the disc rolls up into a ball, area for area, and the petals drop away. V. Cone 4:00–5:10 at 88: the ball stretches into a pine cone while the angle visits 99.5° and the arms re-sort. VI. Seed 5:10–6:00 at 56: it unrolls to a flat disc, the petals return, and the florets sink back into the centre. Loops.",
+  "tags": [
+    "phyllotaxis",
+    "golden-angle",
+    "flower",
+    "morph",
+    "long-form",
+    "tempo-map",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Macro photoreal still, 16:9, a sunflower head seen from above with a thousand glossy florets in golden-angle spirals, umber centre to gold rim, one family of 34 spiral arms subtly lit cream, a ring of curled yellow and orange petals, pollen motes drifting upward, deep green-black background, no faces, 100mm macro, T2.8, fine grain, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. Florets sit at i × divergence angle, radius √i; the disc rolls up into a sphere by an equal-area map (a spherical cap of angle θ with the disc's area), so no floret ever crowds its neighbours. Highlighted arms are i mod F for a Fibonacci F. Long-form: no emitters (they replay from 0 on a backward seek).",
+  "agent": "claude-code"
+}

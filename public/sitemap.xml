@@ -1796,6 +1796,21 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/supershape-etude/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/honeycomb-lantern/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/paper-lotus/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/sequences/kitchen-counter-orbit/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1807,6 +1822,16 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/sequences/screen-door-recessional/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/sunflower-clock/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/tide-mandala/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

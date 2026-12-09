@@ -213,9 +213,14 @@ export const sequenceRefs: CatalogRef[] = [
   { id: "kick-lattice", title: "Kick Lattice" },
   { id: "lattice-hymn", title: "Lattice Hymn" },
   { id: "rubber-hose-errand", title: "Rubber-Hose Errand" },
+  { id: "supershape-etude", title: "Supershape Etude" },
+  { id: "honeycomb-lantern", title: "Honeycomb Lantern" },
+  { id: "paper-lotus", title: "Paper Lotus" },
   { id: "kitchen-counter-orbit", title: "Kitchen Counter Orbit" },
   { id: "mobius-chrome", title: "Möbius Chrome" },
   { id: "screen-door-recessional", title: "Screen Door Recessional" },
+  { id: "sunflower-clock", title: "Sunflower Clock" },
+  { id: "tide-mandala", title: "Tide Mandala" },
 ];
 
 export const cartoonRefs: CatalogRef[] = [

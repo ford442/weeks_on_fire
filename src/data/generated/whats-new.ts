@@ -19,6 +19,20 @@ export interface WhatsNewEntry {
 /** Newest first. */
 export const whatsNew: WhatsNewEntry[] = [
   {
+    kind: "sequence",
+    id: "honeycomb-lantern",
+    title: "Honeycomb Lantern",
+    blurb: "A hanging paper decoration starts as a flat disc, clicks open like a fan into a ball, weaves its rings, folds them…",
+    added: "2026-12-09",
+  },
+  {
+    kind: "sequence",
+    id: "paper-lotus",
+    title: "Paper Lotus",
+    blurb: "A paper lotus of twenty-eight hinged petals folds open, pleats itself like a fan, lies flat as a star, and folds shut…",
+    added: "2026-12-09",
+  },
+  {
     kind: "song",
     id: "blow-them-out",
     title: "Blow Them Out",
@@ -31,13 +45,6 @@ export const whatsNew: WhatsNewEntry[] = [
     title: "Catch and Release",
     blurb: "Lillith goes fishing off the roof, straight up into the night sky.",
     added: "2026-12-07",
-  },
-  {
-    kind: "sequence",
-    id: "elephant-trampoline",
-    title: "Everyone Else Bounces",
-    blurb: "An elephant bounces on a backyard trampoline.",
-    added: "2026-11-21",
   },
   {
     kind: "suggestion",
@@ -82,12 +89,5 @@ export const whatsNew: WhatsNewEntry[] = [
     blurb: "Reusable character anchor for keeping faces and tone consistent.",
     added: "2026-10-09",
     imageUrl: whatsNewImg1,
-  },
-  {
-    kind: "sequence",
-    id: "hose-chase",
-    title: "Hose Chase",
-    blurb: "The errand-runner is already wearing the cube.",
-    added: "2026-10-05",
   },
 ];

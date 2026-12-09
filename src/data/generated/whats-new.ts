@@ -23,6 +23,19 @@ export const whatsNew: WhatsNewEntry[] = [
     id: "anybody-there",
     title: "Anybody There",
     blurb: "If a tree falls in the forest and nobody is there, does it make a sound?",
+  },
+  {
+    kind: "sequence",
+    id: "honeycomb-lantern",
+    title: "Honeycomb Lantern",
+    blurb: "A hanging paper decoration starts as a flat disc, clicks open like a fan into a ball, weaves its rings, folds them…",
+    added: "2026-12-09",
+  },
+  {
+    kind: "sequence",
+    id: "paper-lotus",
+    title: "Paper Lotus",
+    blurb: "A paper lotus of twenty-eight hinged petals folds open, pleats itself like a fan, lies flat as a star, and folds shut…",
     added: "2026-12-09",
   },
   {
@@ -30,14 +43,19 @@ export const whatsNew: WhatsNewEntry[] = [
     id: "halfway",
     title: "Halfway",
     blurb: "Rubella steps off the elevator with her laundry.",
+  },
+  {
+    id: "build-it-back",
+    title: "Build It Back",
+    blurb: "Madelin builds one small sandcastle at sunset.",
     added: "2026-12-09",
   },
   {
-    kind: "sequence",
-    id: "elephant-trampoline",
-    title: "Everyone Else Bounces",
-    blurb: "An elephant bounces on a backyard trampoline.",
-    added: "2026-11-21",
+    kind: "song",
+    id: "gingerbread-rave",
+    title: "Gingerbread Rave",
+    blurb: "Christmas song.",
+    added: "2026-12-09",
   },
   {
     kind: "suggestion",
@@ -82,12 +100,5 @@ export const whatsNew: WhatsNewEntry[] = [
     blurb: "Reusable character anchor for keeping faces and tone consistent.",
     added: "2026-10-09",
     imageUrl: whatsNewImg1,
-  },
-  {
-    kind: "sequence",
-    id: "hose-chase",
-    title: "Hose Chase",
-    blurb: "The errand-runner is already wearing the cube.",
-    added: "2026-10-05",
   },
 ];

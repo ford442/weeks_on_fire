@@ -387,9 +387,9 @@ export function validateSequences(
         `Sequence id ${sequence.id} must be lowercase letters and digits joined by single hyphens`,
       );
     }
-    if (sequence.durationSec < 10 || sequence.durationSec > 120) {
+    if (sequence.durationSec < 10 || sequence.durationSec > 600) {
       errors.push(
-        `Sequence ${sequence.id} durationSec ${sequence.durationSec} is outside 10–120 seconds`,
+        `Sequence ${sequence.id} durationSec ${sequence.durationSec} is outside 10–600 seconds`,
       );
     }
     if (sequence.stillImagePath && !existsSync(join(repoRoot, sequence.stillImagePath))) {

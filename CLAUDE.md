@@ -39,7 +39,7 @@ Cartoons (`/show/cartoons`, `/show/cartoons/:id`) is the agent parking lot for s
 Suggestions.
 
 3D Sequences (`/show/sequences`, `/show/sequences/:id`) plays procedural WebGL video sequences
-(`content/sequences/<id>.json`, 10s–2min). Unreal, photoreal, cartoon, or mixed. Every film is a
+(`content/sequences/<id>.json`, 10s–10min). Unreal, photoreal, cartoon, or mixed. Every film is a
 JSON scene graph, `<id>.graph.json` (graph v2: expressions, vars, hierarchy, instances, treadmill
 repeats, squash / wobble, fields, emitters, hoses, vignette and ghosts; guide in
 `content/README.md` → Authoring a 3D sequence). Author films as graphs, not TypeScript; the

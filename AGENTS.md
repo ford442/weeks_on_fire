@@ -47,7 +47,7 @@ Header navigation in `src/components/SiteHeader.tsx` / `scripts/content-index/vi
 | Scenes         | `/scenes`      | Scene pages (`/scenes/:id`): locks, sequence, keyframes, video |
 | Suggestions    | `/suggestions` | EyeWash schedule: cutaways in time slots, timed prompts        |
 | Cartoons       | `/cartoons`    | Short cartoon seeds from agents (no song id)                   |
-| 3D Sequences   | `/sequences`   | Playable in-hub 3D video sequences (10s–2min)                  |
+| 3D Sequences   | `/sequences`   | Playable in-hub 3D video sequences (10s–10min)                  |
 | Characters     | `/characters`  | Cast bible; `/characters/:id` profile with an Appears-in strip |
 | Episodes       | `/episodes`    | Read-only episode bible                                        |
 | Crew           | `/staff`       | Fictional series crew bios                                     |
@@ -260,7 +260,7 @@ Song frontmatter requires `added: YYYY-MM-DD`. `songs/_drawer/` holds unpromoted
 
 Short cartoon ideas (one still + optional 6–8s loop, no song) go in `content/cartoons/<id>.json`. See `content/README.md`. Do not dump them into `notes/one-panel-gags.md` or invent a cutaway until they are ready to promote. Promotion is a two-sided id link (cartoon `promotedToCutawayId` + cutaway `promotedFromCartoonId`); codegen checks both.
 
-3D video sequences (10s–2min, in-hub WebGL players) go in `content/sequences/<id>.json` plus a renderer in `src/sequences/`: a graph (`<id>.graph.json`), or a hand-written scene registered in `src/sequences/scenes/index.ts`. The player draws in an `OffscreenCanvas` render worker and falls back in-thread; draw repeated meshes (ghosts, lattices, porch frames) as one `InstanceBatch` with `engine.drawLitInstanced`. Engine notes, URL flags (`?renderer=main`, `?stats`) and tests: [`docs/sequence-engine.md`](docs/sequence-engine.md).
+3D video sequences (10s–10min, in-hub WebGL players) go in `content/sequences/<id>.json` plus a renderer in `src/sequences/`: a graph (`<id>.graph.json`), or a hand-written scene registered in `src/sequences/scenes/index.ts`. The player draws in an `OffscreenCanvas` render worker and falls back in-thread; draw repeated meshes (ghosts, lattices, porch frames) as one `InstanceBatch` with `engine.drawLitInstanced`. Engine notes, URL flags (`?renderer=main`, `?stats`) and tests: [`docs/sequence-engine.md`](docs/sequence-engine.md).
 
 ---
 

@@ -1,0 +1,24 @@
+{
+  "id": "supershape-etude",
+  "added": "2026-12-09",
+  "title": "Supershape Etude",
+  "medium": "unreal",
+  "runtime": "~32 seconds",
+  "durationSec": 32,
+  "aspect": "16:9",
+  "register": "mathematical, 120 BPM",
+  "premise": "A glowing surface of points practises scales: on every bar of a silent 120 BPM count it changes symmetry, from sphere to pillow to urchin to lantern to cog to flower, and back to sphere.",
+  "visual": "Near-black. An amber point surface (the Gielis superformula, about 2,500 dots) inside a sparser cyan shell running three shapes ahead, ringed by a tilted rose halo of eight lobed curves. Points only, added light. No floor, no faces.",
+  "motion": "Sixteen 2-second bars. Each bar the core snaps to the next of eight shapes in the first two beats and holds; the shell does the same half a bar later; both swell on each beat. The surface twists one way then the other over four bars. The camera circles once. Bar 16 hands back to bar 1.",
+  "tags": [
+    "math",
+    "superformula",
+    "morph",
+    "points",
+    "120-bpm",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Abstract render still, 16:9, a sculptural surface made only of thousands of tiny glowing amber dots in the shape of a spiky eight-lobed star flower, inside a sparse cyan dotted shell of a different shape, ringed by a tilted rose dotted halo of lobed curves, true black background, additive glow, slight motion trail, no solid surfaces, no faces, 50mm, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. Shapes are the Gielis superformula in 3D; each preset is scaled to unit size (scale factors computed when the graph was written). Morphs between whole symmetry numbers pass through open, unclosed shapes on purpose: that is the fold.",
+  "agent": "claude-code"
+}

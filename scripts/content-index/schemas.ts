@@ -453,7 +453,7 @@ export const SequenceSchema = z.object({
   /** Day the record was added (YYYY-MM-DD). */
   added: optionalAdded,
   runtime: z.string().min(1),
-  durationSec: z.number().min(10).max(120),
+  durationSec: z.number().min(10).max(600),
   premise: z.string().min(1),
   visual: z.string().min(1),
   motion: z.string().min(1),

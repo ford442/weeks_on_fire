@@ -28,10 +28,10 @@ describe('sequence renderers', () => {
     expect(customRendererIds).toEqual([]);
   });
 
-  it('keeps every catalog duration between 10 and 120 seconds', () => {
+  it('keeps every catalog duration between 10 seconds and 10 minutes', () => {
     for (const sequence of sequences) {
       expect(sequence.durationSec).toBeGreaterThanOrEqual(10);
-      expect(sequence.durationSec).toBeLessThanOrEqual(120);
+      expect(sequence.durationSec).toBeLessThanOrEqual(600);
     }
   });
 

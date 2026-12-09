@@ -4,7 +4,7 @@ const pages = [
   { name: 'Listen', path: 'listen', landmark: 'Now playing' },
   { name: 'Recipes', path: 'recipes', heading: 'Lillith’s Recipes' },
   { name: 'Errands', path: 'errands', heading: 'Errands' },
-  { name: 'laser snakes', path: './', heading: 'Weeks of Fire' },
+  { name: 'laser snakes', path: './', heading: 'Weeks on Fire' },
 ] as const;
 
 for (const publicPage of pages) {

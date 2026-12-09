@@ -20,17 +20,17 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "blow-them-out",
-    title: "Blow Them Out",
-    blurb: "Lillith builds a cake and Rubella blows out the candles.",
-    added: "2026-12-07",
+    id: "anybody-there",
+    title: "Anybody There",
+    blurb: "If a tree falls in the forest and nobody is there, does it make a sound?",
+    added: "2026-12-09",
   },
   {
     kind: "song",
-    id: "catch-and-release",
-    title: "Catch and Release",
-    blurb: "Lillith goes fishing off the roof, straight up into the night sky.",
-    added: "2026-12-07",
+    id: "halfway",
+    title: "Halfway",
+    blurb: "Rubella steps off the elevator with her laundry.",
+    added: "2026-12-09",
   },
   {
     kind: "sequence",

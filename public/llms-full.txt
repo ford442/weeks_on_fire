@@ -41,7 +41,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 ## Search and catalog graph
 
 - **Search**: https://ford442.github.io/weeks_on_fire/show/search/?q=<terms> (also the header search, `/` or Ctrl/⌘-K). Indexes titles, tags, summaries and linked character names across every catalog; lyrics and Grok prompts are not indexed.
-- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 296 records and 147 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
+- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 300 records and 147 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
 - Links are authored as ids in `content/` (`characterIds`, `episodeId`, `promotedFromCartoonId` / `promotedToCutawayId`, `sequenceInsertIds`, `relatedCutawayIds`) and Timeline `scenes.json` refs; codegen fails on an unknown id.
 
 ## Episode index
@@ -102,6 +102,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | ID | Title | Genre | Episode tie |
 |----|-------|-------|-------------|
 | after-is-a-floor | After Is a Floor | Jazz, lounge & torch | EyeWash Station |
+| anybody-there | Anybody There | Techno & house | Musical cutaway |
 | aria-thirty-night | Aria Thirty (Night) | Techno & house | Night Side |
 | article-seven | Article Seven | Soul, funk & hip-hop | Episode 3 |
 | big-city | Big City | Metal | Musical cutaway |
@@ -138,6 +139,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | ultra-screech | Ultra Screech (Glam-Sham-Poo) | Metal | EyeWash Station |
 | groove-break-earned | Groove Break (Earned) | Techno & house | Night Side |
 | ground-rent | Ground Rent | Classical & chant | Building cast |
+| halfway | Halfway | Dance & disco | Building cast |
 | halloween-snake-battle | Halloween Snake Battle | Metal | Episode 3 |
 | hallway-hum | Hallway Hum | Techno & house | Night Side |
 | hanshaw-underscore | Hanshaw Underscore (12-inch) | Techno & house | Night Side |
@@ -183,6 +185,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | rinse-cycle | Rinse Cycle (Fifteen Minutes, Do Not Blink) | Rock | EyeWash Station |
 | rubella-stand-up | Rubella Stand-Up (Voice Bed) | Spoken & dialog | Spoken cutaway |
 | said-and-left | Said and Left | Classical & chant | Building cast |
+| same-boat | Same Boat | Soul, funk & hip-hop | Musical cutaway |
 | same-sentence | Same Sentence | Classical & chant | Building cast |
 | second-sun | Second Sun | Rock | Lace Waterfall |
 | seoul-at-night | 서울의 밤 | Pop & synth-pop | Musical cutaway |
@@ -227,6 +230,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | unspent | Unspent | Classical & chant | Voice credit |
 | well-fall | Well Fall | Metal | Visual experiment |
 | whatever-lets-us-be | Whatever Lets Us Be | Cabaret & chamber | Episode 1 |
+| which-came-first | Which Came First | Soul, funk & hip-hop | Musical cutaway |
 | yacht-guitar-orchestra | Yacht Guitar Orchestra | Folk, country & world | Musical cutaway |
 | zero-g-click | Zero-G Click | Techno & house | Night Side |
 

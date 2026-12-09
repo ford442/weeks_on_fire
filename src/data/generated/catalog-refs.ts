@@ -6,6 +6,7 @@ export interface CatalogRef {
 
 export const songRefs: CatalogRef[] = [
   { id: "after-is-a-floor", title: "After Is a Floor" },
+  { id: "anybody-there", title: "Anybody There" },
   { id: "aria-thirty-night", title: "Aria Thirty (Night)" },
   { id: "article-seven", title: "Article Seven" },
   { id: "big-city", title: "Big City" },
@@ -42,6 +43,7 @@ export const songRefs: CatalogRef[] = [
   { id: "ultra-screech", title: "Ultra Screech (Glam-Sham-Poo)" },
   { id: "groove-break-earned", title: "Groove Break (Earned)" },
   { id: "ground-rent", title: "Ground Rent" },
+  { id: "halfway", title: "Halfway" },
   { id: "halloween-snake-battle", title: "Halloween Snake Battle" },
   { id: "hallway-hum", title: "Hallway Hum" },
   { id: "hanshaw-underscore", title: "Hanshaw Underscore (12-inch)" },
@@ -87,6 +89,7 @@ export const songRefs: CatalogRef[] = [
   { id: "rinse-cycle", title: "Rinse Cycle (Fifteen Minutes, Do Not Blink)" },
   { id: "rubella-stand-up", title: "Rubella Stand-Up (Voice Bed)" },
   { id: "said-and-left", title: "Said and Left" },
+  { id: "same-boat", title: "Same Boat" },
   { id: "same-sentence", title: "Same Sentence" },
   { id: "second-sun", title: "Second Sun" },
   { id: "seoul-at-night", title: "서울의 밤" },
@@ -131,6 +134,7 @@ export const songRefs: CatalogRef[] = [
   { id: "unspent", title: "Unspent" },
   { id: "well-fall", title: "Well Fall" },
   { id: "whatever-lets-us-be", title: "Whatever Lets Us Be" },
+  { id: "which-came-first", title: "Which Came First" },
   { id: "yacht-guitar-orchestra", title: "Yacht Guitar Orchestra" },
   { id: "zero-g-click", title: "Zero-G Click" },
 ];

@@ -108,6 +108,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | blow-them-out | Blow Them Out | Dance & disco | Building cast |
 | both-coats | Both Coats | Rock | Lace Waterfall |
 | box-box-hat | Box, Box, Hat | Jazz, lounge & torch | Musical cutaway |
+| build-it-back | Build It Back | Techno & house | Musical cutaway |
 | caffeinated-melon | Caffeinated Melon | Cabaret & chamber | Musical cutaway |
 | call-forty-seven | Call Forty-Seven | Spoken & dialog | Episode 4 |
 | catch-and-release | Catch and Release | Techno & house | Building cast |
@@ -135,6 +136,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | from-the-west | From the West | Classical & chant | Episode 5 candidate |
 | g-train-fluorescent | G Train Fluorescent | Techno & house | Night Side |
 | ghost-in-the-reverb | Ghost in the Reverb | Ambient & downtempo | Musical cutaway |
+| gingerbread-rave | Gingerbread Rave | Techno & house | Musical cutaway |
 | ultra-screech | Ultra Screech (Glam-Sham-Poo) | Metal | EyeWash Station |
 | groove-break-earned | Groove Break (Earned) | Techno & house | Night Side |
 | ground-rent | Ground Rent | Classical & chant | Building cast |
@@ -159,6 +161,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | motif-refuses-the-peak | Motif Refuses the Peak | Techno & house | Night Side |
 | mysterium | Mysterium | Pop & synth-pop | Musical cutaway |
 | mysterium-a-cappella | Mysterium (A Cappella) | Pop & synth-pop | Musical cutaway |
+| napkin-plane | Napkin Plane | Techno & house | Building cast |
 | needle-drop-source | Needle Drop, Source | Soul, funk & hip-hop | Cue Sheets |
 | negotiating-with-the-elevator | Negotiating with the Elevator | Folk, country & world | Building cast |
 | neon-exit-sign | Neon Exit Sign | Pop & synth-pop | Episode 1 |
@@ -167,6 +170,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | no-music-here | No Music Here | Soul, funk & hip-hop | Cue Sheets |
 | nofo-i-te-vai | Nofo i te Vai | Folk, country & world | Musical cutaway |
 | one-hamsterpower | One Hamsterpower | Techno & house | Building cast |
+| one-noodle | One Noodle | Techno & house | Building cast |
 | open-gate | Open Gate | Metal | Lace Waterfall |
 | out-on-the-cut | Out on the Cut | Ambient & downtempo | Cue Sheets |
 | pad-kid-poured-curd | Pad Kid Poured Curd (Pulled Cold) | Spoken & dialog | EyeWash Station |
@@ -177,6 +181,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | pepperoni-or-margherita | Pepperoni or Margherita | Pop & synth-pop | Episode 3 |
 | permit-for-the-purple-light | Permit for the Purple Light | Jazz, lounge & torch | Episode 4 |
 | porch-light-meridian | Porch Light Meridian | Ambient & downtempo | Episode 3 |
+| pull-the-cracker | Pull the Cracker | Techno & house | Musical cutaway |
 | quarter-to-seventy-five | Quarter to Seventy-Five | Ambient & downtempo | Episode 2 |
 | receipt-dated-thursday | Receipt Dated Thursday | Spoken & dialog | Musical cutaway |
 | recycling-bin-rebellion | Recycling Bin Rebellion | Rock | Episode 4 |

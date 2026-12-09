@@ -23,6 +23,14 @@ export const whatsNew: WhatsNewEntry[] = [
     id: "anybody-there",
     title: "Anybody There",
     blurb: "If a tree falls in the forest and nobody is there, does it make a sound?",
+    added: "2026-12-09",
+  },
+  {
+    kind: "song",
+    id: "build-it-back",
+    title: "Build It Back",
+    blurb: "Madelin builds one small sandcastle at sunset.",
+    added: "2026-12-09",
   },
   {
     kind: "sequence",
@@ -36,25 +44,6 @@ export const whatsNew: WhatsNewEntry[] = [
     id: "paper-lotus",
     title: "Paper Lotus",
     blurb: "A paper lotus of twenty-eight hinged petals folds open, pleats itself like a fan, lies flat as a star, and folds shut…",
-    added: "2026-12-09",
-  },
-  {
-    kind: "song",
-    id: "halfway",
-    title: "Halfway",
-    blurb: "Rubella steps off the elevator with her laundry.",
-  },
-  {
-    id: "build-it-back",
-    title: "Build It Back",
-    blurb: "Madelin builds one small sandcastle at sunset.",
-    added: "2026-12-09",
-  },
-  {
-    kind: "song",
-    id: "gingerbread-rave",
-    title: "Gingerbread Rave",
-    blurb: "Christmas song.",
     added: "2026-12-09",
   },
   {

@@ -1,0 +1,802 @@
+{
+  "vars": {
+    "beat": [
+      {
+        "t": 0,
+        "v": 0.0
+      },
+      {
+        "t": 45,
+        "v": 42.0
+      },
+      {
+        "t": 110,
+        "v": 120.0
+      },
+      {
+        "t": 170,
+        "v": 200.0
+      },
+      {
+        "t": 240,
+        "v": 277.0
+      },
+      {
+        "t": 310,
+        "v": 379.6667
+      },
+      {
+        "t": 360,
+        "v": 426.3333
+      }
+    ],
+    "kick": "exp(-fract(beat) * 4)",
+    "div": [
+      {
+        "t": 0,
+        "v": 137.508,
+        "ease": "inOut"
+      },
+      {
+        "t": 118,
+        "v": 137.508,
+        "ease": "inOut"
+      },
+      {
+        "t": 132,
+        "v": 137.36,
+        "ease": "inOut"
+      },
+      {
+        "t": 146,
+        "v": 137.66,
+        "ease": "inOut"
+      },
+      {
+        "t": 160,
+        "v": 137.508,
+        "ease": "inOut"
+      },
+      {
+        "t": 248,
+        "v": 137.508,
+        "ease": "inOut"
+      },
+      {
+        "t": 266,
+        "v": 99.502,
+        "ease": "inOut"
+      },
+      {
+        "t": 290,
+        "v": 99.502,
+        "ease": "inOut"
+      },
+      {
+        "t": 306,
+        "v": 137.508,
+        "ease": "inOut"
+      },
+      {
+        "t": 360,
+        "v": 137.508
+      }
+    ],
+    "shown": [
+      {
+        "t": 0,
+        "v": 0,
+        "ease": "out"
+      },
+      {
+        "t": 42,
+        "v": 1000,
+        "ease": "inOut"
+      },
+      {
+        "t": 316,
+        "v": 1000,
+        "ease": "in"
+      },
+      {
+        "t": 356,
+        "v": 0
+      }
+    ],
+    "fold": [
+      {
+        "t": 0,
+        "v": 0.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 118,
+        "v": 0.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 140,
+        "v": 58,
+        "ease": "inOut"
+      },
+      {
+        "t": 158,
+        "v": 0.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 178,
+        "v": 0.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 226,
+        "v": 180,
+        "ease": "inOut"
+      },
+      {
+        "t": 296,
+        "v": 180,
+        "ease": "inOut"
+      },
+      {
+        "t": 326,
+        "v": 0.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 360,
+        "v": 0.4
+      }
+    ],
+    "cone": [
+      {
+        "t": 0,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 244,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 266,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 286,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 304,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 360,
+        "v": 0
+      }
+    ],
+    "fam": [
+      {
+        "t": 0,
+        "v": 21,
+        "ease": "hold"
+      },
+      {
+        "t": 80,
+        "v": 34,
+        "ease": "hold"
+      },
+      {
+        "t": 140,
+        "v": 55,
+        "ease": "hold"
+      },
+      {
+        "t": 200,
+        "v": 13,
+        "ease": "hold"
+      },
+      {
+        "t": 260,
+        "v": 8,
+        "ease": "hold"
+      },
+      {
+        "t": 300,
+        "v": 21,
+        "ease": "hold"
+      },
+      {
+        "t": 360,
+        "v": 21
+      }
+    ],
+    "hlAmt": "0.25 + 0.55 * smoothstep(50, 70, t) * (1 - smoothstep(320, 340, t))",
+    "R": 1.6,
+    "th": "rad(fold)",
+    "oc": "1 - cos(th)",
+    "Rc": "R / sqrt(2 * oc)",
+    "capH": "Rc * oc",
+    "petalsUp": "1 - smoothstep(55, 120, fold)"
+  },
+  "camera": {
+    "type": "orbit",
+    "radius": [
+      {
+        "t": 0,
+        "v": 1.1,
+        "ease": "inOut"
+      },
+      {
+        "t": 45,
+        "v": 2.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 110,
+        "v": 4.6,
+        "ease": "inOut"
+      },
+      {
+        "t": 170,
+        "v": 4.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 240,
+        "v": 4.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 310,
+        "v": 4.6,
+        "ease": "inOut"
+      },
+      {
+        "t": 340,
+        "v": 1.6,
+        "ease": "inOut"
+      },
+      {
+        "t": 360,
+        "v": 1.1
+      }
+    ],
+    "height": [
+      {
+        "t": 0,
+        "v": 4.6,
+        "ease": "inOut"
+      },
+      {
+        "t": 45,
+        "v": 5.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 110,
+        "v": 3.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 140,
+        "v": 1.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 170,
+        "v": 1.6,
+        "ease": "inOut"
+      },
+      {
+        "t": 240,
+        "v": 1.0,
+        "ease": "inOut"
+      },
+      {
+        "t": 310,
+        "v": 1.8,
+        "ease": "inOut"
+      },
+      {
+        "t": 340,
+        "v": 4.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 360,
+        "v": 4.6
+      }
+    ],
+    "angle": "t * 4",
+    "target": [
+      0,
+      "0.2 * cone",
+      0
+    ],
+    "fov": 46,
+    "near": 0.05,
+    "far": 40
+  },
+  "environment": {
+    "background": [
+      0.02,
+      0.035,
+      0.03
+    ],
+    "lightDir": [
+      0.35,
+      0.85,
+      0.4
+    ],
+    "lightColor": [
+      1,
+      0.9,
+      0.72
+    ],
+    "ambient": [
+      0.16,
+      0.17,
+      0.14
+    ],
+    "fogDensity": 0.03,
+    "fogColor": [
+      0.02,
+      0.035,
+      0.03
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        1.4,
+        0
+      ],
+      "color": [
+        1,
+        0.78,
+        0.4
+      ],
+      "range": "2.2 + 0.6 * kick"
+    }
+  },
+  "nodes": [
+    {
+      "id": "head",
+      "translation": [
+        0,
+        "-capH * 0.5 * (1 + 0.8 * cone)",
+        0
+      ],
+      "rotation": [
+        0,
+        "t * 3",
+        0
+      ]
+    },
+    {
+      "id": "floret",
+      "parent": "head",
+      "instances": {
+        "count": 1000
+      },
+      "vars": {
+        "q": "(i + 0.5) / n",
+        "a": "rad(i * div)",
+        "ct": "1 - q * oc",
+        "st": "sqrt(max(0, 1 - ct * ct))",
+        "yy": "Rc * (1 - ct)",
+        "taper": "1 - 0.38 * cone * yy / max(0.001, capH)",
+        "rr": "Rc * st * taper",
+        "wf": "fract(beat / 4)",
+        "rip": "exp(-pow((q - wf) * 9, 2))",
+        "hl": "step(mod(i + floor(beat), fam), 1.5)",
+        "sz": "max(0.001, (0.022 + 0.036 * sqrt(q)) * clamp((shown - i) / 40, 0, 1) * (1 + 0.45 * rip))"
+      },
+      "visible": "shown - i",
+      "geometry": {
+        "type": "sphere",
+        "radius": 1,
+        "lat": 6,
+        "long": 8
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(mix(0.22, 0.96, sqrt(q)), 1, hl * hlAmt)",
+          "mix(mix(0.1, 0.7, q), 0.96, hl * hlAmt)",
+          "mix(mix(0.04, 0.16, q), 0.82, hl * hlAmt)"
+        ],
+        "emissive": [
+          "0.05 + 0.3 * rip + 0.2 * hl * hlAmt * kick",
+          "0.02 + 0.18 * rip + 0.15 * hl * hlAmt * kick",
+          "0.01 + 0.05 * rip"
+        ],
+        "shininess": 30
+      },
+      "translation": [
+        "rr * cos(a)",
+        "yy * (1 + 0.8 * cone)",
+        "rr * sin(a)"
+      ],
+      "scale": [
+        "sz",
+        "sz",
+        "sz"
+      ]
+    },
+    {
+      "id": "petals",
+      "parent": "head",
+      "rotation": [
+        0,
+        "i * 360 / n + 0",
+        0
+      ],
+      "instances": {
+        "count": 34
+      },
+      "vars": {
+        "w": "sin(tau * beat / 8 + i * tau * 2 / n + 0)",
+        "pop": "smoothstep(40, 56, t) * petalsUp * (1 - smoothstep(318, 334, t))"
+      }
+    },
+    {
+      "id": "petals-base",
+      "parent": "petals",
+      "translation": [
+        0,
+        "capH",
+        "Rc * sin(th)"
+      ],
+      "rotation": [
+        "-(fold + mix(78, -6, pop) + 5 * w * pop + 4 * kick * pop)",
+        0,
+        0
+      ],
+      "scale": [
+        "max(pop, 0.002)",
+        "max(pop, 0.002)",
+        "max(pop, 0.002)"
+      ],
+      "visible": "pop - 0.002"
+    },
+    {
+      "id": "petals-blade",
+      "parent": "petals-base",
+      "geometry": {
+        "type": "sphere",
+        "radius": 1,
+        "lat": 10,
+        "long": 14
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(1, 0.98, mod(i, 2))",
+          "mix(0.78, 0.64, mod(i, 2))",
+          "mix(0.12, 0.08, mod(i, 2))"
+        ],
+        "emissive": [
+          0.28,
+          0.2184,
+          0.0336
+        ],
+        "shininess": 14
+      },
+      "translation": [
+        0,
+        0,
+        0.475
+      ],
+      "scale": [
+        0.13,
+        0.018,
+        0.475
+      ]
+    },
+    {
+      "id": "petals-tip",
+      "parent": "petals-base",
+      "translation": [
+        0,
+        0,
+        0.874
+      ],
+      "rotation": [
+        "-(14 + 10 * w) * pop",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "petals-tipblade",
+      "parent": "petals-tip",
+      "geometry": {
+        "type": "sphere",
+        "radius": 1,
+        "lat": 8,
+        "long": 12
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(1, 0.98, mod(i, 2)) * 1.05",
+          "mix(0.78, 0.64, mod(i, 2)) * 1.05",
+          "mix(0.12, 0.08, mod(i, 2)) * 1.05"
+        ],
+        "emissive": [
+          0.2744,
+          0.1792,
+          0.0224
+        ],
+        "shininess": 14
+      },
+      "translation": [
+        0,
+        0,
+        0.19
+      ],
+      "scale": [
+        0.091,
+        0.016,
+        0.2375
+      ]
+    },
+    {
+      "id": "petals-in",
+      "parent": "head",
+      "rotation": [
+        0,
+        "i * 360 / n + 5.3",
+        0
+      ],
+      "instances": {
+        "count": 21
+      },
+      "vars": {
+        "w": "sin(tau * beat / 8 + i * tau * 2 / n + 1)",
+        "pop": "smoothstep(44, 60, t) * petalsUp * (1 - smoothstep(318, 334, t))"
+      }
+    },
+    {
+      "id": "petals-in-base",
+      "parent": "petals-in",
+      "translation": [
+        0,
+        "capH",
+        "Rc * sin(th)"
+      ],
+      "rotation": [
+        "-(fold + mix(78, -6, pop) + 5 * w * pop + 4 * kick * pop)",
+        0,
+        0
+      ],
+      "scale": [
+        "max(pop, 0.002)",
+        "max(pop, 0.002)",
+        "max(pop, 0.002)"
+      ],
+      "visible": "pop - 0.002"
+    },
+    {
+      "id": "petals-in-blade",
+      "parent": "petals-in-base",
+      "geometry": {
+        "type": "sphere",
+        "radius": 1,
+        "lat": 10,
+        "long": 14
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(0.95, 0.88, mod(i, 2))",
+          "mix(0.5, 0.38, mod(i, 2))",
+          "mix(0.06, 0.05, mod(i, 2))"
+        ],
+        "emissive": [
+          0.266,
+          0.14,
+          0.0168
+        ],
+        "shininess": 14
+      },
+      "translation": [
+        0,
+        0,
+        0.35
+      ],
+      "scale": [
+        0.11,
+        0.018,
+        0.35
+      ]
+    },
+    {
+      "id": "petals-in-tip",
+      "parent": "petals-in-base",
+      "translation": [
+        0,
+        0,
+        0.644
+      ],
+      "rotation": [
+        "-(22 + 10 * w) * pop",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "petals-in-tipblade",
+      "parent": "petals-in-tip",
+      "geometry": {
+        "type": "sphere",
+        "radius": 1,
+        "lat": 8,
+        "long": 12
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(0.95, 0.88, mod(i, 2)) * 1.05",
+          "mix(0.5, 0.38, mod(i, 2)) * 1.05",
+          "mix(0.06, 0.05, mod(i, 2)) * 1.05"
+        ],
+        "emissive": [
+          0.2464,
+          0.1064,
+          0.014
+        ],
+        "shininess": 14
+      },
+      "translation": [
+        0,
+        0,
+        0.14
+      ],
+      "scale": [
+        0.077,
+        0.016,
+        0.175
+      ]
+    },
+    {
+      "id": "stem",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.075,
+        "height": 6,
+        "radial": 12
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.28,
+          0.5,
+          0.2
+        ],
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        "-capH * 0.5 * (1 + 0.8 * cone) - 3",
+        0
+      ]
+    },
+    {
+      "id": "leaf",
+      "parent": "stem",
+      "instances": {
+        "count": 2
+      },
+      "rotation": [
+        0,
+        "i * 180 + 30",
+        0
+      ],
+      "translation": [
+        0,
+        "0.8 - i * 0.9",
+        0
+      ]
+    },
+    {
+      "id": "leaf-blade",
+      "parent": "leaf",
+      "geometry": {
+        "type": "sphere",
+        "radius": 1,
+        "lat": 10,
+        "long": 14
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.22,
+          0.46,
+          0.18
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0.15,
+        0.55
+      ],
+      "rotation": [
+        "-30 + 6 * sin(t * 0.7 + i * 2)",
+        0,
+        0
+      ],
+      "scale": [
+        0.24,
+        0.02,
+        0.6
+      ]
+    },
+    {
+      "id": "pollen",
+      "geometry": {
+        "type": "field",
+        "count": 900,
+        "vars": {
+          "rr": "0.4 + 2.6 * sqrt(hash(i + 3))",
+          "aa": "hash(i * 5 + 1) * tau + t * 0.08",
+          "hh": "mod(hash(i * 11 + 7) * 5 + t * (0.03 + 0.05 * hash(i + 9)), 5) - 1.6"
+        },
+        "position": [
+          "rr * cos(aa + 0.3 * sin(t * 0.2 + i))",
+          "hh",
+          "rr * sin(aa + 0.3 * sin(t * 0.2 + i))"
+        ]
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          1,
+          0.85,
+          0.45
+        ],
+        "size": 2.2,
+        "alpha": "0.28 + 0.2 * kick"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "t": 0,
+      "label": "I. Germinate (56 BPM): florets appear at the golden angle"
+    },
+    {
+      "t": 45,
+      "label": "II. Bloom (72): petals open; spiral arms light up and march"
+    },
+    {
+      "t": 110,
+      "label": "III. Drift (80): the angle leaves gold, spokes form, it cups and returns"
+    },
+    {
+      "t": 170,
+      "label": "IV. Close (66): the disc rolls up into a ball; petals fall away"
+    },
+    {
+      "t": 240,
+      "label": "V. Cone (88): the ball stretches into a cone; angle visits 99.5°"
+    },
+    {
+      "t": 310,
+      "label": "VI. Seed (56): unroll to a disc and sink back into the centre"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.5,
+      "radius": 0.85
+    }
+  }
+}

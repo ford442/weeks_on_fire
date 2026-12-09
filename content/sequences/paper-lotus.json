@@ -1,0 +1,24 @@
+{
+  "id": "paper-lotus",
+  "added": "2026-12-09",
+  "title": "Paper Lotus",
+  "medium": "unreal",
+  "runtime": "~40 seconds",
+  "durationSec": 40,
+  "aspect": "16:9",
+  "register": "origami bloom",
+  "premise": "A paper lotus of twenty-eight hinged petals folds open, pleats itself like a fan, lies flat as a star, and folds shut again, all on a 90 BPM count nobody is playing.",
+  "visual": "Indigo dark. Eight green sepals under two rings of stiff paper petals (16 and 12), vermilion at the base fading to cream at the tip, each petal four creased panels on real hinges. A green seed pod and ten gold stamens in the middle, a warm lamp inside that brightens on the beat. No floor, no faces.",
+  "motion": "0–3s: closed bud, turning. 3–11s: bud opens, inner ring a beat behind. 11–19s: full bloom; a two-crest wave travels round the petals on the beat. 19–27s: the petals pleat into zig-zags in three bar-locked clicks. 27–31s: unpleat to a flat star that arches backwards. 33–40s: folds back into the bud. Loops.",
+  "tags": [
+    "folding",
+    "origami",
+    "flower",
+    "hinges",
+    "90-bpm",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Photoreal object still, 16:9, a paper lotus made of stiff folded paper petals in two rings, vermilion at the creased base fading to cream at the tips, each petal folded in four hinged panels, half-open, a small green seed pod and gold stamens at the centre lit warm from inside, indigo darkness, no floor, no faces, three supporting figures: one petal mid-pleat in a zig-zag, a crisp crease catching light, a soft shadow inside the cup, slow 3/4 camera above, 85mm, T2.8, fine grain, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL: every petal is a chain of rigid hinged panels, so the folds are true folds, not morphs. Rhythm is a 90 BPM count (beat = t × 1.5); there is no audio.",
+  "agent": "claude-code"
+}

@@ -347,7 +347,7 @@ The **Cartoons** hub view (`/cartoons`) is a parking lot for short cartoon seeds
 ## Adding a 3D sequence (in-hub player)
 
 The **3D Sequences** hub view (`/sequences`, `/sequences/:id`) plays procedural WebGL
-video sequences — 10 seconds to 2 minutes, no song id. One JSON file per sequence
+video sequences — 10 seconds to 10 minutes, no song id. One JSON file per sequence
 under [`sequences/`](sequences/). Filename (and `id`) is a lowercase hyphenated slug; the film
 itself is its scene graph (see [Authoring a 3D sequence](#authoring-a-3d-sequence)).
 
@@ -366,7 +366,8 @@ itself is its scene graph (see [Authoring a 3D sequence](#authoring-a-3d-sequenc
 ```
 
 - `medium` is one of `unreal`, `photoreal`, `cartoon`, `mixed`.
-- `durationSec` must be between 10 and 120.
+- `durationSec` must be between 10 and 600 (ten minutes). Past two minutes, leave out `emitter`
+  nodes: an emitter replays from 0 on every backward seek, so a long film seeks slowly.
 - Optional: `aspect` (`16:9` default, or `4:3`), `register`, `grokImaginePrompt`,
   `geminiOmniPrompt`, `notes`, `agent`, `stillImagePath`.
 - The hub player is the sequence. Imagine prompts are copy-ready still / I2V

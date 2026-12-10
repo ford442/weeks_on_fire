@@ -27,9 +27,9 @@ export const whatsNew: WhatsNewEntry[] = [
   },
   {
     kind: "song",
-    id: "is-it-christmas-yet",
-    title: "Is It Christmas Yet",
-    blurb: "Christmas song.",
+    id: "hands-up",
+    title: "Hands Up",
+    blurb: "Lace Waterfall headline a beach festival at sunset.",
     added: "2026-12-10",
   },
   {

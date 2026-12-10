@@ -266,6 +266,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/hands-up/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/hanshaw-underscore/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -457,6 +462,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/permit-for-the-purple-light/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/pigs-in-blankets/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1046,6 +1056,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/hands-up/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/hanshaw-underscore/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1237,6 +1252,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/permit-for-the-purple-light/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/pigs-in-blankets/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

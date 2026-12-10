@@ -1,0 +1,24 @@
+{
+  "id": "honeycomb-lantern",
+  "added": "2026-12-09",
+  "title": "Honeycomb Lantern",
+  "medium": "unreal",
+  "runtime": "~36 seconds",
+  "durationSec": 36,
+  "aspect": "16:9",
+  "register": "paper decoration, 100 BPM",
+  "premise": "A hanging paper decoration starts as a flat disc, clicks open like a fan into a ball, weaves its rings, folds them flat one by one, unfolds, and clicks shut again.",
+  "visual": "Warm plum dark. Twenty-four rose and gold paper rings with gold beads, a nested ball of sixteen teal and cream rings turning the other way, a lamp-lit core, a brass finial, a string up out of frame and a red tassel below. No floor, no faces.",
+  "motion": "100 BPM. 0–3s: flat disc facing camera. 3–8s: the fan opens in eight beat-locked clicks into a ball, inner ball two beats behind. 8–18s: the rings tilt in a three-lobed travelling weave while the lantern swings. 18–24s: rings fold flat in a cascade, camera rises to look down. 24–28s: unfold. 30–36s: the fan clicks shut to the disc. Loops.",
+  "tags": [
+    "folding",
+    "paper",
+    "lantern",
+    "fan",
+    "100-bpm",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Photoreal object still, 16:9, a hanging paper honeycomb ball decoration made of thin rose and gold paper rings fanned open into a sphere around a vertical axis, small gold beads on each ring, a smaller teal and cream ring-ball nested inside, warm lamp glow at the centre, brass finial on top, red tassel below, string rising out of frame, plum-dark background, no faces, 85mm, T2.8, fine grain, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. Rings are flattened tori fanned around the string axis; the fan opens in whole-beat notches. Inner ball counter-rotates.",
+  "agent": "claude-code"
+}

@@ -125,3 +125,5 @@ Cinematic 16:9 photoreal still. A dim low-ceilinged concrete basement in Korea, 
 ```
 no exterior, no ocean, no beach, no lighthouse, no windows, no daylight, no white light, no blue, no rainbow, no prism, no RGB colour cycling, no phone screens, no laser beam into faces or eyes, no crowd, no stage, no singer performing, no open mouths singing, no waffles, no cake, no spoon, no dog, no cherries, no text, no logos
 ```
+
+Farm: picture → #22, song pairing → #18/#33, never #42

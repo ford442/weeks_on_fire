@@ -369,9 +369,9 @@ describe('validateSequences', () => {
     );
   });
 
-  it('flags a duration outside 10–120 seconds', () => {
+  it('flags a duration outside 10–600 seconds', () => {
     expect(() => validateSequences('/tmp', [makeSequence({ durationSec: 8 })])).toThrow(
-      /durationSec 8 is outside 10–120 seconds/,
+      /durationSec 8 is outside 10–600 seconds/,
     );
   });
 

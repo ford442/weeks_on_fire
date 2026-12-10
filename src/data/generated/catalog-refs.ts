@@ -16,6 +16,7 @@ export const songRefs: CatalogRef[] = [
   { id: "build-it-back", title: "Build It Back" },
   { id: "caffeinated-melon", title: "Caffeinated Melon" },
   { id: "call-forty-seven", title: "Call Forty-Seven" },
+  { id: "cant-stop-wont-move", title: "Can't Stop, Won't Move" },
   { id: "catch-and-release", title: "Catch and Release" },
   { id: "choose-your-basalt", title: "Choose Your Basalt" },
   { id: "closed-since-ninety-eight", title: "Closed Since Ninety-Eight" },

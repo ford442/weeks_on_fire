@@ -101,6 +101,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/cant-stop-wont-move/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/catch-and-release/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -872,6 +877,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/call-forty-seven/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/cant-stop-wont-move/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

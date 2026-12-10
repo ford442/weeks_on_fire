@@ -37,6 +37,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:build-it-back", type: "song", id: "build-it-back", title: "Build It Back", path: "/show/songs/build-it-back" },
     { key: "song:caffeinated-melon", type: "song", id: "caffeinated-melon", title: "Caffeinated Melon", path: "/show/songs/caffeinated-melon" },
     { key: "song:call-forty-seven", type: "song", id: "call-forty-seven", title: "Call Forty-Seven", path: "/show/songs/call-forty-seven" },
+    { key: "song:cant-stop-wont-move", type: "song", id: "cant-stop-wont-move", title: "Can't Stop, Won't Move", path: "/show/songs/cant-stop-wont-move" },
     { key: "song:catch-and-release", type: "song", id: "catch-and-release", title: "Catch and Release", path: "/show/songs/catch-and-release" },
     { key: "song:choose-your-basalt", type: "song", id: "choose-your-basalt", title: "Choose Your Basalt", path: "/show/songs/choose-your-basalt" },
     { key: "song:closed-since-ninety-eight", type: "song", id: "closed-since-ninety-eight", title: "Closed Since Ninety-Eight", path: "/show/songs/closed-since-ninety-eight" },

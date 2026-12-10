@@ -232,9 +232,12 @@ describe('deep links', () => {
 
   it('forgets the board when its sheet is closed, so the tab does not reopen it', async () => {
     await open(`${base}/marble-tick-tack`);
-    expect(rememberedViewLocation('suggestions', 'fallback')).toBe(`${base}/marble-tick-tack`);
+    // The location is remembered from an effect; wait for it rather than read a previous test's value.
+    await waitFor(() =>
+      expect(rememberedViewLocation('suggestions', 'fallback')).toBe(`${base}/marble-tick-tack`),
+    );
     fireEvent.click(screen.getAllByRole('button', { name: 'Close details' })[0]!);
-    expect(rememberedViewLocation('suggestions', 'fallback')).toBe(base);
+    await waitFor(() => expect(rememberedViewLocation('suggestions', 'fallback')).toBe(base));
   });
 });
 

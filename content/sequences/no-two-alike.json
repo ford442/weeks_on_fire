@@ -1,0 +1,26 @@
+{
+  "id": "no-two-alike",
+  "added": "2026-12-10",
+  "title": "No Two Alike",
+  "medium": "unreal",
+  "runtime": "~40 seconds",
+  "durationSec": 40,
+  "aspect": "16:9",
+  "register": "Christmas, crystal growth, 120 BPM",
+  "premise": "One snow crystal cannot decide what kind to be. It starts as a plain hexagonal plate, pushes out six broad arms, swings its side branches open into a dendrite, sprouts twigs into a fern, folds everything back against the ribs as capped needles, and is a plate again in time for the loop.",
+  "visual": "Midnight blue, slow snow behind. A single six-armed ice crystal facing the camera: hinged side branches in four ranks, hexagonal caps, a white gem at each tip. It clicks round thirty degrees a bar and its facets glint on the beat.",
+  "motion": "Eight seconds a habit at 120 BPM, each change straddling the bar line. 0–6s: hexagonal plate. 6–10s: arms push out to a stellar plate. 14–18s: branches swing open, stellar dendrite. 22–26s: twigs, fern. 30–34s: branches fold in, capped needles. 38–40s: back to the plate. Loops.",
+  "tags": [
+    "christmas",
+    "snowflake",
+    "folding",
+    "crystal",
+    "six-fold",
+    "winter",
+    "120-bpm",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Photoreal macro still, 16:9, a single large six-armed snow crystal of clear blue-white ice facing the camera, arms with hinged side branches half swung open, small hexagonal caps on every branch tip, midnight blue background with soft out-of-focus falling snow, cold rim light, three supporting figures: one branch still folded against its rib, a facet flashing white, frost grain on the central hexagon, 100mm macro, T2.8, fine grain, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. The habits are the real ones (plate, stellar plate, stellar dendrite, fernlike dendrite, capped column seen end-on), reached by changing seven numbers: arm length and width, branch length and angle, twig length, hub and cap size. No audio; beat = t × 2.",
+  "agent": "claude-code"
+}

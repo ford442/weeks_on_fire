@@ -1,0 +1,26 @@
+{
+  "id": "herrnhut-star",
+  "added": "2026-12-10",
+  "title": "Herrnhut Star",
+  "medium": "unreal",
+  "runtime": "~4 minutes",
+  "durationSec": 240,
+  "aspect": "16:9",
+  "register": "Christmas, slow, seven movements",
+  "premise": "A red paper cube on a cord opens along its edges into the twenty-six-sided body of a Moravian Christmas star, grows its points one family at a time, is lit from inside, and then keeps going: through an eight-pointed star and a rhombic dodecahedron and back to a plain cube, as if the decoration were checking its own working.",
+  "visual": "Warm dark, slow snow, orange lights far out of focus. A hanging paper star in the Herrnhut colours: six red square points, twelve cream ones on the edges, eight gold triangular ones on the corners, each point folded from flat panels in two shades. When the lamp inside comes on the paper glows and the snow picks up the light.",
+  "motion": "0–30s: the cube turns; its faces lift and settle twice. 30–58s: the edges open in three pushes into a rhombicuboctahedron. 58–72s: the faces shiver. 72–104s: points rise, red, then cream, then gold. 100–106s: lamp on. 110–150s: the three families breathe a third of a cycle apart, the faces lift off and turn on their own axes. 150–184s: squares and edges close up; the gold points become a stella octangula. 184–222s: out again, then in to a cube whose six low points make a rhombic dodecahedron. 222–240s: lamp down, points flat, cube.",
+  "tags": [
+    "christmas",
+    "moravian-star",
+    "folding",
+    "polyhedra",
+    "paper",
+    "advent",
+    "lantern",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Photoreal object still, 16:9, a hanging Herrnhut Moravian paper star with twenty-six long points, red, cream and gold paper, lit warm from a lamp inside so the paper glows and the creases show, hung on a thin cord in a dark room, slow snow and out-of-focus orange lights behind, three supporting figures: one point still half folded flat, the seam where two points meet, the cord vanishing upward, 85mm, T2.8, fine grain, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. The body is one family of solids, the vertices (±h, ±h, ±D) and their permutations: h = D is the cube, h = D(√2 − 1) the rhombicuboctahedron, h → 0 the octahedron. Each point is a pyramid of hinged triangular panels that meet exactly at any height, so the stella octangula (tetrahedral points on the octahedron) and the rhombic dodecahedron (45° points on the cube) are exact. No audio.",
+  "agent": "claude-code"
+}

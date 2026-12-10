@@ -138,6 +138,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:the-laundromat-saints", type: "song", id: "the-laundromat-saints", title: "The Laundromat Saints", path: "/show/songs/the-laundromat-saints" },
     { key: "song:the-light-in-the-stair", type: "song", id: "the-light-in-the-stair", title: "The Light in the Stair", path: "/show/songs/the-light-in-the-stair" },
     { key: "song:the-long-goodbye", type: "song", id: "the-long-goodbye", title: "The Long Goodbye", path: "/show/songs/the-long-goodbye" },
+    { key: "song:magical-mystery-of-girl-kissin-girls", type: "song", id: "magical-mystery-of-girl-kissin-girls", title: "The Magical Mystery of Girl Kissin' Girls", path: "/show/songs/magical-mystery-of-girl-kissin-girls" },
     { key: "song:monster-mash-finale", type: "song", id: "monster-mash-finale", title: "The Monster Mash (Finale)", path: "/show/songs/monster-mash-finale" },
     { key: "song:the-moon-is-collect", type: "song", id: "the-moon-is-collect", title: "The Moon Is Collect", path: "/show/songs/the-moon-is-collect" },
     { key: "song:the-most-refreshing-drink", type: "song", id: "the-most-refreshing-drink", title: "The Most Refreshing Drink", path: "/show/songs/the-most-refreshing-drink" },

@@ -606,6 +606,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/magical-mystery-of-girl-kissin-girls/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/monster-mash-finale/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1357,6 +1362,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/the-long-goodbye/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/magical-mystery-of-girl-kissin-girls/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

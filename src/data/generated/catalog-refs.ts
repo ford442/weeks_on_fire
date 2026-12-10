@@ -117,6 +117,7 @@ export const songRefs: CatalogRef[] = [
   { id: "the-laundromat-saints", title: "The Laundromat Saints" },
   { id: "the-light-in-the-stair", title: "The Light in the Stair" },
   { id: "the-long-goodbye", title: "The Long Goodbye" },
+  { id: "magical-mystery-of-girl-kissin-girls", title: "The Magical Mystery of Girl Kissin' Girls" },
   { id: "monster-mash-finale", title: "The Monster Mash (Finale)" },
   { id: "the-moon-is-collect", title: "The Moon Is Collect" },
   { id: "the-most-refreshing-drink", title: "The Most Refreshing Drink" },

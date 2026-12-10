@@ -19,20 +19,6 @@ export interface WhatsNewEntry {
 /** Newest first. */
 export const whatsNew: WhatsNewEntry[] = [
   {
-    kind: "sequence",
-    id: "bellows-knots",
-    title: "Bellows Knots",
-    blurb: "A paper accordion garland with its tail in its mouth ties itself into eight closed curves in turn (ring, spring…",
-    added: "2026-12-10",
-  },
-  {
-    kind: "sequence",
-    id: "crozier",
-    title: "Crozier",
-    blurb: "Fourteen fern croziers come up out of the ground at night and spend one day being fronds: they unroll from the base to…",
-    added: "2026-12-10",
-  },
-  {
     kind: "song",
     id: "cant-stop-wont-move",
     title: "Can't Stop, Won't Move",
@@ -44,6 +30,20 @@ export const whatsNew: WhatsNewEntry[] = [
     id: "hands-up",
     title: "Hands Up",
     blurb: "Lace Waterfall headline a beach festival at sunset.",
+    added: "2026-12-10",
+  },
+  {
+    kind: "sequence",
+    id: "bellows-knots",
+    title: "Bellows Knots",
+    blurb: "A paper accordion garland with its tail in its mouth ties itself into eight closed curves in turn (ring, spring…",
+    added: "2026-12-10",
+  },
+  {
+    kind: "sequence",
+    id: "crozier",
+    title: "Crozier",
+    blurb: "Fourteen fern croziers come up out of the ground at night and spend one day being fronds: they unroll from the base to…",
     added: "2026-12-10",
   },
   {

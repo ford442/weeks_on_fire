@@ -1612,12 +1612,6 @@ export const songs: SongSummary[] = [
     title: "The Magical Mystery of Girl Kissin' Girls",
     added: "2026-12-07",
     genre: "Pop & synth-pop",
-    subgenre: "Psychedelic pop × synth-pop; 1967 wonder filed as procedure",
-    description: "After Lillith cures Rubella's three-day hiccups with one kiss (the way she'd fix a fuse), the hiccups leave and travel the town. Rubella files it under medical; Lillith under magic. Neither rules. First on-screen kiss between the building pair; spends Rubella's bible beat once, late.",
-    episode: "building",
-    slot: "late; after the cure scene",
-  },
-  {
     subgenre: "Psychedelic pop × synth-pop (1967 wonder filed as procedure)",
     description: "After Lillith cures Rubella's three-day hiccups with one kiss (the way she'd fix a fuse), the hiccups leave and travel the town. Rubella files it under medical; Lillith under magic. Neither rules. First on-screen kiss between the building pair; spends Rubella's bible beat once, late.",
     episode: "building",

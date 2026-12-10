@@ -20,17 +20,17 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "anybody-there",
-    title: "Anybody There",
-    blurb: "If a tree falls in the forest and nobody is there, does it make a sound?",
-    added: "2026-12-09",
+    id: "is-it-christmas-yet",
+    title: "Is It Christmas Yet",
+    blurb: "Christmas song.",
+    added: "2026-12-10",
   },
   {
     kind: "song",
-    id: "build-it-back",
-    title: "Build It Back",
-    blurb: "Madelin builds one small sandcastle at sunset.",
-    added: "2026-12-09",
+    id: "say-cheese",
+    title: "Say Cheese",
+    blurb: "The building's group photo on the front steps, forty folding chairs in rows.",
+    added: "2026-12-10",
   },
   {
     kind: "sequence",

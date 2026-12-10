@@ -316,6 +316,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/is-it-christmas-yet/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/just-a-sunday/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -501,6 +506,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/say-cheese/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/second-sun/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -602,6 +612,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/the-long-goodbye/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/magical-mystery-of-girl-kissin-girls/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -717,6 +732,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/which-came-first/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/who-cleans-the-vacuum/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1071,6 +1091,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/is-it-christmas-yet/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/just-a-sunday/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1256,6 +1281,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/say-cheese/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/second-sun/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1357,6 +1387,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/the-long-goodbye/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/magical-mystery-of-girl-kissin-girls/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1472,6 +1507,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/which-came-first/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/who-cleans-the-vacuum/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

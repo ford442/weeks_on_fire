@@ -73,7 +73,7 @@ The Items table is the live status source; digests are dated snapshots, so later
 
 ### 2026-12-10
 
-- **Counts (songs rows):** draft 2 (Wrong Partner, Magical Mystery) + 1 hold (If a Tree Falls) = 3, reviewed 12, queued 16, generated 0, cut 3; video 0; images 0; lore 0 (`notes/lace-waterfall-lore.md` still absent — 5th week empty).
+- **Counts (songs rows):** draft 3 (all held: Wrong Partner, Magical Mystery, If a Tree Falls), reviewed 11 (10 promoted today + Cloud in the Dryer), queued 15, generated 0, cut 3; video 0; images 0; lore 0 (`notes/lace-waterfall-lore.md` still absent — 5th week empty).
 - **Ready to generate:** songs → MiniMax Tue 12-15: Secret Santa, Three Hundred and Sixty-Four (Christmas, time-boxed), Blueberry Crush (+ Brain Freeze), Fitted, Musical Chairs. Pictures → Grok Imagine: none new; the packet 2026-12-08 clip plans are still owed by the Picture create run.
 - **Stuck (held 2+ passes):** Wrong Partner (waiting on Sidewalks).
 - **Best three:** Secret Santa (forty mugs, Lillith last in the queue); Fitted (the sheet folds her; non-kid); Blueberry Crush paired with Brain Freeze as a two-day diptych.

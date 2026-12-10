@@ -5,14 +5,14 @@ created: 2026-12-10
 reviewed:
 generated:
 links: [songs/_drawer/christmas/README.md, notes/callback-bank.md, characters/bible/rubella-vale.md]
-notes: "Christmas. Ultra-upbeat counting conundrum: if someone really sends you everything in the traditional Twelve Days carol, every day, it comes to 364 gifts, one short of a year. Kid-silly: wrong scale, things that keep happening. Lace Waterfall: Rubella sings the count, Lillith plays guitar (the gold rings end up on her fingers). No new canon: the deliveries are one-off. The maids, ladies, lords, pipers and drummers are unnamed extras. Copyright: the carol is traditional and public domain. These lyrics are wholly original and quote no line of it; only the list of gifts is referenced. Counts are correct and must stay that way: partridges 12, doves 22, hens 30, calling birds 36, gold rings 40, geese 42, swans 42, maids 40 (with 40 cows), ladies 36, lords 30, pipers 22, drummers 12, total 364. Callbacks: forty (the rings, the maids, the cows) and Rubella's mug (it makes 365 at the end). Animals are calm, cows and swans included. Dedupe: none of the Christmas drawer, Wrapping Paper or Fairy Lights is a counting song."
+notes: "Christmas. Ultra-upbeat counting conundrum: if someone really sends you everything in the traditional Twelve Days carol, every day, it comes to 364 gifts, one short of a year. Kid-silly: wrong scale, things that keep happening. Lace Waterfall: Rubella sings the count, Lillith plays guitar (the gold rings end up on her fingers). No new canon: the deliveries are one-off. The maids, ladies, lords, pipers and drummers are unnamed extras. Copyright: the carol is traditional and public domain. These lyrics are wholly original and quote no line of it; only the list of gifts is referenced. Counts are correct and must stay that way: partridges 12, doves 22, hens 30, calling birds 36, gold rings 40, geese 42, swans 42, maids 40 (with 40 cows), ladies 36, lords 30, pipers 22, drummers 12, total 364. Callbacks: forty (the rings, the maids, the cows) and one sock (Rubella drops a single sock on the pile and it makes 365; not her mug, which Secret Santa owns this week). Animals are calm, cows and swans included. Dedupe: none of the Christmas drawer, Wrapping Paper or Fairy Lights is a counting song."
 ---
 
 # Three Hundred and Sixty-Four
 
 **Genre collision:** eurobeat (155 BPM, racing synth-brass riffs, a galloping octave bass, an ultra-bright, ultra-fast Euro sound) × a Christmas brass band (sleigh bells, tubular bells, trumpets, glockenspiel). The fastest, most excited Christmas song in the catalogue, sung by the least excited person in it.
 
-**Visual concept:** Somebody sends Rubella the whole carol, literally, and every day the whole list comes again. Day one, a partridge in a pear tree arrives in Six-C. Day two brings two doves and another partridge with another tree. By day six there are geese laying eggs in the bath. By day eight, cows in the hallway with the maids who came to milk them. By day ten, lords leaping off the wardrobe. By day twelve, drummers in the stairwell. The flat overflows into the whole building: swans on the landing, pipers in the lift lobby, ladies dancing on the roof, and forty gold rings, which Lillith wears all of on her fingers. Rubella counts everything, flat, at eurobeat speed. Total: three hundred and sixty-four. She sets her own mug on top of the pile, and it's 365.
+**Visual concept:** Somebody sends Rubella the whole carol, literally, and every day the whole list comes again. Day one, a partridge in a pear tree arrives in Six-C. Day two brings two doves and another partridge with another tree. By day six there are geese laying eggs in the bath. By day eight, cows in the hallway with the maids who came to milk them. By day ten, lords leaping off the wardrobe. By day twelve, drummers in the stairwell. The flat overflows into the whole building: swans on the landing, pipers in the lift lobby, ladies dancing on the roof, and forty gold rings, which Lillith wears all of on her fingers. Rubella counts everything, flat, at eurobeat speed. Total: three hundred and sixty-four. She drops one sock on top of the pile, and it's 365.
 
 **Laugh (kid words):** *Someone sends her every present from the Twelve Days of Christmas song, again every day, and the whole building fills up with birds, cows and drummers.*
 
@@ -96,7 +96,7 @@ One short of a year
 Three hundred and sixty-four
 Everybody's here
 Three hundred and sixty-four
-And one mug on the floor
+And one sock on the floor
 Three hundred and sixty-five
 Now it's a year
 
@@ -119,12 +119,12 @@ Happy new year
 | 9 | 1:51.5–2:16.3 | **Chorus 2: DROP** | Aerial: the building at dusk, every window lit and busy, the roof dancing, snow falling. |
 | 10 | 2:16.3–2:22.5 | **Breakdown** | Only sleigh bells. Rubella, standing in the middle of all of it: "I counted." |
 | 11 | 2:22.5–2:47.2 | Solo | The full parade: every gift moving through the building at once in time with the eurobeat, a festival of birds, cows and dancers. Lillith solos on the roof among the dancing ladies. |
-| 12 | 2:47.2–3:12.0 | **Final Chorus: DROP** | Rubella sets her own mug down on top of the pile in the living room. **Wrong-scale finish:** the one small mug makes it 365. |
+| 12 | 2:47.2–3:12.0 | **Final Chorus: DROP** | Rubella drops one sock on top of the pile in the living room. **Wrong-scale finish:** the one small sock makes it 365. |
 | 13 | 3:12.0–3:18.2 | Outro | **End reaction, spent once:** with everything in the building still at last, Rubella says "Happy new year." One tubular bell. |
 
 ## Shot seeds
 
-1. **Day one (segment 1; 6 s).** Start still: *Photoreal cinematic 16:9, the open front door of a small apartment in December, a partridge sitting in a small pear tree in a pot on the doormat; inside, Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress and a plain dark work coat, holding a World's Okayest Tenant mug, face flat; no text.* Motion: The partridge hops once, and Rubella looks down at it.
+1. **Day one (segment 1; 6 s).** Start still: *Photoreal cinematic 16:9, the open front door of a small apartment in December, a partridge sitting in a small pear tree in a pot on the doormat; inside, Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress and a plain dark work coat, her hands empty, face flat; no text.* Motion: The partridge hops once, and Rubella looks down at it.
 2. **The hallway on day eight (segment 3; 10 s).** Start still: *An apartment-building hallway with eight calm brown-and-white cows standing in a line, eight maids on small milking stools beside them, geese wandering past, Christmas tinsel on the walls.* Motion: The cows chew, the geese waddle past, and the maids milk in rhythm.
 3. **Forty rings (segment 6; 6 s).** Start still: *A close-up of Lillith, a glamorous woman with long dark hair in a modern black lace dress, flawless never-smudged mascara, safety glasses pushed up into her hair, playing an electric guitar at a window, every finger stacked with gold rings, forty in all, glittering.* Motion: She strums a fast chord and the rings flash.
 
@@ -197,7 +197,7 @@ One short of a year
 Three hundred and sixty-four
 Everybody's here
 Three hundred and sixty-four
-And one mug on the floor
+And one sock on the floor
 Three hundred and sixty-five
 Now it's a year
 

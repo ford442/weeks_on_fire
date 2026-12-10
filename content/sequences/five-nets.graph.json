@@ -1,0 +1,3118 @@
+{
+  "vars": {
+    "beat": "t * 2",
+    "kick": "exp(-fract(beat) * 5)",
+    "u": "mod(t, 8)",
+    "seg": "floor(t / 8)",
+    "F": "smoothstep(0.4, 3.6, u) - smoothstep(5.4, 7.4, u)",
+    "hold": "smoothstep(0.985, 1, F)",
+    "pop": "smoothstep(0, 0.4, u) * (1 - smoothstep(7.6, 8, u))",
+    "ig": "0.12 + 0.5 * kick",
+    "fo0d1": "109.471 * smoothstep(0, 1, clamp(F * 1 - 0, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y0d1": "-0.361 * sin(rad(fo0d1))",
+    "z0d1": "0.361 * cos(rad(fo0d1))",
+    "fo1d1": "90 * smoothstep(0, 1, clamp(F * 1.45 - 0, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y1d1": "-0.45 * sin(rad(fo1d1))",
+    "z1d1": "0.45 * cos(rad(fo1d1))",
+    "fo1d2": "90 * smoothstep(0, 1, clamp(F * 1.45 - 0.45, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y1d2": "-0.45 * sin(rad(fo1d2))",
+    "z1d2": "0.45 * cos(rad(fo1d2))",
+    "fo2d1": "70.529 * smoothstep(0, 1, clamp(F * 1.9 - 0, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y2d1": "-0.303 * sin(rad(fo2d1))",
+    "z2d1": "0.303 * cos(rad(fo2d1))",
+    "fo2d2": "70.529 * smoothstep(0, 1, clamp(F * 1.9 - 0.45, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y2d2": "-0.303 * sin(rad(fo2d2))",
+    "z2d2": "0.303 * cos(rad(fo2d2))",
+    "fo2d3": "70.529 * smoothstep(0, 1, clamp(F * 1.9 - 0.9, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y2d3": "-0.303 * sin(rad(fo2d3))",
+    "z2d3": "0.303 * cos(rad(fo2d3))",
+    "fo3d1": "63.435 * smoothstep(0, 1, clamp(F * 1.9 - 0, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y3d1": "-0.358 * sin(rad(fo3d1))",
+    "z3d1": "0.358 * cos(rad(fo3d1))",
+    "fo3d2": "63.435 * smoothstep(0, 1, clamp(F * 1.9 - 0.45, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y3d2": "-0.358 * sin(rad(fo3d2))",
+    "z3d2": "0.358 * cos(rad(fo3d2))",
+    "fo3d3": "63.435 * smoothstep(0, 1, clamp(F * 1.9 - 0.9, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y3d3": "-0.358 * sin(rad(fo3d3))",
+    "z3d3": "0.358 * cos(rad(fo3d3))",
+    "fo4d1": "41.81 * smoothstep(0, 1, clamp(F * 2.8 - 0, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y4d1": "-0.208 * sin(rad(fo4d1))",
+    "z4d1": "0.208 * cos(rad(fo4d1))",
+    "fo4d2": "41.81 * smoothstep(0, 1, clamp(F * 2.8 - 0.45, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y4d2": "-0.208 * sin(rad(fo4d2))",
+    "z4d2": "0.208 * cos(rad(fo4d2))",
+    "fo4d3": "41.81 * smoothstep(0, 1, clamp(F * 2.8 - 0.9, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y4d3": "-0.208 * sin(rad(fo4d3))",
+    "z4d3": "0.208 * cos(rad(fo4d3))",
+    "fo4d4": "41.81 * smoothstep(0, 1, clamp(F * 2.8 - 1.35, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y4d4": "-0.208 * sin(rad(fo4d4))",
+    "z4d4": "0.208 * cos(rad(fo4d4))",
+    "fo4d5": "41.81 * smoothstep(0, 1, clamp(F * 2.8 - 1.8, 0, 1)) * (1 - 0.07 * kick * hold)",
+    "y4d5": "-0.208 * sin(rad(fo4d5))",
+    "z4d5": "0.208 * cos(rad(fo4d5))",
+    "far": "pick(seg, 4.003, 6.138, 5.652, 6.267, 5.689)"
+  },
+  "camera": {
+    "type": "perspective",
+    "eye": [
+      0,
+      "mix(far * 0.86, 1.75, F)",
+      "mix(far * 0.52, 3.0, F)"
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "fov": 38,
+    "near": 0.05,
+    "far": 40
+  },
+  "environment": {
+    "background": [
+      0.045,
+      0.05,
+      0.075
+    ],
+    "lightDir": [
+      0.35,
+      0.85,
+      0.4
+    ],
+    "lightColor": [
+      1,
+      0.95,
+      0.88
+    ],
+    "ambient": [
+      0.26,
+      0.26,
+      0.32
+    ],
+    "fogDensity": 0.012,
+    "fogColor": [
+      0.045,
+      0.05,
+      0.075
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        1.6,
+        1.2
+      ],
+      "color": [
+        1,
+        0.8,
+        0.55
+      ],
+      "range": "3 + 1.5 * kick"
+    }
+  },
+  "nodes": [
+    {
+      "id": "dust",
+      "geometry": {
+        "type": "points",
+        "count": 500,
+        "radius": [
+          3.5,
+          9
+        ],
+        "seed": 5
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          0.75,
+          0.8,
+          1
+        ],
+        "size": 2,
+        "alpha": 0.5
+      },
+      "spin": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "id": "T",
+      "visible": "seg == 0",
+      "rotation": [
+        "F * (28 + 14 * sin(t * 0.9))",
+        "t * 42",
+        "F * 16 * sin(t * 0.7)"
+      ],
+      "scale": [
+        "pop",
+        "pop",
+        "pop"
+      ]
+    },
+    {
+      "id": "TL",
+      "parent": "T",
+      "translation": [
+        "0 * (1 - F)",
+        "0.255 * F",
+        "0 * (1 - F)"
+      ]
+    },
+    {
+      "id": "Tf0",
+      "parent": "TL",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.71,
+            -0.01
+          ],
+          [
+            0.71,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.86,
+          0.26,
+          0.12
+        ],
+        "glow": 0.14
+      }
+    },
+    {
+      "id": "Th1",
+      "parent": "Tf0",
+      "translation": [
+        0.18,
+        0,
+        0.313
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ]
+    },
+    {
+      "id": "Tf1",
+      "parent": "Th1",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.71,
+            -0.01
+          ],
+          [
+            0.71,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.63,
+          0.19,
+          0.09
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y0d1",
+        "z0d1"
+      ],
+      "rotation": [
+        "fo0d1",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Th2",
+      "parent": "Tf0",
+      "translation": [
+        -0.361,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "Tf2",
+      "parent": "Th2",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.71,
+            -0.01
+          ],
+          [
+            0.71,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.57,
+          0.17,
+          0.08
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y0d1",
+        "z0d1"
+      ],
+      "rotation": [
+        "fo0d1",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Th3",
+      "parent": "Tf0",
+      "translation": [
+        0.18,
+        0,
+        -0.313
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "Tf3",
+      "parent": "Th3",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.71,
+            -0.01
+          ],
+          [
+            0.71,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.69,
+          0.21,
+          0.1
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y0d1",
+        "z0d1"
+      ],
+      "rotation": [
+        "fo0d1",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "C",
+      "visible": "seg == 1",
+      "rotation": [
+        "F * (28 + 14 * sin(t * 0.9))",
+        "t * 42",
+        "F * 16 * sin(t * 0.7)"
+      ],
+      "scale": [
+        "pop",
+        "pop",
+        "pop"
+      ]
+    },
+    {
+      "id": "CL",
+      "parent": "C",
+      "translation": [
+        "-0.212 * (1 - F)",
+        "0.45 * F",
+        "-0.212 * (1 - F)"
+      ]
+    },
+    {
+      "id": "Cf0",
+      "parent": "CL",
+      "geometry": {
+        "type": "lathe",
+        "segments": 4,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.63,
+            -0.01
+          ],
+          [
+            0.63,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.36,
+          0.5,
+          0.2
+        ],
+        "glow": 0.14
+      }
+    },
+    {
+      "id": "Ch1",
+      "parent": "Cf0",
+      "translation": [
+        0.318,
+        0,
+        0.318
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ]
+    },
+    {
+      "id": "Cf1",
+      "parent": "Ch1",
+      "geometry": {
+        "type": "lathe",
+        "segments": 4,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.63,
+            -0.01
+          ],
+          [
+            0.63,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.26,
+          0.36,
+          0.15
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y1d1",
+        "z1d1"
+      ],
+      "rotation": [
+        "fo1d1",
+        135,
+        0
+      ]
+    },
+    {
+      "id": "Ch2",
+      "parent": "Cf0",
+      "translation": [
+        -0.318,
+        0,
+        0.318
+      ],
+      "rotation": [
+        0,
+        -45,
+        0
+      ]
+    },
+    {
+      "id": "Cf2",
+      "parent": "Ch2",
+      "geometry": {
+        "type": "lathe",
+        "segments": 4,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.63,
+            -0.01
+          ],
+          [
+            0.63,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.24,
+          0.33,
+          0.13
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y1d1",
+        "z1d1"
+      ],
+      "rotation": [
+        "fo1d1",
+        135,
+        0
+      ]
+    },
+    {
+      "id": "Ch3",
+      "parent": "Cf0",
+      "translation": [
+        -0.318,
+        0,
+        -0.318
+      ],
+      "rotation": [
+        0,
+        -135,
+        0
+      ]
+    },
+    {
+      "id": "Cf3",
+      "parent": "Ch3",
+      "geometry": {
+        "type": "lathe",
+        "segments": 4,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.63,
+            -0.01
+          ],
+          [
+            0.63,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.29,
+          0.4,
+          0.16
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y1d1",
+        "z1d1"
+      ],
+      "rotation": [
+        "fo1d1",
+        135,
+        0
+      ]
+    },
+    {
+      "id": "Ch4",
+      "parent": "Cf0",
+      "translation": [
+        0.318,
+        0,
+        -0.318
+      ],
+      "rotation": [
+        0,
+        -225,
+        0
+      ]
+    },
+    {
+      "id": "Cf4",
+      "parent": "Ch4",
+      "geometry": {
+        "type": "lathe",
+        "segments": 4,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.63,
+            -0.01
+          ],
+          [
+            0.63,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.26,
+          0.36,
+          0.15
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y1d1",
+        "z1d1"
+      ],
+      "rotation": [
+        "fo1d1",
+        135,
+        0
+      ]
+    },
+    {
+      "id": "Ch5",
+      "parent": "Cf1",
+      "translation": [
+        -0.318,
+        0,
+        -0.318
+      ],
+      "rotation": [
+        0,
+        -135,
+        0
+      ]
+    },
+    {
+      "id": "Cf5",
+      "parent": "Ch5",
+      "geometry": {
+        "type": "lathe",
+        "segments": 4,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.63,
+            -0.01
+          ],
+          [
+            0.63,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.31,
+          0.43,
+          0.17
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y1d2",
+        "z1d2"
+      ],
+      "rotation": [
+        "fo1d2",
+        135,
+        0
+      ]
+    },
+    {
+      "id": "O",
+      "visible": "seg == 2",
+      "rotation": [
+        "F * (28 + 14 * sin(t * 0.9))",
+        "t * 42",
+        "F * 16 * sin(t * 0.7)"
+      ],
+      "scale": [
+        "pop",
+        "pop",
+        "pop"
+      ]
+    },
+    {
+      "id": "OL",
+      "parent": "O",
+      "translation": [
+        "-0.152 * (1 - F)",
+        "0.429 * F",
+        "-0.263 * (1 - F)"
+      ]
+    },
+    {
+      "id": "Of0",
+      "parent": "OL",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.6,
+            -0.01
+          ],
+          [
+            0.6,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.85,
+          0.78,
+          0.5
+        ],
+        "glow": 0.14
+      }
+    },
+    {
+      "id": "Oh1",
+      "parent": "Of0",
+      "translation": [
+        0.152,
+        0,
+        0.263
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ]
+    },
+    {
+      "id": "Of1",
+      "parent": "Oh1",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.6,
+            -0.01
+          ],
+          [
+            0.6,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.62,
+          0.57,
+          0.36
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y2d1",
+        "z2d1"
+      ],
+      "rotation": [
+        "fo2d1",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Oh2",
+      "parent": "Of0",
+      "translation": [
+        -0.303,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "Of2",
+      "parent": "Oh2",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.6,
+            -0.01
+          ],
+          [
+            0.6,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.56,
+          0.51,
+          0.33
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y2d1",
+        "z2d1"
+      ],
+      "rotation": [
+        "fo2d1",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Oh3",
+      "parent": "Of0",
+      "translation": [
+        0.152,
+        0,
+        -0.263
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "Of3",
+      "parent": "Oh3",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.6,
+            -0.01
+          ],
+          [
+            0.6,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.68,
+          0.62,
+          0.4
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y2d1",
+        "z2d1"
+      ],
+      "rotation": [
+        "fo2d1",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Oh4",
+      "parent": "Of1",
+      "translation": [
+        -0.303,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "Of4",
+      "parent": "Oh4",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.6,
+            -0.01
+          ],
+          [
+            0.6,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.79,
+          0.73,
+          0.46
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y2d2",
+        "z2d2"
+      ],
+      "rotation": [
+        "fo2d2",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Oh5",
+      "parent": "Of1",
+      "translation": [
+        0.152,
+        0,
+        -0.263
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "Of5",
+      "parent": "Oh5",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.6,
+            -0.01
+          ],
+          [
+            0.6,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.73,
+          0.67,
+          0.43
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y2d2",
+        "z2d2"
+      ],
+      "rotation": [
+        "fo2d2",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Oh6",
+      "parent": "Of2",
+      "translation": [
+        0.152,
+        0,
+        -0.263
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "Of6",
+      "parent": "Oh6",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.6,
+            -0.01
+          ],
+          [
+            0.6,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.85,
+          0.78,
+          0.5
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y2d2",
+        "z2d2"
+      ],
+      "rotation": [
+        "fo2d2",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Oh7",
+      "parent": "Of4",
+      "translation": [
+        0.152,
+        0,
+        -0.263
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "Of7",
+      "parent": "Oh7",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.6,
+            -0.01
+          ],
+          [
+            0.6,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.62,
+          0.57,
+          0.36
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y2d3",
+        "z2d3"
+      ],
+      "rotation": [
+        "fo2d3",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "D",
+      "visible": "seg == 3",
+      "rotation": [
+        "F * (28 + 14 * sin(t * 0.9))",
+        "t * 42",
+        "F * 16 * sin(t * 0.7)"
+      ],
+      "scale": [
+        "pop",
+        "pop",
+        "pop"
+      ]
+    },
+    {
+      "id": "DL",
+      "parent": "D",
+      "translation": [
+        "-0.156 * (1 - F)",
+        "0.579 * F",
+        "-0.14 * (1 - F)"
+      ]
+    },
+    {
+      "id": "Df0",
+      "parent": "DL",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.4,
+          0.26,
+          0.62
+        ],
+        "glow": 0.14
+      }
+    },
+    {
+      "id": "Dh1",
+      "parent": "Df0",
+      "translation": [
+        0.29,
+        0,
+        0.21
+      ],
+      "rotation": [
+        0,
+        54,
+        0
+      ]
+    },
+    {
+      "id": "Df1",
+      "parent": "Dh1",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.29,
+          0.19,
+          0.45
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d1",
+        "z3d1"
+      ],
+      "rotation": [
+        "fo3d1",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh2",
+      "parent": "Df0",
+      "translation": [
+        -0.111,
+        0,
+        0.34
+      ],
+      "rotation": [
+        0,
+        -18,
+        0
+      ]
+    },
+    {
+      "id": "Df2",
+      "parent": "Dh2",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.26,
+          0.17,
+          0.41
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d1",
+        "z3d1"
+      ],
+      "rotation": [
+        "fo3d1",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh3",
+      "parent": "Df0",
+      "translation": [
+        -0.358,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "Df3",
+      "parent": "Dh3",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.32,
+          0.21,
+          0.5
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d1",
+        "z3d1"
+      ],
+      "rotation": [
+        "fo3d1",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh4",
+      "parent": "Df0",
+      "translation": [
+        -0.111,
+        0,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        -162,
+        0
+      ]
+    },
+    {
+      "id": "Df4",
+      "parent": "Dh4",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.29,
+          0.19,
+          0.45
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d1",
+        "z3d1"
+      ],
+      "rotation": [
+        "fo3d1",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh5",
+      "parent": "Df0",
+      "translation": [
+        0.29,
+        0,
+        -0.21
+      ],
+      "rotation": [
+        0,
+        -234,
+        0
+      ]
+    },
+    {
+      "id": "Df5",
+      "parent": "Dh5",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.26,
+          0.17,
+          0.41
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d1",
+        "z3d1"
+      ],
+      "rotation": [
+        "fo3d1",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh6",
+      "parent": "Df1",
+      "translation": [
+        -0.358,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "Df6",
+      "parent": "Dh6",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.4,
+          0.26,
+          0.62
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d2",
+        "z3d2"
+      ],
+      "rotation": [
+        "fo3d2",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh7",
+      "parent": "Df1",
+      "translation": [
+        -0.111,
+        0,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        -162,
+        0
+      ]
+    },
+    {
+      "id": "Df7",
+      "parent": "Dh7",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.37,
+          0.24,
+          0.58
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d2",
+        "z3d2"
+      ],
+      "rotation": [
+        "fo3d2",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh8",
+      "parent": "Df2",
+      "translation": [
+        -0.111,
+        0,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        -162,
+        0
+      ]
+    },
+    {
+      "id": "Df8",
+      "parent": "Dh8",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.34,
+          0.22,
+          0.53
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d2",
+        "z3d2"
+      ],
+      "rotation": [
+        "fo3d2",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh9",
+      "parent": "Df3",
+      "translation": [
+        -0.111,
+        0,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        -162,
+        0
+      ]
+    },
+    {
+      "id": "Df9",
+      "parent": "Dh9",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.4,
+          0.26,
+          0.62
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d2",
+        "z3d2"
+      ],
+      "rotation": [
+        "fo3d2",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh10",
+      "parent": "Df4",
+      "translation": [
+        -0.111,
+        0,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        -162,
+        0
+      ]
+    },
+    {
+      "id": "Df10",
+      "parent": "Dh10",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.37,
+          0.24,
+          0.58
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d2",
+        "z3d2"
+      ],
+      "rotation": [
+        "fo3d2",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "Dh11",
+      "parent": "Df6",
+      "translation": [
+        -0.111,
+        0,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        -162,
+        0
+      ]
+    },
+    {
+      "id": "Df11",
+      "parent": "Dh11",
+      "geometry": {
+        "type": "lathe",
+        "segments": 5,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.44,
+            -0.01
+          ],
+          [
+            0.44,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.26,
+          0.17,
+          0.41
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y3d3",
+        "z3d3"
+      ],
+      "rotation": [
+        "fo3d3",
+        126,
+        0
+      ]
+    },
+    {
+      "id": "I",
+      "visible": "seg == 4",
+      "rotation": [
+        "F * (28 + 14 * sin(t * 0.9))",
+        "t * 42",
+        "F * 16 * sin(t * 0.7)"
+      ],
+      "scale": [
+        "pop",
+        "pop",
+        "pop"
+      ]
+    },
+    {
+      "id": "IL",
+      "parent": "I",
+      "translation": [
+        "-0.073 * (1 - F)",
+        "0.544 * F",
+        "-0.126 * (1 - F)"
+      ]
+    },
+    {
+      "id": "If0",
+      "parent": "IL",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.12,
+          0.5,
+          0.6
+        ],
+        "glow": 0.14
+      }
+    },
+    {
+      "id": "Ih1",
+      "parent": "If0",
+      "translation": [
+        0.104,
+        0,
+        0.18
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ]
+    },
+    {
+      "id": "If1",
+      "parent": "Ih1",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.09,
+          0.36,
+          0.44
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d1",
+        "z4d1"
+      ],
+      "rotation": [
+        "fo4d1",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih2",
+      "parent": "If0",
+      "translation": [
+        -0.208,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "If2",
+      "parent": "Ih2",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.08,
+          0.33,
+          0.4
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d1",
+        "z4d1"
+      ],
+      "rotation": [
+        "fo4d1",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih3",
+      "parent": "If0",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If3",
+      "parent": "Ih3",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.1,
+          0.4,
+          0.48
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d1",
+        "z4d1"
+      ],
+      "rotation": [
+        "fo4d1",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih4",
+      "parent": "If1",
+      "translation": [
+        -0.208,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "If4",
+      "parent": "Ih4",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.11,
+          0.46,
+          0.56
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d2",
+        "z4d2"
+      ],
+      "rotation": [
+        "fo4d2",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih5",
+      "parent": "If1",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If5",
+      "parent": "Ih5",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.1,
+          0.43,
+          0.52
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d2",
+        "z4d2"
+      ],
+      "rotation": [
+        "fo4d2",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih6",
+      "parent": "If2",
+      "translation": [
+        -0.208,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "If6",
+      "parent": "Ih6",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.12,
+          0.5,
+          0.6
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d2",
+        "z4d2"
+      ],
+      "rotation": [
+        "fo4d2",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih7",
+      "parent": "If2",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If7",
+      "parent": "Ih7",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.11,
+          0.46,
+          0.56
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d2",
+        "z4d2"
+      ],
+      "rotation": [
+        "fo4d2",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih8",
+      "parent": "If3",
+      "translation": [
+        -0.208,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "If8",
+      "parent": "Ih8",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.1,
+          0.43,
+          0.52
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d2",
+        "z4d2"
+      ],
+      "rotation": [
+        "fo4d2",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih9",
+      "parent": "If3",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If9",
+      "parent": "Ih9",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.12,
+          0.5,
+          0.6
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d2",
+        "z4d2"
+      ],
+      "rotation": [
+        "fo4d2",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih10",
+      "parent": "If4",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If10",
+      "parent": "Ih10",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.09,
+          0.36,
+          0.44
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d3",
+        "z4d3"
+      ],
+      "rotation": [
+        "fo4d3",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih11",
+      "parent": "If5",
+      "translation": [
+        -0.208,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "If11",
+      "parent": "Ih11",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.08,
+          0.33,
+          0.4
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d3",
+        "z4d3"
+      ],
+      "rotation": [
+        "fo4d3",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih12",
+      "parent": "If6",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If12",
+      "parent": "Ih12",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.1,
+          0.4,
+          0.48
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d3",
+        "z4d3"
+      ],
+      "rotation": [
+        "fo4d3",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih13",
+      "parent": "If7",
+      "translation": [
+        -0.208,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "If13",
+      "parent": "Ih13",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.09,
+          0.36,
+          0.44
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d3",
+        "z4d3"
+      ],
+      "rotation": [
+        "fo4d3",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih14",
+      "parent": "If8",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If14",
+      "parent": "Ih14",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.08,
+          0.33,
+          0.4
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d3",
+        "z4d3"
+      ],
+      "rotation": [
+        "fo4d3",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih15",
+      "parent": "If9",
+      "translation": [
+        -0.208,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "If15",
+      "parent": "Ih15",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.1,
+          0.4,
+          0.48
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d3",
+        "z4d3"
+      ],
+      "rotation": [
+        "fo4d3",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih16",
+      "parent": "If10",
+      "translation": [
+        -0.208,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "id": "If16",
+      "parent": "Ih16",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.11,
+          0.46,
+          0.56
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d4",
+        "z4d4"
+      ],
+      "rotation": [
+        "fo4d4",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih17",
+      "parent": "If11",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If17",
+      "parent": "Ih17",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.1,
+          0.43,
+          0.52
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d4",
+        "z4d4"
+      ],
+      "rotation": [
+        "fo4d4",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih18",
+      "parent": "If13",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If18",
+      "parent": "Ih18",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.12,
+          0.5,
+          0.6
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d4",
+        "z4d4"
+      ],
+      "rotation": [
+        "fo4d4",
+        150,
+        0
+      ]
+    },
+    {
+      "id": "Ih19",
+      "parent": "If16",
+      "translation": [
+        0.104,
+        0,
+        -0.18
+      ],
+      "rotation": [
+        0,
+        -210,
+        0
+      ]
+    },
+    {
+      "id": "If19",
+      "parent": "Ih19",
+      "geometry": {
+        "type": "lathe",
+        "segments": 3,
+        "profile": [
+          [
+            0,
+            -0.01
+          ],
+          [
+            0.41,
+            -0.01
+          ],
+          [
+            0.41,
+            0.01
+          ],
+          [
+            0,
+            0.01
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.09,
+          0.36,
+          0.44
+        ],
+        "glow": 0.14
+      },
+      "translation": [
+        0,
+        "y4d5",
+        "z4d5"
+      ],
+      "rotation": [
+        "fo4d5",
+        150,
+        0
+      ]
+    }
+  ],
+  "loop": {
+    "inSec": 0,
+    "outSec": 40
+  },
+  "markers": [
+    {
+      "t": 0.01,
+      "label": "tetrahedron: 4 triangles"
+    },
+    {
+      "t": 8,
+      "label": "cube: 6 squares"
+    },
+    {
+      "t": 16,
+      "label": "octahedron: 8 triangles"
+    },
+    {
+      "t": 24,
+      "label": "dodecahedron: 12 pentagons"
+    },
+    {
+      "t": 32,
+      "label": "icosahedron: 20 triangles"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.4,
+      "radius": 0.9
+    }
+  }
+}

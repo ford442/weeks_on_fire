@@ -82,7 +82,7 @@ describe('App lazy routes render', () => {
 
   it('/ is the public site', async () => {
     renderRoute('/');
-    expect(await screen.findByRole('heading', { name: 'Weeks of Fire' })).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: 'Weeks on Fire' })).toBeTruthy();
     expect(screen.getByRole('navigation', { name: 'Public site' })).toBeTruthy();
   });
 
@@ -482,7 +482,9 @@ describe('public site', () => {
     expect(await screen.findByRole('navigation', { name: 'Public site' })).toBeTruthy();
     expect(screen.queryByRole('navigation', { name: 'Site sections' })).toBeNull();
     expect(screen.getByRole('link', { name: 'Crew hub →' }).getAttribute('href')).toBe('/show');
-    expect(screen.queryByRole('link', { name: 'Weeks on Fire' })).toBeNull();
+    // The public brand link stays on the public site; only "Crew hub →" leads to /show.
+    const hubLinks = screen.getAllByRole('link').filter((a) => a.getAttribute('href') === '/show');
+    expect(hubLinks.map((a) => a.textContent)).toEqual(['Crew hub →']);
   });
 
   it('links from the public home to the music index and both projects', async () => {

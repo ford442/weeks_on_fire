@@ -1,0 +1,682 @@
+{
+  "vars": {
+    "beat": "t * 5 / 3",
+    "kick": "exp(-fract(beat) * 5)",
+    "oa": "clamp(beat - 5, 0, 8)",
+    "oc": "clamp(beat - 50, 0, 8)",
+    "spread": "22.5 * ((floor(oa) + smoothstep(0, 0.45, fract(oa))) - (floor(oc) + smoothstep(0, 0.45, fract(oc))))",
+    "ia": "clamp(beat - 8, 0, 8)",
+    "ic": "clamp(beat - 47, 0, 8)",
+    "spreadIn": "22.5 * ((floor(ia) + smoothstep(0, 0.45, fract(ia))) - (floor(ic) + smoothstep(0, 0.45, fract(ic))))",
+    "weave": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 8.4,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 11,
+        "v": 1
+      },
+      {
+        "t": 16.2,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 18,
+        "v": 0
+      }
+    ],
+    "flat": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 18,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 21.6,
+        "v": 1
+      },
+      {
+        "t": 24,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 27.6,
+        "v": 0
+      }
+    ],
+    "swing": "5 * sin(t * tau / 4.8) * smoothstep(3, 8, t) * (1 - smoothstep(30, 35, t))"
+  },
+  "camera": {
+    "type": "perspective",
+    "eye": [
+      "3.8 * sin(0.35 * sin(t * tau / 36) + 0.25 * flat)",
+      "0.35 + 1.6 * flat + 0.3 * weave",
+      "3.8 * cos(0.35 * sin(t * tau / 36) + 0.25 * flat)"
+    ],
+    "target": [
+      0,
+      -0.05,
+      0
+    ],
+    "fov": 44,
+    "near": 0.05,
+    "far": 30
+  },
+  "environment": {
+    "background": [
+      0.045,
+      0.025,
+      0.035
+    ],
+    "lightDir": [
+      0.4,
+      0.8,
+      0.6
+    ],
+    "lightColor": [
+      1,
+      0.9,
+      0.8
+    ],
+    "ambient": [
+      0.16,
+      0.12,
+      0.14
+    ],
+    "fogDensity": 0.04,
+    "fogColor": [
+      0.045,
+      0.025,
+      0.035
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        1,
+        0.66,
+        0.32
+      ],
+      "range": "2.2 + 0.8 * kick"
+    }
+  },
+  "nodes": [
+    {
+      "id": "hang",
+      "translation": [
+        0,
+        1.25,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        "swing"
+      ]
+    },
+    {
+      "id": "string",
+      "parent": "hang",
+      "geometry": {
+        "type": "line",
+        "points": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ]
+        ]
+      },
+      "material": {
+        "kind": "line",
+        "color": [
+          0.7,
+          0.55,
+          0.4
+        ]
+      }
+    },
+    {
+      "id": "body",
+      "parent": "hang",
+      "translation": [
+        0,
+        -1.25,
+        0
+      ]
+    },
+    {
+      "id": "outer",
+      "parent": "body",
+      "rotation": [
+        0,
+        "i * spread / n - spread / 2 + 0 * t",
+        0
+      ],
+      "instances": {
+        "count": 24
+      },
+      "vars": {
+        "tilt": "weave * 26 * sin(beat * pi / 4 + i * tau * 3 / n) + 1 * 90 * clamp(flat * 2.2 - i / n * 1.2, 0, 1)"
+      }
+    },
+    {
+      "id": "outer-tilt",
+      "parent": "outer",
+      "rotation": [
+        "tilt",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "outer-ring",
+      "parent": "outer-tilt",
+      "geometry": {
+        "type": "torus",
+        "major": 1.0,
+        "minor": 0.07,
+        "majorSeg": 72,
+        "minorSeg": 8
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(0.9, 0.98, mod(i, 2))",
+          "mix(0.3, 0.72, mod(i, 2))",
+          "mix(0.36, 0.3, mod(i, 2))"
+        ],
+        "emissive": [
+          "mix(0.9, 0.98, mod(i, 2)) * (0.08 + 0.18 * kick)",
+          "mix(0.3, 0.72, mod(i, 2)) * (0.08 + 0.18 * kick)",
+          "mix(0.36, 0.3, mod(i, 2)) * (0.08 + 0.18 * kick)"
+        ],
+        "shininess": 5
+      },
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.14,
+        1
+      ]
+    },
+    {
+      "id": "outer-bead1",
+      "parent": "outer-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.035,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        0.0,
+        1.07,
+        0
+      ]
+    },
+    {
+      "id": "outer-bead2",
+      "parent": "outer-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.035,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        -0.9266,
+        0.535,
+        0
+      ]
+    },
+    {
+      "id": "outer-bead3",
+      "parent": "outer-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.035,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        -0.9266,
+        -0.535,
+        0
+      ]
+    },
+    {
+      "id": "outer-bead4",
+      "parent": "outer-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.035,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        -0.0,
+        -1.07,
+        0
+      ]
+    },
+    {
+      "id": "outer-bead5",
+      "parent": "outer-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.035,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        0.9266,
+        -0.535,
+        0
+      ]
+    },
+    {
+      "id": "outer-bead6",
+      "parent": "outer-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.035,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        0.9266,
+        0.535,
+        0
+      ]
+    },
+    {
+      "id": "inner",
+      "parent": "body",
+      "rotation": [
+        0,
+        "i * spreadIn / n - spreadIn / 2 + -6 * t",
+        0
+      ],
+      "instances": {
+        "count": 16
+      },
+      "vars": {
+        "tilt": "weave * 26 * sin(beat * pi / 4 + i * tau * 2 / n) + -1 * 90 * clamp(flat * 2.2 - i / n * 1.2, 0, 1)"
+      }
+    },
+    {
+      "id": "inner-tilt",
+      "parent": "inner",
+      "rotation": [
+        "tilt",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "inner-ring",
+      "parent": "inner-tilt",
+      "geometry": {
+        "type": "torus",
+        "major": 0.55,
+        "minor": 0.0385,
+        "majorSeg": 72,
+        "minorSeg": 8
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(0.25, 0.95, mod(i, 2))",
+          "mix(0.66, 0.9, mod(i, 2))",
+          "mix(0.68, 0.78, mod(i, 2))"
+        ],
+        "emissive": [
+          "mix(0.25, 0.95, mod(i, 2)) * (0.08 + 0.18 * kick)",
+          "mix(0.66, 0.9, mod(i, 2)) * (0.08 + 0.18 * kick)",
+          "mix(0.68, 0.78, mod(i, 2)) * (0.08 + 0.18 * kick)"
+        ],
+        "shininess": 5
+      },
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        0.14,
+        1
+      ]
+    },
+    {
+      "id": "inner-bead1",
+      "parent": "inner-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.0193,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        0.0,
+        0.5885,
+        0
+      ]
+    },
+    {
+      "id": "inner-bead2",
+      "parent": "inner-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.0193,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        -0.5885,
+        0.0,
+        0
+      ]
+    },
+    {
+      "id": "inner-bead3",
+      "parent": "inner-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.0193,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        -0.0,
+        -0.5885,
+        0
+      ]
+    },
+    {
+      "id": "inner-bead4",
+      "parent": "inner-tilt",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.0193,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.84,
+          0.45
+        ],
+        "glow": 0.35,
+        "shininess": 40
+      },
+      "translation": [
+        0.5885,
+        -0.0,
+        0
+      ]
+    },
+    {
+      "id": "cap-top",
+      "parent": "body",
+      "geometry": {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            1.02
+          ],
+          [
+            0.09,
+            1.04
+          ],
+          [
+            0.06,
+            1.12
+          ],
+          [
+            0.02,
+            1.2
+          ],
+          [
+            0,
+            1.24
+          ]
+        ],
+        "segments": 20
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.85,
+          0.66,
+          0.3
+        ],
+        "shininess": 50
+      }
+    },
+    {
+      "id": "core",
+      "parent": "body",
+      "geometry": {
+        "type": "icosahedron",
+        "radius": 0.16
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.62,
+          0.25
+        ],
+        "emissive": [
+          "0.5 + 0.4 * kick",
+          "0.25 + 0.2 * kick",
+          0.08
+        ],
+        "shininess": 20
+      },
+      "scale": [
+        "1 + 0.25 * kick",
+        "1 + 0.25 * kick",
+        "1 + 0.25 * kick"
+      ],
+      "spin": [
+        17,
+        31,
+        0
+      ]
+    },
+    {
+      "id": "tassel",
+      "parent": "body",
+      "translation": [
+        0,
+        -1.08,
+        0
+      ],
+      "rotation": [
+        0,
+        "t * 20",
+        "-swing * 1.6"
+      ],
+      "instances": {
+        "count": 9
+      }
+    },
+    {
+      "id": "tassel-thread",
+      "parent": "tassel",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.006,
+        "height": 0.5,
+        "radial": 4
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.9,
+          0.3,
+          0.36
+        ],
+        "shininess": 4
+      },
+      "rotation": [
+        0,
+        "i * 40",
+        "6 + 3 * sin(i * 2.1)"
+      ],
+      "translation": [
+        0,
+        -0.25,
+        0
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "t": 3,
+      "label": "fan clicks open"
+    },
+    {
+      "t": 8.4,
+      "label": "weave"
+    },
+    {
+      "t": 18,
+      "label": "rings fold flat, one by one"
+    },
+    {
+      "t": 24,
+      "label": "unfold"
+    },
+    {
+      "t": 30,
+      "label": "fan clicks shut"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.5,
+      "radius": 0.85
+    }
+  }
+}

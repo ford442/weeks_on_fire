@@ -1,0 +1,1309 @@
+{
+  "vars": {
+    "beat": [
+      {
+        "t": 0,
+        "v": 0.0
+      },
+      {
+        "t": 60,
+        "v": 60.0
+      },
+      {
+        "t": 150,
+        "v": 168.0
+      },
+      {
+        "t": 240,
+        "v": 312.0
+      },
+      {
+        "t": 330,
+        "v": 438.0
+      },
+      {
+        "t": 420,
+        "v": 600.0
+      },
+      {
+        "t": 450,
+        "v": 636.0
+      },
+      {
+        "t": 480,
+        "v": 660.0
+      }
+    ],
+    "kick": "exp(-fract(beat) * 4)",
+    "pal": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 150,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 240,
+        "v": 1
+      },
+      {
+        "t": 330,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 400,
+        "v": 2
+      },
+      {
+        "t": 430,
+        "v": 2,
+        "ease": "inOut"
+      },
+      {
+        "t": 480,
+        "v": 0
+      }
+    ],
+    "kal": "smoothstep(330, 345, t) * (1 - smoothstep(410, 425, t))"
+  },
+  "camera": {
+    "type": "orbit",
+    "radius": [
+      {
+        "t": 0,
+        "v": 1.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 55,
+        "v": 3.6,
+        "ease": "inOut"
+      },
+      {
+        "t": 100,
+        "v": 1.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 150,
+        "v": 1.6,
+        "ease": "inOut"
+      },
+      {
+        "t": 185,
+        "v": 5.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 240,
+        "v": 5.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 268,
+        "v": 6.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 325,
+        "v": 5.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 345,
+        "v": 0.8,
+        "ease": "inOut"
+      },
+      {
+        "t": 410,
+        "v": 0.9,
+        "ease": "inOut"
+      },
+      {
+        "t": 440,
+        "v": 5.8,
+        "ease": "inOut"
+      },
+      {
+        "t": 472,
+        "v": 1.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 480,
+        "v": 1.2,
+        "ease": "inOut"
+      }
+    ],
+    "height": [
+      {
+        "t": 0,
+        "v": 1.1,
+        "ease": "inOut"
+      },
+      {
+        "t": 55,
+        "v": 3.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 100,
+        "v": 6.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 150,
+        "v": 6.6,
+        "ease": "inOut"
+      },
+      {
+        "t": 185,
+        "v": 3.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 240,
+        "v": 3.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 268,
+        "v": 0.9,
+        "ease": "inOut"
+      },
+      {
+        "t": 325,
+        "v": 1.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 345,
+        "v": 7.6,
+        "ease": "inOut"
+      },
+      {
+        "t": 410,
+        "v": 7.4,
+        "ease": "inOut"
+      },
+      {
+        "t": 440,
+        "v": 4.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 472,
+        "v": 1.3,
+        "ease": "inOut"
+      },
+      {
+        "t": 480,
+        "v": 1.1,
+        "ease": "inOut"
+      }
+    ],
+    "angle": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 150,
+        "v": 60
+      },
+      {
+        "t": 240,
+        "v": 150
+      },
+      {
+        "t": 330,
+        "v": 230
+      },
+      {
+        "t": 420,
+        "v": 410
+      },
+      {
+        "t": 480,
+        "v": 440
+      }
+    ],
+    "target": [
+      0,
+      "1.1 * smoothstep(240, 268, t) * (1 - smoothstep(310, 334, t))",
+      0
+    ],
+    "fov": 46,
+    "near": 0.05,
+    "far": 40
+  },
+  "environment": {
+    "background": [
+      "mix(mix(0.03, 0.06, clamp(pal, 0, 1)), 0.05, clamp(pal - 1, 0, 1))",
+      "mix(mix(0.03, 0.05, clamp(pal, 0, 1)), 0.02, clamp(pal - 1, 0, 1))",
+      "mix(mix(0.07, 0.04, clamp(pal, 0, 1)), 0.05, clamp(pal - 1, 0, 1))"
+    ],
+    "lightDir": [
+      "0.4 * sin(t * 0.02)",
+      0.85,
+      "0.4 * cos(t * 0.02)"
+    ],
+    "lightColor": [
+      "mix(mix(0.9, 1, clamp(pal, 0, 1)), 1, clamp(pal - 1, 0, 1))",
+      "mix(mix(0.9, 0.95, clamp(pal, 0, 1)), 0.75, clamp(pal - 1, 0, 1))",
+      "mix(mix(1, 0.85, clamp(pal, 0, 1)), 0.6, clamp(pal - 1, 0, 1))"
+    ],
+    "ambient": [
+      0.17,
+      0.16,
+      0.2
+    ],
+    "fogDensity": 0.025,
+    "fogColor": [
+      "mix(mix(0.03, 0.06, clamp(pal, 0, 1)), 0.05, clamp(pal - 1, 0, 1))",
+      "mix(mix(0.03, 0.05, clamp(pal, 0, 1)), 0.02, clamp(pal - 1, 0, 1))",
+      "mix(mix(0.07, 0.04, clamp(pal, 0, 1)), 0.05, clamp(pal - 1, 0, 1))"
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        "0.5 + 2 * smoothstep(240, 268, t) * (1 - smoothstep(310, 334, t))",
+        0
+      ],
+      "color": [
+        1,
+        0.7,
+        0.4
+      ],
+      "range": "2 + 1.2 * kick"
+    }
+  },
+  "nodes": [
+    {
+      "id": "dust",
+      "geometry": {
+        "type": "field",
+        "count": 1400,
+        "vars": {
+          "rr": "3.2 + 3.5 * hash(i + 1)",
+          "aa": "hash(i * 3 + 2) * tau + t * 0.06 / rr * 3"
+        },
+        "position": [
+          "rr * cos(aa)",
+          "-0.4 + 1.2 * (hash(i * 7 + 5) - 0.5) + 0.15 * sin(t * 0.3 + i)",
+          "rr * sin(aa)"
+        ]
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          "mix(mix(0.6, 1, clamp(pal, 0, 1)), 1, clamp(pal - 1, 0, 1))",
+          "mix(mix(0.7, 0.9, clamp(pal, 0, 1)), 0.55, clamp(pal - 1, 0, 1))",
+          "mix(mix(1, 0.6, clamp(pal, 0, 1)), 0.5, clamp(pal - 1, 0, 1))"
+        ],
+        "size": 2,
+        "alpha": "0.35 + 0.15 * kick * kal"
+      }
+    },
+    {
+      "id": "r1",
+      "translation": [
+        0,
+        "tower * 2.1 + 0.05 * kick * open",
+        0
+      ],
+      "rotation": [
+        0,
+        "i * 360 / n + 0 + 1 * (t * 2.0 + kal * 25 * sin(tau * beat / 32) + tower * 40 * sin(t * 0.05))",
+        0
+      ],
+      "scale": [
+        "max(grow, 0.002)",
+        "max(grow, 0.002)",
+        "max(grow, 0.002)"
+      ],
+      "visible": "grow - 0.002",
+      "instances": {
+        "count": 6
+      },
+      "vars": {
+        "d": 0,
+        "grow": "smoothstep(4, 16, t) * (1 - smoothstep(452, 472, t))",
+        "open": "smoothstep(60, 100, t) * (1 - smoothstep(415, 445, t))",
+        "pleat": "smoothstep(150, 172, t) * (1 - smoothstep(222, 244, t))",
+        "tower": "smoothstep(240, 266, t) * (1 - smoothstep(312, 334, t))",
+        "pr": "0.5 + 0.5 * sin(tau * beat / 4 - 0.0)",
+        "lobes": "mix(1, 1, kal)",
+        "w": "sin(tau * beat / 8 - i * tau * lobes / n)",
+        "flut": "open * (1 - pleat) * (0.35 + 0.65 * kal + 0.4 * tower)"
+      }
+    },
+    {
+      "id": "r1-h1",
+      "parent": "r1",
+      "translation": [
+        0,
+        0,
+        0.12
+      ],
+      "rotation": [
+        "-(mix(70, 6, open) + tower * 82 + flut * w * 14 + kick * open * 5 + pleat * pr * 30)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r1-p1",
+      "parent": "r1-h1",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.14,
+          0.016,
+          0.22
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.96, 0.98, clamp(pal, 0, 1)), 1.0, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.78, 0.9, clamp(pal, 0, 1)), 0.55, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.3, 0.55, clamp(pal, 0, 1)), 0.25, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.96, 0.98, clamp(pal, 0, 1)), 1.0, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.78, 0.9, clamp(pal, 0, 1)), 0.55, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.3, 0.55, clamp(pal, 0, 1)), 0.25, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.11
+      ]
+    },
+    {
+      "id": "r1-h2",
+      "parent": "r1-h1",
+      "translation": [
+        0,
+        0,
+        0.22
+      ],
+      "rotation": [
+        "-(mix(34, 2, open) + tower * -6 + flut * w * 9 + kick * open * 0 + pleat * pr * -125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r1-p2",
+      "parent": "r1-h2",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.15,
+          0.016,
+          0.18
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.98, 0.99, clamp(pal, 0, 1)), 1.0, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.865, 0.95, clamp(pal, 0, 1)), 0.7, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.55, 0.735, clamp(pal, 0, 1)), 0.425, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.98, 0.99, clamp(pal, 0, 1)), 1.0, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.865, 0.95, clamp(pal, 0, 1)), 0.7, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.55, 0.735, clamp(pal, 0, 1)), 0.425, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.09
+      ]
+    },
+    {
+      "id": "r1-h3",
+      "parent": "r1-h2",
+      "translation": [
+        0,
+        0,
+        0.18
+      ],
+      "rotation": [
+        "-(mix(34, 2, open) + tower * -4 + flut * w * 9 + kick * open * 5 + pleat * pr * 125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r1-p3",
+      "parent": "r1-h3",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.08,
+          0.016,
+          0.12
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(1.0, 1.0, clamp(pal, 0, 1)), 1.0, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.95, 1.0, clamp(pal, 0, 1)), 0.85, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.8, 0.92, clamp(pal, 0, 1)), 0.6, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(1.0, 1.0, clamp(pal, 0, 1)), 1.0, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.95, 1.0, clamp(pal, 0, 1)), 0.85, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.8, 0.92, clamp(pal, 0, 1)), 0.6, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.06
+      ]
+    },
+    {
+      "id": "r2",
+      "translation": [
+        0,
+        "tower * 1.6 + 0.05 * kick * open",
+        0
+      ],
+      "rotation": [
+        0,
+        "i * 360 / n + 22.5 + -1 * (t * 2.6 + kal * 25 * sin(tau * beat / 32) + tower * 40 * sin(t * 0.05))",
+        0
+      ],
+      "scale": [
+        "max(grow, 0.002)",
+        "max(grow, 0.002)",
+        "max(grow, 0.002)"
+      ],
+      "visible": "grow - 0.002",
+      "instances": {
+        "count": 8
+      },
+      "vars": {
+        "d": 1,
+        "grow": "smoothstep(11, 23, t) * (1 - smoothstep(448, 468, t))",
+        "open": "smoothstep(68, 108, t) * (1 - smoothstep(410, 440, t))",
+        "pleat": "smoothstep(155, 177, t) * (1 - smoothstep(225, 247, t))",
+        "tower": "smoothstep(244, 270, t) * (1 - smoothstep(309, 331, t))",
+        "pr": "0.5 + 0.5 * sin(tau * beat / 4 - 1.1)",
+        "lobes": "mix(2, 3, kal)",
+        "w": "sin(tau * beat / 8 - i * tau * lobes / n)",
+        "flut": "open * (1 - pleat) * (0.35 + 0.65 * kal + 0.4 * tower)"
+      }
+    },
+    {
+      "id": "r2-h1",
+      "parent": "r2",
+      "translation": [
+        0,
+        0,
+        0.36
+      ],
+      "rotation": [
+        "-(mix(72, 5, open) + tower * 80 + flut * w * 14 + kick * open * 5 + pleat * pr * 30)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r2-p1",
+      "parent": "r2-h1",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.18,
+          0.016,
+          0.26
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.85, 0.2, clamp(pal, 0, 1)), 0.62, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.32, 0.62, clamp(pal, 0, 1)), 0.16, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.3, 0.6, clamp(pal, 0, 1)), 0.42, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.85, 0.2, clamp(pal, 0, 1)), 0.62, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.32, 0.62, clamp(pal, 0, 1)), 0.16, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.3, 0.6, clamp(pal, 0, 1)), 0.42, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.13
+      ]
+    },
+    {
+      "id": "r2-h2",
+      "parent": "r2-h1",
+      "translation": [
+        0,
+        0,
+        0.26
+      ],
+      "rotation": [
+        "-(mix(32, 2, open) + tower * -8 + flut * w * 9 + kick * open * 0 + pleat * pr * -125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r2-p2",
+      "parent": "r2-h2",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.2,
+          0.016,
+          0.22
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.915, 0.475, clamp(pal, 0, 1)), 0.785, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.51, 0.785, clamp(pal, 0, 1)), 0.355, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.425, 0.725, clamp(pal, 0, 1)), 0.52, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.915, 0.475, clamp(pal, 0, 1)), 0.785, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.51, 0.785, clamp(pal, 0, 1)), 0.355, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.425, 0.725, clamp(pal, 0, 1)), 0.52, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.11
+      ]
+    },
+    {
+      "id": "r2-h3",
+      "parent": "r2-h2",
+      "translation": [
+        0,
+        0,
+        0.22
+      ],
+      "rotation": [
+        "-(mix(32, 2, open) + tower * -4 + flut * w * 9 + kick * open * 5 + pleat * pr * 125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r2-p3",
+      "parent": "r2-h3",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.1,
+          0.016,
+          0.14
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.98, 0.75, clamp(pal, 0, 1)), 0.95, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.7, 0.95, clamp(pal, 0, 1)), 0.55, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.55, 0.85, clamp(pal, 0, 1)), 0.62, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.98, 0.75, clamp(pal, 0, 1)), 0.95, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.7, 0.95, clamp(pal, 0, 1)), 0.55, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.55, 0.85, clamp(pal, 0, 1)), 0.62, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.07
+      ]
+    },
+    {
+      "id": "r3",
+      "translation": [
+        0,
+        "tower * 1.1 + 0.05 * kick * open",
+        0
+      ],
+      "rotation": [
+        0,
+        "i * 360 / n + 0 + 1 * (t * 3.2 + kal * 25 * sin(tau * beat / 32) + tower * 40 * sin(t * 0.05))",
+        0
+      ],
+      "scale": [
+        "max(grow, 0.002)",
+        "max(grow, 0.002)",
+        "max(grow, 0.002)"
+      ],
+      "visible": "grow - 0.002",
+      "instances": {
+        "count": 12
+      },
+      "vars": {
+        "d": 2,
+        "grow": "smoothstep(18, 30, t) * (1 - smoothstep(444, 464, t))",
+        "open": "smoothstep(76, 116, t) * (1 - smoothstep(405, 435, t))",
+        "pleat": "smoothstep(160, 182, t) * (1 - smoothstep(228, 250, t))",
+        "tower": "smoothstep(248, 274, t) * (1 - smoothstep(306, 328, t))",
+        "pr": "0.5 + 0.5 * sin(tau * beat / 4 - 2.2)",
+        "lobes": "mix(3, 5, kal)",
+        "w": "sin(tau * beat / 8 - i * tau * lobes / n)",
+        "flut": "open * (1 - pleat) * (0.35 + 0.65 * kal + 0.4 * tower)"
+      }
+    },
+    {
+      "id": "r3-h1",
+      "parent": "r3",
+      "translation": [
+        0,
+        0,
+        0.66
+      ],
+      "rotation": [
+        "-(mix(74, 4, open) + tower * 78 + flut * w * 14 + kick * open * 5 + pleat * pr * 30)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r3-p1",
+      "parent": "r3-h1",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.24,
+          0.016,
+          0.3
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.22, 0.95, clamp(pal, 0, 1)), 0.3, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.3, 0.6, clamp(pal, 0, 1)), 0.14, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.62, 0.18, clamp(pal, 0, 1)), 0.5, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.22, 0.95, clamp(pal, 0, 1)), 0.3, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.3, 0.6, clamp(pal, 0, 1)), 0.14, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.62, 0.18, clamp(pal, 0, 1)), 0.5, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.15
+      ]
+    },
+    {
+      "id": "r3-h2",
+      "parent": "r3-h1",
+      "translation": [
+        0,
+        0,
+        0.3
+      ],
+      "rotation": [
+        "-(mix(28, 2, open) + tower * -8 + flut * w * 9 + kick * open * 0 + pleat * pr * -125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r3-p2",
+      "parent": "r3-h2",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.3,
+          0.016,
+          0.28
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.3633, 0.9667, clamp(pal, 0, 1)), 0.4667, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.45, 0.7, clamp(pal, 0, 1)), 0.2433, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.73, 0.32, clamp(pal, 0, 1)), 0.5833, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.3633, 0.9667, clamp(pal, 0, 1)), 0.4667, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.45, 0.7, clamp(pal, 0, 1)), 0.2433, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.73, 0.32, clamp(pal, 0, 1)), 0.5833, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.14
+      ]
+    },
+    {
+      "id": "r3-h3",
+      "parent": "r3-h2",
+      "translation": [
+        0,
+        0,
+        0.28
+      ],
+      "rotation": [
+        "-(mix(28, 2, open) + tower * -6 + flut * w * 9 + kick * open * 0 + pleat * pr * 125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r3-p3",
+      "parent": "r3-h3",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.24,
+          0.016,
+          0.24
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.5067, 0.9833, clamp(pal, 0, 1)), 0.6333, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.6, 0.8, clamp(pal, 0, 1)), 0.3467, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.84, 0.46, clamp(pal, 0, 1)), 0.6667, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.5067, 0.9833, clamp(pal, 0, 1)), 0.6333, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.6, 0.8, clamp(pal, 0, 1)), 0.3467, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.84, 0.46, clamp(pal, 0, 1)), 0.6667, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.12
+      ]
+    },
+    {
+      "id": "r3-h4",
+      "parent": "r3-h3",
+      "translation": [
+        0,
+        0,
+        0.24
+      ],
+      "rotation": [
+        "-(mix(30, 3, open) + tower * -4 + flut * w * 9 + kick * open * 5 + pleat * pr * -125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r3-p4",
+      "parent": "r3-h4",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.12,
+          0.016,
+          0.16
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.65, 1.0, clamp(pal, 0, 1)), 0.8, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.75, 0.9, clamp(pal, 0, 1)), 0.45, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.95, 0.6, clamp(pal, 0, 1)), 0.75, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.65, 1.0, clamp(pal, 0, 1)), 0.8, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.75, 0.9, clamp(pal, 0, 1)), 0.45, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.95, 0.6, clamp(pal, 0, 1)), 0.75, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.08
+      ]
+    },
+    {
+      "id": "r4",
+      "translation": [
+        0,
+        "tower * 0.6 + 0.05 * kick * open",
+        0
+      ],
+      "rotation": [
+        0,
+        "i * 360 / n + 11.25 + -1 * (t * 3.8 + kal * 25 * sin(tau * beat / 32) + tower * 40 * sin(t * 0.05))",
+        0
+      ],
+      "scale": [
+        "max(grow, 0.002)",
+        "max(grow, 0.002)",
+        "max(grow, 0.002)"
+      ],
+      "visible": "grow - 0.002",
+      "instances": {
+        "count": 16
+      },
+      "vars": {
+        "d": 3,
+        "grow": "smoothstep(25, 37, t) * (1 - smoothstep(440, 460, t))",
+        "open": "smoothstep(84, 124, t) * (1 - smoothstep(400, 430, t))",
+        "pleat": "smoothstep(165, 187, t) * (1 - smoothstep(231, 253, t))",
+        "tower": "smoothstep(252, 278, t) * (1 - smoothstep(303, 325, t))",
+        "pr": "0.5 + 0.5 * sin(tau * beat / 4 - 3.3000000000000003)",
+        "lobes": "mix(4, 7, kal)",
+        "w": "sin(tau * beat / 8 - i * tau * lobes / n)",
+        "flut": "open * (1 - pleat) * (0.35 + 0.65 * kal + 0.4 * tower)"
+      }
+    },
+    {
+      "id": "r4-h1",
+      "parent": "r4",
+      "translation": [
+        0,
+        0,
+        1.3
+      ],
+      "rotation": [
+        "-(mix(76, 3, open) + tower * 76 + flut * w * 14 + kick * open * 5 + pleat * pr * 30)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r4-p1",
+      "parent": "r4-h1",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.3,
+          0.016,
+          0.34
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.12, 0.85, clamp(pal, 0, 1)), 0.9, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.45, 0.25, clamp(pal, 0, 1)), 0.42, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.48, 0.3, clamp(pal, 0, 1)), 0.12, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.12, 0.85, clamp(pal, 0, 1)), 0.9, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.45, 0.25, clamp(pal, 0, 1)), 0.42, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.48, 0.3, clamp(pal, 0, 1)), 0.12, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.17
+      ]
+    },
+    {
+      "id": "r4-h2",
+      "parent": "r4-h1",
+      "translation": [
+        0,
+        0,
+        0.34
+      ],
+      "rotation": [
+        "-(mix(26, 2, open) + tower * -10 + flut * w * 9 + kick * open * 0 + pleat * pr * -125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r4-p2",
+      "parent": "r4-h2",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.34,
+          0.016,
+          0.3
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.335, 0.925, clamp(pal, 0, 1)), 0.95, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.665, 0.485, clamp(pal, 0, 1)), 0.61, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.64, 0.45, clamp(pal, 0, 1)), 0.26, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.335, 0.925, clamp(pal, 0, 1)), 0.95, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.665, 0.485, clamp(pal, 0, 1)), 0.61, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.64, 0.45, clamp(pal, 0, 1)), 0.26, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.15
+      ]
+    },
+    {
+      "id": "r4-h3",
+      "parent": "r4-h2",
+      "translation": [
+        0,
+        0,
+        0.3
+      ],
+      "rotation": [
+        "-(mix(28, 3, open) + tower * -5 + flut * w * 9 + kick * open * 5 + pleat * pr * 125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r4-p3",
+      "parent": "r4-h3",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.18,
+          0.016,
+          0.2
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.55, 1.0, clamp(pal, 0, 1)), 1.0, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.88, 0.72, clamp(pal, 0, 1)), 0.8, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.8, 0.6, clamp(pal, 0, 1)), 0.4, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.55, 1.0, clamp(pal, 0, 1)), 1.0, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.88, 0.72, clamp(pal, 0, 1)), 0.8, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.8, 0.6, clamp(pal, 0, 1)), 0.4, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.1
+      ]
+    },
+    {
+      "id": "r5",
+      "translation": [
+        0,
+        "tower * 0.2 + 0.05 * kick * open",
+        0
+      ],
+      "rotation": [
+        0,
+        "i * 360 / n + 0 + 1 * (t * 4.4 + kal * 25 * sin(tau * beat / 32) + tower * 40 * sin(t * 0.05))",
+        0
+      ],
+      "scale": [
+        "max(grow, 0.002)",
+        "max(grow, 0.002)",
+        "max(grow, 0.002)"
+      ],
+      "visible": "grow - 0.002",
+      "instances": {
+        "count": 24
+      },
+      "vars": {
+        "d": 4,
+        "grow": "smoothstep(32, 44, t) * (1 - smoothstep(436, 456, t))",
+        "open": "smoothstep(92, 132, t) * (1 - smoothstep(395, 425, t))",
+        "pleat": "smoothstep(170, 192, t) * (1 - smoothstep(234, 256, t))",
+        "tower": "smoothstep(256, 282, t) * (1 - smoothstep(300, 322, t))",
+        "pr": "0.5 + 0.5 * sin(tau * beat / 4 - 4.4)",
+        "lobes": "mix(6, 11, kal)",
+        "w": "sin(tau * beat / 8 - i * tau * lobes / n)",
+        "flut": "open * (1 - pleat) * (0.35 + 0.65 * kal + 0.4 * tower)"
+      }
+    },
+    {
+      "id": "r5-h1",
+      "parent": "r5",
+      "translation": [
+        0,
+        0,
+        1.95
+      ],
+      "rotation": [
+        "-(mix(78, 2, open) + tower * 74 + flut * w * 14 + kick * open * 5 + pleat * pr * 30)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r5-p1",
+      "parent": "r5-h1",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.22,
+          0.016,
+          0.42
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.55, 0.25, clamp(pal, 0, 1)), 0.18, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.2, 0.4, clamp(pal, 0, 1)), 0.2, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.4, 0.75, clamp(pal, 0, 1)), 0.45, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.55, 0.25, clamp(pal, 0, 1)), 0.18, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.2, 0.4, clamp(pal, 0, 1)), 0.2, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.4, 0.75, clamp(pal, 0, 1)), 0.45, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.21
+      ]
+    },
+    {
+      "id": "r5-h2",
+      "parent": "r5-h1",
+      "translation": [
+        0,
+        0,
+        0.42
+      ],
+      "rotation": [
+        "-(mix(30, 4, open) + tower * -12 + flut * w * 9 + kick * open * 5 + pleat * pr * -125)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "r5-p2",
+      "parent": "r5-h2",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.12,
+          0.016,
+          0.3
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "(mix(mix(0.92, 0.7, clamp(pal, 0, 1)), 0.55, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.62, 0.85, clamp(pal, 0, 1)), 0.62, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))",
+          "(mix(mix(0.7, 1.0, clamp(pal, 0, 1)), 0.9, clamp(pal - 1, 0, 1))) * (0.84 + 0.16 * mod(i, 2))"
+        ],
+        "emissive": [
+          "(mix(mix(0.92, 0.7, clamp(pal, 0, 1)), 0.55, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.62, 0.85, clamp(pal, 0, 1)), 0.62, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))",
+          "(mix(mix(0.7, 1.0, clamp(pal, 0, 1)), 0.9, clamp(pal - 1, 0, 1))) * (0.05 + 0.3 * kick * (kal + 0.3 * pleat))"
+        ],
+        "shininess": 10
+      },
+      "translation": [
+        0,
+        0,
+        0.15
+      ]
+    },
+    {
+      "id": "beads",
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        "i * 360 / n - t * 1.5",
+        0
+      ],
+      "scale": [
+        "max(0.002, smoothstep(40, 56, t) * (1 - smoothstep(440, 456, t)))",
+        "max(0.002, smoothstep(40, 56, t) * (1 - smoothstep(440, 456, t)))",
+        "max(0.002, smoothstep(40, 56, t) * (1 - smoothstep(440, 456, t)))"
+      ],
+      "visible": "smoothstep(40, 56, t) * (1 - smoothstep(440, 456, t)) - 0.002",
+      "instances": {
+        "count": 48
+      },
+      "vars": {
+        "bob": "sin(tau * beat / 8 - i * tau * 3 / n)"
+      }
+    },
+    {
+      "id": "bead",
+      "parent": "beads",
+      "geometry": {
+        "type": "icosahedron",
+        "radius": 0.055
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(mix(0.95, 0.7, clamp(pal, 0, 1)), 1, clamp(pal - 1, 0, 1))",
+          "mix(mix(0.85, 0.95, clamp(pal, 0, 1)), 0.7, clamp(pal - 1, 0, 1))",
+          "mix(mix(0.6, 1, clamp(pal, 0, 1)), 0.45, clamp(pal - 1, 0, 1))"
+        ],
+        "emissive": [
+          "0.1 + 0.25 * kick",
+          "0.08 + 0.2 * kick",
+          "0.05 + 0.1 * kick"
+        ],
+        "shininess": 60
+      },
+      "translation": [
+        0,
+        "0.12 * bob + 0.6 * smoothstep(240, 270, t) * (1 - smoothstep(310, 334, t)) * (0.5 + 0.5 * bob)",
+        2.75
+      ],
+      "spin": [
+        40,
+        70,
+        0
+      ]
+    },
+    {
+      "id": "gem",
+      "geometry": {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            -0.05
+          ],
+          [
+            0.07,
+            0
+          ],
+          [
+            0.1,
+            0.06
+          ],
+          [
+            0.06,
+            0.16
+          ],
+          [
+            0.03,
+            0.3
+          ],
+          [
+            0,
+            0.42
+          ]
+        ],
+        "segments": 8
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(mix(1, 1, clamp(pal, 0, 1)), 1, clamp(pal - 1, 0, 1))",
+          "mix(mix(0.85, 1, clamp(pal, 0, 1)), 0.6, clamp(pal - 1, 0, 1))",
+          "mix(mix(0.45, 0.9, clamp(pal, 0, 1)), 0.3, clamp(pal - 1, 0, 1))"
+        ],
+        "emissive": [
+          "0.35 + 0.35 * kick",
+          "0.25 + 0.25 * kick",
+          "0.1 + 0.1 * kick"
+        ],
+        "shininess": 70
+      },
+      "translation": [
+        0,
+        "2.4 * smoothstep(240, 268, t) * (1 - smoothstep(310, 334, t))",
+        0
+      ],
+      "scale": [
+        "0.4 + 0.6 * smoothstep(0, 6, t) * (1 - 0.6 * smoothstep(466, 480, t))",
+        "0.4 + 0.6 * smoothstep(0, 6, t) * (1 - 0.6 * smoothstep(466, 480, t))",
+        "0.4 + 0.6 * smoothstep(0, 6, t) * (1 - 0.6 * smoothstep(466, 480, t))"
+      ],
+      "spin": [
+        0,
+        24,
+        0
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "t": 0,
+      "label": "I. Seed (60 BPM): rings grow from the gem, folded shut"
+    },
+    {
+      "t": 60,
+      "label": "II. Unfurl (72): rings open inside out; camera rises overhead"
+    },
+    {
+      "t": 150,
+      "label": "III. Pleat (96): zig-zag pleats ripple outward ring by ring"
+    },
+    {
+      "t": 240,
+      "label": "IV. Tide (84): petals stand up; rings stack into a pagoda"
+    },
+    {
+      "t": 330,
+      "label": "V. Kaleidoscope (108): odd wave counts cross; top-down spin"
+    },
+    {
+      "t": 420,
+      "label": "VI. Rest (72 to 48): fold shut, rings sink into the gem"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.5,
+      "radius": 0.85
+    },
+    "ghosts": {
+      "count": 1,
+      "decay": 0.3,
+      "spacing": 0.06
+    }
+  }
+}

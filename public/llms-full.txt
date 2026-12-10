@@ -41,7 +41,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 ## Search and catalog graph
 
 - **Search**: https://ford442.github.io/weeks_on_fire/show/search/?q=<terms> (also the header search, `/` or Ctrl/⌘-K). Indexes titles, tags, summaries and linked character names across every catalog; lyrics and Grok prompts are not indexed.
-- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 296 records and 147 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
+- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 310 records and 147 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
 - Links are authored as ids in `content/` (`characterIds`, `episodeId`, `promotedFromCartoonId` / `promotedToCutawayId`, `sequenceInsertIds`, `relatedCutawayIds`) and Timeline `scenes.json` refs; codegen fails on an unknown id.
 
 ## Episode index
@@ -102,12 +102,14 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | ID | Title | Genre | Episode tie |
 |----|-------|-------|-------------|
 | after-is-a-floor | After Is a Floor | Jazz, lounge & torch | EyeWash Station |
+| anybody-there | Anybody There | Techno & house | Musical cutaway |
 | aria-thirty-night | Aria Thirty (Night) | Techno & house | Night Side |
 | article-seven | Article Seven | Soul, funk & hip-hop | Episode 3 |
 | big-city | Big City | Metal | Musical cutaway |
 | blow-them-out | Blow Them Out | Dance & disco | Building cast |
 | both-coats | Both Coats | Rock | Lace Waterfall |
 | box-box-hat | Box, Box, Hat | Jazz, lounge & torch | Musical cutaway |
+| build-it-back | Build It Back | Techno & house | Musical cutaway |
 | caffeinated-melon | Caffeinated Melon | Cabaret & chamber | Musical cutaway |
 | call-forty-seven | Call Forty-Seven | Spoken & dialog | Episode 4 |
 | catch-and-release | Catch and Release | Techno & house | Building cast |
@@ -135,9 +137,11 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | from-the-west | From the West | Classical & chant | Episode 5 candidate |
 | g-train-fluorescent | G Train Fluorescent | Techno & house | Night Side |
 | ghost-in-the-reverb | Ghost in the Reverb | Ambient & downtempo | Musical cutaway |
+| gingerbread-rave | Gingerbread Rave | Techno & house | Musical cutaway |
 | ultra-screech | Ultra Screech (Glam-Sham-Poo) | Metal | EyeWash Station |
 | groove-break-earned | Groove Break (Earned) | Techno & house | Night Side |
 | ground-rent | Ground Rent | Classical & chant | Building cast |
+| halfway | Halfway | Dance & disco | Building cast |
 | halloween-snake-battle | Halloween Snake Battle | Metal | Episode 3 |
 | hallway-hum | Hallway Hum | Techno & house | Night Side |
 | hanshaw-underscore | Hanshaw Underscore (12-inch) | Techno & house | Night Side |
@@ -159,6 +163,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | motif-refuses-the-peak | Motif Refuses the Peak | Techno & house | Night Side |
 | mysterium | Mysterium | Pop & synth-pop | Musical cutaway |
 | mysterium-a-cappella | Mysterium (A Cappella) | Pop & synth-pop | Musical cutaway |
+| napkin-plane | Napkin Plane | Techno & house | Building cast |
 | needle-drop-source | Needle Drop, Source | Soul, funk & hip-hop | Cue Sheets |
 | negotiating-with-the-elevator | Negotiating with the Elevator | Folk, country & world | Building cast |
 | neon-exit-sign | Neon Exit Sign | Pop & synth-pop | Episode 1 |
@@ -167,6 +172,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | no-music-here | No Music Here | Soul, funk & hip-hop | Cue Sheets |
 | nofo-i-te-vai | Nofo i te Vai | Folk, country & world | Musical cutaway |
 | one-hamsterpower | One Hamsterpower | Techno & house | Building cast |
+| one-noodle | One Noodle | Techno & house | Building cast |
 | open-gate | Open Gate | Metal | Lace Waterfall |
 | out-on-the-cut | Out on the Cut | Ambient & downtempo | Cue Sheets |
 | pad-kid-poured-curd | Pad Kid Poured Curd (Pulled Cold) | Spoken & dialog | EyeWash Station |
@@ -177,12 +183,14 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | pepperoni-or-margherita | Pepperoni or Margherita | Pop & synth-pop | Episode 3 |
 | permit-for-the-purple-light | Permit for the Purple Light | Jazz, lounge & torch | Episode 4 |
 | porch-light-meridian | Porch Light Meridian | Ambient & downtempo | Episode 3 |
+| pull-the-cracker | Pull the Cracker | Techno & house | Musical cutaway |
 | quarter-to-seventy-five | Quarter to Seventy-Five | Ambient & downtempo | Episode 2 |
 | receipt-dated-thursday | Receipt Dated Thursday | Spoken & dialog | Musical cutaway |
 | recycling-bin-rebellion | Recycling Bin Rebellion | Rock | Episode 4 |
 | rinse-cycle | Rinse Cycle (Fifteen Minutes, Do Not Blink) | Rock | EyeWash Station |
 | rubella-stand-up | Rubella Stand-Up (Voice Bed) | Spoken & dialog | Spoken cutaway |
 | said-and-left | Said and Left | Classical & chant | Building cast |
+| same-boat | Same Boat | Soul, funk & hip-hop | Musical cutaway |
 | same-sentence | Same Sentence | Classical & chant | Building cast |
 | second-sun | Second Sun | Rock | Lace Waterfall |
 | seoul-at-night | 서울의 밤 | Pop & synth-pop | Musical cutaway |
@@ -227,6 +235,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | unspent | Unspent | Classical & chant | Voice credit |
 | well-fall | Well Fall | Metal | Visual experiment |
 | whatever-lets-us-be | Whatever Lets Us Be | Cabaret & chamber | Episode 1 |
+| which-came-first | Which Came First | Soul, funk & hip-hop | Musical cutaway |
 | yacht-guitar-orchestra | Yacht Guitar Orchestra | Folk, country & world | Musical cutaway |
 | zero-g-click | Zero-G Click | Techno & house | Night Side |
 
@@ -512,7 +521,7 @@ Short still + optional 6–8s loop. No song id. Author in `content/cartoons/<id>
 
 ## 3D sequences (in-hub players)
 
-Playable procedural WebGL sequences, 10 seconds to 2 minutes. Author the record in `content/sequences/<id>.json` (id: lowercase hyphenated slug) and the film in `content/sequences/<id>.graph.json`. No song id.
+Playable procedural WebGL sequences, 10 seconds to 10 minutes. Author the record in `content/sequences/<id>.json` (id: lowercase hyphenated slug) and the film in `content/sequences/<id>.graph.json`. No song id.
 
 ### Graph v2 contract (`<id>.graph.json`)
 
@@ -535,9 +544,14 @@ Playable procedural WebGL sequences, 10 seconds to 2 minutes. Author the record 
 - **Kick Lattice** (kick-lattice, unreal, ~16 seconds) — The lattices from the hymn, already assembled, hop on a 150 BPM kick. The camera is locked. Black exists only as a one-frame punch. The core stays matte. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/kick-lattice.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/kick-lattice/edit
 - **Lattice Hymn** (lattice-hymn, unreal, ~16 seconds) — Nested brass lattices assemble around a single ember core and refuse to share a rotation. The hymn is the beat they miss together. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/lattice-hymn.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/lattice-hymn/edit
 - **Rubber-Hose Errand** (rubber-hose-errand, cartoon, ~32 seconds) — A round errand-runner with rubber-hose limbs is sent across a 4:3 stage to fetch a cube. The cube becomes a hat. The errand was always a costume change. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/rubber-hose-errand.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/rubber-hose-errand/edit
+- **Supershape Etude** (supershape-etude, unreal, ~32 seconds) — A glowing surface of points practises scales: on every bar of a silent 120 BPM count it changes symmetry, from sphere to pillow to urchin to lantern to cog to flower, and back to sphere. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/supershape-etude.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/supershape-etude/edit
+- **Honeycomb Lantern** (honeycomb-lantern, unreal, ~36 seconds) — A hanging paper decoration starts as a flat disc, clicks open like a fan into a ball, weaves its rings, folds them flat one by one, unfolds, and clicks shut again. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/honeycomb-lantern.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/honeycomb-lantern/edit
+- **Paper Lotus** (paper-lotus, unreal, ~40 seconds) — A paper lotus of twenty-eight hinged petals folds open, pleats itself like a fan, lies flat as a star, and folds shut again, all on a 90 BPM count nobody is playing. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/paper-lotus.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/paper-lotus/edit
 - **Kitchen Counter Orbit** (kitchen-counter-orbit, photoreal, ~48 seconds) — A porcelain mug, a brass teaspoon, and one orange share a honey-oak counter. Nobody is coming back for them. The camera does the visiting. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/kitchen-counter-orbit.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/kitchen-counter-orbit/edit
 - **Möbius Chrome** (mobius-chrome, unreal, ~75 seconds) — A chrome ribbon that is only one-sided does a full career: twist, knot, split, and remember it was a ribbon. It never becomes a sphere. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/mobius-chrome.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/mobius-chrome/edit
 - **Screen Door Recessional** (screen-door-recessional, mixed, ~1:50) — A corridor of screen doors recedes the way a hymn does — each frame a little darker, moths still doing their job. The last door opens onto a brass lattice instead of a yard. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/screen-door-recessional.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/screen-door-recessional/edit
+- **Sunflower Clock** (sunflower-clock, unreal, ~6 minutes) — A thousand florets grow at the golden angle into a sunflower head, keep time by lighting up their own spiral arms, lose the angle and find it again, roll up into a seed ball, stretch into a cone, and unroll back into nothing. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/sunflower-clock.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/sunflower-clock/edit
+- **Tide Mandala** (tide-mandala, unreal, ~8 minutes) — Five concentric rings of hinged petals (6, 8, 12, 16 and 24 of them) grow out of a gem and spend eight minutes folding: open, pleat, stand up into a pagoda, spin into a kaleidoscope, and fold shut again, to a tempo map that speeds up and slows down like a piece of music with no music in it. Graph: https://github.com/ford442/weeks_on_fire/blob/main/content/sequences/tide-mandala.graph.json · editor: https://ford442.github.io/weeks_on_fire/show/sequences/tide-mandala/edit
 
 ## Scenes
 

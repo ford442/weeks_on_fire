@@ -238,6 +238,7 @@ export const sequenceRefs: CatalogRef[] = [
   { id: "kitchen-counter-orbit", title: "Kitchen Counter Orbit" },
   { id: "mobius-chrome", title: "Möbius Chrome" },
   { id: "screen-door-recessional", title: "Screen Door Recessional" },
+  { id: "tannenbaum-fold", title: "Tannenbaum Fold" },
   { id: "crozier", title: "Crozier" },
   { id: "herrnhut-star", title: "Herrnhut Star" },
   { id: "bellows-knots", title: "Bellows Knots" },

@@ -1,0 +1,23 @@
+{
+  "id": "tannenbaum-fold",
+  "added": "2026-12-09",
+  "title": "Tannenbaum Fold",
+  "medium": "unreal",
+  "runtime": "~2 minutes (loops)",
+  "durationSec": 120,
+  "aspect": "16:9",
+  "register": "christmas music box",
+  "premise": "A Christmas tree made of folding green plates. It opens like an umbrella, dances in a cascade on the beat, grows baubles, twists its tiers against each other like a music box, and folds shut.",
+  "visual": "A snowy disc in a navy night. Seven tiers of hinged green plates, 16 at the bottom down to 10 at the top, each with a curling tip. Red, gold and silver baubles glint on the beat, a gold garland spirals the tree, and a gold star (icosahedron, line cage, five spikes) sits on top. Snow falls. No faces.",
+  "motion": "0–17 s: the tiers unfold from closed-upward to drooping-open. 17–36 s: a cascade ripples down the tiers every 2 s beat and the tips curl. 36–43 s: baubles grow. 54–94 s: even and odd tiers twist in opposite directions, and the garland appears. 96–118 s: the dance settles, the baubles shrink and the tree folds shut. The camera makes one full orbit and pushes in at the middle. The loop is seamless at 120 s.",
+  "tags": [
+    "christmas",
+    "tree",
+    "folding",
+    "music-box",
+    "loop",
+    "no-faces"
+  ],
+  "notes": "Procedural scene graph, no Imagine clip. Christmas long piece. The schema caps sequences at 120 s. Every period divides 120 s, so playing it on loop gives a seamless 5–10 minute run.",
+  "agent": "claude"
+}

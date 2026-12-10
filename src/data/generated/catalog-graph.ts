@@ -344,6 +344,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "sequence:kitchen-counter-orbit", type: "sequence", id: "kitchen-counter-orbit", title: "Kitchen Counter Orbit", path: "/show/sequences/kitchen-counter-orbit" },
     { key: "sequence:mobius-chrome", type: "sequence", id: "mobius-chrome", title: "Möbius Chrome", path: "/show/sequences/mobius-chrome" },
     { key: "sequence:screen-door-recessional", type: "sequence", id: "screen-door-recessional", title: "Screen Door Recessional", path: "/show/sequences/screen-door-recessional" },
+    { key: "sequence:tannenbaum-fold", type: "sequence", id: "tannenbaum-fold", title: "Tannenbaum Fold", path: "/show/sequences/tannenbaum-fold" },
     { key: "sequence:crozier", type: "sequence", id: "crozier", title: "Crozier", path: "/show/sequences/crozier" },
     { key: "sequence:herrnhut-star", type: "sequence", id: "herrnhut-star", title: "Herrnhut Star", path: "/show/sequences/herrnhut-star" },
     { key: "sequence:bellows-knots", type: "sequence", id: "bellows-knots", title: "Bellows Knots", path: "/show/sequences/bellows-knots" },

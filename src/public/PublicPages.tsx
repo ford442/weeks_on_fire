@@ -1,5 +1,9 @@
 import { Link } from 'react-router-dom';
 
+import episode3Still from '../../episodes/episode-03/image.jpg';
+import rubellaSignalStill from '../../episodes/episode-03/image_004.jpg';
+import theTwoStill from '../../characters/image_001.webp';
+
 import { albums, artistFor, belongsToAlbum, hasPublicAudio, publicTracks } from './catalog';
 
 import type { SongSummary as Song } from '../data/types';
@@ -99,17 +103,17 @@ export function PublicHome() {
         </h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           <img
-            src="/episodes/episode-03/image.jpg"
+            src={episode3Still}
             alt="Laser Serpent Awakening"
             className="h-40 w-full rounded-xl object-cover border border-zinc-800"
           />
           <img
-            src="/episodes/episode-03/image_004.jpg"
+            src={rubellaSignalStill}
             alt="Rubella Signal"
             className="h-40 w-full rounded-xl object-cover border border-zinc-800"
           />
           <img
-            src="/characters/image_001.webp"
+            src={theTwoStill}
             alt="The Two"
             className="h-40 w-full rounded-xl object-cover border border-zinc-800"
           />

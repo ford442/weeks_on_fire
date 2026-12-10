@@ -1,0 +1,166 @@
+{
+  "vars": {
+    "beat": "t * 2",
+    "kick": "exp(-fract(beat) * 6)",
+    "bar": "t / 2",
+    "f": "smoothstep(0, 0.4, fract(bar))",
+    "b": "mod(floor(bar), 8)",
+    "bn": "mod(floor(bar) + 1, 8)",
+    "c": "mod(floor(bar) + 3, 8)",
+    "cn": "mod(floor(bar) + 4, 8)",
+    "tw": "1.1 * sin(bar * pi / 4)",
+    "M1": "mix(pick(b, 0, 4, 7, 5, 8, 3, 12, 6), pick(bn, 0, 4, 7, 5, 8, 3, 12, 6), f)",
+    "M2": "mix(pick(b, 0, 4, 3, 1, 2, 6, 4, 5), pick(bn, 0, 4, 3, 1, 2, 6, 4, 5), f)",
+    "N1": "mix(pick(b, 1, 10, 0.25, 0.3, 0.6, 0.5, 0.9, 0.35), pick(bn, 1, 10, 0.25, 0.3, 0.6, 0.5, 0.9, 0.35), f)",
+    "N2": "mix(pick(b, 1, 10, 1.7, 0.5, 1, 1.2, 1.6, 1.9), pick(bn, 1, 10, 1.7, 0.5, 1, 1.2, 1.6, 1.9), f)",
+    "N3": "mix(pick(b, 1, 10, 1.7, 0.5, 1, 1.2, 1.6, 1.9), pick(bn, 1, 10, 1.7, 0.5, 1, 1.2, 1.6, 1.9), f)",
+    "S": "mix(pick(b, 1.0, 0.6445, 1.0017, 1.2258, 1.0132, 1.022, 1.0, 1.0), pick(bn, 1.0, 0.6445, 1.0017, 1.2258, 1.0132, 1.022, 1.0, 1.0), f)",
+    "QM1": "mix(pick(c, 0, 4, 7, 5, 8, 3, 12, 6), pick(cn, 0, 4, 7, 5, 8, 3, 12, 6), smoothstep(0.25, 0.65, fract(bar)))",
+    "QM2": "mix(pick(c, 0, 4, 3, 1, 2, 6, 4, 5), pick(cn, 0, 4, 3, 1, 2, 6, 4, 5), smoothstep(0.25, 0.65, fract(bar)))",
+    "QN1": "mix(pick(c, 1, 10, 0.25, 0.3, 0.6, 0.5, 0.9, 0.35), pick(cn, 1, 10, 0.25, 0.3, 0.6, 0.5, 0.9, 0.35), smoothstep(0.25, 0.65, fract(bar)))",
+    "QN2": "mix(pick(c, 1, 10, 1.7, 0.5, 1, 1.2, 1.6, 1.9), pick(cn, 1, 10, 1.7, 0.5, 1, 1.2, 1.6, 1.9), smoothstep(0.25, 0.65, fract(bar)))",
+    "QN3": "mix(pick(c, 1, 10, 1.7, 0.5, 1, 1.2, 1.6, 1.9), pick(cn, 1, 10, 1.7, 0.5, 1, 1.2, 1.6, 1.9), smoothstep(0.25, 0.65, fract(bar)))",
+    "QS": "mix(pick(c, 1.0, 0.6445, 1.0017, 1.2258, 1.0132, 1.022, 1.0, 1.0), pick(cn, 1.0, 0.6445, 1.0017, 1.2258, 1.0132, 1.022, 1.0, 1.0), smoothstep(0.25, 0.65, fract(bar)))"
+  },
+  "camera": {
+    "type": "orbit",
+    "radius": "5.2 - 0.4 * sin(t * pi / 16)",
+    "height": "1.1 + 0.9 * sin(t * pi / 16)",
+    "angle": "t * 11.25",
+    "fov": 44
+  },
+  "environment": {
+    "background": [
+      0.008,
+      0.01,
+      0.02
+    ]
+  },
+  "nodes": [
+    {
+      "id": "core",
+      "geometry": {
+        "type": "field",
+        "count": 2560,
+        "vars": {
+          "ph": "(floor(i / 64) / 39 - 0.5) * pi",
+          "th": "mod(i, 64) / 64 * tau - pi + tw * ph",
+          "r1": "pow(pow(abs(cos(M1 * th / 4)), N2) + pow(abs(sin(M1 * th / 4)), N3), -1 / N1)",
+          "r2": "pow(pow(abs(cos(M2 * ph / 4)), N2) + pow(abs(sin(M2 * ph / 4)), N3), -1 / N1)",
+          "s": "S * 1.0 * (1 + 0.07 * kick)"
+        },
+        "position": [
+          "r1 * cos(th) * r2 * cos(ph) * s",
+          "r2 * sin(ph) * s",
+          "r1 * sin(th) * r2 * cos(ph) * s"
+        ]
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          1,
+          0.68,
+          0.28
+        ],
+        "size": 2.8,
+        "alpha": 0.9
+      },
+      "rotation": [
+        "10 * sin(t * 0.4)",
+        "t * 14",
+        0
+      ]
+    },
+    {
+      "id": "shell",
+      "geometry": {
+        "type": "field",
+        "count": 1400,
+        "vars": {
+          "ph": "(floor(i / 50) / 27 - 0.5) * pi",
+          "th": "mod(i, 50) / 50 * tau - pi - tw * ph",
+          "r1": "pow(pow(abs(cos(QM1 * th / 4)), QN2) + pow(abs(sin(QM1 * th / 4)), QN3), -1 / QN1)",
+          "r2": "pow(pow(abs(cos(QM2 * ph / 4)), QN2) + pow(abs(sin(QM2 * ph / 4)), QN3), -1 / QN1)",
+          "s": "QS * 1.45 * (1 + 0.07 * kick)"
+        },
+        "position": [
+          "r1 * cos(th) * r2 * cos(ph) * s",
+          "r2 * sin(ph) * s",
+          "r1 * sin(th) * r2 * cos(ph) * s"
+        ]
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          0.3,
+          0.82,
+          1
+        ],
+        "size": 2.2,
+        "alpha": "0.45 + 0.25 * kick"
+      },
+      "rotation": [
+        "-8 * sin(t * 0.3)",
+        "-t * 9",
+        "6 * sin(t * 0.25)"
+      ]
+    },
+    {
+      "id": "halo",
+      "geometry": {
+        "type": "field",
+        "count": 1200,
+        "vars": {
+          "ring": "floor(i / 150)",
+          "a": "mod(i, 150) / 150 * tau",
+          "m": "max(2, round(M1)) * 2 + ring",
+          "rr": "(2.05 + ring * 0.12) * pow(pow(abs(cos(m * a / 4)), 1.4) + pow(abs(sin(m * a / 4)), 1.4), -1 / (3 + ring))"
+        },
+        "position": [
+          "rr * cos(a)",
+          "0.12 * sin(a * 3 + beat * pi / 2 + ring) * (0.5 + kick)",
+          "rr * sin(a)"
+        ]
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          1,
+          0.36,
+          0.56
+        ],
+        "size": 1.8,
+        "alpha": 0.55
+      },
+      "rotation": [
+        "70 + 8 * sin(t * 0.2)",
+        "t * -5",
+        0
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "t": 0,
+      "label": "bar 1"
+    },
+    {
+      "t": 8,
+      "label": "bar 5"
+    },
+    {
+      "t": 16,
+      "label": "bar 9"
+    },
+    {
+      "t": 24,
+      "label": "bar 13"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.55,
+      "radius": 0.8
+    }
+  }
+}

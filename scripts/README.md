@@ -20,23 +20,23 @@ ESLint configs (generated files under `src/data/generated/` stay ignored).
 
 ## Python (stdlib only)
 
-| Script                        | Purpose                                                                       |
-| ----------------------------- | ----------------------------------------------------------------------------- |
-| `generate-prompts.py`         | Three quick variations; `--max-density` / `--variants` / `--count` for heroes |
-| `check-hero-prompts.py`       | Hero library rules: locks verbatim, counts, avoid list (`--write`, `--print`) |
-| `hero_prompts.py`             | Shared parser + rules for the two above; not a CLI                            |
-| `xai-generate.py`             | One xAI Grok Imagine image (`XAI_API_KEY`); resolution / quality / format     |
-| `xai-batch.py`                | Every segment of one cutaway → stills in `images/<name>/`, or `--video` clips |
-| `xai_api.py`                  | Shared client for the two above (retries, cost, video poll); not a CLI        |
+| Script                        | Purpose                                                                                                                    |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `generate-prompts.py`         | Three quick variations; `--max-density` / `--variants` / `--count` for heroes                                              |
+| `check-hero-prompts.py`       | Hero library rules: locks verbatim, counts, avoid list (`--write`, `--print`)                                              |
+| `hero_prompts.py`             | Shared parser + rules for the two above; not a CLI                                                                         |
+| `xai-generate.py`             | One xAI Grok Imagine image (`XAI_API_KEY`); resolution / quality / format                                                  |
+| `xai-batch.py`                | Every segment of one cutaway → stills in `images/<name>/`, or `--video` clips                                              |
+| `xai_api.py`                  | Shared client for the two above (retries, cost, video poll); not a CLI                                                     |
 | `emit-kiosk-manifests.py`     | `content/kiosk/` → `public/wof/{images,videos,songs,presets}.json` for the Pixelocity kiosk (`--check`); docs/WOF_KIOSK.md |
-| `validate-wof-manifests.py`   | Check `public/wof/` against the loader contract: clips 6-30s, no masters, tags, preset packs (`--shader-lists`) |
-| `wof_manifest.py`             | The contract both kiosk scripts share; not a CLI                              |
-| `xai-api-spec.json`           | The request values xAI accepts; read by `xai_api.py` and the codegen schema   |
-| `assemble-daisy-slideshow.py` | ffmpeg slideshow over `songs/Daisy+Bell.mp3`                                  |
-| `assemble-cutaway.py`         | Any cutaway's stills + song → timed MP4 preview in `videos/` (needs ffmpeg)   |
-| `create_episode.py`           | Scaffold `episodes/episode-NN/` from `templates/`                             |
-| `eyewash_idents_generator.py` | Markdown table for EyeWash idents                                             |
-| `cat_pov_generator.py`        | Markdown outline for a cat-POV cutaway                                        |
+| `validate-wof-manifests.py`   | Check `public/wof/` against the loader contract: clips 6-30s, no masters, tags, preset packs (`--shader-lists`)            |
+| `wof_manifest.py`             | The contract both kiosk scripts share; not a CLI                                                                           |
+| `xai-api-spec.json`           | The request values xAI accepts; read by `xai_api.py` and the codegen schema                                                |
+| `assemble-daisy-slideshow.py` | ffmpeg slideshow over `songs/Daisy+Bell.mp3`                                                                               |
+| `assemble-cutaway.py`         | Any cutaway's stills + song → timed MP4 preview in `videos/` (needs ffmpeg)                                                |
+| `create_episode.py`           | Scaffold `episodes/episode-NN/` from `templates/`                                                                          |
+| `eyewash_idents_generator.py` | Markdown table for EyeWash idents                                                                                          |
+| `cat_pov_generator.py`        | Markdown outline for a cat-POV cutaway                                                                                     |
 
 ```bash
 python3 scripts/generate-prompts.py "night desert, laser serpent"

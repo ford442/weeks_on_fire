@@ -1,0 +1,25 @@
+{
+  "id": "tide-mandala",
+  "added": "2026-12-09",
+  "title": "Tide Mandala",
+  "medium": "unreal",
+  "runtime": "~8 minutes",
+  "durationSec": 480,
+  "aspect": "16:9",
+  "register": "slow, ornamental, six movements",
+  "premise": "Five concentric rings of hinged petals (6, 8, 12, 16 and 24 of them) grow out of a gem and spend eight minutes folding: open, pleat, stand up into a pagoda, spin into a kaleidoscope, and fold shut again, to a tempo map that speeds up and slows down like a piece of music with no music in it.",
+  "visual": "A dark field with slow drifting dust. A mandala of stiff, creased petals, each ring its own colour, the whole palette turning from dawn blues and corals through noon teal and gold to dusk plum and ember. A ring of forty-eight faceted beads, a lit lathe gem in the middle. Petals flash faintly on the beat in the faster movements. No floor, no faces.",
+  "motion": "I. Seed 0:00–1:00 at 60 BPM: rings grow out one by one, folded shut, camera low. II. Unfurl 1:00–2:30 at 72: rings open from the inside out, the camera climbs to look straight down; slow waves go round each ring. III. Pleat 2:30–4:00 at 96: petals zig-zag into pleats that ripple outward, camera comes down to 3/4. IV. Tide 4:00–5:30 at 84: petals stand upright and the rings lift into a stacked pagoda with the gem on top, camera low looking up. V. Kaleidoscope 5:30–7:00 at 108: back to flat; each ring's wave count changes to an odd number so the waves cross; top-down, spinning. VI. Rest 7:00–8:00, 72 then 48: everything folds shut and sinks into the gem. Loops.",
+  "tags": [
+    "folding",
+    "mandala",
+    "hinges",
+    "long-form",
+    "ambient",
+    "tempo-map",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Abstract render still, 16:9, top-down view of a mandala made of five concentric rings of stiff folded paper petals on hinges, 6, 8, 12, 16 and 24 petals, each ring a different colour (gold, coral, indigo, teal, plum), petals creased into gentle zig-zag pleats, a ring of faceted glass beads around the outside, a glowing lathe-turned gem at the centre, dark background with faint drifting dust, no faces, 35mm, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. Every petal is a chain of rigid hinged panels. Tempo is a keyframed beat count (linear between tempo changes), so the beat never jumps when the tempo changes. Movement markers are on the graph. Long-form: no emitters (they replay from 0 on a backward seek).",
+  "agent": "claude-code"
+}

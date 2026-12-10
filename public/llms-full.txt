@@ -112,6 +112,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | build-it-back | Build It Back | Techno & house | Musical cutaway |
 | caffeinated-melon | Caffeinated Melon | Cabaret & chamber | Musical cutaway |
 | call-forty-seven | Call Forty-Seven | Spoken & dialog | Episode 4 |
+| cant-stop-wont-move | Can't Stop, Won't Move | Dance & disco | Building cast |
 | catch-and-release | Catch and Release | Techno & house | Building cast |
 | choose-your-basalt | Choose Your Basalt | Cabaret & chamber | Musical cutaway |
 | closed-since-ninety-eight | Closed Since Ninety-Eight | Pop & synth-pop | Musical cutaway |
@@ -144,6 +145,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | halfway | Halfway | Dance & disco | Building cast |
 | halloween-snake-battle | Halloween Snake Battle | Metal | Episode 3 |
 | hallway-hum | Hallway Hum | Techno & house | Night Side |
+| hands-up | Hands Up | Dance & disco | Lace Waterfall |
 | hanshaw-underscore | Hanshaw Underscore (12-inch) | Techno & house | Night Side |
 | haunted-or-unscheduled | Haunted or Unscheduled | Ambient & downtempo | EyeWash Station |
 | heart-rate-optimal | Heart Rate Optimal | Pop & synth-pop | Episode 3 |
@@ -155,6 +157,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | hold-the-note | Hold the Note | Rock | Lace Waterfall |
 | home-sweet-void-dialog | Home Sweet Void (Dialog) | Spoken & dialog | Visual experiment |
 | i-second-peggy-babcock | I Second Peggy Babcock | Cabaret & chamber | Episode 4 |
+| is-it-christmas-yet | Is It Christmas Yet | Dance & disco | Building cast |
 | just-a-sunday | Just a Sunday | Cabaret & chamber | Musical cutaway |
 | lace-waterfall | Lace Waterfall | Rock | Lace Waterfall |
 | les-ondes-courtes | Les Ondes Courtes | Pop & synth-pop | Episode 3 |
@@ -182,6 +185,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | pearls-in-the-ashtray | Pearls in the Ashtray | Jazz, lounge & torch | Musical cutaway |
 | pepperoni-or-margherita | Pepperoni or Margherita | Pop & synth-pop | Episode 3 |
 | permit-for-the-purple-light | Permit for the Purple Light | Jazz, lounge & torch | Episode 4 |
+| pigs-in-blankets | Pigs in Blankets | Techno & house | Musical cutaway |
 | porch-light-meridian | Porch Light Meridian | Ambient & downtempo | Episode 3 |
 | pull-the-cracker | Pull the Cracker | Techno & house | Musical cutaway |
 | quarter-to-seventy-five | Quarter to Seventy-Five | Ambient & downtempo | Episode 2 |
@@ -192,6 +196,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | said-and-left | Said and Left | Classical & chant | Building cast |
 | same-boat | Same Boat | Soul, funk & hip-hop | Musical cutaway |
 | same-sentence | Same Sentence | Classical & chant | Building cast |
+| say-cheese | Say Cheese | Techno & house | Musical cutaway |
 | second-sun | Second Sun | Rock | Lace Waterfall |
 | seoul-at-night | 서울의 밤 | Pop & synth-pop | Musical cutaway |
 | slide-between-stations | Slide Between Stations | Ambient & downtempo | EyeWash Station |
@@ -237,6 +242,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | well-fall | Well Fall | Metal | Visual experiment |
 | whatever-lets-us-be | Whatever Lets Us Be | Cabaret & chamber | Episode 1 |
 | which-came-first | Which Came First | Soul, funk & hip-hop | Musical cutaway |
+| who-cleans-the-vacuum | Who Cleans the Vacuum | Pop & synth-pop | Building cast |
 | yacht-guitar-orchestra | Yacht Guitar Orchestra | Folk, country & world | Musical cutaway |
 | zero-g-click | Zero-G Click | Techno & house | Night Side |
 

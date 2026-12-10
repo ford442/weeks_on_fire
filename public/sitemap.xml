@@ -101,6 +101,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/cant-stop-wont-move/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/catch-and-release/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -261,6 +266,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/hands-up/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/hanshaw-underscore/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -312,6 +322,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/i-second-peggy-babcock/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/is-it-christmas-yet/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -451,6 +466,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/pigs-in-blankets/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/porch-light-meridian/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -497,6 +517,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/same-sentence/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/say-cheese/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -726,6 +751,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/who-cleans-the-vacuum/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/yacht-guitar-orchestra/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -857,6 +887,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/call-forty-seven/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/cant-stop-wont-move/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1021,6 +1056,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/hands-up/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/hanshaw-underscore/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1072,6 +1112,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/i-second-peggy-babcock/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/is-it-christmas-yet/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1211,6 +1256,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/pigs-in-blankets/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/porch-light-meridian/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1257,6 +1307,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/same-sentence/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/say-cheese/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1482,6 +1537,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/which-came-first/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/who-cleans-the-vacuum/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -1,0 +1,26 @@
+{
+  "id": "bellows-knots",
+  "added": "2026-12-10",
+  "title": "Bellows Knots",
+  "medium": "unreal",
+  "runtime": "~6 minutes",
+  "durationSec": 360,
+  "aspect": "16:9",
+  "register": "paper garland, knot theory, 96 BPM",
+  "premise": "A paper accordion garland with its tail in its mouth ties itself into eight closed curves in turn (ring, spring, trefoil, cinquefoil, figure-eight weave, spirograph star, crown, Lissajous tangle), never stopping its crawl along itself and never tearing, because the bellows stretch wherever the knot needs more paper.",
+  "visual": "Warm dark with dust and a small amber lamp at the middle. A long concertina of 260 paper bellows, colours running round the spectrum along its length and drifting, a gilt collar on every second pleat and a six-pointed paper fan on every fourth. The fans open and close in a wave; the body swells in four travelling bulges on the beat.",
+  "motion": "Forty-five seconds a knot: thirteen seconds to retie, thirty-two to crawl round it. 0s ring, 45s spring, 90s trefoil, 135s cinquefoil, 180s figure-eight weave, 225s spirograph star, 270s crown, 315s Lissajous, 347–360s back to the ring. The pleats twist one way, then the other; from 225s the accordion squeeze travels hard along the body.",
+  "tags": [
+    "folding",
+    "accordion",
+    "knots",
+    "garland",
+    "torus-knot",
+    "lissajous",
+    "96-bpm",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Photoreal object still, 16:9, a long paper concertina garland tied in a trefoil knot and floating in warm darkness, bellows pleats in a rainbow gradient along its length, thin gilt collars between pleats, small six-pointed paper fans standing off it at intervals, a small amber lamp glowing at the centre of the knot, fine dust, three supporting figures: a stretch of pleats pulled long and thin, a stretch bunched tight, one fan half closed, 85mm, T2.8, fine grain, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. Each pleat sits on a blend of eight closed curves and is exactly as long as the gap to the next, so the body is continuous through every retie. The spring is a (1,9) torus coil; trefoil and cinquefoil are the (2,3) and (2,5) torus knots. No emitters (six-minute film), so it seeks fast. No audio; beat = t × 1.6.",
+  "agent": "claude-code"
+}

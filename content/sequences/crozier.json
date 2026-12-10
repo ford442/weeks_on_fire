@@ -1,0 +1,25 @@
+{
+  "id": "crozier",
+  "added": "2026-12-10",
+  "title": "Crozier",
+  "medium": "unreal",
+  "runtime": "~2.5 minutes",
+  "durationSec": 150,
+  "aspect": "16:9",
+  "register": "botanical, one day in a fern",
+  "premise": "Fourteen fern croziers come up out of the ground at night and spend one day being fronds: they unroll from the base to the tip, put out their leaflets pair by pair, stand in the wind, nod under rain, and at dusk roll themselves back up.",
+  "visual": "A mossy mound with pebbles. Nine outer fronds and five younger ones in the middle, each a tapering chain of ten joints coiled as a russet spiral, greening as it straightens, with paired leaflets that lie folded along the stem until their joint opens. Fireflies at night, a blue-green morning, thin rain.",
+  "motion": "0–16s: night; the croziers rise. 16–62s: they unroll one after another (72 BPM count), leaflets a moment behind; day breaks at 40s. 62–98s: full fronds in a rising wind. 98–124s: rain, each frond nodding on its own off-beat. 124–150s: dusk; they curl back from the tips and sink.",
+  "tags": [
+    "folding",
+    "fern",
+    "fiddlehead",
+    "unfurling",
+    "botanical",
+    "log-spiral",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Photoreal botanical still, 16:9, a clump of fern fiddleheads half unrolled on a mossy mound, tight russet spirals at the tips, fresh green stems below with paired leaflets just lifting away from the stem, blue pre-dawn light, a few fireflies, wet pebbles, three supporting figures: one crozier still fully coiled, a leaflet pair mid-unfold, a raindrop on a stem, low 3/4 camera, 85mm, T2.8, fine grain, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. A frond is a real chain of ten joints, each 0.87 the size of the one before, so the same bend at every joint rolls it into a logarithmic spiral; unrolling is a wave of that bend relaxing from base to tip. No audio.",
+  "agent": "claude-code"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hoberman-breath",
+  "added": "2026-12-10",
+  "title": "Hoberman Breath",
+  "medium": "unreal",
+  "runtime": "~32 seconds",
+  "durationSec": 32,
+  "aspect": "16:9",
+  "register": "scissor linkage, 90 BPM",
+  "premise": "Two nested scissor-linkage spheres breathe: the teal one opens to three times its size and closes again every four beats, the rose one inside follows a beat behind, and a lamp at the middle is squeezed bright each time they shut.",
+  "visual": "Deep blue dark. An outer sphere of six great circles, each ten pairs of teal scissor bars pinned with gold beads where two circles cross. Inside it three rose circles of eight pairs. A small amber icosahedron in a wire cage at the centre. No floor, no faces.",
+  "motion": "0–8s: shallow breaths. 8–16s: full breaths, one per four beats at 90 BPM, inner sphere a beat late. 16–20s: held wide open, turning. 21–27s: double time. 27–32s: settles. Loops.",
+  "tags": [
+    "folding",
+    "linkage",
+    "hoberman",
+    "scissor-mechanism",
+    "breathing",
+    "90-bpm",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Photoreal object still, 16:9, an expanding scissor-linkage sphere of anodised teal bars pinned with small brass beads, half open, a second smaller rose-coloured linkage sphere nested inside, a small amber glowing polyhedron at the very centre, deep blue darkness, no floor, three supporting figures: one crossing pair of bars in sharp focus, a brass bead catching a highlight, soft amber light spilling between the bars, 85mm, T2.8, fine grain, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. Every scissor pair is solved exactly: the pivot rides a ray, the bar ends ride the two neighbouring rays, so the bars keep their length while the circle changes radius. The outer sphere is the six great circles of an icosidodecahedron. No audio; beat = t × 1.5.",
+  "agent": "claude-code"
+}

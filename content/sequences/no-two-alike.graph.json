@@ -1,0 +1,2097 @@
+{
+  "vars": {
+    "beat": "t * 2",
+    "bar": "t / 2",
+    "kick": "exp(-fract(beat) * 5)",
+    "L": [
+      {
+        "t": 0,
+        "v": 0.42
+      },
+      {
+        "t": 6,
+        "v": 0.42,
+        "ease": "inOut"
+      },
+      {
+        "t": 10.5,
+        "v": 0.95
+      },
+      {
+        "t": 14,
+        "v": 0.95,
+        "ease": "inOut"
+      },
+      {
+        "t": 18.5,
+        "v": 1.2
+      },
+      {
+        "t": 22,
+        "v": 1.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 26.5,
+        "v": 1.38
+      },
+      {
+        "t": 30,
+        "v": 1.38,
+        "ease": "inOut"
+      },
+      {
+        "t": 34.5,
+        "v": 1.3
+      },
+      {
+        "t": 38,
+        "v": 1.3,
+        "ease": "inOut"
+      },
+      {
+        "t": 40,
+        "v": 0.42
+      }
+    ],
+    "W": [
+      {
+        "t": 0,
+        "v": 0.16
+      },
+      {
+        "t": 6,
+        "v": 0.16,
+        "ease": "inOut"
+      },
+      {
+        "t": 10.5,
+        "v": 0.2
+      },
+      {
+        "t": 14,
+        "v": 0.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 18.5,
+        "v": 0.07
+      },
+      {
+        "t": 22,
+        "v": 0.07,
+        "ease": "inOut"
+      },
+      {
+        "t": 26.5,
+        "v": 0.05
+      },
+      {
+        "t": 30,
+        "v": 0.05,
+        "ease": "inOut"
+      },
+      {
+        "t": 34.5,
+        "v": 0.04
+      },
+      {
+        "t": 38,
+        "v": 0.04,
+        "ease": "inOut"
+      },
+      {
+        "t": 40,
+        "v": 0.16
+      }
+    ],
+    "bl": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 6,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 10.5,
+        "v": 0.1
+      },
+      {
+        "t": 14,
+        "v": 0.1,
+        "ease": "inOut"
+      },
+      {
+        "t": 18.5,
+        "v": 0.46
+      },
+      {
+        "t": 22,
+        "v": 0.46,
+        "ease": "inOut"
+      },
+      {
+        "t": 26.5,
+        "v": 0.62
+      },
+      {
+        "t": 30,
+        "v": 0.62,
+        "ease": "inOut"
+      },
+      {
+        "t": 34.5,
+        "v": 0.3
+      },
+      {
+        "t": 38,
+        "v": 0.3,
+        "ease": "inOut"
+      },
+      {
+        "t": 40,
+        "v": 0
+      }
+    ],
+    "beta": [
+      {
+        "t": 0,
+        "v": 20
+      },
+      {
+        "t": 6,
+        "v": 20,
+        "ease": "inOut"
+      },
+      {
+        "t": 10.5,
+        "v": 60
+      },
+      {
+        "t": 14,
+        "v": 60,
+        "ease": "inOut"
+      },
+      {
+        "t": 18.5,
+        "v": 60
+      },
+      {
+        "t": 22,
+        "v": 60,
+        "ease": "inOut"
+      },
+      {
+        "t": 26.5,
+        "v": 60
+      },
+      {
+        "t": 30,
+        "v": 60,
+        "ease": "inOut"
+      },
+      {
+        "t": 34.5,
+        "v": 8
+      },
+      {
+        "t": 38,
+        "v": 8,
+        "ease": "inOut"
+      },
+      {
+        "t": 40,
+        "v": 20
+      }
+    ],
+    "tw": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 6,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 10.5,
+        "v": 0
+      },
+      {
+        "t": 14,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 18.5,
+        "v": 0.3
+      },
+      {
+        "t": 22,
+        "v": 0.3,
+        "ease": "inOut"
+      },
+      {
+        "t": 26.5,
+        "v": 1
+      },
+      {
+        "t": 30,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 34.5,
+        "v": 0
+      },
+      {
+        "t": 38,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 40,
+        "v": 0
+      }
+    ],
+    "cp": [
+      {
+        "t": 0,
+        "v": 0.5
+      },
+      {
+        "t": 6,
+        "v": 0.5,
+        "ease": "inOut"
+      },
+      {
+        "t": 10.5,
+        "v": 0.26
+      },
+      {
+        "t": 14,
+        "v": 0.26,
+        "ease": "inOut"
+      },
+      {
+        "t": 18.5,
+        "v": 0.16
+      },
+      {
+        "t": 22,
+        "v": 0.16,
+        "ease": "inOut"
+      },
+      {
+        "t": 26.5,
+        "v": 0.1
+      },
+      {
+        "t": 30,
+        "v": 0.1,
+        "ease": "inOut"
+      },
+      {
+        "t": 34.5,
+        "v": 0.12
+      },
+      {
+        "t": 38,
+        "v": 0.12,
+        "ease": "inOut"
+      },
+      {
+        "t": 40,
+        "v": 0.5
+      }
+    ],
+    "tp": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 6,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 10.5,
+        "v": 0.24
+      },
+      {
+        "t": 14,
+        "v": 0.24,
+        "ease": "inOut"
+      },
+      {
+        "t": 18.5,
+        "v": 0.07
+      },
+      {
+        "t": 22,
+        "v": 0.07,
+        "ease": "inOut"
+      },
+      {
+        "t": 26.5,
+        "v": 0.04
+      },
+      {
+        "t": 30,
+        "v": 0.04,
+        "ease": "inOut"
+      },
+      {
+        "t": 34.5,
+        "v": 0.16
+      },
+      {
+        "t": 38,
+        "v": 0.16,
+        "ease": "inOut"
+      },
+      {
+        "t": 40,
+        "v": 0
+      }
+    ],
+    "click": "30 * (floor(bar) + smoothstep(0, 0.3, fract(bar)))"
+  },
+  "camera": {
+    "type": "perspective",
+    "eye": [
+      "0.5 * sin(t * tau / 40)",
+      "0.2 * sin(t * tau / 20)",
+      "4.6 + 0.35 * L"
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "fov": 38,
+    "near": 0.05,
+    "far": 40
+  },
+  "environment": {
+    "background": [
+      0.02,
+      0.04,
+      0.09
+    ],
+    "lightDir": [
+      0.3,
+      0.5,
+      0.8
+    ],
+    "lightColor": [
+      0.95,
+      0.98,
+      1
+    ],
+    "ambient": [
+      0.2,
+      0.26,
+      0.38
+    ],
+    "fogDensity": 0.02,
+    "fogColor": [
+      0.02,
+      0.04,
+      0.09
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        0,
+        1.2
+      ],
+      "color": [
+        0.6,
+        0.8,
+        1
+      ],
+      "range": "2.5 + 1.5 * kick"
+    }
+  },
+  "nodes": [
+    {
+      "id": "snow",
+      "geometry": {
+        "type": "field",
+        "count": 700,
+        "vars": {
+          "sx": "hash(i * 1.37) * 14 - 7",
+          "sz": "hash(i * 2.91) * 9 - 7",
+          "sp": "0.25 + 0.4 * hash(i * 4.3)"
+        },
+        "position": [
+          "sx + 0.3 * sin(t * 0.7 + i)",
+          "4 - mod(hash(i * 7.7) * 8 + t * sp, 8)",
+          "sz"
+        ]
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          0.85,
+          0.92,
+          1
+        ],
+        "size": 3,
+        "alpha": 0.55
+      }
+    },
+    {
+      "id": "flake",
+      "rotation": [
+        "90 + 14 * sin(t * tau / 20)",
+        "click",
+        "16 * sin(t * tau / 13.33)"
+      ],
+      "scale": [
+        "1 + 0.03 * kick",
+        "1 + 0.03 * kick",
+        "1 + 0.03 * kick"
+      ]
+    },
+    {
+      "id": "hub",
+      "parent": "flake",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.05,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.8,
+          0.9,
+          1
+        ],
+        "emissive": [
+          0.22,
+          0.3,
+          0.42
+        ],
+        "shininess": 90
+      },
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "cp",
+        1,
+        "cp"
+      ]
+    },
+    {
+      "id": "hub2",
+      "parent": "flake",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.075,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.55,
+          0.75,
+          1
+        ],
+        "emissive": [
+          "0.15 + 0.4 * kick",
+          "0.25 + 0.4 * kick",
+          "0.5 + 0.4 * kick"
+        ],
+        "shininess": 90
+      },
+      "scale": [
+        "cp * 0.45",
+        1,
+        "cp * 0.45"
+      ]
+    },
+    {
+      "id": "arm",
+      "parent": "flake",
+      "rotation": [
+        0,
+        "i * 60",
+        0
+      ],
+      "instances": {
+        "count": 6
+      },
+      "vars": {
+        "sh": "0.9 + 0.1 * mod(i, 2)",
+        "sp": "0.25 * kick * hash(i + floor(beat) * 7.1)"
+      }
+    },
+    {
+      "id": "rib",
+      "parent": "arm",
+      "geometry": {
+        "type": "box",
+        "size": [
+          1,
+          0.035,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.72 * sh",
+          "0.86 * sh",
+          "1 * sh"
+        ],
+        "emissive": [
+          "0.216 + sp",
+          "0.258 + sp",
+          "0.3 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "L / 2"
+      ],
+      "scale": [
+        "W",
+        1,
+        "L"
+      ]
+    },
+    {
+      "id": "tip",
+      "parent": "arm",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.045,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.756 * sh",
+          "0.903 * sh",
+          "1.05 * sh"
+        ],
+        "emissive": [
+          "0.302 + sp",
+          "0.361 + sp",
+          "0.42 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "L"
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "0.02 + tp",
+        1,
+        "0.02 + tp"
+      ]
+    },
+    {
+      "id": "tipgem",
+      "parent": "arm",
+      "geometry": {
+        "type": "icosahedron",
+        "radius": 0.035
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "emissive": [
+          "0.4 + 0.6 * kick",
+          "0.4 + 0.6 * kick",
+          "0.4 + 0.6 * kick"
+        ],
+        "shininess": 120
+      },
+      "translation": [
+        0,
+        0,
+        "L + tp + 0.03"
+      ]
+    },
+    {
+      "id": "b0l",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        "0.26 * L"
+      ],
+      "rotation": [
+        0,
+        "1 * (beta + 4 * sin(beat * pi / 2 - 0))",
+        0
+      ],
+      "vars": {
+        "bl0l": "max(0.001, bl * 0.66 * (1 + 0.1 * sin(beat * pi / 2 - 0 * 1.2)))"
+      },
+      "visible": "bl > 0.004"
+    },
+    {
+      "id": "b0l-box",
+      "parent": "b0l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          1,
+          0.03,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.684 * sh",
+          "0.817 * sh",
+          "0.95 * sh"
+        ],
+        "emissive": [
+          "0.205 + sp",
+          "0.245 + sp",
+          "0.285 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl0l / 2"
+      ],
+      "scale": [
+        "0.014 + W * 0.3",
+        1,
+        "bl0l"
+      ]
+    },
+    {
+      "id": "b0l-cap",
+      "parent": "b0l",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.04,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.756 * sh",
+          "0.903 * sh",
+          "1.05 * sh"
+        ],
+        "emissive": [
+          "0.302 + sp",
+          "0.361 + sp",
+          "0.42 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl0l"
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "0.016 + tp * 0.45",
+        1,
+        "0.016 + tp * 0.45"
+      ]
+    },
+    {
+      "id": "b0r",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        "0.26 * L"
+      ],
+      "rotation": [
+        0,
+        "-1 * (beta + 4 * sin(beat * pi / 2 - 0))",
+        0
+      ],
+      "vars": {
+        "bl0r": "max(0.001, bl * 0.66 * (1 + 0.1 * sin(beat * pi / 2 - 0 * 1.2)))"
+      },
+      "visible": "bl > 0.004"
+    },
+    {
+      "id": "b0r-box",
+      "parent": "b0r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          1,
+          0.03,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.684 * sh",
+          "0.817 * sh",
+          "0.95 * sh"
+        ],
+        "emissive": [
+          "0.205 + sp",
+          "0.245 + sp",
+          "0.285 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl0r / 2"
+      ],
+      "scale": [
+        "0.014 + W * 0.3",
+        1,
+        "bl0r"
+      ]
+    },
+    {
+      "id": "b0r-cap",
+      "parent": "b0r",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.04,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.756 * sh",
+          "0.903 * sh",
+          "1.05 * sh"
+        ],
+        "emissive": [
+          "0.302 + sp",
+          "0.361 + sp",
+          "0.42 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl0r"
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "0.016 + tp * 0.45",
+        1,
+        "0.016 + tp * 0.45"
+      ]
+    },
+    {
+      "id": "b1l",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        "0.47 * L"
+      ],
+      "rotation": [
+        0,
+        "1 * (beta + 4 * sin(beat * pi / 2 - 1))",
+        0
+      ],
+      "vars": {
+        "bl1l": "max(0.001, bl * 1.0 * (1 + 0.1 * sin(beat * pi / 2 - 1 * 1.2)))"
+      },
+      "visible": "bl > 0.004"
+    },
+    {
+      "id": "b1l-box",
+      "parent": "b1l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          1,
+          0.03,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.684 * sh",
+          "0.817 * sh",
+          "0.95 * sh"
+        ],
+        "emissive": [
+          "0.205 + sp",
+          "0.245 + sp",
+          "0.285 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl1l / 2"
+      ],
+      "scale": [
+        "0.014 + W * 0.3",
+        1,
+        "bl1l"
+      ]
+    },
+    {
+      "id": "b1l-cap",
+      "parent": "b1l",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.04,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.756 * sh",
+          "0.903 * sh",
+          "1.05 * sh"
+        ],
+        "emissive": [
+          "0.302 + sp",
+          "0.361 + sp",
+          "0.42 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl1l"
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "0.016 + tp * 0.45",
+        1,
+        "0.016 + tp * 0.45"
+      ]
+    },
+    {
+      "id": "b1l-t0a",
+      "parent": "b1l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "0.182 * bl1l * tw",
+        0,
+        "bl1l * (0.45 + 0.105 * tw)"
+      ],
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl1l * 0.42 * tw)"
+      ]
+    },
+    {
+      "id": "b1l-t0b",
+      "parent": "b1l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "-0.182 * bl1l * tw",
+        0,
+        "bl1l * (0.45 + 0.105 * tw)"
+      ],
+      "rotation": [
+        0,
+        -60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl1l * 0.42 * tw)"
+      ]
+    },
+    {
+      "id": "b1l-t1a",
+      "parent": "b1l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "0.121 * bl1l * tw",
+        0,
+        "bl1l * (0.72 + 0.07 * tw)"
+      ],
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl1l * 0.28 * tw)"
+      ]
+    },
+    {
+      "id": "b1l-t1b",
+      "parent": "b1l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "-0.121 * bl1l * tw",
+        0,
+        "bl1l * (0.72 + 0.07 * tw)"
+      ],
+      "rotation": [
+        0,
+        -60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl1l * 0.28 * tw)"
+      ]
+    },
+    {
+      "id": "b1r",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        "0.47 * L"
+      ],
+      "rotation": [
+        0,
+        "-1 * (beta + 4 * sin(beat * pi / 2 - 1))",
+        0
+      ],
+      "vars": {
+        "bl1r": "max(0.001, bl * 1.0 * (1 + 0.1 * sin(beat * pi / 2 - 1 * 1.2)))"
+      },
+      "visible": "bl > 0.004"
+    },
+    {
+      "id": "b1r-box",
+      "parent": "b1r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          1,
+          0.03,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.684 * sh",
+          "0.817 * sh",
+          "0.95 * sh"
+        ],
+        "emissive": [
+          "0.205 + sp",
+          "0.245 + sp",
+          "0.285 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl1r / 2"
+      ],
+      "scale": [
+        "0.014 + W * 0.3",
+        1,
+        "bl1r"
+      ]
+    },
+    {
+      "id": "b1r-cap",
+      "parent": "b1r",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.04,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.756 * sh",
+          "0.903 * sh",
+          "1.05 * sh"
+        ],
+        "emissive": [
+          "0.302 + sp",
+          "0.361 + sp",
+          "0.42 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl1r"
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "0.016 + tp * 0.45",
+        1,
+        "0.016 + tp * 0.45"
+      ]
+    },
+    {
+      "id": "b1r-t0a",
+      "parent": "b1r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "0.182 * bl1r * tw",
+        0,
+        "bl1r * (0.45 + 0.105 * tw)"
+      ],
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl1r * 0.42 * tw)"
+      ]
+    },
+    {
+      "id": "b1r-t0b",
+      "parent": "b1r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "-0.182 * bl1r * tw",
+        0,
+        "bl1r * (0.45 + 0.105 * tw)"
+      ],
+      "rotation": [
+        0,
+        -60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl1r * 0.42 * tw)"
+      ]
+    },
+    {
+      "id": "b1r-t1a",
+      "parent": "b1r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "0.121 * bl1r * tw",
+        0,
+        "bl1r * (0.72 + 0.07 * tw)"
+      ],
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl1r * 0.28 * tw)"
+      ]
+    },
+    {
+      "id": "b1r-t1b",
+      "parent": "b1r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "-0.121 * bl1r * tw",
+        0,
+        "bl1r * (0.72 + 0.07 * tw)"
+      ],
+      "rotation": [
+        0,
+        -60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl1r * 0.28 * tw)"
+      ]
+    },
+    {
+      "id": "b2l",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        "0.68 * L"
+      ],
+      "rotation": [
+        0,
+        "1 * (beta + 4 * sin(beat * pi / 2 - 2))",
+        0
+      ],
+      "vars": {
+        "bl2l": "max(0.001, bl * 0.72 * (1 + 0.1 * sin(beat * pi / 2 - 2 * 1.2)))"
+      },
+      "visible": "bl > 0.004"
+    },
+    {
+      "id": "b2l-box",
+      "parent": "b2l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          1,
+          0.03,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.684 * sh",
+          "0.817 * sh",
+          "0.95 * sh"
+        ],
+        "emissive": [
+          "0.205 + sp",
+          "0.245 + sp",
+          "0.285 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl2l / 2"
+      ],
+      "scale": [
+        "0.014 + W * 0.3",
+        1,
+        "bl2l"
+      ]
+    },
+    {
+      "id": "b2l-cap",
+      "parent": "b2l",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.04,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.756 * sh",
+          "0.903 * sh",
+          "1.05 * sh"
+        ],
+        "emissive": [
+          "0.302 + sp",
+          "0.361 + sp",
+          "0.42 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl2l"
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "0.016 + tp * 0.45",
+        1,
+        "0.016 + tp * 0.45"
+      ]
+    },
+    {
+      "id": "b2l-t0a",
+      "parent": "b2l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "0.182 * bl2l * tw",
+        0,
+        "bl2l * (0.45 + 0.105 * tw)"
+      ],
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl2l * 0.42 * tw)"
+      ]
+    },
+    {
+      "id": "b2l-t0b",
+      "parent": "b2l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "-0.182 * bl2l * tw",
+        0,
+        "bl2l * (0.45 + 0.105 * tw)"
+      ],
+      "rotation": [
+        0,
+        -60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl2l * 0.42 * tw)"
+      ]
+    },
+    {
+      "id": "b2l-t1a",
+      "parent": "b2l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "0.121 * bl2l * tw",
+        0,
+        "bl2l * (0.72 + 0.07 * tw)"
+      ],
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl2l * 0.28 * tw)"
+      ]
+    },
+    {
+      "id": "b2l-t1b",
+      "parent": "b2l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "-0.121 * bl2l * tw",
+        0,
+        "bl2l * (0.72 + 0.07 * tw)"
+      ],
+      "rotation": [
+        0,
+        -60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl2l * 0.28 * tw)"
+      ]
+    },
+    {
+      "id": "b2r",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        "0.68 * L"
+      ],
+      "rotation": [
+        0,
+        "-1 * (beta + 4 * sin(beat * pi / 2 - 2))",
+        0
+      ],
+      "vars": {
+        "bl2r": "max(0.001, bl * 0.72 * (1 + 0.1 * sin(beat * pi / 2 - 2 * 1.2)))"
+      },
+      "visible": "bl > 0.004"
+    },
+    {
+      "id": "b2r-box",
+      "parent": "b2r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          1,
+          0.03,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.684 * sh",
+          "0.817 * sh",
+          "0.95 * sh"
+        ],
+        "emissive": [
+          "0.205 + sp",
+          "0.245 + sp",
+          "0.285 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl2r / 2"
+      ],
+      "scale": [
+        "0.014 + W * 0.3",
+        1,
+        "bl2r"
+      ]
+    },
+    {
+      "id": "b2r-cap",
+      "parent": "b2r",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.04,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.756 * sh",
+          "0.903 * sh",
+          "1.05 * sh"
+        ],
+        "emissive": [
+          "0.302 + sp",
+          "0.361 + sp",
+          "0.42 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl2r"
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "0.016 + tp * 0.45",
+        1,
+        "0.016 + tp * 0.45"
+      ]
+    },
+    {
+      "id": "b2r-t0a",
+      "parent": "b2r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "0.182 * bl2r * tw",
+        0,
+        "bl2r * (0.45 + 0.105 * tw)"
+      ],
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl2r * 0.42 * tw)"
+      ]
+    },
+    {
+      "id": "b2r-t0b",
+      "parent": "b2r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "-0.182 * bl2r * tw",
+        0,
+        "bl2r * (0.45 + 0.105 * tw)"
+      ],
+      "rotation": [
+        0,
+        -60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl2r * 0.42 * tw)"
+      ]
+    },
+    {
+      "id": "b2r-t1a",
+      "parent": "b2r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "0.121 * bl2r * tw",
+        0,
+        "bl2r * (0.72 + 0.07 * tw)"
+      ],
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl2r * 0.28 * tw)"
+      ]
+    },
+    {
+      "id": "b2r-t1b",
+      "parent": "b2r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.012,
+          0.026,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.648 * sh",
+          "0.774 * sh",
+          "0.9 * sh"
+        ],
+        "emissive": [
+          "0.194 + sp",
+          "0.232 + sp",
+          "0.27 + sp"
+        ],
+        "shininess": 90
+      },
+      "visible": "tw > 0.02",
+      "translation": [
+        "-0.121 * bl2r * tw",
+        0,
+        "bl2r * (0.72 + 0.07 * tw)"
+      ],
+      "rotation": [
+        0,
+        -60,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        "max(0.001, bl2r * 0.28 * tw)"
+      ]
+    },
+    {
+      "id": "b3l",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        "0.87 * L"
+      ],
+      "rotation": [
+        0,
+        "1 * (beta + 4 * sin(beat * pi / 2 - 3))",
+        0
+      ],
+      "vars": {
+        "bl3l": "max(0.001, bl * 0.36 * (1 + 0.1 * sin(beat * pi / 2 - 3 * 1.2)))"
+      },
+      "visible": "bl > 0.004"
+    },
+    {
+      "id": "b3l-box",
+      "parent": "b3l",
+      "geometry": {
+        "type": "box",
+        "size": [
+          1,
+          0.03,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.684 * sh",
+          "0.817 * sh",
+          "0.95 * sh"
+        ],
+        "emissive": [
+          "0.205 + sp",
+          "0.245 + sp",
+          "0.285 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl3l / 2"
+      ],
+      "scale": [
+        "0.014 + W * 0.3",
+        1,
+        "bl3l"
+      ]
+    },
+    {
+      "id": "b3l-cap",
+      "parent": "b3l",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.04,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.756 * sh",
+          "0.903 * sh",
+          "1.05 * sh"
+        ],
+        "emissive": [
+          "0.302 + sp",
+          "0.361 + sp",
+          "0.42 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl3l"
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "0.016 + tp * 0.45",
+        1,
+        "0.016 + tp * 0.45"
+      ]
+    },
+    {
+      "id": "b3r",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        "0.87 * L"
+      ],
+      "rotation": [
+        0,
+        "-1 * (beta + 4 * sin(beat * pi / 2 - 3))",
+        0
+      ],
+      "vars": {
+        "bl3r": "max(0.001, bl * 0.36 * (1 + 0.1 * sin(beat * pi / 2 - 3 * 1.2)))"
+      },
+      "visible": "bl > 0.004"
+    },
+    {
+      "id": "b3r-box",
+      "parent": "b3r",
+      "geometry": {
+        "type": "box",
+        "size": [
+          1,
+          0.03,
+          1
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.684 * sh",
+          "0.817 * sh",
+          "0.95 * sh"
+        ],
+        "emissive": [
+          "0.205 + sp",
+          "0.245 + sp",
+          "0.285 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl3r / 2"
+      ],
+      "scale": [
+        "0.014 + W * 0.3",
+        1,
+        "bl3r"
+      ]
+    },
+    {
+      "id": "b3r-cap",
+      "parent": "b3r",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 1,
+        "height": 0.04,
+        "radial": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.756 * sh",
+          "0.903 * sh",
+          "1.05 * sh"
+        ],
+        "emissive": [
+          "0.302 + sp",
+          "0.361 + sp",
+          "0.42 + sp"
+        ],
+        "shininess": 90
+      },
+      "translation": [
+        0,
+        0,
+        "bl3r"
+      ],
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "scale": [
+        "0.016 + tp * 0.45",
+        1,
+        "0.016 + tp * 0.45"
+      ]
+    }
+  ],
+  "loop": {
+    "inSec": 0,
+    "outSec": 40
+  },
+  "markers": [
+    {
+      "t": 0.01,
+      "label": "hexagonal plate"
+    },
+    {
+      "t": 6,
+      "label": "arms push out: stellar plate"
+    },
+    {
+      "t": 14,
+      "label": "branches swing open: stellar dendrite"
+    },
+    {
+      "t": 22,
+      "label": "twigs: fern"
+    },
+    {
+      "t": 30,
+      "label": "branches fold in: capped needles"
+    },
+    {
+      "t": 38,
+      "label": "back to the plate"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.5,
+      "radius": 0.85
+    }
+  }
+}

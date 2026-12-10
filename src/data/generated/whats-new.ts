@@ -19,6 +19,20 @@ export interface WhatsNewEntry {
 /** Newest first. */
 export const whatsNew: WhatsNewEntry[] = [
   {
+    kind: "sequence",
+    id: "bellows-knots",
+    title: "Bellows Knots",
+    blurb: "A paper accordion garland with its tail in its mouth ties itself into eight closed curves in turn (ring, spring…",
+    added: "2026-12-10",
+  },
+  {
+    kind: "sequence",
+    id: "crozier",
+    title: "Crozier",
+    blurb: "Fourteen fern croziers come up out of the ground at night and spend one day being fronds: they unroll from the base to…",
+    added: "2026-12-10",
+  },
+  {
     kind: "song",
     id: "cant-stop-wont-move",
     title: "Can't Stop, Won't Move",
@@ -31,20 +45,6 @@ export const whatsNew: WhatsNewEntry[] = [
     title: "Hands Up",
     blurb: "Lace Waterfall headline a beach festival at sunset.",
     added: "2026-12-10",
-  },
-  {
-    kind: "sequence",
-    id: "honeycomb-lantern",
-    title: "Honeycomb Lantern",
-    blurb: "A hanging paper decoration starts as a flat disc, clicks open like a fan into a ball, weaves its rings, folds them…",
-    added: "2026-12-09",
-  },
-  {
-    kind: "sequence",
-    id: "paper-lotus",
-    title: "Paper Lotus",
-    blurb: "A paper lotus of twenty-eight hinged petals folds open, pleats itself like a fan, lies flat as a star, and folds shut…",
-    added: "2026-12-09",
   },
   {
     kind: "suggestion",

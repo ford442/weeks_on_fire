@@ -1,0 +1,805 @@
+{
+  "vars": {
+    "beat": "t * 1.6",
+    "kick": "exp(-fract(beat) * 5)",
+    "w0": [
+      {
+        "t": 0,
+        "v": 1
+      },
+      {
+        "t": 45,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 58,
+        "v": 0
+      },
+      {
+        "t": 347,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 360,
+        "v": 1
+      }
+    ],
+    "w1": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 45,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 58,
+        "v": 1
+      },
+      {
+        "t": 90,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 103,
+        "v": 0
+      }
+    ],
+    "w2": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 90,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 103,
+        "v": 1
+      },
+      {
+        "t": 135,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 148,
+        "v": 0
+      }
+    ],
+    "w3": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 135,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 148,
+        "v": 1
+      },
+      {
+        "t": 180,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 193,
+        "v": 0
+      }
+    ],
+    "w4": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 180,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 193,
+        "v": 1
+      },
+      {
+        "t": 225,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 238,
+        "v": 0
+      }
+    ],
+    "w5": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 225,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 238,
+        "v": 1
+      },
+      {
+        "t": 270,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 283,
+        "v": 0
+      }
+    ],
+    "w6": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 270,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 283,
+        "v": 1
+      },
+      {
+        "t": 315,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 328,
+        "v": 0
+      }
+    ],
+    "w7": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 315,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 328,
+        "v": 1
+      },
+      {
+        "t": 347,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 360,
+        "v": 0
+      }
+    ],
+    "cover": [
+      {
+        "t": 0,
+        "v": 0.985
+      },
+      {
+        "t": 45,
+        "v": 0.985,
+        "ease": "inOut"
+      },
+      {
+        "t": 58,
+        "v": 0.9
+      },
+      {
+        "t": 135,
+        "v": 0.82,
+        "ease": "inOut"
+      },
+      {
+        "t": 180,
+        "v": 0.93
+      },
+      {
+        "t": 270,
+        "v": 0.985
+      },
+      {
+        "t": 315,
+        "v": 0.8,
+        "ease": "inOut"
+      },
+      {
+        "t": 347,
+        "v": 0.985
+      },
+      {
+        "t": 360,
+        "v": 0.985
+      }
+    ],
+    "flow": "t / 60",
+    "twist": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 20,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 40,
+        "v": 9
+      },
+      {
+        "t": 90,
+        "v": 9,
+        "ease": "inOut"
+      },
+      {
+        "t": 110,
+        "v": -14
+      },
+      {
+        "t": 180,
+        "v": -14,
+        "ease": "inOut"
+      },
+      {
+        "t": 200,
+        "v": 22
+      },
+      {
+        "t": 270,
+        "v": 22,
+        "ease": "inOut"
+      },
+      {
+        "t": 290,
+        "v": 6
+      },
+      {
+        "t": 340,
+        "v": 6,
+        "ease": "inOut"
+      },
+      {
+        "t": 360,
+        "v": 0
+      }
+    ],
+    "squeeze": [
+      {
+        "t": 0,
+        "v": 0.15
+      },
+      {
+        "t": 45,
+        "v": 0.15,
+        "ease": "inOut"
+      },
+      {
+        "t": 60,
+        "v": 0.5
+      },
+      {
+        "t": 225,
+        "v": 0.5,
+        "ease": "inOut"
+      },
+      {
+        "t": 240,
+        "v": 0.9
+      },
+      {
+        "t": 300,
+        "v": 0.9,
+        "ease": "inOut"
+      },
+      {
+        "t": 330,
+        "v": 0.15
+      },
+      {
+        "t": 360,
+        "v": 0.15
+      }
+    ],
+    "fan": [
+      {
+        "t": 0,
+        "v": 0.2
+      },
+      {
+        "t": 10,
+        "v": 0.2,
+        "ease": "inOut"
+      },
+      {
+        "t": 24,
+        "v": 1
+      },
+      {
+        "t": 100,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 112,
+        "v": 0.3
+      },
+      {
+        "t": 135,
+        "v": 0.3,
+        "ease": "inOut"
+      },
+      {
+        "t": 150,
+        "v": 1
+      },
+      {
+        "t": 330,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 352,
+        "v": 0.2
+      },
+      {
+        "t": 360,
+        "v": 0.2
+      }
+    ]
+  },
+  "camera": {
+    "type": "orbit",
+    "radius": "5.6 + 0.7 * sin(t * tau / 90)",
+    "height": "1.6 + 2.2 * sin(t * tau / 72)",
+    "angle": "t * 4",
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "fov": 40,
+    "near": 0.05,
+    "far": 50
+  },
+  "environment": {
+    "background": [
+      0.05,
+      0.03,
+      0.045
+    ],
+    "lightDir": [
+      0.4,
+      0.8,
+      0.4
+    ],
+    "lightColor": [
+      1,
+      0.95,
+      0.9
+    ],
+    "ambient": [
+      0.26,
+      0.24,
+      0.27
+    ],
+    "fogDensity": 0.014,
+    "fogColor": [
+      0.05,
+      0.03,
+      0.045
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        1,
+        0.75,
+        0.45
+      ],
+      "range": "2.6 + 0.8 * kick"
+    }
+  },
+  "nodes": [
+    {
+      "id": "dust",
+      "geometry": {
+        "type": "points",
+        "count": 600,
+        "radius": [
+          4,
+          11
+        ],
+        "seed": 21
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          1,
+          0.85,
+          0.7
+        ],
+        "size": 2,
+        "alpha": 0.4
+      },
+      "spin": [
+        0,
+        1.5,
+        0
+      ]
+    },
+    {
+      "id": "lamp",
+      "geometry": {
+        "type": "icosahedron",
+        "radius": 0.1
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.8,
+          0.5
+        ],
+        "glow": 1.5
+      },
+      "scale": [
+        "1 + 0.4 * kick",
+        "1 + 0.4 * kick",
+        "1 + 0.4 * kick"
+      ],
+      "spin": [
+        30,
+        40,
+        0
+      ]
+    },
+    {
+      "id": "seg",
+      "instances": {
+        "count": 260
+      },
+      "vars": {
+        "f": "i / n",
+        "uu": "flow + cover * (f + squeeze * 0.012 * sin(tau * (5 * f - t / 6)))",
+        "a0": "tau * uu",
+        "a1": "tau * (uu + cover / n)",
+        "Px0": "w0 > 0 ? w0 * (1.6 * cos(a0)) : 0",
+        "Py0": "w0 > 0 ? w0 * (0.12 * sin(3 * a0)) : 0",
+        "Pz0": "w0 > 0 ? w0 * (1.6 * sin(a0)) : 0",
+        "Px1": "w1 > 0 ? w1 * ((1.45 + 0.3 * cos(9 * a0)) * cos(a0)) : 0",
+        "Py1": "w1 > 0 ? w1 * (0.3 * sin(9 * a0)) : 0",
+        "Pz1": "w1 > 0 ? w1 * ((1.45 + 0.3 * cos(9 * a0)) * sin(a0)) : 0",
+        "Px2": "w2 > 0 ? w2 * (0.56 * (2 + cos(3 * a0)) * cos(2 * a0)) : 0",
+        "Py2": "w2 > 0 ? w2 * (0.62 * sin(3 * a0)) : 0",
+        "Pz2": "w2 > 0 ? w2 * (0.56 * (2 + cos(3 * a0)) * sin(2 * a0)) : 0",
+        "Px3": "w3 > 0 ? w3 * (0.58 * (2 + 0.75 * cos(5 * a0)) * cos(2 * a0)) : 0",
+        "Py3": "w3 > 0 ? w3 * (0.5 * sin(5 * a0)) : 0",
+        "Pz3": "w3 > 0 ? w3 * (0.58 * (2 + 0.75 * cos(5 * a0)) * sin(2 * a0)) : 0",
+        "Px4": "w4 > 0 ? w4 * (0.55 * (2 + cos(2 * a0)) * cos(3 * a0)) : 0",
+        "Py4": "w4 > 0 ? w4 * (0.7 * sin(4 * a0)) : 0",
+        "Pz4": "w4 > 0 ? w4 * (0.55 * (2 + cos(2 * a0)) * sin(3 * a0)) : 0",
+        "Px5": "w5 > 0 ? w5 * (1.05 * (cos(a0) + 0.6 * cos(4 * a0))) : 0",
+        "Py5": "w5 > 0 ? w5 * (0.3 * sin(5 * a0)) : 0",
+        "Pz5": "w5 > 0 ? w5 * (1.05 * (sin(a0) - 0.6 * sin(4 * a0))) : 0",
+        "Px6": "w6 > 0 ? w6 * (1.6 * cos(0.95 * sin(4 * a0)) * cos(a0)) : 0",
+        "Py6": "w6 > 0 ? w6 * (1.6 * sin(0.95 * sin(4 * a0))) : 0",
+        "Pz6": "w6 > 0 ? w6 * (1.6 * cos(0.95 * sin(4 * a0)) * sin(a0)) : 0",
+        "Px7": "w7 > 0 ? w7 * (1.5 * sin(3 * a0 + 0.3)) : 0",
+        "Py7": "w7 > 0 ? w7 * (1.1 * sin(2 * a0 + 0.9)) : 0",
+        "Pz7": "w7 > 0 ? w7 * (1.5 * sin(5 * a0)) : 0",
+        "Px": "Px0 + Px1 + Px2 + Px3 + Px4 + Px5 + Px6 + Px7",
+        "Py": "Py0 + Py1 + Py2 + Py3 + Py4 + Py5 + Py6 + Py7",
+        "Pz": "Pz0 + Pz1 + Pz2 + Pz3 + Pz4 + Pz5 + Pz6 + Pz7",
+        "Qx0": "w0 > 0 ? w0 * (1.6 * cos(a1)) : 0",
+        "Qy0": "w0 > 0 ? w0 * (0.12 * sin(3 * a1)) : 0",
+        "Qz0": "w0 > 0 ? w0 * (1.6 * sin(a1)) : 0",
+        "Qx1": "w1 > 0 ? w1 * ((1.45 + 0.3 * cos(9 * a1)) * cos(a1)) : 0",
+        "Qy1": "w1 > 0 ? w1 * (0.3 * sin(9 * a1)) : 0",
+        "Qz1": "w1 > 0 ? w1 * ((1.45 + 0.3 * cos(9 * a1)) * sin(a1)) : 0",
+        "Qx2": "w2 > 0 ? w2 * (0.56 * (2 + cos(3 * a1)) * cos(2 * a1)) : 0",
+        "Qy2": "w2 > 0 ? w2 * (0.62 * sin(3 * a1)) : 0",
+        "Qz2": "w2 > 0 ? w2 * (0.56 * (2 + cos(3 * a1)) * sin(2 * a1)) : 0",
+        "Qx3": "w3 > 0 ? w3 * (0.58 * (2 + 0.75 * cos(5 * a1)) * cos(2 * a1)) : 0",
+        "Qy3": "w3 > 0 ? w3 * (0.5 * sin(5 * a1)) : 0",
+        "Qz3": "w3 > 0 ? w3 * (0.58 * (2 + 0.75 * cos(5 * a1)) * sin(2 * a1)) : 0",
+        "Qx4": "w4 > 0 ? w4 * (0.55 * (2 + cos(2 * a1)) * cos(3 * a1)) : 0",
+        "Qy4": "w4 > 0 ? w4 * (0.7 * sin(4 * a1)) : 0",
+        "Qz4": "w4 > 0 ? w4 * (0.55 * (2 + cos(2 * a1)) * sin(3 * a1)) : 0",
+        "Qx5": "w5 > 0 ? w5 * (1.05 * (cos(a1) + 0.6 * cos(4 * a1))) : 0",
+        "Qy5": "w5 > 0 ? w5 * (0.3 * sin(5 * a1)) : 0",
+        "Qz5": "w5 > 0 ? w5 * (1.05 * (sin(a1) - 0.6 * sin(4 * a1))) : 0",
+        "Qx6": "w6 > 0 ? w6 * (1.6 * cos(0.95 * sin(4 * a1)) * cos(a1)) : 0",
+        "Qy6": "w6 > 0 ? w6 * (1.6 * sin(0.95 * sin(4 * a1))) : 0",
+        "Qz6": "w6 > 0 ? w6 * (1.6 * cos(0.95 * sin(4 * a1)) * sin(a1)) : 0",
+        "Qx7": "w7 > 0 ? w7 * (1.5 * sin(3 * a1 + 0.3)) : 0",
+        "Qy7": "w7 > 0 ? w7 * (1.1 * sin(2 * a1 + 0.9)) : 0",
+        "Qz7": "w7 > 0 ? w7 * (1.5 * sin(5 * a1)) : 0",
+        "Qx": "Qx0 + Qx1 + Qx2 + Qx3 + Qx4 + Qx5 + Qx6 + Qx7",
+        "Qy": "Qy0 + Qy1 + Qy2 + Qy3 + Qy4 + Qy5 + Qy6 + Qy7",
+        "Qz": "Qz0 + Qz1 + Qz2 + Qz3 + Qz4 + Qz5 + Qz6 + Qz7",
+        "dx": "Qx - Px",
+        "dy": "Qy - Py",
+        "dz": "Qz - Pz",
+        "ds": "max(0.0005, sqrt(dx * dx + dy * dy + dz * dz))",
+        "taper": "pow(sin(pi * clamp(f * 0.96 + 0.02, 0, 1)), 0.45)",
+        "pulse": "1 + 0.22 * sin(tau * (4 * f - beat / 4)) + 0.1 * kick",
+        "rr": "0.17 * taper * pulse",
+        "hue": "f * 1.5 + t / 45"
+      },
+      "translation": [
+        "Px",
+        "Py",
+        "Pz"
+      ],
+      "rotation": [
+        "deg(atan2(-dy, dz))",
+        "deg(asin(clamp(dx / ds, -1, 1)))",
+        "i * twist"
+      ]
+    },
+    {
+      "id": "bellows",
+      "parent": "seg",
+      "geometry": {
+        "type": "lathe",
+        "segments": 12,
+        "profile": [
+          [
+            0.35,
+            0
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            0.35,
+            1
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.9 * (0.55 + 0.45 * cos(tau * (hue + 0))) * (0.8 + 0.2 * mod(i, 2))",
+          "0.9 * (0.55 + 0.45 * cos(tau * (hue + 0.33))) * (0.8 + 0.2 * mod(i, 2))",
+          "0.9 * (0.55 + 0.45 * cos(tau * (hue + 0.67))) * (0.8 + 0.2 * mod(i, 2))"
+        ],
+        "glow": 0.22,
+        "shininess": 24
+      },
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "scale": [
+        "rr",
+        "ds",
+        "rr"
+      ]
+    },
+    {
+      "id": "collar",
+      "parent": "seg",
+      "geometry": {
+        "type": "torus",
+        "major": 1,
+        "minor": 0.09,
+        "majorSeg": 16,
+        "minorSeg": 6
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.82,
+          0.35
+        ],
+        "glow": 0.35,
+        "shininess": 60
+      },
+      "translation": [
+        0,
+        0,
+        "ds * 0.5"
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "scale": [
+        "rr * 1.02",
+        "rr * 1.02",
+        "rr * 1.02"
+      ],
+      "visible": "mod(i, 2) < 1"
+    },
+    {
+      "id": "fin0",
+      "parent": "seg",
+      "geometry": {
+        "type": "box",
+        "size": [
+          2.9,
+          0.16,
+          0.012
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "1.0 * (0.55 + 0.45 * cos(tau * (hue + 0.5)))",
+          "1.0 * (0.55 + 0.45 * cos(tau * (hue + 0.8300000000000001)))",
+          "1.0 * (0.55 + 0.45 * cos(tau * (hue + 1.17)))"
+        ],
+        "glow": 0.3,
+        "shininess": 30
+      },
+      "translation": [
+        0,
+        0,
+        "ds * 0.5"
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        "rr * (0.4 + 0.6 * fan * (0.6 + 0.4 * sin(tau * (3 * f + beat / 8))))",
+        "rr",
+        1
+      ],
+      "visible": "mod(i, 4) < 1"
+    },
+    {
+      "id": "fin1",
+      "parent": "seg",
+      "geometry": {
+        "type": "box",
+        "size": [
+          2.9,
+          0.16,
+          0.012
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "1.0 * (0.55 + 0.45 * cos(tau * (hue + 0.5)))",
+          "1.0 * (0.55 + 0.45 * cos(tau * (hue + 0.8300000000000001)))",
+          "1.0 * (0.55 + 0.45 * cos(tau * (hue + 1.17)))"
+        ],
+        "glow": 0.3,
+        "shininess": 30
+      },
+      "translation": [
+        0,
+        0,
+        "ds * 0.5"
+      ],
+      "rotation": [
+        0,
+        0,
+        60
+      ],
+      "scale": [
+        "rr * (0.4 + 0.6 * fan * (0.6 + 0.4 * sin(tau * (3 * f + beat / 8))))",
+        "rr",
+        1
+      ],
+      "visible": "mod(i, 4) < 1"
+    },
+    {
+      "id": "fin2",
+      "parent": "seg",
+      "geometry": {
+        "type": "box",
+        "size": [
+          2.9,
+          0.16,
+          0.012
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "1.0 * (0.55 + 0.45 * cos(tau * (hue + 0.5)))",
+          "1.0 * (0.55 + 0.45 * cos(tau * (hue + 0.8300000000000001)))",
+          "1.0 * (0.55 + 0.45 * cos(tau * (hue + 1.17)))"
+        ],
+        "glow": 0.3,
+        "shininess": 30
+      },
+      "translation": [
+        0,
+        0,
+        "ds * 0.5"
+      ],
+      "rotation": [
+        0,
+        0,
+        120
+      ],
+      "scale": [
+        "rr * (0.4 + 0.6 * fan * (0.6 + 0.4 * sin(tau * (3 * f + beat / 8))))",
+        "rr",
+        1
+      ],
+      "visible": "mod(i, 4) < 1"
+    }
+  ],
+  "markers": [
+    {
+      "t": 0.01,
+      "label": "I. ring, tail in mouth"
+    },
+    {
+      "t": 45,
+      "label": "II. winds into a spring of nine coils"
+    },
+    {
+      "t": 90,
+      "label": "III. trefoil knot"
+    },
+    {
+      "t": 135,
+      "label": "IV. cinquefoil knot"
+    },
+    {
+      "t": 180,
+      "label": "V. figure-eight weave"
+    },
+    {
+      "t": 225,
+      "label": "VI. spirograph star; the bellows squeeze hardest"
+    },
+    {
+      "t": 270,
+      "label": "VII. crown on a sphere"
+    },
+    {
+      "t": 315,
+      "label": "VIII. Lissajous tangle"
+    },
+    {
+      "t": 347,
+      "label": "back to the ring"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.45,
+      "radius": 0.88
+    }
+  }
+}

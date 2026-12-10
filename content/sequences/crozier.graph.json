@@ -1,0 +1,2085 @@
+{
+  "vars": {
+    "beat": "t * 1.2",
+    "kick": "exp(-fract(beat) * 4)",
+    "rise": [
+      {
+        "t": 0,
+        "v": 0.12
+      },
+      {
+        "t": 3,
+        "v": 0.12,
+        "ease": "inOut"
+      },
+      {
+        "t": 20,
+        "v": 1
+      },
+      {
+        "t": 132,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 150,
+        "v": 0.12
+      }
+    ],
+    "U": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 16,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 62,
+        "v": 1
+      },
+      {
+        "t": 124,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 147,
+        "v": 0
+      },
+      {
+        "t": 150,
+        "v": 0
+      }
+    ],
+    "wind": [
+      {
+        "t": 0,
+        "v": 0.2
+      },
+      {
+        "t": 60,
+        "v": 0.3,
+        "ease": "inOut"
+      },
+      {
+        "t": 72,
+        "v": 1
+      },
+      {
+        "t": 96,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 104,
+        "v": 0.25
+      },
+      {
+        "t": 150,
+        "v": 0.2
+      }
+    ],
+    "rain": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 98,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 103,
+        "v": 1
+      },
+      {
+        "t": 120,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 126,
+        "v": 0
+      },
+      {
+        "t": 150,
+        "v": 0
+      }
+    ],
+    "day0": [
+      {
+        "t": 0,
+        "v": 0
+      },
+      {
+        "t": 40,
+        "v": 0,
+        "ease": "inOut"
+      },
+      {
+        "t": 72,
+        "v": 1
+      },
+      {
+        "t": 112,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t": 138,
+        "v": 0
+      },
+      {
+        "t": 150,
+        "v": 0
+      }
+    ],
+    "day": "day0",
+    "dl": "0.62 + 0.38 * day"
+  },
+  "camera": {
+    "type": "orbit",
+    "radius": "3.3 + 1.3 * rise * U - 0.5 * (1 - rise)",
+    "height": "0.7 + 1.2 * U + 0.3 * sin(t * tau / 50)",
+    "angle": "t * 2.4 + 20",
+    "target": [
+      0,
+      "0.3 + 0.55 * rise + 0.25 * U",
+      0
+    ],
+    "fov": 40,
+    "near": 0.05,
+    "far": 40
+  },
+  "environment": {
+    "background": [
+      "0.02 + 0.2 * day",
+      "0.035 + 0.3 * day",
+      "0.07 + 0.22 * day"
+    ],
+    "lightDir": [
+      "0.5 - 0.3 * day",
+      "0.6 + 0.3 * day",
+      0.5
+    ],
+    "lightColor": [
+      "0.55 + 0.45 * day",
+      "0.65 + 0.3 * day",
+      "0.9 - 0.1 * day"
+    ],
+    "ambient": [
+      "0.12 + 0.2 * day",
+      "0.16 + 0.22 * day",
+      "0.22 + 0.1 * day"
+    ],
+    "fogDensity": "0.03 + 0.025 * rain",
+    "fogColor": [
+      "0.02 + 0.2 * day",
+      "0.035 + 0.3 * day",
+      "0.07 + 0.22 * day"
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        0.5,
+        0
+      ],
+      "color": [
+        0.6,
+        1,
+        0.5
+      ],
+      "range": "(1 - day) * (1.4 + 0.4 * kick)"
+    }
+  },
+  "nodes": [
+    {
+      "id": "ground",
+      "geometry": {
+        "type": "lathe",
+        "segments": 40,
+        "profile": [
+          [
+            0,
+            -0.25
+          ],
+          [
+            3.2,
+            -0.25
+          ],
+          [
+            3,
+            -0.02
+          ],
+          [
+            1.2,
+            0.03
+          ],
+          [
+            0,
+            0.06
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.1,
+          0.11,
+          0.07
+        ],
+        "emissive": [
+          0.01,
+          0.012,
+          0.008
+        ],
+        "shininess": 4
+      }
+    },
+    {
+      "id": "pebble",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.09,
+        "lat": 8,
+        "long": 10
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "0.22 + 0.1 * hash(i)",
+          "0.22 + 0.08 * hash(i * 3)",
+          0.2
+        ],
+        "shininess": 20
+      },
+      "instances": {
+        "count": 40,
+        "layout": "ring",
+        "radius": 1.9,
+        "jitter": [
+          0.9,
+          0,
+          0.9
+        ],
+        "seed": 4
+      },
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        "0.6 + hash(i * 5)",
+        "0.35 + 0.3 * hash(i * 7)",
+        "0.6 + hash(i * 9)"
+      ]
+    },
+    {
+      "id": "crown",
+      "geometry": {
+        "type": "lathe",
+        "segments": 14,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.2,
+            0.02
+          ],
+          [
+            0.24,
+            0.12
+          ],
+          [
+            0.16,
+            0.24
+          ],
+          [
+            0,
+            0.28
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.5,
+          0.27,
+          0.12
+        ],
+        "glow": 0.12,
+        "shininess": 6
+      }
+    },
+    {
+      "id": "fireflies",
+      "geometry": {
+        "type": "field",
+        "count": 46,
+        "vars": {
+          "fa": "hash(i * 2.1) * tau + t * (0.1 + 0.2 * hash(i))",
+          "fr": "0.8 + 1.8 * hash(i * 3.7)"
+        },
+        "position": [
+          "cos(fa) * fr",
+          "0.25 + 1.3 * hash(i * 5.3) + 0.25 * sin(t * 0.8 + i)",
+          "sin(fa) * fr"
+        ]
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          0.85,
+          1,
+          0.4
+        ],
+        "size": 7,
+        "alpha": "(1 - day) * 0.8 * (0.5 + 0.5 * sin(t * 1.7))"
+      }
+    },
+    {
+      "id": "raindrops",
+      "geometry": {
+        "type": "field",
+        "count": 500,
+        "vars": {
+          "rx": "hash(i * 1.37) * 8 - 4",
+          "rz": "hash(i * 2.91) * 8 - 4"
+        },
+        "position": [
+          "rx",
+          "5 - mod(hash(i * 7.7) * 6 + t * (4 + 2 * hash(i)), 6)",
+          "rz"
+        ]
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          0.75,
+          0.9,
+          1
+        ],
+        "size": 2.5,
+        "alpha": "rain * 0.7"
+      }
+    },
+    {
+      "id": "frond",
+      "instances": {
+        "count": 14
+      },
+      "vars": {
+        "inner": "step(9, i)",
+        "ord": "inner > 0 ? 0.62 + 0.07 * (i - 9) : mod(i * 4, 9) * 0.06",
+        "Ui": "smoothstep(0, 1, clamp((U - ord * 0.55) / 0.42, 0, 1))",
+        "ph": "i * 2.4",
+        "sway": "wind * sin(t * 1.3 + ph) + 0.4 * wind * sin(t * 2.9 + ph * 1.7)",
+        "nod": "rain * exp(-fract(beat / 2 + hash(i * 3.1)) * 3.5)"
+      },
+      "translation": [
+        "sin(rad(inner > 0 ? i * 72 + 20 : i * 40)) * (inner > 0 ? 0.07 : 0.17)",
+        0.1,
+        "cos(rad(inner > 0 ? i * 72 + 20 : i * 40)) * (inner > 0 ? 0.07 : 0.17)"
+      ],
+      "rotation": [
+        "(inner > 0 ? 13 : 36) * (0.3 + 0.7 * Ui) + 3 * sway",
+        "inner > 0 ? i * 72 + 20 : i * 40",
+        "2.5 * sway"
+      ],
+      "scale": [
+        "rise * (inner > 0 ? 0.66 : 1 - 0.12 * hash(i * 9.1))",
+        "rise * (inner > 0 ? 0.66 : 1 - 0.12 * hash(i * 9.1))",
+        "rise * (inner > 0 ? 0.66 : 1 - 0.12 * hash(i * 9.1))"
+      ]
+    },
+    {
+      "id": "j0",
+      "parent": "frond",
+      "vars": {
+        "c0": "1 - smoothstep(0, 0.3, Ui)",
+        "o0": "smoothstep(0.135, 0.45, Ui)",
+        "sr0": "mix(0.1, 0.5, c0 * 0.85) * dl",
+        "sg0": "mix(0.3, 0.27, c0 * 0.85) * dl",
+        "sb0": "mix(0.1, 0.12, c0 * 0.85) * dl",
+        "px0": "-18 * (1 - o0) + 10 * nod",
+        "py0": "25 * (1 - o0)",
+        "pz0": "6 + 66 * o0 + 5 * sway + 4 * kick * rain"
+      },
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        "0 * c0 + 5 * (1 - c0) + 1.2 * sway * (1 - c0) + 1.4 * nod",
+        0,
+        "0 * sway * (1 - c0)"
+      ]
+    },
+    {
+      "id": "s0",
+      "parent": "j0",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr0",
+          "sg0",
+          "sb0"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "j1",
+      "parent": "j0",
+      "vars": {
+        "c1": "1 - smoothstep(0.07, 0.37, Ui)",
+        "o1": "smoothstep(0.205, 0.52, Ui)",
+        "sr1": "mix(0.144, 0.5, c1 * 0.85) * dl",
+        "sg1": "mix(0.353, 0.27, c1 * 0.85) * dl",
+        "sb1": "mix(0.111, 0.12, c1 * 0.85) * dl",
+        "px1": "-18 * (1 - o1) + 10 * nod",
+        "py1": "25 * (1 - o1)",
+        "pz1": "6 + 66 * o1 + 5 * sway + 4 * kick * rain",
+        "lr1": "mix(0.173, 0.42, c1 * 0.8) * dl",
+        "lg1": "mix(0.458, 0.28, c1 * 0.8) * dl",
+        "lb1": "mix(0.129, 0.1, c1 * 0.8) * dl"
+      },
+      "translation": [
+        0,
+        0.4,
+        0
+      ],
+      "rotation": [
+        "58 * c1 + 5.9 * (1 - c1) + 1.45 * sway * (1 - c1) + 1.7 * nod",
+        0,
+        "0.5 * sway * (1 - c1)"
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "s1",
+      "parent": "j1",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr1",
+          "sg1",
+          "sb1"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "p1l",
+      "parent": "j1",
+      "translation": [
+        0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px1",
+        "1 * py1",
+        "-1 * pz1"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o1",
+        "0.25 + 0.75 * o1",
+        "0.25 + 0.75 * o1"
+      ]
+    },
+    {
+      "id": "p1lb",
+      "parent": "p1l",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr1",
+          "lg1",
+          "lb1"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "p1r",
+      "parent": "j1",
+      "translation": [
+        -0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px1",
+        "-1 * py1",
+        "1 * pz1"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o1",
+        "0.25 + 0.75 * o1",
+        "0.25 + 0.75 * o1"
+      ]
+    },
+    {
+      "id": "p1rb",
+      "parent": "p1r",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr1",
+          "lg1",
+          "lb1"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "j2",
+      "parent": "j1",
+      "vars": {
+        "c2": "1 - smoothstep(0.14, 0.44, Ui)",
+        "o2": "smoothstep(0.275, 0.59, Ui)",
+        "sr2": "mix(0.189, 0.5, c2 * 0.85) * dl",
+        "sg2": "mix(0.407, 0.27, c2 * 0.85) * dl",
+        "sb2": "mix(0.122, 0.12, c2 * 0.85) * dl",
+        "px2": "-18 * (1 - o2) + 10 * nod",
+        "py2": "25 * (1 - o2)",
+        "pz2": "6 + 66 * o2 + 5 * sway + 4 * kick * rain",
+        "lr2": "mix(0.207, 0.42, c2 * 0.8) * dl",
+        "lg2": "mix(0.496, 0.28, c2 * 0.8) * dl",
+        "lb2": "mix(0.138, 0.1, c2 * 0.8) * dl"
+      },
+      "translation": [
+        0,
+        0.4,
+        0
+      ],
+      "rotation": [
+        "58 * c2 + 6.8 * (1 - c2) + 1.7 * sway * (1 - c2) + 2 * nod",
+        0,
+        "1 * sway * (1 - c2)"
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "s2",
+      "parent": "j2",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr2",
+          "sg2",
+          "sb2"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "p2l",
+      "parent": "j2",
+      "translation": [
+        0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px2",
+        "1 * py2",
+        "-1 * pz2"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o2",
+        "0.25 + 0.75 * o2",
+        "0.25 + 0.75 * o2"
+      ]
+    },
+    {
+      "id": "p2lb",
+      "parent": "p2l",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr2",
+          "lg2",
+          "lb2"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "p2r",
+      "parent": "j2",
+      "translation": [
+        -0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px2",
+        "-1 * py2",
+        "1 * pz2"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o2",
+        "0.25 + 0.75 * o2",
+        "0.25 + 0.75 * o2"
+      ]
+    },
+    {
+      "id": "p2rb",
+      "parent": "p2r",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr2",
+          "lg2",
+          "lb2"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "j3",
+      "parent": "j2",
+      "vars": {
+        "c3": "1 - smoothstep(0.21, 0.51, Ui)",
+        "o3": "smoothstep(0.345, 0.66, Ui)",
+        "sr3": "mix(0.233, 0.5, c3 * 0.85) * dl",
+        "sg3": "mix(0.46, 0.27, c3 * 0.85) * dl",
+        "sb3": "mix(0.133, 0.12, c3 * 0.85) * dl",
+        "px3": "-18 * (1 - o3) + 10 * nod",
+        "py3": "25 * (1 - o3)",
+        "pz3": "6 + 66 * o3 + 5 * sway + 4 * kick * rain",
+        "lr3": "mix(0.24, 0.42, c3 * 0.8) * dl",
+        "lg3": "mix(0.533, 0.28, c3 * 0.8) * dl",
+        "lb3": "mix(0.147, 0.1, c3 * 0.8) * dl"
+      },
+      "translation": [
+        0,
+        0.4,
+        0
+      ],
+      "rotation": [
+        "58 * c3 + 7.7 * (1 - c3) + 1.95 * sway * (1 - c3) + 2.3 * nod",
+        0,
+        "1.5 * sway * (1 - c3)"
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "s3",
+      "parent": "j3",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr3",
+          "sg3",
+          "sb3"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "p3l",
+      "parent": "j3",
+      "translation": [
+        0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px3",
+        "1 * py3",
+        "-1 * pz3"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o3",
+        "0.25 + 0.75 * o3",
+        "0.25 + 0.75 * o3"
+      ]
+    },
+    {
+      "id": "p3lb",
+      "parent": "p3l",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr3",
+          "lg3",
+          "lb3"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "p3r",
+      "parent": "j3",
+      "translation": [
+        -0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px3",
+        "-1 * py3",
+        "1 * pz3"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o3",
+        "0.25 + 0.75 * o3",
+        "0.25 + 0.75 * o3"
+      ]
+    },
+    {
+      "id": "p3rb",
+      "parent": "p3r",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr3",
+          "lg3",
+          "lb3"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "j4",
+      "parent": "j3",
+      "vars": {
+        "c4": "1 - smoothstep(0.28, 0.58, Ui)",
+        "o4": "smoothstep(0.415, 0.73, Ui)",
+        "sr4": "mix(0.278, 0.5, c4 * 0.85) * dl",
+        "sg4": "mix(0.513, 0.27, c4 * 0.85) * dl",
+        "sb4": "mix(0.144, 0.12, c4 * 0.85) * dl",
+        "px4": "-18 * (1 - o4) + 10 * nod",
+        "py4": "25 * (1 - o4)",
+        "pz4": "6 + 66 * o4 + 5 * sway + 4 * kick * rain",
+        "lr4": "mix(0.273, 0.42, c4 * 0.8) * dl",
+        "lg4": "mix(0.571, 0.28, c4 * 0.8) * dl",
+        "lb4": "mix(0.156, 0.1, c4 * 0.8) * dl"
+      },
+      "translation": [
+        0,
+        0.4,
+        0
+      ],
+      "rotation": [
+        "58 * c4 + 8.6 * (1 - c4) + 2.2 * sway * (1 - c4) + 2.6 * nod",
+        0,
+        "2 * sway * (1 - c4)"
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "s4",
+      "parent": "j4",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr4",
+          "sg4",
+          "sb4"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "p4l",
+      "parent": "j4",
+      "translation": [
+        0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px4",
+        "1 * py4",
+        "-1 * pz4"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o4",
+        "0.25 + 0.75 * o4",
+        "0.25 + 0.75 * o4"
+      ]
+    },
+    {
+      "id": "p4lb",
+      "parent": "p4l",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr4",
+          "lg4",
+          "lb4"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "p4r",
+      "parent": "j4",
+      "translation": [
+        -0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px4",
+        "-1 * py4",
+        "1 * pz4"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o4",
+        "0.25 + 0.75 * o4",
+        "0.25 + 0.75 * o4"
+      ]
+    },
+    {
+      "id": "p4rb",
+      "parent": "p4r",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr4",
+          "lg4",
+          "lb4"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "j5",
+      "parent": "j4",
+      "vars": {
+        "c5": "1 - smoothstep(0.35, 0.65, Ui)",
+        "o5": "smoothstep(0.485, 0.8, Ui)",
+        "sr5": "mix(0.322, 0.5, c5 * 0.85) * dl",
+        "sg5": "mix(0.567, 0.27, c5 * 0.85) * dl",
+        "sb5": "mix(0.156, 0.12, c5 * 0.85) * dl",
+        "px5": "-18 * (1 - o5) + 10 * nod",
+        "py5": "25 * (1 - o5)",
+        "pz5": "6 + 66 * o5 + 5 * sway + 4 * kick * rain",
+        "lr5": "mix(0.307, 0.42, c5 * 0.8) * dl",
+        "lg5": "mix(0.609, 0.28, c5 * 0.8) * dl",
+        "lb5": "mix(0.164, 0.1, c5 * 0.8) * dl"
+      },
+      "translation": [
+        0,
+        0.4,
+        0
+      ],
+      "rotation": [
+        "58 * c5 + 9.5 * (1 - c5) + 2.45 * sway * (1 - c5) + 2.9 * nod",
+        0,
+        "2.5 * sway * (1 - c5)"
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "s5",
+      "parent": "j5",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr5",
+          "sg5",
+          "sb5"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "p5l",
+      "parent": "j5",
+      "translation": [
+        0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px5",
+        "1 * py5",
+        "-1 * pz5"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o5",
+        "0.25 + 0.75 * o5",
+        "0.25 + 0.75 * o5"
+      ]
+    },
+    {
+      "id": "p5lb",
+      "parent": "p5l",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr5",
+          "lg5",
+          "lb5"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "p5r",
+      "parent": "j5",
+      "translation": [
+        -0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px5",
+        "-1 * py5",
+        "1 * pz5"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o5",
+        "0.25 + 0.75 * o5",
+        "0.25 + 0.75 * o5"
+      ]
+    },
+    {
+      "id": "p5rb",
+      "parent": "p5r",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr5",
+          "lg5",
+          "lb5"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "j6",
+      "parent": "j5",
+      "vars": {
+        "c6": "1 - smoothstep(0.42, 0.72, Ui)",
+        "o6": "smoothstep(0.555, 0.87, Ui)",
+        "sr6": "mix(0.367, 0.5, c6 * 0.85) * dl",
+        "sg6": "mix(0.62, 0.27, c6 * 0.85) * dl",
+        "sb6": "mix(0.167, 0.12, c6 * 0.85) * dl",
+        "px6": "-18 * (1 - o6) + 10 * nod",
+        "py6": "25 * (1 - o6)",
+        "pz6": "6 + 66 * o6 + 5 * sway + 4 * kick * rain",
+        "lr6": "mix(0.34, 0.42, c6 * 0.8) * dl",
+        "lg6": "mix(0.647, 0.28, c6 * 0.8) * dl",
+        "lb6": "mix(0.173, 0.1, c6 * 0.8) * dl"
+      },
+      "translation": [
+        0,
+        0.4,
+        0
+      ],
+      "rotation": [
+        "58 * c6 + 10.4 * (1 - c6) + 2.7 * sway * (1 - c6) + 3.2 * nod",
+        0,
+        "3 * sway * (1 - c6)"
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "s6",
+      "parent": "j6",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr6",
+          "sg6",
+          "sb6"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "p6l",
+      "parent": "j6",
+      "translation": [
+        0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px6",
+        "1 * py6",
+        "-1 * pz6"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o6",
+        "0.25 + 0.75 * o6",
+        "0.25 + 0.75 * o6"
+      ]
+    },
+    {
+      "id": "p6lb",
+      "parent": "p6l",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr6",
+          "lg6",
+          "lb6"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "p6r",
+      "parent": "j6",
+      "translation": [
+        -0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px6",
+        "-1 * py6",
+        "1 * pz6"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o6",
+        "0.25 + 0.75 * o6",
+        "0.25 + 0.75 * o6"
+      ]
+    },
+    {
+      "id": "p6rb",
+      "parent": "p6r",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr6",
+          "lg6",
+          "lb6"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "j7",
+      "parent": "j6",
+      "vars": {
+        "c7": "1 - smoothstep(0.49, 0.79, Ui)",
+        "o7": "smoothstep(0.625, 0.94, Ui)",
+        "sr7": "mix(0.411, 0.5, c7 * 0.85) * dl",
+        "sg7": "mix(0.673, 0.27, c7 * 0.85) * dl",
+        "sb7": "mix(0.178, 0.12, c7 * 0.85) * dl",
+        "px7": "-18 * (1 - o7) + 10 * nod",
+        "py7": "25 * (1 - o7)",
+        "pz7": "6 + 66 * o7 + 5 * sway + 4 * kick * rain",
+        "lr7": "mix(0.373, 0.42, c7 * 0.8) * dl",
+        "lg7": "mix(0.684, 0.28, c7 * 0.8) * dl",
+        "lb7": "mix(0.182, 0.1, c7 * 0.8) * dl"
+      },
+      "translation": [
+        0,
+        0.4,
+        0
+      ],
+      "rotation": [
+        "58 * c7 + 11.3 * (1 - c7) + 2.95 * sway * (1 - c7) + 3.5 * nod",
+        0,
+        "3.5 * sway * (1 - c7)"
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "s7",
+      "parent": "j7",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr7",
+          "sg7",
+          "sb7"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "p7l",
+      "parent": "j7",
+      "translation": [
+        0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px7",
+        "1 * py7",
+        "-1 * pz7"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o7",
+        "0.25 + 0.75 * o7",
+        "0.25 + 0.75 * o7"
+      ]
+    },
+    {
+      "id": "p7lb",
+      "parent": "p7l",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr7",
+          "lg7",
+          "lb7"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "p7r",
+      "parent": "j7",
+      "translation": [
+        -0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px7",
+        "-1 * py7",
+        "1 * pz7"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o7",
+        "0.25 + 0.75 * o7",
+        "0.25 + 0.75 * o7"
+      ]
+    },
+    {
+      "id": "p7rb",
+      "parent": "p7r",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr7",
+          "lg7",
+          "lb7"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "j8",
+      "parent": "j7",
+      "vars": {
+        "c8": "1 - smoothstep(0.56, 0.86, Ui)",
+        "o8": "smoothstep(0.695, 1.01, Ui)",
+        "sr8": "mix(0.456, 0.5, c8 * 0.85) * dl",
+        "sg8": "mix(0.727, 0.27, c8 * 0.85) * dl",
+        "sb8": "mix(0.189, 0.12, c8 * 0.85) * dl",
+        "px8": "-18 * (1 - o8) + 10 * nod",
+        "py8": "25 * (1 - o8)",
+        "pz8": "6 + 66 * o8 + 5 * sway + 4 * kick * rain",
+        "lr8": "mix(0.407, 0.42, c8 * 0.8) * dl",
+        "lg8": "mix(0.722, 0.28, c8 * 0.8) * dl",
+        "lb8": "mix(0.191, 0.1, c8 * 0.8) * dl"
+      },
+      "translation": [
+        0,
+        0.4,
+        0
+      ],
+      "rotation": [
+        "58 * c8 + 12.2 * (1 - c8) + 3.2 * sway * (1 - c8) + 3.8 * nod",
+        0,
+        "4 * sway * (1 - c8)"
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "s8",
+      "parent": "j8",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr8",
+          "sg8",
+          "sb8"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "p8l",
+      "parent": "j8",
+      "translation": [
+        0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px8",
+        "1 * py8",
+        "-1 * pz8"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o8",
+        "0.25 + 0.75 * o8",
+        "0.25 + 0.75 * o8"
+      ]
+    },
+    {
+      "id": "p8lb",
+      "parent": "p8l",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr8",
+          "lg8",
+          "lb8"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "p8r",
+      "parent": "j8",
+      "translation": [
+        -0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px8",
+        "-1 * py8",
+        "1 * pz8"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o8",
+        "0.25 + 0.75 * o8",
+        "0.25 + 0.75 * o8"
+      ]
+    },
+    {
+      "id": "p8rb",
+      "parent": "p8r",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr8",
+          "lg8",
+          "lb8"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "j9",
+      "parent": "j8",
+      "vars": {
+        "c9": "1 - smoothstep(0.63, 0.93, Ui)",
+        "o9": "smoothstep(0.765, 1.08, Ui)",
+        "sr9": "mix(0.5, 0.5, c9 * 0.85) * dl",
+        "sg9": "mix(0.78, 0.27, c9 * 0.85) * dl",
+        "sb9": "mix(0.2, 0.12, c9 * 0.85) * dl",
+        "px9": "-18 * (1 - o9) + 10 * nod",
+        "py9": "25 * (1 - o9)",
+        "pz9": "6 + 66 * o9 + 5 * sway + 4 * kick * rain",
+        "lr9": "mix(0.44, 0.42, c9 * 0.8) * dl",
+        "lg9": "mix(0.76, 0.28, c9 * 0.8) * dl",
+        "lb9": "mix(0.2, 0.1, c9 * 0.8) * dl"
+      },
+      "translation": [
+        0,
+        0.4,
+        0
+      ],
+      "rotation": [
+        "58 * c9 + 13.1 * (1 - c9) + 3.45 * sway * (1 - c9) + 4.1 * nod",
+        0,
+        "4.5 * sway * (1 - c9)"
+      ],
+      "scale": [
+        0.87,
+        0.87,
+        0.87
+      ]
+    },
+    {
+      "id": "s9",
+      "parent": "j9",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.042,
+        "height": 0.415,
+        "radial": 7
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "sr9",
+          "sg9",
+          "sb9"
+        ],
+        "glow": 0.15,
+        "shininess": 8
+      },
+      "translation": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    {
+      "id": "p9l",
+      "parent": "j9",
+      "translation": [
+        0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px9",
+        "1 * py9",
+        "-1 * pz9"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o9",
+        "0.25 + 0.75 * o9",
+        "0.25 + 0.75 * o9"
+      ]
+    },
+    {
+      "id": "p9lb",
+      "parent": "p9l",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr9",
+          "lg9",
+          "lb9"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    },
+    {
+      "id": "p9r",
+      "parent": "j9",
+      "translation": [
+        -0.02,
+        0.22,
+        0
+      ],
+      "rotation": [
+        "px9",
+        "-1 * py9",
+        "1 * pz9"
+      ],
+      "scale": [
+        "0.25 + 0.75 * o9",
+        "0.25 + 0.75 * o9",
+        "0.25 + 0.75 * o9"
+      ]
+    },
+    {
+      "id": "p9rb",
+      "parent": "p9r",
+      "geometry": {
+        "type": "lathe",
+        "segments": 8,
+        "profile": [
+          [
+            0,
+            0
+          ],
+          [
+            0.11,
+            0.22
+          ],
+          [
+            0.08,
+            0.6
+          ],
+          [
+            0,
+            0.9
+          ]
+        ]
+      },
+      "material": {
+        "kind": "lit",
+        "color": [
+          "lr9",
+          "lg9",
+          "lb9"
+        ],
+        "glow": 0.14,
+        "shininess": 14
+      },
+      "scale": [
+        1,
+        1,
+        0.14
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "t": 3,
+      "label": "croziers push up"
+    },
+    {
+      "t": 16,
+      "label": "the first frond unrolls from the base"
+    },
+    {
+      "t": 40,
+      "label": "dawn"
+    },
+    {
+      "t": 62,
+      "label": "all open"
+    },
+    {
+      "t": 72,
+      "label": "wind"
+    },
+    {
+      "t": 98,
+      "label": "rain: the fronds nod in turn"
+    },
+    {
+      "t": 124,
+      "label": "dusk; they roll back up from the tips"
+    },
+    {
+      "t": 147,
+      "label": "croziers"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.45,
+      "radius": 0.88
+    }
+  }
+}

@@ -606,6 +606,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/magical-mystery-of-girl-kissin-girls/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/monster-mash-finale/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1361,6 +1366,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/magical-mystery-of-girl-kissin-girls/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/monster-mash-finale/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1831,6 +1841,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/hoberman-breath/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/sequences/rubber-hose-errand/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1842,6 +1857,16 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/sequences/honeycomb-lantern/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/five-nets/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/no-two-alike/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1862,6 +1887,21 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/sequences/screen-door-recessional/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/crozier/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/herrnhut-star/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/bellows-knots/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

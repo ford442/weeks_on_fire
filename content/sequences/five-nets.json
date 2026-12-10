@@ -1,0 +1,25 @@
+{
+  "id": "five-nets",
+  "added": "2026-12-10",
+  "title": "Five Nets",
+  "medium": "unreal",
+  "runtime": "~40 seconds",
+  "durationSec": 40,
+  "aspect": "16:9",
+  "register": "paper geometry, 120 BPM",
+  "premise": "The five Platonic solids take turns: each lies flat as a paper net, folds itself shut along every hinge, tumbles once to show it closed, and unfolds to make room for the next.",
+  "visual": "Slate dark with dust. Stiff paper faces: a vermilion tetrahedron, a moss cube, a cream octahedron, a violet dodecahedron, a teal icosahedron. Every face hangs off its neighbour on a real hinge, so the closed solids are exact.",
+  "motion": "Eight seconds a solid at 120 BPM. 0–3.6s: the net folds from the middle outward, ring by ring. 3.6–5.4s: closed, tumbling, seams breathing open a hair on each beat. 5.4–7.4s: unfolds. Then the next: tetrahedron, cube, octahedron, dodecahedron, icosahedron. Loops.",
+  "tags": [
+    "folding",
+    "polyhedra",
+    "platonic-solids",
+    "nets",
+    "hinges",
+    "120-bpm",
+    "no-faces"
+  ],
+  "grokImaginePrompt": "Photoreal object still, 16:9, a teal paper icosahedron half folded from its flat net, twenty stiff triangular faces on creased hinges, slate-dark studio, fine dust in the air, warm key light from upper right, three supporting figures: one flap still lying flat, a crease catching light, a soft shadow inside the open shell, 85mm, T2.8, fine grain, Grok Imagine style",
+  "notes": "In-hub sequence is procedural WebGL. Each net is a spanning tree of the solid found by folding it in the generator and checking that the vertices close; every hinge turns by 180° minus the dihedral angle. No audio; beat = t × 2.",
+  "agent": "claude-code"
+}

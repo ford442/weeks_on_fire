@@ -2,11 +2,11 @@
 id: magical-mystery-of-girl-kissin-girls
 title: The Magical Mystery of Girl Kissin' Girls
 added: 2026-12-07
-genre: "Psychedelic pop × synth-pop"
-subgenre: "1967 wonder filed as procedure"
+genre: "Pop & synth-pop"
+subgenre: "Psychedelic pop × synth-pop; 1967 wonder filed as procedure"
 description: After Lillith cures Rubella's three-day hiccups with one kiss (the way she'd fix a fuse), the hiccups leave and travel the town. Rubella files it under medical; Lillith under magic. Neither rules. First on-screen kiss between the building pair; spends Rubella's bible beat once, late.
-episode: "late building-cast"
-slot: "after the cure scene"
+episode: "building"
+slot: "late; after the cure scene"
 tags: [psychedelic, synth-pop, rubella, lillith, kiss, hiccups, forty-seven, kid-silly]
 instrumental: false
 audioFile: null

@@ -11,6 +11,7 @@ notes: "Owner script: Much Ado About Nothing 3.1 'The Gulling of Beatrice', the 
 # Script — Much Ado About Nothing 3.1, "The Gulling of Beatrice"
 
 **Follows:** the "Double, Double" song (58s cold open) → transition → this scene. `links: double-double`
+**Production bible:** [`much-ado-production-bible.md`](much-ado-production-bible.md) (history, setting, wardrobe, prop calibration, per-segment visual detail, open decisions on the reel choice).
 **For:** the Visual Gag Writer / Script Editor agent, or Claude Code, to turn into paste-ready Grok Imagine prompts.
 **Source text:** Much Ado About Nothing, public domain. The real lines, trimmed.
 **Premise:** Hero and Ursula stage a fake conversation so that Beatrice, hiding in the arbor, overhears that Benedick loves her. In the play they're meant to overact for their eavesdropper. Here they deliver the "passionate" speeches completely flat, while Madelin's hiding bush creeps closer on every line.

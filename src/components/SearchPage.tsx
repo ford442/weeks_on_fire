@@ -1,13 +1,15 @@
-import { useMemo } from 'react';
+import { useDeferredValue, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { Search } from 'lucide-react';
 
 import { useUrlParam } from '../hooks/useUrlState';
+import { useWindowedList } from '../hooks/useWindowedList';
 import { pluralize } from '../lib/plural';
 import { SEARCH_TYPES, SEARCH_TYPE_LABELS, hubSearch, type SearchDocType } from '../lib/siteSearch';
 import { searchPath } from '../routes/paths';
 
 import FilterChip from './FilterChip';
+import WindowedListMore from './WindowedListMore';
 
 const allValue = 'all';
 const RESULT_LIMIT = 200;
@@ -24,17 +26,24 @@ export default function SearchPage() {
     ...SEARCH_TYPES,
   ]);
 
-  const counts = useMemo(() => hubSearch().countByType(query), [query]);
+  const deferredQuery = useDeferredValue(query);
+  const deferredType = useDeferredValue(type);
+  const counts = useMemo(() => hubSearch().countByType(deferredQuery), [deferredQuery]);
   const results = useMemo(
     () =>
-      hubSearch().search(query, {
+      hubSearch().search(deferredQuery, {
         limit: RESULT_LIMIT,
-        ...(type === allValue ? {} : { type }),
+        ...(deferredType === allValue ? {} : { type: deferredType }),
       }),
-    [query, type],
+    [deferredQuery, deferredType],
+  );
+  const { setListElement, ...pageWindow } = useWindowedList(
+    results.length,
+    0,
+    JSON.stringify([deferredQuery, deferredType]),
   );
   const total = Object.values(counts).reduce((sum, count) => sum + count, 0);
-  const hasQuery = query.trim().length > 0;
+  const hasQuery = deferredQuery.trim().length > 0;
 
   return (
     <section className="mx-auto max-w-5xl space-y-5 px-4 py-6 sm:px-6 lg:px-8">
@@ -73,9 +82,9 @@ export default function SearchPage() {
       {hasQuery ? (
         <p className="text-sm text-zinc-400" aria-live="polite">
           {results.length === 0
-            ? `Nothing matches “${query.trim()}”${type === allValue ? '' : ` in ${SEARCH_TYPE_LABELS[type]}`}.`
-            : `${pluralize(results.length, 'result')} for “${query.trim()}”${
-                type === allValue ? '' : ` in ${SEARCH_TYPE_LABELS[type]}`
+            ? `Nothing matches “${deferredQuery.trim()}”${deferredType === allValue ? '' : ` in ${SEARCH_TYPE_LABELS[deferredType]}`}.`
+            : `${pluralize(results.length, 'result')} for “${deferredQuery.trim()}”${
+                deferredType === allValue ? '' : ` in ${SEARCH_TYPE_LABELS[deferredType]}`
               }`}
         </p>
       ) : (
@@ -100,34 +109,44 @@ export default function SearchPage() {
       )}
 
       {results.length > 0 ? (
-        <ol aria-label="Search results" className="space-y-2">
-          {results.map((hit) => (
-            <li key={hit.id}>
-              <Link
-                to={hit.route}
-                className="block rounded-lg border border-zinc-800 bg-zinc-950 p-4 transition hover:border-orange-500/60 focus:outline-none focus:ring-2 focus:ring-orange-300"
+        <>
+          <ol ref={setListElement} aria-label="Search results" className="space-y-2">
+            {results.slice(0, pageWindow.count).map((hit) => (
+              <li
+                key={hit.id}
+                style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 130px' }}
               >
-                <div className="flex items-start justify-between gap-3">
-                  <div className="min-w-0">
-                    <h2 className="text-lg font-semibold leading-tight text-white">{hit.title}</h2>
-                    {hit.subtitle ? (
-                      <p className="mt-1 truncate text-sm text-zinc-400">{hit.subtitle}</p>
-                    ) : null}
+                <Link
+                  to={hit.route}
+                  className="block rounded-lg border border-zinc-800 bg-zinc-950 p-4 transition hover:border-orange-500/60 focus:outline-none focus:ring-2 focus:ring-orange-300"
+                >
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <h2 className="text-lg font-semibold leading-tight text-white">
+                        {hit.title}
+                      </h2>
+                      {hit.subtitle ? (
+                        <p className="mt-1 truncate text-sm text-zinc-400">{hit.subtitle}</p>
+                      ) : null}
+                    </div>
+                    <span className="shrink-0 rounded border border-zinc-700 px-2 py-0.5 text-xs text-zinc-300">
+                      {SEARCH_TYPE_LABELS[hit.type]}
+                    </span>
                   </div>
-                  <span className="shrink-0 rounded border border-zinc-700 px-2 py-0.5 text-xs text-zinc-300">
-                    {SEARCH_TYPE_LABELS[hit.type]}
-                  </span>
-                </div>
-                {hit.summary ? (
-                  <p className="mt-2 line-clamp-2 text-sm leading-6 text-zinc-300">{hit.summary}</p>
-                ) : null}
-                {hit.characters ? (
-                  <p className="mt-2 text-xs text-orange-200/80">With {hit.characters}</p>
-                ) : null}
-              </Link>
-            </li>
-          ))}
-        </ol>
+                  {hit.summary ? (
+                    <p className="mt-2 line-clamp-2 text-sm leading-6 text-zinc-300">
+                      {hit.summary}
+                    </p>
+                  ) : null}
+                  {hit.characters ? (
+                    <p className="mt-2 text-xs text-orange-200/80">With {hit.characters}</p>
+                  ) : null}
+                </Link>
+              </li>
+            ))}
+          </ol>
+          <WindowedListMore {...pageWindow} total={results.length} />
+        </>
       ) : null}
     </section>
   );

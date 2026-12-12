@@ -32,6 +32,8 @@ TypeScript is the hub language. Do not add a new runtime library unless explicit
 
 **Native code is gated and optional.** In-repo C++ may only live in `native/`, and only after a profile shows it pays: issue #94 set the gate for a C++/WASM geometry kernel (ship it only if `scripts/trace-sequences.ts` shows the TypeScript kernel taking at least 25% of a frame's CPU). It measured 0.3–4.7% ([`docs/perf/engine-v2-profile.md`](docs/perf/engine-v2-profile.md)), so there is no `native/` today and the `GeometryKernel` interface has one, TypeScript, implementation. If `native/` is ever added, the hub must still build without it (`npm run build` never needs emsdk) and its `compile_commands.json` stays in a gitignored `native/<lib>/build/`, never at the root.
 
+**React Compiler stays disabled.** A Babel-based opt-in trial was started, but shared build/performance validation was interrupted by CPU contention before a compiler-vs-baseline result or compiler-enabled frame-e2e result was available. There is no measured win to justify the extra toolchain or its lockfile churn, so do not retain or enable the trial without paired production interaction measurements and a passing `npm run test:e2e` on the compiler build.
+
 ---
 
 ## Hub views

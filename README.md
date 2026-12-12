@@ -89,6 +89,21 @@ npm run preview      # preview production build
 
 Do **not** open root `index.html` with a plain static server — it is the Vite entry. Use `npm run dev` or serve `dist/` after build.
 
+### Performance
+
+Open a page with `?stats` to log Web Vitals after idle. Nothing is sent by default.
+To enable an optional first-party beacon, set `VITE_VITALS_BEACON_URL` at build time to a
+same-origin HTTP(S) endpoint, then opt in for a visit with `?vitals=1`. Reports contain metric
+values and numeric attribution timings, never element selectors, resource URLs, or page URLs.
+The attribution library is loaded on idle, so interactions before it starts can be missed.
+
+Run `VITE_BASE=/weeks_on_fire/ npm run build && npm run test:perf` for the Chromium 4× CPU
+filter-interaction budget in `perf-budgets.json`. It covers Songs, Visual Archive, and both
+Suggestions views. The harness groups Event Timing entries by interaction ID and uses the
+16ms reporting threshold as an upper bound when a verified action has no reported entry.
+It calibrates both observers with a deliberately slow click, and checks the longest task during
+the filter actions. This lab p75 is not field INP. Lighthouse separately checks load performance.
+
 ### Deploy
 
 - **GitHub Pages**: push to `main` runs [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) (`npm ci && npm run build`, deploys `dist/`).  

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useDeferredValue, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Headphones, Search, SlidersHorizontal } from 'lucide-react';
 
@@ -11,6 +11,7 @@ import { getUnlistedTracks } from '../lib/songAudio';
 import { formatSongDate } from '../lib/songDate';
 import { useCopyToClipboard } from '../hooks/useCopyToClipboard';
 import { useUrlFlag, useUrlParam } from '../hooks/useUrlState';
+import { useWindowedList } from '../hooks/useWindowedList';
 import {
   countByStatus,
   PRODUCTION_STATUSES,
@@ -23,8 +24,24 @@ import SongAudioPlayer from './SongAudioPlayer';
 import SongDetail from './SongDetail';
 import StatusBadge from './StatusBadge';
 import WorkspaceLayout from './WorkspaceLayout';
+import WindowedListMore from './WindowedListMore';
 
 const songStatusOptions = statusOptions(countByStatus(songs));
+const songSearchText = new Map(
+  songs.map((song) => [
+    song.id,
+    [
+      song.title,
+      song.genre,
+      song.subgenre ?? '',
+      song.description,
+      episodeWithSlot(song.episode, song.slot),
+      song.tags.join(' '),
+    ]
+      .join(' ')
+      .toLowerCase(),
+  ]),
+);
 
 type SongSort = 'added-desc' | 'added-asc' | 'title';
 
@@ -65,6 +82,13 @@ export default function Songs() {
     sortOptions.map((option) => option.value),
   );
   const { copiedKey, copy: copyToClipboard } = useCopyToClipboard();
+  const deferredQuery = useDeferredValue(query);
+  const deferredEpisode = useDeferredValue(episode);
+  const deferredGenre = useDeferredValue(genre);
+  const deferredStatus = useDeferredValue(status);
+  const deferredAudio = useDeferredValue(hasAudio);
+  const deferredInstrumental = useDeferredValue(instrumentalOnly);
+  const deferredSort = useDeferredValue(sort);
 
   const unlistedTracks = useMemo(() => getUnlistedTracks(linkedAudioFilenames), []);
 
@@ -85,35 +109,47 @@ export default function Songs() {
   }, [id, navigate]);
 
   const filtered = useMemo(() => {
-    const normalizedQuery = query.trim().toLowerCase();
+    const normalizedQuery = deferredQuery.trim().toLowerCase();
 
     const matches = songs.filter((song) => {
       const matchesSearch =
         normalizedQuery.length === 0 ||
-        [
-          song.title,
-          song.genre,
-          song.subgenre ?? '',
-          song.description,
-          episodeWithSlot(song.episode, song.slot),
-          song.tags.join(' '),
-        ]
-          .join(' ')
-          .toLowerCase()
-          .includes(normalizedQuery);
+        (songSearchText.get(song.id) ?? '').includes(normalizedQuery);
 
       return (
         matchesSearch &&
-        (episode === allValue || song.episode === episode) &&
-        (genre === allValue || song.genre === genre) &&
-        (status === allValue || song.status === status) &&
-        (!hasAudio || Boolean(song.audioFile)) &&
-        (!instrumentalOnly || song.instrumental)
+        (deferredEpisode === allValue || song.episode === deferredEpisode) &&
+        (deferredGenre === allValue || song.genre === deferredGenre) &&
+        (deferredStatus === allValue || song.status === deferredStatus) &&
+        (!deferredAudio || Boolean(song.audioFile)) &&
+        (!deferredInstrumental || song.instrumental)
       );
     });
 
-    return matches.sort((a, b) => compareSongs(a, b, sort));
-  }, [episode, genre, hasAudio, instrumentalOnly, query, sort, status]);
+    return matches.sort((a, b) => compareSongs(a, b, deferredSort));
+  }, [
+    deferredEpisode,
+    deferredGenre,
+    deferredAudio,
+    deferredInstrumental,
+    deferredQuery,
+    deferredSort,
+    deferredStatus,
+  ]);
+
+  const { setListElement, ...pageWindow } = useWindowedList(
+    filtered.length,
+    id ? filtered.findIndex((song) => song.id === selected.id) + 1 : 0,
+    JSON.stringify([
+      deferredQuery,
+      deferredEpisode,
+      deferredGenre,
+      deferredStatus,
+      deferredAudio,
+      deferredInstrumental,
+      deferredSort,
+    ]),
+  );
 
   const selectSong = (song: SongSummary) => {
     setSelected(song);
@@ -202,50 +238,56 @@ export default function Songs() {
             </div>
 
             {filtered.length > 0 ? (
-              <ul className="divide-y divide-zinc-900">
-                {filtered.map((song) => {
-                  const isSelected = selected.id === song.id;
-                  return (
-                    <li key={song.id}>
-                      <button
-                        type="button"
-                        onClick={() => selectSong(song)}
-                        onPointerEnter={() => prefetchSong(song.id)}
-                        onFocus={() => prefetchSong(song.id)}
-                        aria-current={isSelected ? 'true' : undefined}
-                        className={`flex w-full items-center gap-3 border-l-2 px-4 py-2.5 text-left text-sm transition focus:outline-none focus:ring-2 focus:ring-inset focus:ring-orange-300 ${
-                          isSelected
-                            ? 'border-orange-400 bg-orange-500/10'
-                            : 'border-transparent hover:bg-zinc-900'
-                        }`}
+              <>
+                <ul ref={setListElement} className="divide-y divide-zinc-900">
+                  {filtered.slice(0, pageWindow.count).map((song) => {
+                    const isSelected = selected.id === song.id;
+                    return (
+                      <li
+                        key={song.id}
+                        style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 48px' }}
                       >
-                        <span
-                          className={`min-w-0 flex-1 truncate font-medium ${
-                            isSelected ? 'text-orange-100' : 'text-white'
+                        <button
+                          type="button"
+                          onClick={() => selectSong(song)}
+                          onPointerEnter={() => prefetchSong(song.id)}
+                          onFocus={() => prefetchSong(song.id)}
+                          aria-current={isSelected ? 'true' : undefined}
+                          className={`flex w-full items-center gap-3 border-l-2 px-4 py-2.5 text-left text-sm transition focus:outline-none focus:ring-2 focus:ring-inset focus:ring-orange-300 ${
+                            isSelected
+                              ? 'border-orange-400 bg-orange-500/10'
+                              : 'border-transparent hover:bg-zinc-900'
                           }`}
                         >
-                          {song.title}
-                        </span>
-                        <span className="hidden min-w-0 flex-1 truncate text-zinc-400 sm:block">
-                          {song.subgenre ?? song.genre}
-                        </span>
-                        <StatusBadge status={song.status} size="xs" />
-                        <time
-                          dateTime={song.added}
-                          className="w-24 shrink-0 text-right text-xs tabular-nums text-zinc-400"
-                        >
-                          {formatSongDate(song.added)}
-                        </time>
-                        <span className="flex w-4 shrink-0 justify-center text-orange-300">
-                          {song.audioFile && (
-                            <Headphones size={14} aria-label="Has audio" role="img" />
-                          )}
-                        </span>
-                      </button>
-                    </li>
-                  );
-                })}
-              </ul>
+                          <span
+                            className={`min-w-0 flex-1 truncate font-medium ${
+                              isSelected ? 'text-orange-100' : 'text-white'
+                            }`}
+                          >
+                            {song.title}
+                          </span>
+                          <span className="hidden min-w-0 flex-1 truncate text-zinc-400 sm:block">
+                            {song.subgenre ?? song.genre}
+                          </span>
+                          <StatusBadge status={song.status} size="xs" />
+                          <time
+                            dateTime={song.added}
+                            className="w-24 shrink-0 text-right text-xs tabular-nums text-zinc-400"
+                          >
+                            {formatSongDate(song.added)}
+                          </time>
+                          <span className="flex w-4 shrink-0 justify-center text-orange-300">
+                            {song.audioFile && (
+                              <Headphones size={14} aria-label="Has audio" role="img" />
+                            )}
+                          </span>
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+                <WindowedListMore {...pageWindow} total={filtered.length} />
+              </>
             ) : (
               <div className="p-10 text-center text-zinc-400">
                 No songs match the current filters.

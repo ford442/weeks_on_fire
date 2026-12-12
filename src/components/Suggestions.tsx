@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Lightbulb, MessageSquare, Sparkles } from 'lucide-react';
 
@@ -103,9 +103,12 @@ export default function Suggestions() {
   const [workspaceTab, setWorkspaceTab] = useState<'prompts' | 'dialog'>('prompts');
   const [expandedExchangeId, setExpandedExchangeId] = useState<string | null>(null);
 
+  const deferredKind = useDeferredValue(kind);
+  const deferredStatus = useDeferredValue(status);
+  const deferredQuery = useDeferredValue(query);
   const filters = useMemo<SuggestionFilters>(
-    () => ({ kind, status, query }),
-    [kind, status, query],
+    () => ({ kind: deferredKind, status: deferredStatus, query: deferredQuery }),
+    [deferredKind, deferredStatus, deferredQuery],
   );
 
   const filtered = useMemo(
@@ -269,6 +272,7 @@ export default function Suggestions() {
               suggestions={filtered}
               selectedId={selected?.id}
               selectedRecord={record}
+              filterKey={JSON.stringify([deferredKind, deferredStatus, deferredQuery])}
               activeSegmentId={activeSegment?.id}
               previewSightBySegment={sights.previewSightBySegment}
               onSelectCutaway={selectCutaway}

@@ -107,6 +107,9 @@ jobs:
       - name: Real-GL frame harness
         run: npm run test:e2e
 
+      - name: Catalog performance budgets
+        run: npm run test:perf
+
       - name: Upload e2e report
         if: failure()
         uses: actions/upload-artifact@v7

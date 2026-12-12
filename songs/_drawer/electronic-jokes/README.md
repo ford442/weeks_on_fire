@@ -27,6 +27,23 @@ Shape matches [`../wet-enamel.md`](../wet-enamel.md): frontmatter, field table (
 | [`Hammock.md`](Hammock.md) | tropical house | physical comedy | Lillith, Rubella | every drop flips her out of the hammock |
 | [`Stuck.md`](Stuck.md) | Dutch hardstyle | wordplay (the kick) | Rubella, Lillith | she kicks the snack machine on every beat, and Lillith taps it once |
 
+## Second pass, 2026-12-12: pitch-exact
+
+Three more, written to be generated with MiniMax's pitch-exact mode. Each card has the full
+note-by-note notation (every sung and spoken line, plus riffs), so it can become a MIDI or
+hummed guide track. They differ on purpose in wordiness, genre and how hard they lean on the
+superhuman voice.
+
+| Song | Genre | Joke | Voices | Pitch-exact use | Laugh |
+|---|---|---|---|---|---|
+| [`Only_Dogs_Can_Hear_This.md`](Only_Dogs_Can_Hear_This.md) | hyperpop | literal phrase + escalation | Lillith, Rubella, a dog-howl choir | heavy: one exact octave up per verse, E♭4 to E♭8, then a 4-octave split | she sings so high only dogs can hear it, and every dog in town comes |
+| [`Ducks_in_a_Row.md`](Ducks_in_a_Row.md) | acid techno | literal phrase + things that keep happening | Rubella, a quack choir | medium: a duck voice locked to the 303, 1 → 12 → 400 voices | the row of ducks gets so long it goes all the way round the city |
+| [`A_Mile_a_Minute.md`](A_Mile_a_Minute.md) | breakbeat | literal phrase + wrong scale | Lillith, Rubella | light: only the last verse goes superhuman (no-breath 32nd-note patter) | she talks so fast she goes round the world to borrow a stapler |
+
+Callbacks spent this pass, as references: *Nothing happening, extremely well* (the 8-second
+hold in *Ducks in a Row*); "It's early," the 6BQ5 and *Twenty-three percent* (*A Mile a
+Minute*). *Only Dogs Can Hear This* spends none.
+
 **Callbacks spent, as references:**
 - **E X I** as the border of 6-C (*Represent 6-C*).
 - **Lillith's ping-pong-table part works for one glorious night** (*Midnight Run*).

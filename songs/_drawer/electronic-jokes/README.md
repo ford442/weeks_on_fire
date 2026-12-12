@@ -36,7 +36,7 @@ superhuman voice.
 
 | Song | Genre | Joke | Voices | Pitch-exact use | Laugh |
 |---|---|---|---|---|---|
-| [`Only_Dogs_Can_Hear_This.md`](Only_Dogs_Can_Hear_This.md) | hyperpop | literal phrase + escalation | Lillith, Rubella, a dog-howl choir | heavy: one exact octave up per verse, E♭4 to E♭8, then a 4-octave split | she sings so high only dogs can hear it, and every dog in town comes |
+| [`Only_Dogs_Can_Hear_This.md`](Only_Dogs_Can_Hear_This.md) | hyperpop | literal phrase + escalation | Lillith, Rubella, a dog-howl choir | heavy: one exact octave up per verse, then a two-octave leap, E♭4 to E♭9, then a 4-octave split | she sings so high only dogs can hear it, and every dog in town comes |
 | [`Ducks_in_a_Row.md`](Ducks_in_a_Row.md) | acid techno | literal phrase + things that keep happening | Rubella, a quack choir | medium: a duck voice locked to the 303, 1 → 12 → 400 voices | the row of ducks gets so long it goes all the way round the city |
 | [`A_Mile_a_Minute.md`](A_Mile_a_Minute.md) | breakbeat | literal phrase + wrong scale | Lillith, Rubella | light: only the last verse goes superhuman (no-breath 32nd-note patter) | she talks so fast she goes round the world to borrow a stapler |
 

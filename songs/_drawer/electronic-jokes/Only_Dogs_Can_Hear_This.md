@@ -3,7 +3,7 @@ id: only-dogs-can-hear-this
 title: Only Dogs Can Hear This
 added: 2026-12-12
 genre: hyperpop
-description: "Lillith writes Rubella a song in E-flat and takes it up an octave every verse until only dogs can hear it. By the last verse every dog in town, and the moon, is listening."
+description: "Lillith writes Rubella a song in E-flat and takes it up an octave every verse, two in the last, until only dogs can hear it. By the last verse every dog in town, and the moon, is listening."
 episode: Drawer / not promoted
 tags: [drawer, electronic-jokes, hyperpop, pitch-exact, lillith, rubella, dogs, silly]
 instrumental: false

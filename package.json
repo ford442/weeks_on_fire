@@ -25,6 +25,7 @@
     "test:py": "python3 -m unittest discover -s scripts/tests",
     "test:e2e": "playwright test",
     "test:e2e:update": "playwright test --update-snapshots",
+    "test:perf": "playwright test -c e2e/perf.config.ts",
     "perf:trace": "tsx scripts/trace-sequences.ts"
   },
   "dependencies": {
@@ -43,6 +44,7 @@
     "react-router-dom": "7.18.7",
     "remark-gfm": "4.0.1",
     "tailwindcss": "4.3.5",
+    "web-vitals": "6.2.3",
     "workbox-window": "7.4.1",
     "zod": "4.6.7"
   },

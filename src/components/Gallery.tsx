@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useDeferredValue, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowUpRight,
@@ -17,6 +17,7 @@ import { pluralize } from '../lib/plural';
 import { episodeOptions, optionValues, themeOptions, toolOptions } from '../lib/filterOptions';
 import { useCopyToClipboard } from '../hooks/useCopyToClipboard';
 import { useUrlParam } from '../hooks/useUrlState';
+import { useWindowedList } from '../hooks/useWindowedList';
 import { crewPath } from '../routes/paths';
 import {
   countByStatus,
@@ -32,8 +33,29 @@ import Lightbox from './Lightbox';
 import PromptCard from './PromptCard';
 import StatusBadge from './StatusBadge';
 import Still from './Still';
+import WindowedListMore from './WindowedListMore';
 
 const statusCounts = countByStatus(filmScenes);
+const sceneSearchText = new Map(
+  filmScenes.map((scene) => [
+    scene.id,
+    [
+      scene.title,
+      episodeWithSlot(scene.episode, scene.slot),
+      scene.tool ? toolLabel(scene.tool) : '',
+      scene.prompt,
+      scene.description,
+      scene.theme,
+      scene.musicCue,
+      scene.musicStyle,
+      imageKindMeta[scene.imageKind].label,
+      productionStatusMeta[scene.status].label,
+      scene.tags.join(' '),
+    ]
+      .join(' ')
+      .toLowerCase(),
+  ]),
+);
 
 export default function Gallery() {
   const [selected, setSelected] = useState<FilmScene>(firstCatalogItem(filmScenes, 'gallery'));
@@ -66,6 +88,12 @@ export default function Gallery() {
   ]);
   const [showWorkspace, setShowWorkspace] = useState(false);
   const { copiedKey, copy: copyToClipboard } = useCopyToClipboard();
+  const deferredQuery = useDeferredValue(query);
+  const deferredEpisode = useDeferredValue(episode);
+  const deferredTheme = useDeferredValue(theme);
+  const deferredTool = useDeferredValue(tool);
+  const deferredKind = useDeferredValue(imageKind);
+  const deferredStatus = useDeferredValue(status);
 
   const kindCounts = useMemo(() => {
     const counts: Record<ImageKind, number> = { scene: 0, test: 0, character: 0 };
@@ -79,38 +107,36 @@ export default function Gallery() {
   const suggestionsSearch = query.trim() ? `?${new URLSearchParams({ q: query.trim() })}` : '';
 
   const filtered = useMemo(() => {
-    const normalizedQuery = query.trim().toLowerCase();
+    const normalizedQuery = deferredQuery.trim().toLowerCase();
 
     return filmScenes.filter((scene) => {
       const matchesSearch =
         normalizedQuery.length === 0 ||
-        [
-          scene.title,
-          episodeWithSlot(scene.episode, scene.slot),
-          scene.tool ? toolLabel(scene.tool) : '',
-          scene.prompt,
-          scene.description,
-          scene.theme,
-          scene.musicCue,
-          scene.musicStyle,
-          imageKindMeta[scene.imageKind].label,
-          productionStatusMeta[scene.status].label,
-          scene.tags.join(' '),
-        ]
-          .join(' ')
-          .toLowerCase()
-          .includes(normalizedQuery);
+        (sceneSearchText.get(scene.id) ?? '').includes(normalizedQuery);
 
       return (
         matchesSearch &&
-        (episode === allValue || scene.episode === episode) &&
-        (theme === allValue || scene.theme === theme) &&
-        (tool === allValue || scene.tool === tool) &&
-        (imageKind === allValue || scene.imageKind === imageKind) &&
-        (status === allValue || scene.status === status)
+        (deferredEpisode === allValue || scene.episode === deferredEpisode) &&
+        (deferredTheme === allValue || scene.theme === deferredTheme) &&
+        (deferredTool === allValue || scene.tool === deferredTool) &&
+        (deferredKind === allValue || scene.imageKind === deferredKind) &&
+        (deferredStatus === allValue || scene.status === deferredStatus)
       );
     });
-  }, [episode, imageKind, query, status, theme, tool]);
+  }, [deferredEpisode, deferredKind, deferredQuery, deferredStatus, deferredTheme, deferredTool]);
+
+  const { setListElement, ...pageWindow } = useWindowedList(
+    filtered.length,
+    0,
+    JSON.stringify([
+      deferredQuery,
+      deferredEpisode,
+      deferredTheme,
+      deferredTool,
+      deferredKind,
+      deferredStatus,
+    ]),
+  );
 
   const openItem = (scene: FilmScene) => {
     setSelected(scene);
@@ -226,8 +252,11 @@ export default function Gallery() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5">
-            {filtered.map((scene) => (
+          <div
+            ref={setListElement}
+            className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5"
+          >
+            {filtered.slice(0, pageWindow.count).map((scene) => (
               <GalleryCard
                 key={scene.id}
                 scene={scene}
@@ -239,6 +268,7 @@ export default function Gallery() {
               />
             ))}
           </div>
+          <WindowedListMore {...pageWindow} total={filtered.length} />
 
           {filtered.length === 0 && (
             <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-10 text-center text-zinc-400">
@@ -280,6 +310,7 @@ function GalleryCard({ scene, selected, copiedKey, onOpen, onSelect, onCopy }: G
 
   return (
     <article
+      style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 400px' }}
       className={`group flex flex-col overflow-hidden rounded-lg border bg-zinc-950 transition ${
         selected
           ? 'border-orange-500/60 ring-1 ring-orange-500/25'

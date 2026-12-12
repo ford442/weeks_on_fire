@@ -10,8 +10,10 @@ import {
 } from '../../data/suggestions';
 import { getDialogVersionsForScene } from '../../data/sceneDialogVersions';
 import { pluralize } from '../../lib/plural';
+import { useWindowedList } from '../../hooks/useWindowedList';
 import StatusBadge from '../StatusBadge';
 import Still from '../Still';
+import WindowedListMore from '../WindowedListMore';
 
 import { isOpenSlot } from './sightSlots';
 
@@ -27,6 +29,7 @@ interface SuggestionsListProps {
   /** Full record of the selected cutaway, once fetched: its card opens out to the segments. */
   selectedRecord?: CutawaySuggestion;
   activeSegmentId?: string;
+  filterKey: string;
   previewSightBySegment: Map<string, SightCandidate>;
   onSelectCutaway: (cutaway: CutawaySummary) => void;
   onSelectSegment: (cutaway: CutawaySummary, segmentId: string) => void;
@@ -38,19 +41,26 @@ export default function SuggestionsList({
   selectedId,
   selectedRecord,
   activeSegmentId,
+  filterKey,
   previewSightBySegment,
   onSelectCutaway,
   onSelectSegment,
 }: SuggestionsListProps) {
+  const { setListElement, ...pageWindow } = useWindowedList(
+    suggestions.length,
+    suggestions.findIndex((cutaway) => cutaway.id === selectedId) + 1,
+    filterKey,
+  );
   return (
-    <div className="space-y-5">
-      {suggestions.map((cutaway) => {
+    <div ref={setListElement} className="space-y-5">
+      {suggestions.slice(0, pageWindow.count).map((cutaway) => {
         const isSelected = selectedId === cutaway.id;
         const full = isSelected && selectedRecord?.id === cutaway.id ? selectedRecord : undefined;
 
         return (
           <article
             key={cutaway.id}
+            style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 240px' }}
             className={`overflow-hidden rounded-lg border bg-zinc-950 transition ${
               isSelected
                 ? 'border-orange-500/70 ring-1 ring-orange-500/30'
@@ -138,6 +148,8 @@ export default function SuggestionsList({
           </article>
         );
       })}
+
+      <WindowedListMore {...pageWindow} total={suggestions.length} />
 
       {suggestions.length === 0 && (
         <div className="rounded-lg border border-zinc-800 bg-zinc-950 p-10 text-center text-zinc-400">

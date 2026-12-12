@@ -25,6 +25,8 @@ Acid techno · 138 BPM · A minor · about 3:02 (100 bars at 1.739 s per bar, th
 
 **Rubella** alone, half-spoken and almost monotone on A3, G3 and E3, two to five words a line. The **quack line** is also Rubella: her voice saying "quack", formant pushed up into a duck, pitch-locked to the 303 two octaves up, one voice, then twelve, then four hundred.
 
+**Video use map (video first).** New world, no existing packet: a city park pond at sunrise, then Rubella's walk to work with a coffee, the ducks behind her in single file. 18 Grok Imagine 10 s clips; verses are walking shots, choruses are wider each time (street, block, aerial circle). Mouths **on** for Rubella's lines only, mouths **off** for every duck. Breaks: the Build-Up's last bar (0:54) is the 303 alone; the Breakdown (2:19) drops the kick so the city sound comes through; the hold at the end is silence over the aerial shot.
+
 ## 4. STYLE
 
 STYLE:
@@ -393,7 +395,7 @@ MIDI: rest 1/4, 57 1/4, 55 1/8, 55 1/8, 52 1/4, rest 1
 Syllables: Ducks · in · a · row.
 
 [Final Chorus] (instrumental) · bars 93–96 · 4 bars
-Part: FINAL DROP: QUACK LINE as FOUR HUNDRED voices, stacked in exact octaves from A1 to A7 on every step. Impossible choir. No reverb.
+Part: FINAL DROP: QUACK LINE as FOUR HUNDRED voices, stacked in exact octaves on every step: the line doubled at -36, -24, -12, 0, +12, +24, so it runs G1 to A7 (an A4 quack spans A1 to A6). Impossible choir. No reverb.
 
 [Outro] Ducks.
 Who: Rubella (half-spoken, flat, on pitch) · bars 97–98
@@ -419,7 +421,7 @@ Accents on steps 1, 8, 15. Slides into steps 3, 8, 15 (glide from the previous s
 QUACK LINE (pitch-exact duck voice: the ACID LINE +24, one quack per sounding step) (1 bar, loops)
 Notes: A4 1/16, A4 1/16, A5 1/16, A4 1/16, R 1/16, C5 1/16, A4 1/16, G5 1/16, A4 1/16, A4 1/16, E5 1/16, A4 1/16, R 1/16, G4 1/16, A5 1/16, C5 1/16
 MIDI: 69 1/16, 69 1/16, 81 1/16, 69 1/16, rest 1/16, 72 1/16, 69 1/16, 79 1/16, 69 1/16, 69 1/16, 76 1/16, 69 1/16, rest 1/16, 67 1/16, 81 1/16, 72 1/16
-Each quack is Rubella's voice saying 'quack', formant pushed up and nasal until it reads as a duck, pitch-locked exactly to the note. Chorus 1: one voice. Chorus 2: twelve voices in unison. Final Chorus: four hundred voices, the same line doubled at -36, -24, -12, 0, +12, +24 (A1 to A7).
+Each quack is Rubella's voice saying 'quack', formant pushed up and nasal until it reads as a duck, pitch-locked exactly to the note. Chorus 1: one voice. Chorus 2: twelve voices in unison. Final Chorus: four hundred voices, the same line doubled at -36, -24, -12, 0, +12, +24: G1 to A7 across the line, A1 to A6 on each A4 quack.
 
 STAB (Am chord stab, offbeats, Verse 2 onward) (1 bar, loops)
 Notes: R 1/8, A3 1/16, R 1/16, R 1/8, A3 1/16, R 1/16, R 1/8, A3 1/16, R 1/16, R 1/8, A3 1/16, R 1/16
@@ -430,12 +432,11 @@ Each stab is the chord A3+C4+E4 (MIDI 57, 60, 64), written by its root, filtered
 ## 7. Notes
 
 - **Why it works.** The least wordy of the three: about ninety words over three minutes of a real, hard acid track. The joke is all in the count (one duck, two ducks, *five* ducks, twelve, four hundred) and the 303 itself turns into ducks. The chorus is four words.
-- **AI-signature vocal.** The quack line. Every 303 step gets a quack sung on exactly that note, so the bassline and the ducks are one instrument. It grows from one voice to twelve in unison to four hundred stacked in octaves from A1 to A7, a choir no room of people could sing. It's a duck choir that is also the bassline.
+- **AI-signature vocal.** The quack line. Every 303 step gets a quack sung on exactly that note, so the bassline and the ducks are one instrument. It grows from one voice to twelve in unison to four hundred stacked in six octaves, G1 to A7, a choir no room of people could sing. It's a duck choir that is also the bassline.
 - **The last quack.** After everything stops there are eight seconds of nothing, written and timed. Then one quack, a little late, the only sound in the song that is off the grid.
 - `laugh:` Rubella tells the ducks to get in a row, and the row gets so long it goes all the way round the city and back to the pond.
-- `drop:` **multiplies.** Verse 1 (0:14): one duck, two ducks, then five step in behind her. Chorus 1 (0:56): the five start quacking on the bassline. Verse 2 (1:10): twelve ducks stop a bus. Final Chorus (2:33): the line closes into a circle round the city, seen from above.
+- `drop:` **multiplies.** Verse 1 (0:14): one duck, two ducks, then five step in behind her. Chorus 1 drop (bar 37, 1:02.6): the first duck starts quacking on the bassline, one voice; the other four just keep walking. Verse 2 (1:10): twelve ducks stop a bus. Final Chorus (2:33): the line closes into a circle round the city, seen from above.
 - `end reaction:` the last duck, at the end of the hold, quacks once, late. Spent once. Rubella never looks back.
-- **Video use map (video first).** New world: a city park pond at sunrise, then Rubella's walk to work with a coffee, the ducks behind her in single file. 18 Grok Imagine 10 s clips; verses are walking shots, choruses are wider each time (street, block, aerial circle). Mouths **on** for Rubella's lines only, mouths **off** for every duck. Breaks: the Build-Up's last bar (0:54) is the 303 alone; the Breakdown (2:19) drops the kick so the city sound comes through; the hold at the end is silence over the aerial shot.
 - **Diegetic sound.** Footsteps, one bus brake (Verse 2), the pond at the very start. No real duck samples: every quack is the pitched vocal.
 - **Start still (clip 1).** A small city pond at sunrise, mist on the water, a path along the bank; Rubella walking past with a paper coffee cup, not looking at the water; one mallard stepping out of the pond onto the path behind her; cool blue morning light, 16:9. (Paste Rubella's bible *Appearance* block before generating.)
 - **Callbacks spent (as references).** *Nothing happening, extremely well*: the eight-second hold at the end is written, timed, never scored and never filled. Rubella's "Filed." is her bible voice, not a callback.

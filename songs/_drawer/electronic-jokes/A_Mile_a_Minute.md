@@ -25,6 +25,8 @@ Breakbeat · 136 BPM · G minor · 2:28 (84 bars, 1.765 s per bar)
 
 **Lillith** does the verses: fast rap-sung patter, on pitch, one syllable per sixteenth, then thirty-seconds in Verse 4. **Rubella** sings the slow, low chorus and says the flat spoken check-ins between verses ("We left town." "We're in the desert."). Lillith doubles the chorus's third line an octave up, very quietly.
 
+**Video use map (video first).** New world, no existing packet: two roommates walking side by side, filmed from the front at walking pace, the background swapping on every chorus. 15 Grok Imagine 10 s clips, one per verse half, chorus and outro; each chorus runs about 14 s, so it plays its 10 s clip and then holds a 4 s cut to a tight two-shot from the same clip (they keep walking, same background); the Verse 4 clip is shot with the background streaking past. Mouths **on** for Lillith's verses (fast lip-flap reads fine) and for Rubella's chorus and check-ins. Breaks: each spoken check-in sits on two bars of break alone so the line comes through; the last bar is silence.
+
 ## 4. STYLE
 
 STYLE:
@@ -348,7 +350,7 @@ Who: Lillith (patter, sung on pitch) · bar 70
 Notes: R 1/4, Bb4 1/32, C5 1/32, D5 1/32, F5 1/32, D5 1/32, C5 1/32, Bb4 1/32, C5 1/32, D5 1/32, F5 1/32, D5 1/32, C5 1/32, Bb4 1/32, C5 1/32, D5 1/32, F5 1/32, G4 1/4
 MIDI: rest 1/4, 70 1/32, 72 1/32, 74 1/32, 77 1/32, 74 1/32, 72 1/32, 70 1/32, 72 1/32, 74 1/32, 77 1/32, 74 1/32, 72 1/32, 70 1/32, 72 1/32, 74 1/32, 77 1/32, 67 1/4
 Syllables: and · that's · the · whole · week · end, · and · that's · why · I · need · to · bor · row · your · sta · pler
-PITCH-EXACT: SUPERHUMAN PATTER: 32nd notes at 136 BPM (about 18 syllables a second), every syllable dead on its pitch, no breath anywhere in the verse, consonants crisp. The whole verse takes half the bars of the others. Last syllable drops nearly two octaves to G4 and lands exactly on beat 4: the point of the story arrives.
+PITCH-EXACT: SUPERHUMAN PATTER: 32nd notes at 136 BPM (about 18 syllables a second), every syllable dead on its pitch, no breath anywhere in the verse, consonants crisp. The whole verse takes half the bars of the others. Last syllable drops ten semitones, F5 to G4, and lands exactly on beat 4: the point of the story arrives.
 
 [Verse 4] We're home.
 Who: Rubella (spoken, flat) · bars 71–72
@@ -426,9 +428,8 @@ MIDI: 86 1/4, rest 3/4
 - `laugh:` Lillith talks so fast she goes all the way round the world, just to ask for a stapler, and Rubella had one in her pocket the whole time.
 - `drop:` **transforms.** At each chorus the world behind them changes in one cut while they keep walking at the same pace: town street (0:32), desert (1:04), the ocean (1:35), and the front steps of home (2:07).
 - `end reaction:` Lillith's "Oh." after Rubella hands over the stapler (2:25). Spent once.
-- **Video use map (video first).** New world: two roommates walking side by side, filmed from the front at walking pace, the background swapping on every chorus. 15 Grok Imagine 10 s clips, one per verse half, chorus and outro; the Verse 4 clip is shot with the background streaking past. Mouths **on** for Lillith's verses (fast lip-flap reads fine) and for Rubella's chorus and check-ins. Breaks: each spoken check-in sits on two bars of break alone so the line comes through; the last bar is silence.
 - **Diegetic sound.** Footsteps every verse, the same pace the whole way. A seagull at "That was the ocean." The stapler click in the outro.
 - **Start still (clip 1).** The front steps of a brick city apartment building at noon, Rubella sitting on the top step with a paper coffee cup, Lillith standing on the pavement facing her, one hand up mid-sentence, a canvas tote over her shoulder with a vacuum tube wrapped in a dish towel poking out; warm daylight, 16:9. (Paste both bible *Appearance* blocks.)
 - **Callbacks spent (as references, never as a set).** (1) "It's early" (*the ping-pong table* / Lillith's "It's not broken. It's early."): the radio "doesn't turn on, which is fine, that just means it's early." (2) The 6BQ5 (*Lillith's speaker wire … the 6BQ5*): the missing tube, replaced by something from the toaster, and it works. (3) *Twenty-three percent*: in the Final Chorus, one insert frame of Rubella's phone reading 23%, never mentioned.
-- **Do-not:** no maps, signs or on-screen text, no plane or car (they walk), Rubella never speeds up, nobody explains how walking on the ocean works, no real place names besides plain nouns (town, desert, ocean).
+- **Do-not:** no maps, signs or on-screen text except the one 23% phone-screen insert in the Final Chorus (a phone screen in picture, never a caption), no plane or car (they walk), Rubella never speeds up, nobody explains how walking on the ocean works, no real place names besides plain nouns (town, desert, ocean).
 - **Farm:** songs → #18 / #33, picture pairing → #22, never #42.

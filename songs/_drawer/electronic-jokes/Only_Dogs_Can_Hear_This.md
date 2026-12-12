@@ -15,7 +15,7 @@ audioFile: null
 
 ## 1. Premise
 
-Lillith sings Rubella a love-song-shaped present in E-flat and takes it up one exact octave every verse, until only dogs can hear it.
+Lillith sings Rubella a love-song-shaped present in E-flat and takes it up one exact octave every verse (two in the last), until only dogs can hear it.
 
 ## 2. Genre / BPM / key / length
 
@@ -23,13 +23,15 @@ Hyperpop · 160 BPM · E♭ major · 2:30 (100 bars, 1.5 s per bar)
 
 ## 3. Who sings
 
-**Lillith** leads, bright and close to the mic, climbing from E♭4 to E♭8. **Rubella** is the listener on the bench: flat low echoes in the pre-chorus, the written melody under Lillith from Chorus 2, two spoken lines in the break and the last word. From Verse 3 a **dog-howl choir** (Lillith's voice, formant-shifted to howls) carries the tune.
+**Lillith** leads, bright and close to the mic, climbing from E♭4 to E♭9. **Rubella** is the listener on the bench: flat low echoes in the pre-chorus, the written melody under Lillith from Chorus 2, two spoken lines in the break and the last word. From Verse 3 a **dog-howl choir** (Lillith's voice, formant-shifted to howls) carries the tune.
+
+**Video use map (video first).** New plate, its own world (no existing packet): a city dog park at dusk, one bench, one lamp post, a moon coming up. Not the building, not the roof. 15 Grok Imagine 10 s clips, cut to the section map above; each verse is two clips, each chorus one and a half. Mouths **on** for Lillith singing and for Rubella's spoken lines; mouths **off** for every dog (howls are heard, never lip-synced). Breaks: the music drops to the dog-whistle riser at 1:30 so the first real howl comes through the picture; the last bar is silence.
 
 ## 4. STYLE
 
 STYLE:
 
-Sincere hyperpop anthem, 160 BPM, E-flat major, about two and a half minutes. Glossy bitcrushed supersaws, a hard-tuned sine-whistle lead, pitched-up vocal chops, distorted 808 bass, crisp trap hats, sudden glitch stutters and drops to silence. Lead vocal: bright, close-mic, sincere female voice, completely straight. Pitch-exact: every verse is the same melody exactly one octave higher than the last, from E-flat 4 up to E-flat 8, clean and effortless, no strain, no breath. Verse three adds a choir of the same voice formant-shifted into dog howls, perfectly in tune. Verse four is so high it is only a faint sine whistle while the howl choir carries the tune. Final chorus: a dry, slightly raspy low female voice and the bright voice four octaves apart on one melody. Two short flat spoken lines. No barking samples, no comedy sound effects. Use Lillith and Rubella voices.
+Sincere hyperpop anthem, 160 BPM, E-flat major, about two and a half minutes. Glossy bitcrushed supersaws, a hard-tuned sine-whistle lead, pitched-up vocal chops, distorted 808 bass, crisp trap hats, sudden glitch stutters and drops to silence. Lead vocal: bright, close-mic, sincere female voice, completely straight. Pitch-exact: every verse keeps the same melody shape exactly one octave higher than the last, and the last verse leaps two octaves, from E-flat 4 up to E-flat 9, clean and effortless, no strain, no breath. Verse three adds a choir of the same voice formant-shifted into dog howls, perfectly in tune. Verse four is so high it is only a faint sine whistle while the howl choir carries the tune. Final chorus: a dry, slightly raspy low female voice and the bright voice four octaves apart on one melody. Two short flat spoken lines. No barking samples, no comedy sound effects. Use Lillith and Rubella voices.
 
 ## 5. LYRICS
 
@@ -476,7 +478,7 @@ Notes: R 1/4, Eb8 1/8, Eb8 1/8, F8 1/8, G8 1/4, Ab8 1/8, G8 1/8, F8 1/8, Eb8 1/2
 MIDI: rest 1/4, 111 1/8, 111 1/8, 113 1/8, 115 1/4, 116 1/8, 115 1/8, 113 1/8, 111 1/2, rest 1/4
 Syllables: This · is · the · verse · that's · just · for · them
 Layer, dog-howl choir, written pitch (this is what the listener hears): R 1/4, Eb4 1/8, Eb4 1/8, F4 1/8, G4 1/4, Ab4 1/8, G4 1/8, F4 1/8, Eb4 1/2, R 1/4
-PITCH-EXACT: SILENT VERSE. Lillith is +48 (Eb8–C9), rendered as a thin, quiet sine-like whistle at least 30 dB under the mix. The audible melody is the dog-howl choir at written pitch, formant-shifted to howls, exactly in tune.
+PITCH-EXACT: SILENT VERSE. Lillith is +48 (Eb8–Eb9), the two-octave leap, rendered as a thin, quiet sine-like whistle at least 30 dB under the mix. The audible melody is the dog-howl choir at written pitch, formant-shifted to howls, exactly in tune.
 
 [Verse 4] A dog on a boat turned the boat around
 Who: Lillith (mouths on, barely audible) · bars 83–84
@@ -484,7 +486,7 @@ Notes: Eb8 1/8, F8 1/8, G8 1/8, G8 1/8, Bb8 1/4, Ab8 1/8, G8 1/8, F8 1/8, G8 1/8
 MIDI: 111 1/8, 113 1/8, 115 1/8, 115 1/8, 118 1/4, 116 1/8, 115 1/8, 113 1/8, 115 1/8, 118 1/2, rest 1/4
 Syllables: A · dog · on · a · boat · turned · the · boat · a · round
 Layer, dog-howl choir, written pitch (this is what the listener hears): Eb4 1/8, F4 1/8, G4 1/8, G4 1/8, Bb4 1/4, Ab4 1/8, G4 1/8, F4 1/8, G4 1/8, Bb4 1/2, R 1/4
-PITCH-EXACT: SILENT VERSE. Lillith is +48 (Eb8–C9), rendered as a thin, quiet sine-like whistle at least 30 dB under the mix. The audible melody is the dog-howl choir at written pitch, formant-shifted to howls, exactly in tune.
+PITCH-EXACT: SILENT VERSE. Lillith is +48 (Eb8–Eb9), the two-octave leap, rendered as a thin, quiet sine-like whistle at least 30 dB under the mix. The audible melody is the dog-howl choir at written pitch, formant-shifted to howls, exactly in tune.
 
 [Verse 4] The moon put its ears up
 Who: Lillith (mouths on, barely audible) · bars 85–86
@@ -492,7 +494,7 @@ Notes: R 1/4, C9 1/8, C9 1/4, Bb8 1/8, Ab8 1/8, G8 1/4, Eb9 1/2, R 3/8
 MIDI: rest 1/4, 120 1/8, 120 1/4, 118 1/8, 116 1/8, 115 1/4, 123 1/2, rest 3/8
 Syllables: The · moon · put · its · ears · up
 Layer, dog-howl choir, written pitch (this is what the listener hears): R 1/4, C5 1/8, C5 1/4, Bb4 1/8, Ab4 1/8, G4 1/4, Eb5 1/2, R 3/8
-PITCH-EXACT: SILENT VERSE. Lillith is +48 (Eb8–C9), rendered as a thin, quiet sine-like whistle at least 30 dB under the mix. The audible melody is the dog-howl choir at written pitch, formant-shifted to howls, exactly in tune.
+PITCH-EXACT: SILENT VERSE. Lillith is +48 (Eb8–Eb9), the two-octave leap, rendered as a thin, quiet sine-like whistle at least 30 dB under the mix. The audible melody is the dog-howl choir at written pitch, formant-shifted to howls, exactly in tune.
 
 [Verse 4] And I'm never coming down
 Who: Lillith (mouths on, barely audible) · bars 87–88
@@ -500,7 +502,7 @@ Notes: Bb8 1/8, Bb8 1/8, C9 1/8, Bb8 1/8, Ab8 1/4, G8 1/8, Eb8 3/4, R 3/8
 MIDI: 118 1/8, 118 1/8, 120 1/8, 118 1/8, 116 1/4, 115 1/8, 111 3/4, rest 3/8
 Syllables: And · I'm · ne · ver · co · ming · down
 Layer, dog-howl choir, written pitch (this is what the listener hears): Bb4 1/8, Bb4 1/8, C5 1/8, Bb4 1/8, Ab4 1/4, G4 1/8, Eb4 3/4, R 3/8
-PITCH-EXACT: SILENT VERSE. Lillith is +48 (Eb8–C9), rendered as a thin, quiet sine-like whistle at least 30 dB under the mix. The audible melody is the dog-howl choir at written pitch, formant-shifted to howls, exactly in tune.
+PITCH-EXACT: SILENT VERSE. Lillith is +48 (Eb8–Eb9), the two-octave leap, rendered as a thin, quiet sine-like whistle at least 30 dB under the mix. The audible melody is the dog-howl choir at written pitch, formant-shifted to howls, exactly in tune.
 
 [Final Chorus] Only dogs can hear this
 Who: Lillith (+36), Rubella (−12), dogs (written) · bars 89–90
@@ -562,12 +564,11 @@ Chords over the 4-bar loop, one per bar: Eb, Cm, Ab, Bb. Same loop in verse, pre
 ## 7. Notes
 
 - **Why it works.** One literal idea, sung straight: "taking it up an octave" means exactly that, and the last syllable of *octave* jumps an octave every time. The chorus is four short lines on one tune; you can sing it back after one listen. The listener can't hear the song, so the song gets better.
-- **AI-signature vocal.** The same melody moves up exactly one octave per verse (E♭4 → E♭5 → E♭6 → E♭8 in the silent verse), with no strain, no breath and no drift. No singer can do it, and the pitch lock is what makes the joke land: the dogs hear the *same* tune, in tune. The final chorus puts Rubella at E♭3 and Lillith at E♭7 on one melody, four octaves apart.
+- **AI-signature vocal.** The same melody shape moves up exactly one octave per verse (E♭4 → E♭5 → E♭6, then a two-octave leap to E♭8 in the silent verse), with no strain, no breath and no drift. No singer can do it, and the pitch lock is what makes the joke land: the dogs hear the *same* tune, in tune. The final chorus puts Rubella at E♭3 and Lillith at E♭7 on one melody, four octaves apart.
 - **The silent verse.** In Verse 4 Lillith's mouth moves and you hear almost nothing: a thin whistle 30 dB down. The howl choir sings her melody at normal pitch. That's the drop of the whole song.
 - `laugh:` Lillith sings so high that only dogs can hear it, and every dog in town comes running.
-- `drop:` **multiplies.** Chorus 2 (1:06): three dogs sit down. Verse 3 (1:36): every dog in town fills the park. Verse 4 (2:00): a dog on a boat turns the boat around and the moon puts its ears up.
+- `drop:` **multiplies.** Verse 2, bars 35–36 (0:51): three dogs sit down on the line about them. Verse 3 (1:36): every dog in town fills the park. Verse 4 (2:00): a dog on a boat turns the boat around and the moon puts its ears up.
 - `end reaction:` an old basset hound on the bench, there the whole song, lies down and puts both paws over its ears on the last whistle chop (2:28). Spent once. Rubella never reacts.
-- **Video use map (video first).** New plate, its own world: a city dog park at dusk, one bench, one lamp post, a moon coming up. Not the building, not the roof. 15 Grok Imagine 10 s clips, cut to the section map above; each verse is two clips, each chorus one and a half. Mouths **on** for Lillith singing and for Rubella's spoken lines; mouths **off** for every dog (howls are heard, never lip-synced). Breaks: the music drops to the dog-whistle riser at 1:30 so the first real howl comes through the picture; the last bar is silence.
 - **Diegetic sound.** Dog tags jingling as dogs arrive (Verse 3 on), one howl on the riser. No barking samples in the music itself.
 - **Start still (clip 1).** A city dog park at dusk, wide shot, one green bench under a lamp post, a pale moon low over the trees; Lillith standing beside the bench with a hand on her chest about to sing, Rubella sitting on the bench looking at her phone, an old basset hound asleep at Rubella's feet; soft pink and blue light, 16:9. (Paste both bible *Appearance* blocks before generating.)
 - **Callbacks.** None spent. This world stays clean on purpose. Lillith's love of keys (E-flat) is her bible voice, not a callback.

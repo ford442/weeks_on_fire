@@ -196,7 +196,7 @@ export default function EpisodeDetail({ id }: EpisodeDetailProps) {
                 onClick={() => setActiveTab(tab)}
                 className={`rounded-md px-3 py-1.5 text-sm font-semibold transition focus:outline-none focus:ring-2 focus:ring-orange-300 ${
                   activeTab === tab
-                    ? 'bg-orange-600 text-white'
+                    ? 'bg-orange-700 text-white'
                     : 'text-zinc-300 hover:bg-zinc-900 hover:text-white'
                 }`}
               >

@@ -1,6 +1,8 @@
+import { useRef } from 'react';
 import { Maximize2, X } from 'lucide-react';
 
 import { useEscapeKey } from '../hooks/useEscapeKey';
+import { useModalFocus } from '../hooks/useModalFocus';
 
 import PromptCard from './PromptCard';
 
@@ -14,7 +16,9 @@ interface LightboxProps {
 }
 
 export default function Lightbox({ scene, copiedKey, onClose, onCopy }: LightboxProps) {
+  const dialogRef = useRef<HTMLDivElement>(null);
   useEscapeKey(onClose);
+  useModalFocus(dialogRef);
 
   return (
     <div
@@ -25,6 +29,7 @@ export default function Lightbox({ scene, copiedKey, onClose, onCopy }: Lightbox
       }}
     >
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-label={`${scene.title} prompt details`}

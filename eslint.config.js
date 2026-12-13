@@ -64,6 +64,11 @@ export default tseslint.config(
     ...jsxA11y.flatConfigs.recommended,
   },
   {
+    // A scrollable <pre> must take keyboard focus (axe: scrollable-region-focusable).
+    files: ['src/**/*.tsx'],
+    rules: { 'jsx-a11y/no-noninteractive-tabindex': ['error', { tags: ['pre'] }] },
+  },
+  {
     // Song previews are music; the lyrics are rendered as text beside the player.
     files: ['src/components/SongAudioPlayer.tsx', 'src/public/TrackPlayer.tsx'],
     rules: { 'jsx-a11y/media-has-caption': 'off' },

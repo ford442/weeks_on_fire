@@ -195,7 +195,7 @@ export default function SequencePlayer({
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 p-4 text-center text-sm text-zinc-400">
             <p>WebGL is unavailable in this browser, so the in-hub player cannot run.</p>
             {failure ? (
-              <p className="max-w-full break-words font-mono text-xs text-zinc-500">{failure}</p>
+              <p className="max-w-full break-words font-mono text-xs text-zinc-400">{failure}</p>
             ) : null}
           </div>
         ) : null}

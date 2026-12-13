@@ -407,7 +407,10 @@ export default function SceneDetail({ board }: SceneDetailProps) {
                     {copiedKey === `${selected.id}:prompt` ? 'Copied' : 'Copy'}
                   </button>
                 </div>
-                <pre className="max-h-56 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-3 text-sm leading-6 text-zinc-300 whitespace-pre-wrap">
+                <pre
+                  tabIndex={0}
+                  className="max-h-56 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-3 text-sm leading-6 text-zinc-300 whitespace-pre-wrap"
+                >
                   {selected.prompt}
                 </pre>
               </div>
@@ -499,7 +502,7 @@ function TreatmentFilter({
           onClick={() => onChange(id)}
           className={`rounded-md px-3 py-1.5 text-xs font-semibold transition focus:outline-none focus:ring-2 focus:ring-orange-300 ${
             value === id
-              ? 'bg-orange-600 text-white'
+              ? 'bg-orange-700 text-white'
               : 'text-zinc-400 hover:bg-zinc-900 hover:text-white'
           }`}
         >
@@ -573,7 +576,10 @@ function SceneLightbox({ frame, treatment, onClose, copiedKey, onCopy }: SceneLi
             )}
             {copiedKey === `${frame.id}:lb` ? 'Copied' : 'Copy prompt'}
           </button>
-          <pre className="mt-3 max-h-64 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-3 text-sm leading-6 text-zinc-400 whitespace-pre-wrap">
+          <pre
+            tabIndex={0}
+            className="mt-3 max-h-64 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-3 text-sm leading-6 text-zinc-400 whitespace-pre-wrap"
+          >
             {frame.prompt}
           </pre>
         </div>

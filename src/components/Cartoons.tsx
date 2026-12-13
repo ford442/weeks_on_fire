@@ -374,7 +374,10 @@ function CartoonDetail({ cartoon, copiedKey, onCopy }: CartoonDetailProps) {
               }
             />
           </div>
-          <pre className="max-h-52 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+          <pre
+            tabIndex={0}
+            className="max-h-52 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+          >
             {cartoon.grokImaginePrompt}
           </pre>
         </section>
@@ -395,7 +398,10 @@ function CartoonDetail({ cartoon, copiedKey, onCopy }: CartoonDetailProps) {
               onClick={() => onCopy(cartoon.motion ?? '', 'Motion', `${cartoon.id}:motion`)}
             />
           </div>
-          <pre className="max-h-40 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+          <pre
+            tabIndex={0}
+            className="max-h-40 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+          >
             {cartoon.motion}
           </pre>
         </section>

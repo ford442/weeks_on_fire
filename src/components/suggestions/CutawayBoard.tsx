@@ -159,7 +159,10 @@ function SegmentDetail({
       {segment.lyrics ? (
         <section>
           <h3 className="mb-2 text-sm font-semibold text-zinc-400">Lyrics / cue</h3>
-          <pre className="max-h-36 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-3 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+          <pre
+            tabIndex={0}
+            className="max-h-36 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-3 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+          >
             {segment.lyrics}
           </pre>
           <p className="mt-2 text-sm leading-6 text-zinc-400">{segment.musicCue}</p>
@@ -239,7 +242,10 @@ function PromptBlock({ title, text, copied, onCopy }: PromptBlockProps) {
         <h3 className="text-sm font-semibold text-zinc-400">{title}</h3>
         <CopyButton copied={copied} label="Copy" onClick={onCopy} />
       </div>
-      <pre className="max-h-44 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+      <pre
+        tabIndex={0}
+        className="max-h-44 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+      >
         {text}
       </pre>
     </section>

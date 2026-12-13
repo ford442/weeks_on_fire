@@ -32,7 +32,7 @@ export default function Recipes() {
           return (
             <li key={r.id} id={r.id} className="rounded-xl border border-zinc-900 bg-zinc-950 p-5">
               <h2 className="text-xl font-bold text-white">{r.title}</h2>
-              <p className="mt-1 text-xs uppercase tracking-[0.2em] text-zinc-500">
+              <p className="mt-1 text-xs uppercase tracking-[0.2em] text-zinc-400">
                 Serves {r.serves} · {r.time}
               </p>
               <h3 className="mt-4 text-sm font-semibold text-fuchsia-300">You need</h3>

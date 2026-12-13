@@ -716,10 +716,10 @@ export default function ErrandsGame() {
               return (
                 <li key={id} className="flex items-start justify-between gap-2">
                   <span
-                    className={state === 'home' ? 'text-zinc-500 line-through' : 'text-zinc-200'}
+                    className={state === 'home' ? 'text-zinc-400 line-through' : 'text-zinc-200'}
                   >
                     {item?.label ?? id}
-                    <span className="block text-xs text-zinc-500 no-underline">
+                    <span className="block text-xs text-zinc-400 no-underline">
                       {item ? placeName(item.storeId) : ''}
                     </span>
                   </span>
@@ -753,7 +753,6 @@ export default function ErrandsGame() {
                 <button
                   type="button"
                   onClick={() => api.current?.goTo(p.id)}
-                  aria-label={`${still ? 'Go to' : 'Drive to'} ${p.name}`}
                   className={`w-full rounded-lg border px-3 py-2 text-left text-sm transition focus:outline-none focus:ring-2 focus:ring-fuchsia-300 ${
                     heading === p.id
                       ? 'border-fuchsia-400/70 bg-fuchsia-500/15 text-white'

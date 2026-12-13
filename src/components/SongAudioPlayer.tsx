@@ -99,7 +99,7 @@ export default function SongAudioPlayer({
           <p className="truncate text-xs text-zinc-400">{title}</p>
         </div>
       </div>
-      <audio ref={audioRef} controls preload="none" className="w-full" src={url}>
+      <audio ref={audioRef} aria-label={title} controls preload="none" className="w-full" src={url}>
         Your browser does not support audio playback.
       </audio>
     </section>

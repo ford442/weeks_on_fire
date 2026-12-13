@@ -79,7 +79,7 @@ export default function PublicLayout() {
         <Outlet />
       </div>
 
-      <footer className="relative z-[1] border-t border-zinc-900 py-6 text-xs text-zinc-500">
+      <footer className="relative z-[1] border-t border-zinc-900 py-6 text-xs text-zinc-400">
         <div className="mx-auto flex max-w-5xl flex-col gap-2 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <p>{DISCLOSURE}</p>
           <Link

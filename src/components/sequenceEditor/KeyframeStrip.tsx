@@ -87,7 +87,7 @@ export default function KeyframeStrip({
             <span
               key={t}
               // The tick at the very end labels to its left, inside the track.
-              className={`absolute top-0 h-full leading-7 text-zinc-500 ${
+              className={`absolute top-0 h-full leading-7 text-zinc-400 ${
                 t >= durationSec ? '-translate-x-full border-r pr-1' : 'border-l pl-1'
               } border-zinc-800`}
               style={{ left: share(t) }}
@@ -112,7 +112,7 @@ export default function KeyframeStrip({
       </div>
 
       {rows.length === 0 ? (
-        <p className="px-2 py-3 text-zinc-500">
+        <p className="px-2 py-3 text-zinc-400">
           No keyframes yet. Lists of <code className="text-zinc-300">{'{ "t", "v" }'}</code>{' '}
           anywhere in the graph show up here as tracks.
         </p>

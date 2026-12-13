@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Maximize2, Minimize2, X } from 'lucide-react';
 
 import { useEscapeKey } from '../hooks/useEscapeKey';
+import { useModalFocus } from '../hooks/useModalFocus';
 
 const minWidth = 340;
 const keyboardStep = 40;
@@ -68,6 +69,22 @@ export default function WorkspaceLayout({
     window.addEventListener('resize', onResize);
     return () => window.removeEventListener('resize', onResize);
   }, []);
+
+  // Below `lg` the open details panel is a bottom sheet (a modal); on desktop it is a side panel.
+  const [isSheet, setIsSheet] = useState(
+    () =>
+      typeof window.matchMedia === 'function' && !window.matchMedia('(min-width: 1024px)').matches,
+  );
+  useEffect(() => {
+    if (typeof window.matchMedia !== 'function') return;
+    const query = window.matchMedia('(min-width: 1024px)');
+    const onChange = () => setIsSheet(!query.matches);
+    query.addEventListener('change', onChange);
+    return () => query.removeEventListener('change', onChange);
+  }, []);
+  const modalSheet = sheetOpen && isSheet;
+  const sheetRef = useRef<HTMLDivElement>(null);
+  useModalFocus(sheetRef, modalSheet);
 
   useEscapeKey(
     useCallback(() => {
@@ -145,6 +162,8 @@ export default function WorkspaceLayout({
       )}
 
       <div
+        ref={sheetRef}
+        {...(modalSheet ? { role: 'dialog', 'aria-modal': true, 'aria-label': 'Details' } : {})}
         className={`min-w-0 lg:pl-3 ${
           sheetOpen
             ? 'fixed inset-x-0 bottom-0 z-50 max-h-[88vh] overflow-y-auto rounded-t-2xl border-t border-zinc-700 bg-[#0d0d0d] px-3 pb-6 shadow-2xl shadow-black lg:static lg:z-auto lg:max-h-none lg:overflow-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:px-0 lg:pb-0 lg:shadow-none'

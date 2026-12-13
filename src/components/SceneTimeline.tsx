@@ -148,6 +148,7 @@ export default function SceneTimeline({
           <div className="flex flex-wrap items-center gap-2 text-sm font-semibold text-zinc-400">
             <Film size={16} />
             <select
+              aria-label="Episode"
               value={episodeId}
               onChange={(event) => onEpisodeChange(event.target.value)}
               className="rounded-md border border-zinc-800 bg-zinc-950 px-2 py-1 text-sm text-white outline-none focus:border-orange-400"
@@ -169,6 +170,7 @@ export default function SceneTimeline({
 
         <div className="flex flex-wrap items-center gap-2">
           <select
+            aria-label="Filter by status"
             value={filterStatus}
             onChange={(event) => setFilterStatus(event.target.value as 'all' | SceneStatus)}
             className="h-9 rounded-md border border-zinc-800 bg-zinc-950 px-3 text-sm text-white outline-none focus:border-orange-400"
@@ -182,6 +184,7 @@ export default function SceneTimeline({
           </select>
 
           <select
+            aria-label="Sort scenes"
             value={sortMode}
             onChange={(event) => setSortMode(event.target.value as 'chronological' | 'recent')}
             className="h-9 rounded-md border border-zinc-800 bg-zinc-950 px-3 text-sm text-white outline-none focus:border-orange-400"
@@ -195,7 +198,7 @@ export default function SceneTimeline({
               <button
                 type="button"
                 onClick={onAddScene}
-                className="flex items-center gap-1.5 rounded-md bg-orange-600 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-orange-500"
+                className="flex items-center gap-1.5 rounded-md bg-orange-700 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-orange-600"
               >
                 <Plus size={14} /> Add scene
               </button>

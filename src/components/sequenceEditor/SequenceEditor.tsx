@@ -210,7 +210,7 @@ function Editor({ source, draftId }: { source: SequenceRecord; draftId: string }
           <div className="min-h-0 flex-1 overflow-hidden rounded-md border border-zinc-800">
             <Suspense
               fallback={
-                <div role="status" className="p-4 text-sm text-zinc-500">
+                <div role="status" className="p-4 text-sm text-zinc-400">
                   Loading the editor…
                 </div>
               }
@@ -363,7 +363,7 @@ function ForkPanel({
             ))}
         </p>
       ) : null}
-      <p className="mt-2 text-xs text-zinc-500">
+      <p className="mt-2 text-xs text-zinc-400">
         A fork keeps the source&apos;s length ({source.durationSec}s here): set{' '}
         <code className="text-zinc-300">durationSec</code> in the new record when you commit it.
       </p>

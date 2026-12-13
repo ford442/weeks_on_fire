@@ -40,6 +40,8 @@ export default defineConfig({
     deviceScaleFactor: 1,
     trace: 'off',
     launchOptions: {
+      // Optional: a Chromium that is not the one this Playwright version downloads.
+      ...(process.env.PW_CHROMIUM_PATH ? { executablePath: process.env.PW_CHROMIUM_PATH } : {}),
       // Software GL on purpose, so a laptop GPU and a CI runner render the same frame.
       args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'],
     },

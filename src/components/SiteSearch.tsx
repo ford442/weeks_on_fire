@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { ArrowRight, CornerDownLeft, Search, X } from 'lucide-react';
 
 import { useEscapeKey } from '../hooks/useEscapeKey';
+import { useModalFocus } from '../hooks/useModalFocus';
 import { SEARCH_TYPE_LABELS, hubSearch } from '../lib/siteSearch';
 import { searchPath } from '../routes/paths';
 
@@ -19,7 +20,9 @@ export default function SiteSearch({ onClose }: SiteSearchProps) {
   const [active, setActive] = useState(0);
   const results = useMemo(() => hubSearch().search(query), [query]);
 
+  const dialogRef = useRef<HTMLDivElement>(null);
   useEscapeKey(onClose);
+  useModalFocus(dialogRef);
 
   useEffect(() => {
     inputRef.current?.focus();
@@ -62,6 +65,7 @@ export default function SiteSearch({ onClose }: SiteSearchProps) {
         className="absolute inset-0 cursor-default bg-black/70 backdrop-blur-sm"
       />
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-label="Search the hub"

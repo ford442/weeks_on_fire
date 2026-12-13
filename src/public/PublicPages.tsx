@@ -21,7 +21,7 @@ function SongCards({ songs }: { songs: Song[] }) {
             <p className="mt-1 font-bold text-white">{song.title}</p>
             <p className="mt-1 line-clamp-2 text-sm text-zinc-400">{song.description}</p>
             {!hasPublicAudio(song) && (
-              <p className="mt-2 text-xs text-zinc-500">Audio coming soon</p>
+              <p className="mt-2 text-xs text-zinc-400">Audio coming soon</p>
             )}
           </Link>
         </li>
@@ -78,7 +78,7 @@ export function PublicHome() {
         <div className="mt-6 flex flex-wrap gap-3">
           <Link
             to="/listen"
-            className="rounded-full bg-fuchsia-500 px-5 py-2.5 font-semibold text-white hover:bg-fuchsia-400 focus:outline-none focus:ring-2 focus:ring-fuchsia-200"
+            className="rounded-full bg-fuchsia-700 px-5 py-2.5 font-semibold text-white hover:bg-fuchsia-600 focus:outline-none focus:ring-2 focus:ring-fuchsia-200"
           >
             Listen to the soundtrack
           </Link>
@@ -118,9 +118,9 @@ export function PublicHome() {
             className="h-40 w-full rounded-xl object-cover border border-zinc-800"
           />
         </div>
-        <p className="mt-3 text-sm text-zinc-500">
+        <p className="mt-3 text-sm text-zinc-400">
           From the Visual Archive — more in the{' '}
-          <Link to="/show" className="text-orange-300 hover:underline">
+          <Link to="/show" className="text-orange-300 underline underline-offset-2">
             crew hub
           </Link>
           .
@@ -129,7 +129,7 @@ export function PublicHome() {
 
       <section className="mb-12">
         <h2 className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-zinc-400">
-          <Link to="/albums" className="text-orange-300 hover:underline">
+          <Link to="/albums" className="text-orange-300 underline underline-offset-2">
             Music projects →
           </Link>
         </h2>

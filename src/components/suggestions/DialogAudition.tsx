@@ -93,7 +93,10 @@ function DialogExchangeCard({
               onClick={() => onCopy(screenplay, exchange.title, copyKey)}
             />
           </div>
-          <pre className="max-h-80 overflow-auto rounded-md border border-zinc-800 bg-zinc-950 p-3 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+          <pre
+            tabIndex={0}
+            className="max-h-80 overflow-auto rounded-md border border-zinc-800 bg-zinc-950 p-3 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+          >
             {exchange.lines.map((line) => (
               <span
                 key={`${line.speaker}:${line.text.slice(0, 24)}`}

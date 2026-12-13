@@ -319,7 +319,10 @@ function SequenceDetail({
               }
             />
           </div>
-          <pre className="max-h-40 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+          <pre
+            tabIndex={0}
+            className="max-h-40 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+          >
             {sequence.grokImaginePrompt}
           </pre>
         </section>
@@ -337,7 +340,10 @@ function SequenceDetail({
               }
             />
           </div>
-          <pre className="max-h-32 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+          <pre
+            tabIndex={0}
+            className="max-h-32 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+          >
             {sequence.geminiOmniPrompt}
           </pre>
         </section>

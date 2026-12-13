@@ -56,7 +56,10 @@ export default function PromptCard({ scene, copiedKey, onCopy }: PromptCardProps
             onClick={() => onCopy(scene.prompt, 'Prompt', `${scene.id}:prompt`)}
           />
         </div>
-        <pre className="max-h-52 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+        <pre
+          tabIndex={0}
+          className="max-h-52 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+        >
           {scene.prompt}
         </pre>
       </section>
@@ -89,7 +92,7 @@ export default function PromptCard({ scene, copiedKey, onCopy }: PromptCardProps
             ? onCopy(scene.imageUrl, 'Image URL', `${scene.id}:url`)
             : onCopy(scene.prompt, 'Prompt', `${scene.id}:prompt`)
         }
-        className="mt-auto flex w-full items-center justify-center gap-2 rounded-md bg-orange-600 px-4 py-3 text-sm font-semibold text-white transition hover:bg-orange-500 focus:outline-none focus:ring-2 focus:ring-orange-300"
+        className="mt-auto flex w-full items-center justify-center gap-2 rounded-md bg-orange-700 px-4 py-3 text-sm font-semibold text-white transition hover:bg-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-300"
       >
         {copiedKey === `${scene.id}:url` || copiedKey === `${scene.id}:prompt` ? (
           <Check size={18} />

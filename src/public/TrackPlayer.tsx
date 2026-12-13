@@ -152,7 +152,7 @@ export default function TrackPlayer({
                   type="button"
                   onClick={toggle}
                   aria-label={isPlaying ? `Pause ${selected.title}` : `Play ${selected.title}`}
-                  className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-fuchsia-500 text-white shadow-lg shadow-fuchsia-900/50 transition hover:bg-fuchsia-400 focus:outline-none focus:ring-2 focus:ring-fuchsia-200"
+                  className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-fuchsia-700 text-white shadow-lg shadow-fuchsia-900/50 transition hover:bg-fuchsia-600 focus:outline-none focus:ring-2 focus:ring-fuchsia-200"
                 >
                   {loadingSong === selected.id ? (
                     <Loader2 size={24} className="animate-spin" />
@@ -180,7 +180,7 @@ export default function TrackPlayer({
                   step={0.1}
                   value={progress.time}
                   onChange={(event) => seek(Number(event.target.value))}
-                  aria-label="Seek"
+                  aria-label={`Seek ${selected.title}`}
                   className="flex-1 accent-fuchsia-400"
                 />
                 <span>{formatTime(progress.duration)}</span>
@@ -250,7 +250,7 @@ function TrackList({
                   active ? 'bg-fuchsia-950/30' : ''
                 }`}
               >
-                <span className="w-6 text-right text-sm tabular-nums text-zinc-500">
+                <span className="w-6 text-right text-sm tabular-nums text-zinc-400">
                   {active && isPlaying ? '♪' : i + 1}
                 </span>
                 <span className="min-w-0 flex-1">
@@ -259,7 +259,7 @@ function TrackList({
                   >
                     {song.title}
                   </span>
-                  <span className="block truncate text-xs text-zinc-500">
+                  <span className="block truncate text-xs text-zinc-400">
                     {artistFor(song)} · {song.subgenre ?? song.genre}
                   </span>
                 </span>
@@ -286,7 +286,10 @@ function TrackLyrics({ songId }: { songId: string }) {
   return (
     <details className="mt-6">
       <summary className="cursor-pointer text-sm font-semibold text-fuchsia-200">Lyrics</summary>
-      <pre className="mt-3 max-h-96 overflow-y-auto whitespace-pre-wrap font-sans text-sm leading-6 text-zinc-300">
+      <pre
+        tabIndex={0}
+        className="mt-3 max-h-96 overflow-y-auto whitespace-pre-wrap font-sans text-sm leading-6 text-zinc-300"
+      >
         {record.lyrics}
       </pre>
     </details>

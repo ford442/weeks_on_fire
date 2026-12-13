@@ -92,7 +92,7 @@ function ViewButton({
       aria-pressed={active}
       onClick={onClick}
       className={`inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-sm font-semibold transition focus:outline-none focus:ring-2 focus:ring-orange-300 ${
-        active ? 'bg-orange-600 text-white' : 'text-zinc-300 hover:bg-zinc-900 hover:text-white'
+        active ? 'bg-orange-700 text-white' : 'text-zinc-300 hover:bg-zinc-900 hover:text-white'
       }`}
     >
       {children}
@@ -143,7 +143,7 @@ function ScheduleControls({ guide }: { guide: NonNullable<StationBarProps['guide
             <button
               type="button"
               onClick={() => guide.onOpen(onAir.cutaway)}
-              className={`${button} border-orange-500/60 bg-orange-500/15 text-orange-100 hover:bg-orange-500/25`}
+              className={`${button} border-orange-500/60 bg-orange-500/15 text-orange-100 hover:bg-orange-600/25`}
             >
               Open board
             </button>

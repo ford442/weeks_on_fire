@@ -48,7 +48,7 @@ function Intro() {
         <div className="mt-5 flex flex-wrap gap-3">
           <Link
             to={viewPaths.episodes}
-            className={`inline-flex items-center gap-2 rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-500 ${focusRing}`}
+            className={`inline-flex items-center gap-2 rounded-md bg-orange-700 px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-600 ${focusRing}`}
           >
             Read the episodes
             <ArrowRight size={16} aria-hidden="true" />
@@ -339,7 +339,7 @@ export default function Overview() {
         </Link>
       </section>
 
-      <p className="border-t border-zinc-800 pt-4 text-xs leading-5 text-zinc-500">
+      <p className="border-t border-zinc-800 pt-4 text-xs leading-5 text-zinc-400">
         {about.disclosure}
       </p>
     </div>

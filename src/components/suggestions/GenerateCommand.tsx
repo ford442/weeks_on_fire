@@ -60,7 +60,10 @@ export default function GenerateCommand({
                 />
               </div>
             </div>
-            <pre className="overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 whitespace-pre-wrap text-zinc-200">
+            <pre
+              tabIndex={0}
+              className="overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 whitespace-pre-wrap text-zinc-200"
+            >
               {flagUnits(command).map((unit, index) => (
                 // Each `--flag value` stays whole, so a narrow column wraps between flags and
                 // never inside `--resolution`. The copied text is the plain string, not this.
@@ -73,7 +76,7 @@ export default function GenerateCommand({
           </div>
         );
       })}
-      <p className="text-xs leading-5 text-zinc-500">
+      <p className="text-xs leading-5 text-zinc-400">
         Needs <code className="font-mono">XAI_API_KEY</code> in your shell. It is a paid API: run
         the dry run first, which lists the prompt and settings and spends nothing.
       </p>

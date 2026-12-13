@@ -264,7 +264,7 @@ export default function CutawayPreview({
           aria-label={`${cutaway.title} capture`}
         />
         {capturing ? null : gap && isPlaying ? (
-          <div className="flex h-full items-center justify-center p-4 text-center text-xs text-zinc-500">
+          <div className="flex h-full items-center justify-center p-4 text-center text-xs text-zinc-400">
             No shot here yet · the song plays on
           </div>
         ) : activeSegment.previewUrl ? (

@@ -454,13 +454,13 @@ describe('public site', () => {
     const count = () => within(list).getAllByRole('listitem').length;
     expect(count()).toBeGreaterThanOrEqual(3);
     expect(count()).toBeLessThanOrEqual(5);
-    fireEvent.click(await screen.findByRole('button', { name: /^Go to The Laundry-Room Door/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /^The Laundry-Room Door/ }));
     expect(screen.getByText(/Nothing to drop off/)).toBeTruthy();
     for (const store of ['The All-Night Market', 'Wing Nut Hardware', 'The Corner Vending Machine'])
-      fireEvent.click(screen.getByRole('button', { name: `Go to ${store}` }));
+      fireEvent.click(screen.getByRole('button', { name: new RegExp(`^${store}`) }));
     expect(within(list).queryAllByText('To get')).toHaveLength(0);
     expect(within(list).getAllByText('In the car')).toHaveLength(count());
-    fireEvent.click(screen.getByRole('button', { name: /^Go to The Laundry-Room Door/ }));
+    fireEvent.click(screen.getByRole('button', { name: /^The Laundry-Room Door/ }));
     expect(within(list).getAllByText('Home')).toHaveLength(count());
     expect(screen.getByText(/Everything on the list is home/)).toBeTruthy();
     expect(screen.getByLabelText('Run time').textContent).toMatch(/list complete/);

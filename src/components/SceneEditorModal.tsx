@@ -1,8 +1,9 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { X, Save } from 'lucide-react';
 
 import { useCaptureTakes } from '../hooks/useCaptureTakes';
 import { useEscapeKey } from '../hooks/useEscapeKey';
+import { useModalFocus } from '../hooks/useModalFocus';
 import { appendSceneHistory, updateSceneStatus } from '../data/production';
 import { findTakeByUrl, type CaptureTake } from '../lib/capture/takes';
 import { isHostedMediaUrl, isSessionMediaUrl } from '../lib/mediaUrl';
@@ -47,7 +48,9 @@ function SceneEditorModalContent({
   onClose,
   onSave,
 }: SceneEditorModalProps & { scene: ProductionScene }) {
+  const dialogRef = useRef<HTMLDivElement>(null);
   useEscapeKey(onClose);
+  useModalFocus(dialogRef);
   const [title, setTitle] = useState(scene.title);
   const [timestamp, setTimestamp] = useState(scene.timestamp);
   const [description, setDescription] = useState(scene.description);
@@ -110,6 +113,7 @@ function SceneEditorModalContent({
       }}
     >
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-label={isNew ? 'New scene' : 'Edit scene'}
@@ -288,7 +292,7 @@ function SceneEditorModalContent({
           </button>
           <button
             onClick={handleSave}
-            className="flex items-center gap-2 rounded-md bg-orange-600 px-5 py-2 text-sm font-semibold text-white transition hover:bg-orange-500"
+            className="flex items-center gap-2 rounded-md bg-orange-700 px-5 py-2 text-sm font-semibold text-white transition hover:bg-orange-600"
           >
             <Save size={16} /> {isNew ? 'Create scene' : 'Save & append history'}
           </button>

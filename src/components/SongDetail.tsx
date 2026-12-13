@@ -115,7 +115,10 @@ function SongPrompts({
             onClick={() => onCopy(song.stylePrompt, 'Style prompt', `${song.id}:style`)}
           />
         </div>
-        <pre className="max-h-52 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+        <pre
+          tabIndex={0}
+          className="max-h-52 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+        >
           {song.stylePrompt}
         </pre>
       </section>
@@ -130,7 +133,10 @@ function SongPrompts({
               onClick={() => onCopy(song.lyrics!, 'Lyrics', `${song.id}:lyrics`)}
             />
           </div>
-          <pre className="max-h-52 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap">
+          <pre
+            tabIndex={0}
+            className="max-h-52 overflow-auto rounded-md border border-zinc-800 bg-black/80 p-4 text-sm leading-6 text-zinc-200 whitespace-pre-wrap"
+          >
             {song.lyrics}
           </pre>
         </section>

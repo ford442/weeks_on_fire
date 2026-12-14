@@ -29,21 +29,50 @@ export const SongSummarySchema = SongFrontmatterSchema.omit({
   instrumental: true,
   audioFile: true,
   status: true,
+  still: true,
 }).extend({
   instrumental: z.boolean(),
   status: ProductionStatusSchema,
   audioFile: z.string().optional(),
   sourceFile: z.string(),
+  /** Length of the mp3 in seconds, from the waveform cache (`songs/peaks.json`) when it has one. */
+  durationSec: z.number().nonnegative().optional(),
+});
+
+/** A lyric line with its start time, from an `[m:ss]` / `[m:ss.cc]` prefix in the LYRICS section. */
+export const TimedLyricSchema = z.object({
+  /** Seconds from the start of the track. */
+  t: z.number().nonnegative(),
+  text: z.string(),
+});
+
+/**
+ * Peaks for the public player's scrubber, precomputed by codegen from the mp3 (never decoded in
+ * the browser): `peaks.length` evenly spaced buckets, each the bucket's loudness (RMS), 0–99.
+ */
+export const WaveformSchema = z.object({
+  duration: z.number().nonnegative(),
+  peaks: z.array(z.number().int().min(0).max(99)),
 });
 
 export const SongRecordSchema = SongSummarySchema.extend({
   stylePrompt: z.string(),
+  /** Plain lyrics: any `[m:ss]` timestamps are stripped (they live in `timedLyrics`). */
   lyrics: z.string().nullable(),
   notes: z.string().nullable(),
+  /** Present when the LYRICS section carries timestamps. */
+  timedLyrics: z.array(TimedLyricSchema).optional(),
+  waveform: WaveformSchema.optional(),
 });
 
 /** Keys that exist only on the full song record. */
-export const SONG_DETAIL_KEYS = ['stylePrompt', 'lyrics', 'notes'] as const;
+export const SONG_DETAIL_KEYS = [
+  'stylePrompt',
+  'lyrics',
+  'notes',
+  'timedLyrics',
+  'waveform',
+] as const;
 
 export const CutawaySummarySchema = CutawaySchema.omit({
   segmentsSource: true,
@@ -74,6 +103,8 @@ export const CUTAWAY_DETAIL_KEYS = ['segments', 'sightBank'] as const;
 
 export type SongSummary = z.infer<typeof SongSummarySchema>;
 export type SongRecord = z.infer<typeof SongRecordSchema>;
+export type TimedLyric = z.infer<typeof TimedLyricSchema>;
+export type Waveform = z.infer<typeof WaveformSchema>;
 export type CutawaySummaryRecord = z.infer<typeof CutawaySummarySchema>;
 export type CutawayFullRecord = z.infer<typeof CutawayRecordSchema>;
 

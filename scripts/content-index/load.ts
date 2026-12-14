@@ -22,9 +22,11 @@ import { mergeGeneration } from './generation';
 import { SequenceGraphSchema, formatGraphProblems, graphProblems } from './graph-schema';
 import { parseFrontmatter } from './parsers/frontmatter';
 import { parseSongSections } from './parsers/song-sections';
+import { parseTimedLyrics } from './parsers/timed-lyrics';
 import { parseSegmentPromptsFile } from './parsers/segment-prompts';
 
 import type { EpisodeProduction } from '../../src/schemas/production';
+import type { TimedLyric } from './record-schemas';
 import type {
   CutawayRecord,
   CutawaySegmentRecord,
@@ -59,6 +61,12 @@ export interface ParsedSong {
   notes: string | null;
   /** Episode Bible id, when the frontmatter sets one (see `SongFrontmatterSchema`). */
   episodeId?: string;
+  /** Repo-relative still from the frontmatter (see `SongFrontmatterSchema.still`). */
+  still?: string;
+  /** Lyric lines with `[m:ss]` stamps (`lyrics` holds the same text without them). */
+  timedLyrics?: TimedLyric[];
+  /** Timestamp problems found while parsing; codegen warns and carries on. */
+  lyricIssues?: string[];
 }
 
 function readJson(path: string): unknown {
@@ -86,6 +94,7 @@ export function loadSongs(repoRoot: string): ParsedSong[] {
     const { frontmatter, body } = parseFrontmatter(raw);
     const meta = SongFrontmatterSchema.parse(frontmatter);
     const sections = parseSongSections(body);
+    const parsedLyrics = parseTimedLyrics(sections.lyrics);
 
     return {
       id: meta.id,
@@ -102,9 +111,12 @@ export function loadSongs(repoRoot: string): ParsedSong[] {
       status: meta.status ?? (meta.audioFile ? 'final' : 'generated'),
       sourceFile: file,
       stylePrompt: sections.stylePrompt,
-      lyrics: sections.lyrics,
+      lyrics: parsedLyrics.lyrics,
       notes: sections.notes,
       ...(meta.episodeId ? { episodeId: meta.episodeId } : {}),
+      ...(meta.still ? { still: meta.still } : {}),
+      ...(parsedLyrics.timedLyrics ? { timedLyrics: parsedLyrics.timedLyrics } : {}),
+      ...(parsedLyrics.issues.length > 0 ? { lyricIssues: parsedLyrics.issues } : {}),
     };
   });
 }

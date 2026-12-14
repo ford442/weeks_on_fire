@@ -20,3 +20,9 @@ declare module '*&as=picture' {
   const picture: import('../scripts/content-index/catalog-types').Picture;
   export default picture;
 }
+
+/** Square player artwork emitted by codegen (`scripts/content-index/song-artwork.ts`): one URL. */
+declare module '*&fit=cover&format=jpg' {
+  const url: string;
+  export default url;
+}

@@ -316,6 +316,7 @@ export const songs: SongSummary[] = [
     status: "final",
     audioFile: "Daisy+Bell.mp3",
     sourceFile: "Daisy_Bell.md",
+    durationSec: 260.25,
   },
   {
     id: "deep-space-drift",
@@ -545,6 +546,7 @@ export const songs: SongSummary[] = [
     status: "final",
     audioFile: "glam-sham-poo.mp3",
     sourceFile: "Glam_Sham_Poo_Ultra_Screech.md",
+    durationSec: 171.26,
   },
   {
     id: "groove-break-earned",
@@ -599,6 +601,7 @@ export const songs: SongSummary[] = [
     status: "final",
     audioFile: "Halloween+Snake+Battle+001.mp3",
     sourceFile: "Halloween_Snake_Battle_001.md",
+    durationSec: 107.51,
   },
   {
     id: "hallway-hum",
@@ -830,6 +833,7 @@ export const songs: SongSummary[] = [
     status: "final",
     audioFile: "Les+Ondes+Courtes.mp3",
     sourceFile: "Les_Ondes_Courtes.md",
+    durationSec: 210.77,
   },
   {
     id: "marble-tick-tack",
@@ -1634,6 +1638,7 @@ export const songs: SongSummary[] = [
     status: "final",
     audioFile: "The+Monster+Mash+(Finale).mp3",
     sourceFile: "The_Monster_Mash_Finale.md",
+    durationSec: 220.36,
   },
   {
     id: "the-moon-is-collect",
@@ -1814,6 +1819,7 @@ export const songs: SongSummary[] = [
     status: "final",
     audioFile: "Twilight+Time.mp3",
     sourceFile: "Twilight_Time.md",
+    durationSec: 184.05,
   },
   {
     id: "two-chairs-one-mirror",
@@ -1924,6 +1930,7 @@ export const songs: SongSummary[] = [
     status: "final",
     audioFile: "Whatever+Lets+Us+Be.mp3",
     sourceFile: "Whatever_Lets_Us_Be.md",
+    durationSec: 161.48,
   },
   {
     id: "which-came-first",

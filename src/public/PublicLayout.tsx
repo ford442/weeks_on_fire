@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 
 import LaserSnakes from './LaserSnakes';
+import PlayerProvider from './player/PlayerProvider';
 
 /** Public-facing shell: no production tooling, no prompts, no crew tabs. */
 const nav = [
@@ -40,6 +41,15 @@ export default function PublicLayout() {
     document.title = (key && titles[key]) ?? 'Weeks on Fire';
   }, [pathname]);
 
+  return (
+    <PlayerProvider>
+      <PublicShell pathname={pathname} />
+    </PlayerProvider>
+  );
+}
+
+/** Everything but the player: header, the routed page, footer. */
+function PublicShell({ pathname }: { pathname: string }) {
   return (
     <div className="relative flex min-h-screen flex-col bg-[#0b0710] text-zinc-100">
       {showsLaserSnakes(pathname) && <LaserSnakes />}

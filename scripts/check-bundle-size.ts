@@ -105,6 +105,29 @@ if (eagerEditor.length > 0) {
 }
 console.log('check-bundle-size: CodeMirror and the graph schema stay out of the main entry');
 
+// The public music player is lazy: its engine loads with the public layout, and its bar (waveform,
+// lyrics, queue) only once something is queued. Neither belongs in the main entry. The storage key
+// and the bar's landmark name survive minification.
+const PLAYER_MARKERS: ReadonlyArray<[string, RegExp]> = [
+  ['the player engine', /wof:player:v1/],
+  ['the mini-player', /Music player/],
+];
+const eagerPlayer = PLAYER_MARKERS.filter(([, pattern]) => pattern.test(mainSource)).map(
+  ([name]) => name,
+);
+const miniPlayerChunk = files.find((name) => name.startsWith('MiniPlayer-'));
+if (eagerPlayer.length > 0 || !miniPlayerChunk) {
+  console.error(
+    `\ncheck-bundle-size: ${
+      eagerPlayer.length > 0
+        ? `main entry ${mainEntry} contains ${eagerPlayer.join(' and ')}`
+        : 'no dist/assets/MiniPlayer-*.js chunk (renamed, or no longer lazy?)'
+    }. Load src/public/player/ only through PublicLayout and the lazy MiniPlayer.`,
+  );
+  process.exit(1);
+}
+console.log(`check-bundle-size: the music player stays out of the main entry (${miniPlayerChunk})`);
+
 // The Timeline labels and links catalog records from the slim `{ id, title }` lists only. Walk the
 // chunks it loads statically; none of them may be (or contain) the full songs / cutaways modules.
 // The main entry is skipped: it loads on every route and is capped above.

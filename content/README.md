@@ -45,6 +45,7 @@ slot: Laundromat                 # optional free-text placement detail under the
 tags: [tag-one, tag-two]
 instrumental: false
 audioFile: null   # or "Daisy+Bell.mp3" when an mp3 exists in songs/
+still: images/your-track/cover.jpg   # optional: player / lock-screen artwork (see below)
 ---
 STYLE:
 
@@ -70,6 +71,31 @@ Audio: put the mp3 in `songs/` and set `audioFile` to its filename. It is served
 `audio/Everything_s_Made_for_Love.mp3`); codegen fails if two files would share a slug.
 
 No edits to `src/data/songs.ts` are required.
+
+### Public player: waveform, timed lyrics, artwork
+
+The public site's persistent player (`src/public/player/`) reads three things codegen derives:
+
+- **Waveform.** Codegen decodes each mp3 with ffmpeg once and keeps 200 loudness values in
+  `songs/peaks.json`, keyed by file name and SHA-256 (the browser never decodes audio to draw the
+  scrubber). Commit `songs/peaks.json` with a new or changed mp3. Without ffmpeg, codegen warns and
+  the scrubber is a plain bar until someone with ffmpeg runs `npm run codegen`; CI never decodes.
+  The mp3's length also becomes the song's `durationSec`.
+- **Timed lyrics (optional).** Start a lyric line with `[m:ss]` or `[m:ss.cc]` (LRC style) and the
+  player highlights and scrolls it in time; clicking a line seeks there. Section tags such as
+  `[Verse]` stay untimed. Codegen strips the stamps from `lyrics` (every lyrics view shows clean
+  text) and emits `timedLyrics`. An untimed sung line, an out-of-order stamp or a stamp past the end
+  of the mp3 is a **warning**, not an error.
+
+  ```text
+  [Verse]
+  [0:05] Daisy, Daisy, give me your answer, do
+  [0:09.50] I'm half crazy all for the love of you
+  ```
+- **Artwork.** `still:` (a repo path) wins; otherwise the first keyframe of a scene board with this
+  `songId`, then the first segment still of a cutaway with it. Codegen emits a 512px square of it
+  into `src/data/generated/song-artwork.ts` (lock screen and player). With none, the player falls back
+  to the site's OG image. A `still:` that does not exist fails codegen.
 
 ### Taxonomy (episode ids, genres, themes, tools)
 

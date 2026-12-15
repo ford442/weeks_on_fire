@@ -149,6 +149,7 @@ class SafetyTests(unittest.TestCase):
                 patch.object(checker.ssl, "create_default_context", return_value=context):
             self.assertEqual(checker.head("https://cdn.example/media?signature=secret")[0], 200)
         connect.assert_called_once_with(("8.8.8.8", 443), timeout=10)
+        self.assertEqual(context.minimum_version, checker.ssl.TLSVersion.TLSv1_2)
         self.assertEqual(context.wrap_socket.call_args.kwargs["server_hostname"], "cdn.example")
         self.assertEqual(connection.request.call_args.args[:2],
                          ("HEAD", "/media?signature=secret"))

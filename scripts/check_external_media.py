@@ -72,7 +72,9 @@ def head(url):
     try:
         connection.sock = socket.create_connection((addresses[0], port), timeout=10)
         if parts.scheme == "https":
-            connection.sock = ssl.create_default_context().wrap_socket(
+            context = ssl.create_default_context()
+            context.minimum_version = ssl.TLSVersion.TLSv1_2
+            connection.sock = context.wrap_socket(
                 connection.sock, server_hostname=parts.hostname
             )
         target = urlunsplit(("", "", parts.path, parts.query, ""))

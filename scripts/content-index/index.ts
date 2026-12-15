@@ -47,6 +47,7 @@ import {
   emitCatalogGraphModule,
   emitSearchIndexModule,
   emitRecordFiles,
+  emitSongArtworkModule,
 } from './emit';
 import { buildCatalogGraph } from './catalog-graph';
 import { buildSearchDocuments } from './search-docs';
@@ -54,6 +55,9 @@ import { buildWhatsNew } from './whats-new';
 import { syncOutputs, syncOwnedDirectory } from './output';
 import { buildCutawayRecords, buildSongRecords } from './records';
 import { assertDistinctAudioNames } from './audio-names';
+import { syncSongPeaks } from './song-peaks';
+import { ARTWORK_QUERY, resolveSongArtwork } from './song-artwork';
+import { timedLyricsPastEnd } from './parsers/timed-lyrics';
 
 const repoRoot = join(import.meta.dirname, '../..');
 const generatedDir = join(repoRoot, 'src/data/generated');
@@ -117,11 +121,17 @@ function main() {
     productions,
   });
 
-  const songRecords = buildSongRecords(songs);
+  const peaks = syncSongPeaks(repoRoot, audioFilenames, { check: checkMode });
+  for (const warning of [...peaks.warnings, ...lyricWarnings(songs, peaks.waveforms)]) {
+    console.warn(`warning: ${warning}`);
+  }
+  const songRecords = buildSongRecords(songs, peaks.waveforms);
   const cutawayRecords = buildCutawayRecords(cutaways);
+  const songArtwork = resolveSongArtwork(repoRoot, songs, sceneBoards, cutawayRecords.records);
 
   const outputs = {
     'songs.ts': emitSongsModule(songRecords.summaries, audioFilenames),
+    'song-artwork.ts': emitSongArtworkModule(songArtwork, ARTWORK_QUERY),
     'cutaways.ts': emitCutawaysModule(cutawayRecords.summaries, cutawayRecords.stillPaths),
     'gallery.ts': emitGalleryModule(gallery),
     'characters.ts': emitCharactersModule(characters),
@@ -172,6 +182,23 @@ function main() {
   console.log(
     `Generated ${songs.length} songs, ${cutaways.length} cutaways, ${gallery.length} gallery scenes, ${characters.length} characters, ${crew.length} crew, ${sceneBoards.length} scene boards, ${episodes.length} episodes, ${cartoons.length} cartoons, ${sequences.length} sequences, ${schedule.blocks.reduce((n, block) => n + block.slots.length, 0)} schedule slots; ${graph.nodes.length} graph nodes, ${graph.edges.length} edges; checked ${productions.length} scenes.json files.`,
   );
+}
+
+/** Timed-lyric problems are warnings: the plain lyrics still render (see parsers/timed-lyrics.ts). */
+function lyricWarnings(
+  songs: ReturnType<typeof loadSongs>,
+  waveforms: ReturnType<typeof syncSongPeaks>['waveforms'],
+): string[] {
+  return songs.flatMap((song) => {
+    const duration = song.audioFile ? waveforms.get(song.audioFile)?.duration : undefined;
+    const pastEnd =
+      song.timedLyrics && duration !== undefined
+        ? timedLyricsPastEnd(song.timedLyrics, duration)
+        : [];
+    return [...(song.lyricIssues ?? []), ...pastEnd].map(
+      (issue) => `songs/${song.sourceFile}: ${issue}`,
+    );
+  });
 }
 
 main();

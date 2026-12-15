@@ -77,12 +77,22 @@ describe('media coordinator with Media Session API', () => {
     metadata: unknown;
     playbackState: string;
     setActionHandler: typeof setActionHandler;
+    setPositionState: ReturnType<typeof vi.fn>;
   };
+  /** The handler most recently set for `action` (null when cleared). */
+  const handlerFor = (action: string) =>
+    setActionHandler.mock.calls.filter(([name]) => name === action).at(-1)?.[1] as
+      ((details?: Record<string, unknown>) => void) | null | undefined;
 
   beforeEach(() => {
     coordinator = createMediaCoordinator();
     setActionHandler = vi.fn();
-    mediaSession = { metadata: null, playbackState: 'none', setActionHandler };
+    mediaSession = {
+      metadata: null,
+      playbackState: 'none',
+      setActionHandler,
+      setPositionState: vi.fn(),
+    };
 
     vi.stubGlobal('navigator', { mediaSession });
     vi.stubGlobal(
@@ -91,10 +101,12 @@ describe('media coordinator with Media Session API', () => {
         title?: string;
         artist?: string;
         album?: string;
-        constructor(init: { title?: string; artist?: string; album?: string }) {
+        artwork?: unknown;
+        constructor(init: { title?: string; artist?: string; album?: string; artwork?: unknown }) {
           this.title = init.title;
           this.artist = init.artist;
           this.album = init.album;
+          this.artwork = init.artwork;
         }
       },
     );
@@ -116,5 +128,73 @@ describe('media coordinator with Media Session API', () => {
     expect(mediaSession.metadata).toBeNull();
     expect(setActionHandler).toHaveBeenCalledWith('play', null);
     expect(setActionHandler).toHaveBeenCalledWith('pause', null);
+  });
+
+  it('wires transport handlers, and clears them when a player without them takes over', () => {
+    const player = {
+      ...fixtureControls(),
+      nexttrack: vi.fn(),
+      previoustrack: vi.fn(),
+      seekto: vi.fn(),
+      seekforward: vi.fn(),
+    };
+    coordinator.activate('player', player, {
+      title: 'Daisy Bell',
+      artwork: [{ src: '/art.jpg', sizes: '512x512', type: 'image/jpeg' }],
+    });
+    expect(mediaSession.metadata).toMatchObject({ artwork: [{ src: '/art.jpg' }] });
+
+    handlerFor('nexttrack')?.();
+    handlerFor('previoustrack')?.();
+    handlerFor('seekto')?.({ seekTime: 42 });
+    handlerFor('seekforward')?.({ seekOffset: 10 });
+    expect(player.nexttrack).toHaveBeenCalledTimes(1);
+    expect(player.previoustrack).toHaveBeenCalledTimes(1);
+    expect(player.seekto).toHaveBeenCalledWith(42);
+    expect(player.seekforward).toHaveBeenCalledWith(10);
+    expect(handlerFor('seekbackward')).toBeNull();
+
+    // A cutaway preview starts: the player pauses and loses its Next button on the lock screen.
+    const preview = fixtureControls();
+    coordinator.activate('cutaway:demo', preview, { title: 'Preview' });
+    expect(player.pause).toHaveBeenCalledTimes(1);
+    expect(handlerFor('nexttrack')).toBeNull();
+    expect(handlerFor('seekto')).toBeNull();
+  });
+
+  it('keeps a paused player on the lock screen and ignores updates from inactive ids', () => {
+    coordinator.activate('player', fixtureControls(), { title: 'A' });
+    coordinator.setPlaybackState('player', 'paused');
+    expect(mediaSession.playbackState).toBe('paused');
+    coordinator.setMetadata('player', { title: 'B' });
+    expect(mediaSession.metadata).toMatchObject({ title: 'B' });
+
+    coordinator.setPlaybackState('other', 'playing');
+    coordinator.setMetadata('other', { title: 'C' });
+    coordinator.setPositionState('other', { duration: 10, position: 1 });
+    expect(mediaSession.playbackState).toBe('paused');
+    expect(mediaSession.metadata).toMatchObject({ title: 'B' });
+    expect(mediaSession.setPositionState).not.toHaveBeenCalled();
+  });
+
+  it('clamps the position state and clears it for an unknown duration', () => {
+    coordinator.activate('player', fixtureControls(), { title: 'A' });
+    coordinator.setPositionState('player', { duration: 100, position: 140 });
+    expect(mediaSession.setPositionState).toHaveBeenLastCalledWith({
+      duration: 100,
+      position: 100,
+      playbackRate: 1,
+    });
+    coordinator.setPositionState('player', { duration: Number.NaN, position: 0 });
+    expect(mediaSession.setPositionState).toHaveBeenLastCalledWith();
+  });
+
+  it('survives a browser that throws for an unsupported action', () => {
+    setActionHandler.mockImplementation((action: string) => {
+      if (action === 'stop') throw new TypeError('unsupported');
+    });
+    expect(() =>
+      coordinator.activate('player', { ...fixtureControls(), stop: vi.fn() }),
+    ).not.toThrow();
   });
 });

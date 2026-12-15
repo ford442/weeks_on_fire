@@ -1,0 +1,636 @@
+{
+  "meta": {
+    "title": "Laundry Is a Building",
+    "author": "Claude",
+    "version": "1.1",
+    "createdAt": "2026-12-15T00:00:00Z",
+    "generator": "claude-sonnet-5-5",
+    "prompt": "Ultra-upbeat hardstyle-leaning rave / UK garage hybrid at 150 BPM with deadpan absurdist lyrics about laundry, elevators, forms and lace. Dual 303 (303-saw lead, 303-sqr offbeat bass) with moving filter lanes, four-on-the-floor drums and a TTS vocal guide on sampler banks.",
+    "tags": ["rave", "hardstyle", "uk-bass", "comedy", "guide-track"]
+  },
+  "globals": {"tempo": 150, "timeSignature": [4, 4], "swing": 56, "stepCount": 16},
+  "patterns": {
+    "i1": {
+      "tracks": {
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+        "openHat": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false]
+      }
+    },
+    "i2": {
+      "tracks": {
+        "bass2": {"notes": [{"step": 2, "note": "D1", "velocity": 0.9, "accent": true}, {"step": 6, "note": "D1"}, {"step": 10, "note": "D1", "velocity": 0.9, "accent": true}, {"step": 14, "note": "F1", "slide": true}], "params": {"waveform": "303-sqr", "filterCutoff": 500, "filterResonance": 10, "decay": 0.3, "volume": 0.85}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+        "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+        "openHat": [false, false, false, false, false, false, true, false, false, false, false, false, false, false, true, false]
+      },
+      "automation": [
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [40, null, null, null, null, null, null, null, 60, null, null, null, null, null, null, 78], "interpolation": "linear"}
+      ]
+    },
+    "i3": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.9, "accent": true}, {"step": 4, "note": "F2"}, {"step": 8, "note": "A2", "accent": true}, {"step": 12, "note": "C3", "slide": true}], "params": {"waveform": "303-saw", "filterCutoff": 1400, "filterResonance": 12, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 2, "note": "D1", "velocity": 0.9, "accent": true}, {"step": 6, "note": "D1"}, {"step": 10, "note": "D1", "velocity": 0.9, "accent": true}, {"step": 14, "note": "A1", "slide": true}], "params": {"waveform": "303-sqr", "filterCutoff": 600, "filterResonance": 10, "decay": 0.3, "volume": 0.85}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, true, true],
+        "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+        "openHat": [false, false, false, false, false, false, true, false, false, false, false, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 0, "ttsText": "Laundry is a building", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [35, null, null, null, null, null, null, null, 62, null, null, null, null, null, null, 90], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [55, null, null, null, null, null, null, null, 70, null, null, null, null, null, null, 90], "interpolation": "linear"}
+      ]
+    },
+    "v1": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.9, "accent": true}, {"step": 2, "note": "F2", "velocity": 0.8}, {"step": 4, "note": "A2", "velocity": 0.9, "accent": true}, {"step": 6, "note": "G2", "velocity": 0.75, "slide": true}, {"step": 8, "note": "F2", "velocity": 0.8}, {"step": 10, "note": "D2", "velocity": 0.75}, {"step": 13, "note": "F2", "velocity": 0.7}, {"step": 15, "note": "A2", "velocity": 0.8, "slide": true}], "params": {"waveform": "303-saw", "filterCutoff": 1600, "filterResonance": 12, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 0, "note": "D1", "velocity": 0.95, "accent": true}, {"step": 3, "note": "D1", "velocity": 0.7}, {"step": 6, "note": "F1", "slide": true}, {"step": 8, "note": "D1", "velocity": 0.9, "accent": true}, {"step": 10, "note": "D1", "velocity": 0.7}, {"step": 12, "note": "A1", "slide": true}, {"step": 14, "note": "C2", "velocity": 0.8, "slide": true}], "params": {"waveform": "303-sqr", "filterCutoff": 700, "filterResonance": 11, "decay": 0.3, "volume": 0.85}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+        "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, true],
+        "openHat": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 2, "ttsText": "Fill out form seven", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [55, null, null, null, 72, null, null, null, 62, null, null, null, 80, null, null, 70], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [52, null, null, null, null, null, 70, null, null, null, null, null, 58, null, null, 75], "interpolation": "linear"}
+      ]
+    },
+    "v2": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.9, "accent": true}, {"step": 3, "note": "Eb2", "velocity": 0.75, "slide": true}, {"step": 6, "note": "D2", "velocity": 0.8}, {"step": 8, "note": "F2", "velocity": 0.9, "accent": true}, {"step": 10, "note": "G2", "velocity": 0.75, "slide": true}, {"step": 12, "note": "A2", "velocity": 0.9, "accent": true}, {"step": 14, "note": "C3", "velocity": 0.8, "slide": true}], "params": {"waveform": "303-saw", "filterCutoff": 1600, "filterResonance": 12, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 0, "note": "D1", "velocity": 0.95, "accent": true}, {"step": 3, "note": "D1", "velocity": 0.7}, {"step": 6, "note": "F1", "slide": true}, {"step": 8, "note": "D1", "velocity": 0.9, "accent": true}, {"step": 10, "note": "D1", "velocity": 0.7}, {"step": 12, "note": "A1", "slide": true}, {"step": 14, "note": "C2", "velocity": 0.8, "slide": true}], "params": {"waveform": "303-sqr", "filterCutoff": 700, "filterResonance": 11, "decay": 0.3, "volume": 0.85}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+        "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, true],
+        "openHat": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 2, "ttsText": "Fill out form seven", "params": {"volume": 0.95}, "steps": [{"step": 8, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [60, null, null, null, null, null, 78, null, null, null, 66, null, null, null, null, 88], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [58, null, null, null, null, null, null, null, 74, null, null, null, null, null, null, 62], "interpolation": "linear"}
+      ]
+    },
+    "v3": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.9, "accent": true}, {"step": 2, "note": "F2"}, {"step": 4, "note": "A2", "accent": true}, {"step": 6, "note": "C3", "slide": true}, {"step": 8, "note": "A2"}, {"step": 10, "note": "F2", "slide": true}, {"step": 12, "note": "D2", "accent": true}, {"step": 14, "note": "Eb2", "velocity": 0.8, "slide": true}], "params": {"waveform": "303-saw", "filterCutoff": 1800, "filterResonance": 12, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 0, "note": "D1", "velocity": 0.95, "accent": true}, {"step": 3, "note": "D1", "velocity": 0.7}, {"step": 6, "note": "F1", "slide": true}, {"step": 8, "note": "D1", "velocity": 0.9, "accent": true}, {"step": 10, "note": "D1", "velocity": 0.7}, {"step": 12, "note": "A1", "slide": true}, {"step": 14, "note": "C2", "velocity": 0.8, "slide": true}], "params": {"waveform": "303-sqr", "filterCutoff": 700, "filterResonance": 11, "decay": 0.3, "volume": 0.85}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, false, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, true, false, true, false, true, true, true, true],
+        "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, true],
+        "openHat": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 1, "ttsText": "Inventory", "params": {"volume": 0.95}, "steps": [{"step": 8, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [60, null, null, null, null, null, null, null, 85, null, null, null, null, null, null, 120], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [58, null, null, null, null, null, null, null, 80, null, null, null, null, null, null, 100], "interpolation": "linear"}
+      ]
+    },
+    "b1": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "accent": true}, {"step": 2, "note": "D2", "velocity": 0.7}, {"step": 4, "note": "F2", "accent": true}, {"step": 6, "note": "F2", "velocity": 0.7}, {"step": 8, "note": "A2", "accent": true}, {"step": 10, "note": "A2", "velocity": 0.7}, {"step": 12, "note": "C3", "accent": true}, {"step": 14, "note": "C3", "velocity": 0.7}], "params": {"waveform": "303-saw", "filterCutoff": 1500, "filterResonance": 12, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 2, "note": "D1", "accent": true}, {"step": 6, "note": "D1"}, {"step": 10, "note": "F1", "accent": true}, {"step": 14, "note": "F1"}], "params": {"waveform": "303-sqr", "filterCutoff": 800, "filterResonance": 10, "decay": 0.3, "volume": 0.85}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, true, false, false, false, true, false, true, false],
+        "closedHat": [true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false],
+        "openHat": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 0, "ttsText": "Laundry is a building", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [45, null, null, null, null, null, null, null, 70, null, null, null, null, null, null, 95], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [60, null, null, null, null, null, null, null, 78, null, null, null, null, null, null, 96], "interpolation": "linear"}
+      ]
+    },
+    "b2": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "accent": true}, {"step": 1, "note": "C3", "velocity": 0.63}, {"step": 2, "note": "A2", "velocity": 0.66}, {"step": 3, "note": "C3", "velocity": 0.69}, {"step": 4, "note": "A2", "velocity": 0.72, "accent": true}, {"step": 5, "note": "C3", "velocity": 0.75}, {"step": 6, "note": "A2", "velocity": 0.78}, {"step": 7, "note": "C3", "velocity": 0.81}, {"step": 8, "note": "A2", "velocity": 0.84, "accent": true}, {"step": 9, "note": "C3", "velocity": 0.87}, {"step": 10, "note": "A2", "velocity": 0.9}, {"step": 11, "note": "C3", "velocity": 0.93}, {"step": 12, "note": "A2", "velocity": 0.95, "accent": true}, {"step": 13, "note": "C3", "velocity": 0.95}, {"step": 14, "note": "A2", "velocity": 0.95}, {"step": 15, "note": "C3", "velocity": 0.95}], "params": {"waveform": "303-saw", "filterCutoff": 2200, "filterResonance": 16, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 0, "note": "D1", "accent": true}, {"step": 4, "note": "D1"}, {"step": 8, "note": "D1", "accent": true}, {"step": 12, "note": "D1"}], "params": {"waveform": "303-sqr", "filterCutoff": 1000, "filterResonance": 10, "decay": 0.3, "volume": 0.85}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, false, false, false, false],
+        "snare": [false, false, false, false, false, false, false, false, true, false, true, false, true, true, true, true],
+        "closedHat": [true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true],
+        "sampler": [
+          {"bankIndex": 1, "ttsText": "Inventory", "params": {"volume": 0.95}, "steps": [{"step": 8, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [90, null, null, null, null, null, null, null, 108, null, null, null, null, null, null, 127], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [96, null, null, null, null, null, null, null, 110, null, null, null, null, null, null, 127], "interpolation": "linear"}
+      ]
+    },
+    "d1": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.95, "accent": true}, {"step": 3, "note": "F2", "velocity": 0.8}, {"step": 6, "note": "A2", "velocity": 0.85, "slide": true}, {"step": 8, "note": "A2", "velocity": 0.7}, {"step": 10, "note": "C3", "velocity": 0.95, "accent": true}, {"step": 12, "note": "A2", "velocity": 0.85, "slide": true}, {"step": 14, "note": "F2", "velocity": 0.7}], "params": {"waveform": "303-saw", "filterCutoff": 2600, "filterResonance": 13, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 2, "note": "D1", "velocity": 0.95, "accent": true}, {"step": 6, "note": "D1", "velocity": 0.85}, {"step": 10, "note": "D1", "velocity": 0.95, "accent": true}, {"step": 14, "note": "F1", "velocity": 0.85, "slide": true}], "params": {"waveform": "303-sqr", "filterCutoff": 900, "filterResonance": 13, "decay": 0.3, "volume": 0.88}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+        "closedHat": [false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true],
+        "openHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 0, "ttsText": "Laundry is a building", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [82, null, null, 100, null, null, 112, null, null, null, 122, null, null, null, null, 96], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [60, null, null, null, null, null, 84, null, null, null, 96, null, null, null, null, 70], "interpolation": "linear"}
+      ]
+    },
+    "d2": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.95, "accent": true}, {"step": 2, "note": "F2", "velocity": 0.8}, {"step": 4, "note": "A2", "velocity": 0.9, "accent": true}, {"step": 6, "note": "D2", "velocity": 0.75, "slide": true}, {"step": 8, "note": "D2", "velocity": 0.95, "accent": true}, {"step": 10, "note": "F2", "velocity": 0.8}, {"step": 12, "note": "C3", "velocity": 0.95, "accent": true}, {"step": 14, "note": "Bb2", "velocity": 0.8, "slide": true}], "params": {"waveform": "303-saw", "filterCutoff": 2400, "filterResonance": 14, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 2, "note": "D1", "velocity": 0.95, "accent": true}, {"step": 6, "note": "Eb1", "velocity": 0.85, "slide": true}, {"step": 10, "note": "D1", "velocity": 0.95, "accent": true}, {"step": 14, "note": "A1", "velocity": 0.85, "slide": true}], "params": {"waveform": "303-sqr", "filterCutoff": 900, "filterResonance": 13, "decay": 0.3, "volume": 0.88}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+        "closedHat": [false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true],
+        "openHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 1, "ttsText": "Inventory", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 1.0}, {"step": 8, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [105, null, null, null, 88, null, null, null, 116, null, null, null, 94, null, null, 124], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [66, null, null, null, 90, null, null, null, 72, null, null, null, 100, null, null, 80], "interpolation": "linear"}
+      ]
+    },
+    "d3": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.95, "accent": true}, {"step": 3, "note": "F2", "velocity": 0.8}, {"step": 6, "note": "A2", "velocity": 0.85, "slide": true}, {"step": 8, "note": "Bb2", "velocity": 0.85, "slide": true}, {"step": 10, "note": "C3", "velocity": 0.95, "accent": true}, {"step": 12, "note": "A2", "velocity": 0.85, "slide": true}, {"step": 13, "note": "G2", "velocity": 0.75}, {"step": 14, "note": "F2", "velocity": 0.8, "slide": true}], "params": {"waveform": "303-saw", "filterCutoff": 2800, "filterResonance": 15, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 2, "note": "D1", "velocity": 0.95, "accent": true}, {"step": 6, "note": "D1", "velocity": 0.85}, {"step": 10, "note": "F1", "velocity": 0.95, "accent": true, "slide": true}, {"step": 14, "note": "C2", "velocity": 0.85, "slide": true}], "params": {"waveform": "303-sqr", "filterCutoff": 900, "filterResonance": 13, "decay": 0.3, "volume": 0.88}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+        "closedHat": [false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true],
+        "openHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 0, "ttsText": "Laundry is a building", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 1.0}]},
+          {"bankIndex": 1, "ttsText": "Inventory", "params": {"volume": 0.95}, "steps": [{"step": 14, "note": "C4", "velocity": 0.8}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [90, null, null, null, null, null, null, null, 118, null, null, null, 127, null, null, 100], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [64, null, null, null, null, null, null, null, 98, null, null, null, null, null, null, 76], "interpolation": "linear"}
+      ]
+    },
+    "d4": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.95, "accent": true}, {"step": 3, "note": "F2", "velocity": 0.8}, {"step": 6, "note": "A2", "velocity": 0.85, "slide": true}, {"step": 8, "note": "A2", "velocity": 0.7}, {"step": 10, "note": "C3", "velocity": 0.95, "accent": true}, {"step": 12, "note": "Eb2", "velocity": 0.85, "slide": true}, {"step": 14, "note": "D2", "velocity": 0.9, "accent": true}], "params": {"waveform": "303-saw", "filterCutoff": 2600, "filterResonance": 14, "decay": 0.35, "volume": 0.8}},
+        "bass2": {"notes": [{"step": 2, "note": "D1", "velocity": 0.95, "accent": true}, {"step": 6, "note": "D1", "velocity": 0.85}, {"step": 10, "note": "D1", "velocity": 0.95, "accent": true}], "params": {"waveform": "303-sqr", "filterCutoff": 900, "filterResonance": 13, "decay": 0.3, "volume": 0.88}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, false, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, false, false, true, false, true, true, true, true],
+        "closedHat": [false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true],
+        "openHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, false, false],
+        "sampler": [
+          {"bankIndex": 0, "ttsText": "Laundry is a building", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [90, null, null, null, null, null, null, null, 112, null, null, null, 70, null, null, 40], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [62, null, null, null, null, null, null, null, 92, null, null, null, 55, null, null, 40], "interpolation": "linear"}
+      ]
+    },
+    "br1": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.8, "length": 3, "accent": true}, {"step": 4, "note": "F2", "velocity": 0.7, "length": 2}, {"step": 8, "note": "A2", "velocity": 0.8, "length": 3, "accent": true}, {"step": 12, "note": "Eb2", "velocity": 0.7, "length": 3, "slide": true}], "params": {"waveform": "303-saw", "filterCutoff": 1000, "filterResonance": 17, "decay": 0.5, "volume": 0.7}},
+        "bass2": {"notes": [{"step": 0, "note": "D1", "velocity": 0.9, "length": 8, "accent": true}, {"step": 8, "note": "C2", "velocity": 0.8, "length": 8, "slide": true}], "params": {"waveform": "303-sqr", "filterCutoff": 450, "filterResonance": 9, "decay": 0.55, "volume": 0.85}},
+        "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 0, "ttsText": "Laundry is a building", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [30, null, null, null, null, null, null, null, 55, null, null, null, null, null, null, 78], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [34, null, null, null, null, null, null, null, 50, null, null, null, null, null, null, 68], "interpolation": "linear"}
+      ]
+    },
+    "o1": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.8, "accent": true}, {"step": 3, "note": "F2", "velocity": 0.7}, {"step": 6, "note": "A2", "velocity": 0.75, "slide": true}, {"step": 10, "note": "C3", "velocity": 0.8, "accent": true}, {"step": 12, "note": "A2", "velocity": 0.7, "slide": true}], "params": {"waveform": "303-saw", "filterCutoff": 1500, "filterResonance": 12, "decay": 0.35, "volume": 0.7}},
+        "bass2": {"notes": [{"step": 2, "note": "D1", "velocity": 0.9, "accent": true}, {"step": 6, "note": "D1"}, {"step": 10, "note": "D1", "velocity": 0.9, "accent": true}, {"step": 14, "note": "D1"}], "params": {"waveform": "303-sqr", "filterCutoff": 700, "filterResonance": 10, "decay": 0.3, "volume": 0.85}},
+        "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+        "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+        "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+        "openHat": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false],
+        "sampler": [
+          {"bankIndex": 0, "ttsText": "Laundry is a building", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 0.9}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [80, null, null, null, null, null, null, null, 60, null, null, null, null, null, null, 42], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [62, null, null, null, null, null, null, null, 50, null, null, null, null, null, null, 40], "interpolation": "linear"}
+      ]
+    },
+    "o2": {
+      "tracks": {
+        "synthA": {"notes": [{"step": 0, "note": "D2", "velocity": 0.9, "length": 8, "accent": true}], "params": {"waveform": "303-saw", "filterCutoff": 900, "filterResonance": 12, "decay": 0.35, "volume": 0.7}},
+        "bass2": {"notes": [{"step": 0, "note": "D1", "velocity": 0.95, "length": 8, "accent": true}], "params": {"waveform": "303-sqr", "filterCutoff": 500, "filterResonance": 10, "decay": 0.3, "volume": 0.85}},
+        "kick": [true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false],
+        "sampler": [
+          {"bankIndex": 0, "ttsText": "Laundry is a building", "params": {"volume": 0.95}, "steps": [{"step": 0, "note": "C4", "velocity": 1.0}]}
+        ]
+      },
+      "automation": [
+        {"target": "synthA", "parameter": "filterCutoff", "steps": [60, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 25], "interpolation": "linear"},
+        {"target": "bass2", "parameter": "filterCutoff", "steps": [45, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 20], "interpolation": "linear"}
+      ]
+    }
+  },
+  "song": [
+    {"kick": "i1", "closedHat": "i1", "openHat": "i1"},
+    {"kick": "i1", "closedHat": "i1", "openHat": "i1"},
+    {"bass2": "i2", "kick": "i2", "snare": "i2", "closedHat": "i2", "openHat": "i2"},
+    {
+      "synthA": "i3",
+      "bass2": "i3",
+      "kick": "i3",
+      "snare": "i3",
+      "closedHat": "i3",
+      "openHat": "i3",
+      "sampler": "i3"
+    },
+    {
+      "synthA": "v1",
+      "bass2": "v1",
+      "kick": "v1",
+      "snare": "v1",
+      "closedHat": "v1",
+      "openHat": "v1",
+      "sampler": "v1"
+    },
+    {
+      "synthA": "v2",
+      "bass2": "v2",
+      "kick": "v2",
+      "snare": "v2",
+      "closedHat": "v2",
+      "openHat": "v2",
+      "sampler": "v2"
+    },
+    {
+      "synthA": "v1",
+      "bass2": "v1",
+      "kick": "v1",
+      "snare": "v1",
+      "closedHat": "v1",
+      "openHat": "v1",
+      "sampler": "v1"
+    },
+    {
+      "synthA": "v2",
+      "bass2": "v2",
+      "kick": "v2",
+      "snare": "v2",
+      "closedHat": "v2",
+      "openHat": "v2",
+      "sampler": "v2"
+    },
+    {
+      "synthA": "v1",
+      "bass2": "v1",
+      "kick": "v1",
+      "snare": "v1",
+      "closedHat": "v1",
+      "openHat": "v1",
+      "sampler": "v1"
+    },
+    {
+      "synthA": "v2",
+      "bass2": "v2",
+      "kick": "v2",
+      "snare": "v2",
+      "closedHat": "v2",
+      "openHat": "v2",
+      "sampler": "v2"
+    },
+    {
+      "synthA": "v1",
+      "bass2": "v1",
+      "kick": "v1",
+      "snare": "v1",
+      "closedHat": "v1",
+      "openHat": "v1",
+      "sampler": "v1"
+    },
+    {
+      "synthA": "v3",
+      "bass2": "v3",
+      "kick": "v3",
+      "snare": "v3",
+      "closedHat": "v3",
+      "openHat": "v3",
+      "sampler": "v3"
+    },
+    {
+      "synthA": "b1",
+      "bass2": "b1",
+      "kick": "b1",
+      "snare": "b1",
+      "closedHat": "b1",
+      "openHat": "b1",
+      "sampler": "b1"
+    },
+    {"synthA": "b2", "bass2": "b2", "kick": "b2", "snare": "b2", "closedHat": "b2", "sampler": "b2"},
+    {
+      "synthA": "b1",
+      "bass2": "b1",
+      "kick": "b1",
+      "snare": "b1",
+      "closedHat": "b1",
+      "openHat": "b1",
+      "sampler": "b1"
+    },
+    {"synthA": "b2", "bass2": "b2", "kick": "b2", "snare": "b2", "closedHat": "b2", "sampler": "b2"},
+    {
+      "synthA": "d1",
+      "bass2": "d1",
+      "kick": "d1",
+      "snare": "d1",
+      "closedHat": "d1",
+      "openHat": "d1",
+      "sampler": "d1"
+    },
+    {
+      "synthA": "d2",
+      "bass2": "d2",
+      "kick": "d2",
+      "snare": "d2",
+      "closedHat": "d2",
+      "openHat": "d2",
+      "sampler": "d2"
+    },
+    {
+      "synthA": "d1",
+      "bass2": "d1",
+      "kick": "d1",
+      "snare": "d1",
+      "closedHat": "d1",
+      "openHat": "d1",
+      "sampler": "d1"
+    },
+    {
+      "synthA": "d2",
+      "bass2": "d2",
+      "kick": "d2",
+      "snare": "d2",
+      "closedHat": "d2",
+      "openHat": "d2",
+      "sampler": "d2"
+    },
+    {
+      "synthA": "d3",
+      "bass2": "d3",
+      "kick": "d3",
+      "snare": "d3",
+      "closedHat": "d3",
+      "openHat": "d3",
+      "sampler": "d3"
+    },
+    {
+      "synthA": "d2",
+      "bass2": "d2",
+      "kick": "d2",
+      "snare": "d2",
+      "closedHat": "d2",
+      "openHat": "d2",
+      "sampler": "d2"
+    },
+    {
+      "synthA": "d1",
+      "bass2": "d1",
+      "kick": "d1",
+      "snare": "d1",
+      "closedHat": "d1",
+      "openHat": "d1",
+      "sampler": "d1"
+    },
+    {
+      "synthA": "d4",
+      "bass2": "d4",
+      "kick": "d4",
+      "snare": "d4",
+      "closedHat": "d4",
+      "openHat": "d4",
+      "sampler": "d4"
+    },
+    {
+      "synthA": "v1",
+      "bass2": "v1",
+      "kick": "v1",
+      "snare": "v1",
+      "closedHat": "v1",
+      "openHat": "v1",
+      "sampler": "v1"
+    },
+    {
+      "synthA": "v2",
+      "bass2": "v2",
+      "kick": "v2",
+      "snare": "v2",
+      "closedHat": "v2",
+      "openHat": "v2",
+      "sampler": "v2"
+    },
+    {
+      "synthA": "v1",
+      "bass2": "v1",
+      "kick": "v1",
+      "snare": "v1",
+      "closedHat": "v1",
+      "openHat": "v1",
+      "sampler": "v1"
+    },
+    {
+      "synthA": "v2",
+      "bass2": "v2",
+      "kick": "v2",
+      "snare": "v2",
+      "closedHat": "v2",
+      "openHat": "v2",
+      "sampler": "v2"
+    },
+    {
+      "synthA": "v1",
+      "bass2": "v1",
+      "kick": "v1",
+      "snare": "v1",
+      "closedHat": "v1",
+      "openHat": "v1",
+      "sampler": "v1"
+    },
+    {
+      "synthA": "v2",
+      "bass2": "v2",
+      "kick": "v2",
+      "snare": "v2",
+      "closedHat": "v2",
+      "openHat": "v2",
+      "sampler": "v2"
+    },
+    {
+      "synthA": "v1",
+      "bass2": "v1",
+      "kick": "v1",
+      "snare": "v1",
+      "closedHat": "v1",
+      "openHat": "v1",
+      "sampler": "v1"
+    },
+    {
+      "synthA": "v3",
+      "bass2": "v3",
+      "kick": "v3",
+      "snare": "v3",
+      "closedHat": "v3",
+      "openHat": "v3",
+      "sampler": "v3"
+    },
+    {"synthA": "br1", "bass2": "br1", "closedHat": "br1", "sampler": "br1"},
+    {"synthA": "br1", "bass2": "br1", "closedHat": "br1", "sampler": "br1"},
+    {
+      "synthA": "b1",
+      "bass2": "b1",
+      "kick": "b1",
+      "snare": "b1",
+      "closedHat": "b1",
+      "openHat": "b1",
+      "sampler": "b1"
+    },
+    {"synthA": "b2", "bass2": "b2", "kick": "b2", "snare": "b2", "closedHat": "b2", "sampler": "b2"},
+    {
+      "synthA": "d1",
+      "bass2": "d1",
+      "kick": "d1",
+      "snare": "d1",
+      "closedHat": "d1",
+      "openHat": "d1",
+      "sampler": "d1"
+    },
+    {
+      "synthA": "d2",
+      "bass2": "d2",
+      "kick": "d2",
+      "snare": "d2",
+      "closedHat": "d2",
+      "openHat": "d2",
+      "sampler": "d2"
+    },
+    {
+      "synthA": "d3",
+      "bass2": "d3",
+      "kick": "d3",
+      "snare": "d3",
+      "closedHat": "d3",
+      "openHat": "d3",
+      "sampler": "d3"
+    },
+    {
+      "synthA": "d2",
+      "bass2": "d2",
+      "kick": "d2",
+      "snare": "d2",
+      "closedHat": "d2",
+      "openHat": "d2",
+      "sampler": "d2"
+    },
+    {
+      "synthA": "d1",
+      "bass2": "d1",
+      "kick": "d1",
+      "snare": "d1",
+      "closedHat": "d1",
+      "openHat": "d1",
+      "sampler": "d1"
+    },
+    {
+      "synthA": "d2",
+      "bass2": "d2",
+      "kick": "d2",
+      "snare": "d2",
+      "closedHat": "d2",
+      "openHat": "d2",
+      "sampler": "d2"
+    },
+    {
+      "synthA": "d3",
+      "bass2": "d3",
+      "kick": "d3",
+      "snare": "d3",
+      "closedHat": "d3",
+      "openHat": "d3",
+      "sampler": "d3"
+    },
+    {
+      "synthA": "d4",
+      "bass2": "d4",
+      "kick": "d4",
+      "snare": "d4",
+      "closedHat": "d4",
+      "openHat": "d4",
+      "sampler": "d4"
+    },
+    {
+      "synthA": "o1",
+      "bass2": "o1",
+      "kick": "o1",
+      "snare": "o1",
+      "closedHat": "o1",
+      "openHat": "o1",
+      "sampler": "o1"
+    },
+    {
+      "synthA": "o1",
+      "bass2": "o1",
+      "kick": "o1",
+      "snare": "o1",
+      "closedHat": "o1",
+      "openHat": "o1",
+      "sampler": "o1"
+    },
+    {
+      "synthA": "o1",
+      "bass2": "o1",
+      "kick": "o1",
+      "snare": "o1",
+      "closedHat": "o1",
+      "openHat": "o1",
+      "sampler": "o1"
+    },
+    {"synthA": "o2", "bass2": "o2", "kick": "o2", "sampler": "o2"}
+  ],
+  "automation": [
+    {
+      "target": "synthA",
+      "parameter": "filterResonance",
+      "interpolation": "smooth",
+      "steps": [30, null, null, null, 62, null, null, null, 96, null, null, null, 62, null, null, 34]
+    },
+    {
+      "target": "bass2",
+      "parameter": "filterResonance",
+      "interpolation": "linear",
+      "steps": [45, null, 70, null, null, null, 45, null, null, null, 70, null, null, null, 45, null]
+    },
+    {
+      "target": "synthA",
+      "parameter": "decay",
+      "interpolation": "smooth",
+      "steps": [30, null, null, null, 55, null, null, null, 30, null, null, null, 70, null, null, 40]
+    },
+    {
+      "target": "bass2",
+      "parameter": "decay",
+      "interpolation": "linear",
+      "steps": [28, null, 62, null, 28, null, 62, null, 28, null, 62, null, 28, null, 62, null]
+    }
+  ]
+}

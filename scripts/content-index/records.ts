@@ -10,6 +10,7 @@ import {
   type CutawaySummaryRecord,
   type SongRecord,
   type SongSummary,
+  type Waveform,
 } from './record-schemas';
 
 import type { ParsedSong } from './load';
@@ -24,10 +25,20 @@ export interface RecordSet<Summary, Full> {
  * Splits each song into its bundled summary and its fetched record. Both go through the emitted
  * schemas, so codegen can never write a file the app would refuse to load.
  */
-export function buildSongRecords(songs: readonly ParsedSong[]): RecordSet<SongSummary, SongRecord> {
+export function buildSongRecords(
+  songs: readonly ParsedSong[],
+  waveforms: ReadonlyMap<string, Waveform> = new Map(),
+): RecordSet<SongSummary, SongRecord> {
   const records = songs.map((song) => {
-    const { audioFile, ...rest } = song;
-    return SongRecordSchema.parse({ ...rest, ...(audioFile ? { audioFile } : {}) });
+    const { audioFile, still, lyricIssues, ...rest } = song;
+    void still;
+    void lyricIssues;
+    const waveform = audioFile ? waveforms.get(audioFile) : undefined;
+    return SongRecordSchema.parse({
+      ...rest,
+      ...(audioFile ? { audioFile } : {}),
+      ...(waveform ? { durationSec: waveform.duration, waveform } : {}),
+    });
   });
   return {
     records,

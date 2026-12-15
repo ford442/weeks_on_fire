@@ -43,6 +43,11 @@ export const SongFrontmatterSchema = z.object({
    * bucket (`cutaway`, `eyewash`, …). Omitted → derived from `episode` when that is an episode id.
    */
   episodeId: linkId.optional(),
+  /**
+   * Repo-relative still for the public player and the lock screen. Omitted → the first keyframe of
+   * a scene board, else the first segment still of a cutaway, that plays this song.
+   */
+  still: z.string().min(1).optional(),
 });
 
 export const CutawaySegmentSchema = z.object({

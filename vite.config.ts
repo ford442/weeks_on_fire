@@ -67,7 +67,8 @@ export default defineConfig({
     // Only codegen's `?…&as=picture` still imports (scripts/content-index/image-variants.ts) are
     // re-encoded; plain image imports pass through untouched.
     imagetools({
-      include: /\.(?:jpe?g|png|webp)\?(?:.*&)?as=picture/,
+      // Card stills (`as=picture`) and the player's square artwork (`fit=cover`), both from codegen.
+      include: /\.(?:jpe?g|png|webp)\?(?:.*&)?(?:as=picture|fit=cover)/,
       // Outside node_modules so `npm ci` keeps it; CI restores it between runs.
       cache: { dir: '.cache/imagetools' },
     }),

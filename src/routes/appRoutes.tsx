@@ -7,6 +7,7 @@ import { CREW_PREFIX, viewPaths } from './paths';
 import {
   Album,
   Cartoons,
+  CatalogHealth,
   Characters,
   Crew,
   CrewLayout,
@@ -164,6 +165,7 @@ const crewViews: RouteObject[] = [
     ),
   },
   { path: viewPaths.crew, element: <Crew /> },
+  { path: viewPaths.health, element: <CatalogHealth /> },
   { path: viewPaths.search, element: <SearchPage /> },
   { path: '*', element: <Navigate to={CREW_PREFIX} replace /> },
 ];

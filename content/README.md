@@ -28,6 +28,34 @@ Songs, gallery items, cutaways, scene videos and Timeline scenes share one `stat
 - Anything `approved` or `final` shows up on **Finalized** (`/show/finalized`).
 - The **Video** view (`/show/video`) lists everything video-shaped that has a take, with this badge. It is derived, not authored: scene `videos`, committed Timeline scenes (`episodes/*/scenes.json`), gallery items with `mediaType: video`, and cutaways past `ready-to-generate`. An idea with no take yet (`suggested`, `ready-to-generate`) stays on its own page unless it already has a linked file.
 
+## Local catalog-health report
+
+Run `npm run catalog:health` to write `.cache/catalog-health/report.json` and
+`.cache/catalog-health/report.md`. The JSON uses the browser-safe types in
+[`src/data/catalogHealth.ts`](../src/data/catalogHealth.ts); it is a local artifact, not part of
+codegen or the deployed catalog. Use `npm run catalog:health -- --days 90` to change the work-status
+review interval (default: 180 days). `--out-dir <path>` changes the artifact directory within
+`.cache/`.
+
+Health metadata is authored separately in `catalog-health-metadata.json`, so it never appears in
+generated catalog records:
+
+- `statusChangedAt` is grouped by catalog kind and record id. `timelineScenes` keys are
+  `<episode-id>/<scene-id>`. Update the date when changing the current production status. If it is
+  absent, status age is unverifiable. An old `added` date may be flagged as a possible stale
+  candidate, explicitly measuring age since addition—not asserting the status is unchanged.
+  `lastEditedAt`, filesystem timestamps, and git history are not used to infer status age.
+- `promptBaselines` maps cutaway id → parsed segment id → SHA-256. A digest covers segment id,
+  Grok and Gemini prompt text, and ordered prompt variations—not surrounding markdown or timing.
+  Review and approve the prompt and segment linkage before recording a digest. To print candidate
+  hashes for review, run `npm run catalog:health -- --print-prompt-baselines`, then copy only
+  approved values into the metadata file.
+
+The report treats nodes with no incoming catalog-graph link as possible orphans, not proof of
+unused content: standalone roots can be intentional. Promotion back-links and committed Timeline
+references are counted. Media checks cover song audio, cutaway stills/previews, episode Timeline
+scene media, and scheduled cutaways; externally hosted or unregistered media may be invisible.
+
 ## Adding a song
 
 1. Create `songs/Your_Track.md` with YAML frontmatter:

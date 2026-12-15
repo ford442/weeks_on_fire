@@ -36,6 +36,18 @@ jobs:
       - name: Install
         run: npm ci
 
+      - name: Catalog health report
+        run: npm run catalog:health
+
+      - name: Upload catalog health report
+        uses: actions/upload-artifact@v7
+        with:
+          name: catalog-health
+          path: .cache/catalog-health/
+          include-hidden-files: true
+          retention-days: 14
+          if-no-files-found: error
+
       - name: Lint
         run: npm run lint
 

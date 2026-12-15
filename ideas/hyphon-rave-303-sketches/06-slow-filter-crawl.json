@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "title": "Slow Filter Crawl",
+    "author": "Grok",
+    "version": "1.0",
+    "createdAt": "2026-12-14T16:50:00Z",
+    "generator": "grok-4.7",
+    "prompt": "Ultra-upbeat jokey rave short: busy 303 line under a long slow filter crawl, steady drums.",
+    "tags": ["rave", "303", "filter", "guide"]
+  },
+  "globals": {
+    "tempo": 142,
+    "swing": 52
+  },
+  "tracks": {
+    "synthA": {
+      "notes": [
+        {"step": 0, "note": "C3", "slide": true, "velocity": 0.8},
+        {"step": 2, "note": "Eb3", "slide": true, "velocity": 0.75},
+        {"step": 4, "note": "G3", "slide": true, "velocity": 0.8},
+        {"step": 6, "note": "Bb3", "slide": true, "velocity": 0.75},
+        {"step": 8, "note": "C4", "slide": true, "velocity": 0.85},
+        {"step": 10, "note": "G3", "slide": true, "velocity": 0.8},
+        {"step": 12, "note": "Eb3", "slide": true, "velocity": 0.75},
+        {"step": 14, "note": "C3", "velocity": 0.7}
+      ],
+      "params": {
+        "waveform": "303-saw",
+        "filterCutoff": 800,
+        "filterResonance": 12,
+        "decay": 0.3,
+        "volume": 0.8
+      }
+    },
+    "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+    "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+    "closedHat": [false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true]
+  },
+  "automation": [
+    {
+      "target": "synthA",
+      "parameter": "filterCutoff",
+      "steps": [25, null, null, null, 40, null, null, null, 60, null, null, null, 80, null, null, null, 100, null, null, null, 115, null, null, null, 90, null, null, null, 50, null, null, 30],
+      "interpolation": "smooth"
+    }
+  ]
+}

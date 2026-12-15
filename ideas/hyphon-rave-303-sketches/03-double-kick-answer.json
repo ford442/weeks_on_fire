@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "title": "Double Kick Answer",
+    "author": "Grok",
+    "version": "1.0",
+    "createdAt": "2026-12-14T16:50:00Z",
+    "generator": "grok-4.7",
+    "prompt": "Ultra-upbeat jokey rave short: dual 303 call-and-response with heavy bass2 punches and offbeat synthA answers, plus drums.",
+    "tags": ["rave", "303", "dual", "guide"]
+  },
+  "globals": {
+    "tempo": 145,
+    "swing": 54
+  },
+  "tracks": {
+    "synthA": {
+      "notes": [
+        {"step": 2, "note": "Eb3", "slide": true, "velocity": 0.8},
+        {"step": 6, "note": "G3", "accent": true, "velocity": 0.9},
+        {"step": 10, "note": "Bb3", "slide": true, "velocity": 0.75},
+        {"step": 14, "note": "C4", "accent": true, "velocity": 0.95}
+      ],
+      "params": {
+        "waveform": "303-saw",
+        "filterCutoff": 1600,
+        "filterResonance": 13,
+        "decay": 0.2,
+        "volume": 0.8,
+        "drive": 0.3
+      }
+    },
+    "bass2": {
+      "notes": [
+        {"step": 0, "note": "C2", "accent": true, "velocity": 0.95},
+        {"step": 4, "note": "C2", "accent": true, "velocity": 0.9},
+        {"step": 8, "note": "G1", "accent": true, "velocity": 0.9},
+        {"step": 12, "note": "Bb1", "slide": true, "velocity": 0.85}
+      ],
+      "params": {
+        "waveform": "303-sqr",
+        "filterCutoff": 750,
+        "filterResonance": 11,
+        "decay": 0.28,
+        "volume": 0.85
+      }
+    },
+    "kick": [true, false, true, false, true, false, true, false, true, false, true, false, true, false, true, false],
+    "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+    "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false]
+  },
+  "automation": [
+    {
+      "target": "synthA",
+      "parameter": "filterCutoff",
+      "steps": [60, null, 100, null, 40, null, 110, null, 70, null, 120, null, 50, null, 90, 45],
+      "interpolation": "linear"
+    },
+    {
+      "target": "bass2",
+      "parameter": "decay",
+      "steps": [40, null, null, null, 55, null, null, null, 35, null, null, null, 60, null, null, 30],
+      "interpolation": "smooth"
+    }
+  ]
+}

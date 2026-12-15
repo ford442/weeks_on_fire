@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Stutter Gate",
+    "author": "Grok",
+    "version": "1.0",
+    "createdAt": "2026-12-14T16:50:00Z",
+    "generator": "grok-4.7",
+    "prompt": "Ultra-upbeat jokey rave short: 303 stutter gate with filter jumps, drums, and a light open hat.",
+    "tags": ["rave", "303", "stutter", "guide"]
+  },
+  "globals": {
+    "tempo": 148,
+    "swing": 52
+  },
+  "tracks": {
+    "synthA": {
+      "notes": [
+        {"step": 0, "note": "C3", "accent": true, "velocity": 0.95},
+        {"step": 2, "note": "C3", "slide": true, "velocity": 0.8},
+        {"step": 4, "note": "Eb3", "accent": true, "velocity": 0.9},
+        {"step": 6, "note": "G3", "velocity": 0.75}
+      ],
+      "params": {
+        "waveform": "303-saw",
+        "filterCutoff": 1100,
+        "filterResonance": 14,
+        "decay": 0.22,
+        "volume": 0.85,
+        "drive": 0.35
+      }
+    },
+    "bass2": {
+      "notes": [
+        {"step": 0, "note": "C2", "accent": true, "velocity": 0.9},
+        {"step": 8, "note": "G1", "velocity": 0.8}
+      ],
+      "params": {
+        "waveform": "303-sqr",
+        "filterCutoff": 700,
+        "filterResonance": 10,
+        "decay": 0.3,
+        "volume": 0.75
+      }
+    },
+    "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+    "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+    "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+    "openHat": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true]
+  },
+  "automation": [
+    {
+      "target": "synthA",
+      "parameter": "filterCutoff",
+      "steps": [40, null, 110, null, 30, null, 120, null, 50, null, 100, null, 25, null, 90, 35],
+      "interpolation": "linear"
+    },
+    {
+      "target": "synthA",
+      "parameter": "filterResonance",
+      "steps": [60, null, null, null, 100, null, null, null, 70, null, null, null, 110, null, null, 40],
+      "interpolation": "linear"
+    }
+  ]
+}

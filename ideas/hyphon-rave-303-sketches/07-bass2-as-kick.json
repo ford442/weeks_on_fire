@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Bass2 as Kick",
+    "author": "Grok",
+    "version": "1.0",
+    "createdAt": "2026-12-14T16:50:00Z",
+    "generator": "grok-4.7",
+    "prompt": "Ultra-upbeat jokey rave short: bass2 doing kick duty, synthA as offbeat hat-style, minimal traditional drums.",
+    "tags": ["rave", "303", "minimal", "guide"]
+  },
+  "globals": {
+    "tempo": 150,
+    "swing": 50
+  },
+  "tracks": {
+    "synthA": {
+      "notes": [
+        {"step": 2, "note": "C4", "velocity": 0.7},
+        {"step": 6, "note": "Eb4", "velocity": 0.65},
+        {"step": 10, "note": "G4", "velocity": 0.7},
+        {"step": 14, "note": "Bb4", "velocity": 0.6}
+      ],
+      "params": {
+        "waveform": "303-saw",
+        "filterCutoff": 2200,
+        "filterResonance": 8,
+        "decay": 0.12,
+        "volume": 0.65
+      }
+    },
+    "bass2": {
+      "notes": [
+        {"step": 0, "note": "C2", "accent": true, "velocity": 1.0},
+        {"step": 4, "note": "C2", "accent": true, "velocity": 0.95},
+        {"step": 8, "note": "C2", "accent": true, "velocity": 1.0},
+        {"step": 12, "note": "C2", "accent": true, "velocity": 0.95}
+      ],
+      "params": {
+        "waveform": "303-sqr",
+        "filterCutoff": 500,
+        "filterResonance": 6,
+        "decay": 0.18,
+        "volume": 0.9
+      }
+    },
+    "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+    "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false]
+  },
+  "automation": [
+    {
+      "target": "bass2",
+      "parameter": "filterCutoff",
+      "steps": [35, null, null, null, 50, null, null, null, 40, null, null, null, 60, null, null, 30],
+      "interpolation": "linear"
+    },
+    {
+      "target": "synthA",
+      "parameter": "filterCutoff",
+      "steps": [80, null, 110, null, 70, null, 120, null, 90, null, 100, null, 60, null, 115, 75],
+      "interpolation": "linear"
+    }
+  ]
+}

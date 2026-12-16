@@ -1,0 +1,23 @@
+{
+  "id": "paper-snowflake",
+  "added": "2026-12-09",
+  "title": "Paper Snowflake",
+  "medium": "unreal",
+  "runtime": "~36 seconds",
+  "durationSec": 36,
+  "aspect": "16:9",
+  "register": "christmas ornament",
+  "premise": "A snowflake grows its six arms, folds them up into a 3D ice crown, twists, lies flat again and shrinks back to a seed.",
+  "visual": "A deep navy night. A six-fold flake of pale ice-blue plates with four branch pairs per arm and twigs on the inner pairs, a gold hexagonal hub with a gold line cage, hexagonal plates at the arm tips, and slow snow. No faces.",
+  "motion": "0–7 s: the flake grows, inner branches first. 11–16 s: every branch folds up at its own angle, turning the flat flake into a crown. 16–24 s: the arms twist with a shimmer on every beat. 24–29 s: it unfolds flat. 32–36 s: it melts back to the seed. The snow falls on a seamless 36 s period.",
+  "tags": [
+    "christmas",
+    "snowflake",
+    "folding",
+    "geometric",
+    "loop",
+    "no-faces"
+  ],
+  "notes": "Procedural scene graph, no Imagine clip. Christmas short. The snow is a field with a fall period that divides 36 s, so the loop is seamless.",
+  "agent": "claude"
+}

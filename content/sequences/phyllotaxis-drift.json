@@ -1,0 +1,24 @@
+{
+  "id": "phyllotaxis-drift",
+  "added": "2026-12-09",
+  "title": "Phyllotaxis Drift",
+  "medium": "unreal",
+  "runtime": "~2 minutes (loops)",
+  "durationSec": 120,
+  "aspect": "16:9",
+  "register": "natural mathematics",
+  "premise": "A sunflower head of 900 seeds placed by the golden angle. The angle drifts by a degree or two and back, so the spirals break into spokes and re-knit into new spiral families while the ray petals fold open and shut twice.",
+  "visual": "A teal-black void. A domed seed head shading from umber at the centre to gold at the rim, a ring of 34 yellow rays with a ring of 21 burnt-orange rays behind (Fibonacci counts), each ray a two-joint fold. No stem and no faces.",
+  "motion": "The divergence angle goes 137.5° → ~139° → 137.5° → ~136° → 137.5°, so the spirals sweep from golden spirals through 'counting' spokes and back. A seed swell ripples outward from the centre every 2.4 s beat. The rays fold closed and open twice. The camera starts top-down, descends to a grazing angle and returns, with one full turn. The loop is seamless at 120 s.",
+  "tags": [
+    "phyllotaxis",
+    "golden-angle",
+    "sunflower",
+    "folding",
+    "mathematical",
+    "loop",
+    "no-faces"
+  ],
+  "notes": "Procedural scene graph, no Imagine clip. Seed i sits at r = c·√i, θ = i·α (Vogel's model). The schema caps sequences at 120 s, and every period divides it, so it loops seamlessly for longer runs.",
+  "agent": "claude"
+}

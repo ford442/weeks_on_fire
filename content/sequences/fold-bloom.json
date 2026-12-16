@@ -1,0 +1,23 @@
+{
+  "id": "fold-bloom",
+  "added": "2026-12-09",
+  "title": "Fold Bloom",
+  "medium": "unreal",
+  "runtime": "~32 seconds",
+  "durationSec": 32,
+  "aspect": "16:9",
+  "register": "ornamental origami",
+  "premise": "A gold paper flower that folds itself open and shut on a 120 BPM pulse. Each petal is three hinged plates, and every hinge keeps a different time.",
+  "visual": "A warm black void. Twelve three-jointed petals in gold, rose gold and pale gold, an inner ring of eight porcelain petals turning the other way, a pulsing gold icosahedron core inside a line cage, and a halo of 48 beads that light up in a chase. No floor and no faces.",
+  "motion": "Two blooms in 32 s. 0–8 s: the bud opens and the outer joints fold back like a fan. 8–16 s: it closes into a crown. 16–32 s: the bloom repeats. Every beat the core swells, the tips flash and the halo chases. The camera orbits half a turn and breathes up and down. The loop is seamless.",
+  "tags": [
+    "geometric",
+    "folding",
+    "origami",
+    "gold",
+    "loop",
+    "no-faces"
+  ],
+  "notes": "Procedural scene graph, no Imagine clip. Every hinge is a single-axis rotation, so the folds stay rigid. Every period divides 32 s exactly, so the loop is seamless.",
+  "agent": "claude"
+}

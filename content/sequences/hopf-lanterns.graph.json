@@ -1,0 +1,367 @@
+{
+  "vars": {
+    "P": "t / 120",
+    "beat": "t * tau / 2",
+    "tilt": "45 - 42 * cos(P * tau * 2)"
+  },
+  "camera": {
+    "type": "orbit",
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "radius": "5.4 + 0.6 * cos(P * tau)",
+    "height": "0.5 + 1.4 * sin(P * tau * 2)",
+    "angle": "t * 3",
+    "fov": 48
+  },
+  "environment": {
+    "background": [
+      0.02,
+      0.012,
+      0.01
+    ],
+    "lightDir": [
+      0.4,
+      0.7,
+      0.6
+    ],
+    "lightColor": [
+      1,
+      0.78,
+      0.5
+    ],
+    "ambient": [
+      0.1,
+      0.08,
+      0.07
+    ],
+    "fogDensity": 0.05,
+    "fogColor": [
+      0.02,
+      0.012,
+      0.01
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        1,
+        0.6,
+        0.25
+      ],
+      "range": "3 + pow(0.5 + 0.5 * cos(beat), 6)"
+    }
+  },
+  "nodes": [
+    {
+      "id": "shell0",
+      "instances": {
+        "count": 24
+      },
+      "rotation": [
+        0,
+        "i * 15.0000 + 1 * t * 3",
+        0
+      ]
+    },
+    {
+      "id": "shell0-arm",
+      "parent": "shell0",
+      "translation": [
+        0,
+        0,
+        0.62
+      ],
+      "rotation": [
+        0,
+        0,
+        "tilt + 0 + 5 * sin(beat * 0.5 + i / n * tau * 2)"
+      ]
+    },
+    {
+      "id": "shell0-ring",
+      "parent": "shell0-arm",
+      "geometry": {
+        "type": "torus",
+        "major": 0.446,
+        "minor": 0.014,
+        "majorSeg": 72,
+        "minorSeg": 8
+      },
+      "scale": [
+        "0.9 + 0.1 * sin(beat * 0.5 + i / n * tau * 3)",
+        "0.9 + 0.1 * sin(beat * 0.5 + i / n * tau * 3)",
+        "0.9 + 0.1 * sin(beat * 0.5 + i / n * tau * 3)"
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.78,
+          0.45,
+          0.25
+        ],
+        "shininess": 85,
+        "emissive": [
+          "0.468 * pow(0.5 + 0.5 * cos(beat - i / n * tau * 2 - 0), 12)",
+          "0.270 * pow(0.5 + 0.5 * cos(beat - i / n * tau * 2 - 0), 12)",
+          "0.100 * pow(0.5 + 0.5 * cos(beat - i / n * tau * 2 - 0), 12)"
+        ]
+      }
+    },
+    {
+      "id": "shell1",
+      "instances": {
+        "count": 36
+      },
+      "rotation": [
+        0,
+        "i * 10.0000 + -1 * t * 6",
+        0
+      ]
+    },
+    {
+      "id": "shell1-arm",
+      "parent": "shell1",
+      "translation": [
+        0,
+        0,
+        1.05
+      ],
+      "rotation": [
+        0,
+        0,
+        "tilt + 12 + 5 * sin(beat * 0.5 + i / n * tau * 2)"
+      ]
+    },
+    {
+      "id": "shell1-ring",
+      "parent": "shell1-arm",
+      "geometry": {
+        "type": "torus",
+        "major": 0.756,
+        "minor": 0.018000000000000002,
+        "majorSeg": 72,
+        "minorSeg": 8
+      },
+      "scale": [
+        "0.9 + 0.1 * sin(beat * 0.5 + i / n * tau * 3)",
+        "0.9 + 0.1 * sin(beat * 0.5 + i / n * tau * 3)",
+        "0.9 + 0.1 * sin(beat * 0.5 + i / n * tau * 3)"
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.85,
+          0.66,
+          0.32
+        ],
+        "shininess": 85,
+        "emissive": [
+          "0.510 * pow(0.5 + 0.5 * cos(beat - i / n * tau * 2 - 1), 12)",
+          "0.396 * pow(0.5 + 0.5 * cos(beat - i / n * tau * 2 - 1), 12)",
+          "0.128 * pow(0.5 + 0.5 * cos(beat - i / n * tau * 2 - 1), 12)"
+        ]
+      }
+    },
+    {
+      "id": "shell2",
+      "instances": {
+        "count": 48
+      },
+      "rotation": [
+        0,
+        "i * 7.5000 + 1 * t * 9",
+        0
+      ]
+    },
+    {
+      "id": "shell2-arm",
+      "parent": "shell2",
+      "translation": [
+        0,
+        0,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0,
+        "tilt + 24 + 5 * sin(beat * 0.5 + i / n * tau * 2)"
+      ]
+    },
+    {
+      "id": "shell2-ring",
+      "parent": "shell2-arm",
+      "geometry": {
+        "type": "torus",
+        "major": 1.08,
+        "minor": 0.022,
+        "majorSeg": 72,
+        "minorSeg": 8
+      },
+      "scale": [
+        "0.9 + 0.1 * sin(beat * 0.5 + i / n * tau * 3)",
+        "0.9 + 0.1 * sin(beat * 0.5 + i / n * tau * 3)",
+        "0.9 + 0.1 * sin(beat * 0.5 + i / n * tau * 3)"
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.95,
+          0.88,
+          0.7
+        ],
+        "shininess": 85,
+        "emissive": [
+          "0.570 * pow(0.5 + 0.5 * cos(beat - i / n * tau * 2 - 2), 12)",
+          "0.528 * pow(0.5 + 0.5 * cos(beat - i / n * tau * 2 - 2), 12)",
+          "0.280 * pow(0.5 + 0.5 * cos(beat - i / n * tau * 2 - 2), 12)"
+        ]
+      }
+    },
+    {
+      "id": "lantern",
+      "geometry": {
+        "type": "lathe",
+        "profile": [
+          [
+            0,
+            -0.32
+          ],
+          [
+            0.06,
+            -0.3
+          ],
+          [
+            0.1,
+            -0.22
+          ],
+          [
+            0.08,
+            -0.15
+          ],
+          [
+            0.16,
+            -0.08
+          ],
+          [
+            0.2,
+            0.0
+          ],
+          [
+            0.17,
+            0.08
+          ],
+          [
+            0.1,
+            0.14
+          ],
+          [
+            0.05,
+            0.2
+          ],
+          [
+            0.08,
+            0.25
+          ],
+          [
+            0.03,
+            0.32
+          ],
+          [
+            0,
+            0.4
+          ]
+        ],
+        "segments": 16
+      },
+      "rotation": [
+        0,
+        "t * 6",
+        0
+      ],
+      "scale": [
+        "1 + 0.1 * pow(0.5 + 0.5 * cos(beat), 6)",
+        "1 + 0.1 * pow(0.5 + 0.5 * cos(beat), 6)",
+        "1 + 0.1 * pow(0.5 + 0.5 * cos(beat), 6)"
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.9,
+          0.65,
+          0.25
+        ],
+        "shininess": 80,
+        "emissive": [
+          "0.4 + 0.3 * pow(0.5 + 0.5 * cos(beat), 6)",
+          "0.22 + 0.18 * pow(0.5 + 0.5 * cos(beat), 6)",
+          0.05
+        ]
+      }
+    },
+    {
+      "id": "motes",
+      "geometry": {
+        "type": "points",
+        "count": 220,
+        "radius": [
+          2.0,
+          3.2
+        ],
+        "flatten": 0.6,
+        "seed": 11
+      },
+      "spin": [
+        0,
+        -3,
+        0
+      ],
+      "material": {
+        "kind": "unlit",
+        "color": [
+          1,
+          0.75,
+          0.4
+        ],
+        "size": 2.5,
+        "alpha": 0.55
+      }
+    }
+  ],
+  "loop": {
+    "inSec": 0,
+    "outSec": 120
+  },
+  "markers": [
+    {
+      "t": 0,
+      "label": "flat rosette"
+    },
+    {
+      "t": 30,
+      "label": "vertical cage"
+    },
+    {
+      "t": 60,
+      "label": "flat again"
+    },
+    {
+      "t": 90,
+      "label": "cage; woven torus"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.4
+    },
+    "ghosts": {
+      "count": 3,
+      "decay": 0.4
+    }
+  }
+}

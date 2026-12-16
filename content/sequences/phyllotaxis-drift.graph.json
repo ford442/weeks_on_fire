@@ -1,0 +1,329 @@
+{
+  "vars": {
+    "P": "t / 120",
+    "beat": "t * tau / 2.4",
+    "alpha": "137.50776 + 1.7 * pow(sin(P * tau), 3) + 0.35 * sin(P * tau * 3)",
+    "bloom": "0.5 - 0.5 * cos(P * tau * 2)",
+    "bloom2": "0.5 - 0.5 * cos(P * tau * 2 - 0.6)",
+    "el": "rad(78 - 50 * (0.5 - 0.5 * cos(P * tau)))",
+    "yaw": "P * tau"
+  },
+  "camera": {
+    "type": "perspective",
+    "eye": [
+      "5.3 * cos(el) * sin(yaw)",
+      "5.3 * sin(el) - 0.3",
+      "5.3 * cos(el) * cos(yaw)"
+    ],
+    "target": [
+      0,
+      -0.3,
+      0
+    ],
+    "fov": 46
+  },
+  "environment": {
+    "background": [
+      0.01,
+      0.035,
+      0.04
+    ],
+    "lightDir": [
+      0.3,
+      0.85,
+      0.4
+    ],
+    "lightColor": [
+      1,
+      0.92,
+      0.75
+    ],
+    "ambient": [
+      0.12,
+      0.12,
+      0.1
+    ],
+    "fogDensity": 0.04,
+    "fogColor": [
+      0.01,
+      0.035,
+      0.04
+    ]
+  },
+  "nodes": [
+    {
+      "id": "seeds",
+      "geometry": {
+        "type": "icosahedron",
+        "radius": 0.032
+      },
+      "instances": {
+        "count": 900
+      },
+      "vars": {
+        "th": "rad(i * alpha)",
+        "r": "0.055 * sqrt(i)",
+        "u": "sqrt(i / n)",
+        "wave": "pow(0.5 + 0.5 * cos(beat - r * 5), 5)"
+      },
+      "translation": [
+        "r * sin(th)",
+        "-0.17 * r * r + 0.05 * wave",
+        "r * cos(th)"
+      ],
+      "rotation": [
+        0,
+        "deg(th)",
+        0
+      ],
+      "scale": [
+        "0.7 + 0.9 * u",
+        "(0.7 + 0.9 * u) * (1 + 0.8 * wave)",
+        "0.7 + 0.9 * u"
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(0.25, 0.95, u)",
+          "mix(0.12, 0.62, u)",
+          "mix(0.05, 0.12, u)"
+        ],
+        "shininess": 50,
+        "emissive": [
+          "0.3 * wave",
+          "0.18 * wave",
+          "0.02"
+        ]
+      }
+    },
+    {
+      "id": "rays",
+      "instances": {
+        "count": 34
+      },
+      "rotation": [
+        0,
+        "i * 10.5882 + 0.000 + 6 * sin(P * tau)",
+        0
+      ]
+    },
+    {
+      "id": "rays-h",
+      "parent": "rays",
+      "translation": [
+        0,
+        -0.43,
+        1.62
+      ],
+      "rotation": [
+        "mix(-75, 28, bloom) + 6 * sin(beat * 0.5 + i * 0.9)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rays-p",
+      "parent": "rays-h",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.16,
+          0.016,
+          0.85
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.425
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          1.0,
+          0.72,
+          0.1
+        ],
+        "shininess": 30,
+        "emissive": [
+          0.08,
+          0.0576,
+          0
+        ]
+      }
+    },
+    {
+      "id": "rays-h2",
+      "parent": "rays-h",
+      "translation": [
+        0,
+        0,
+        0.85
+      ],
+      "rotation": [
+        "-30 * bloom + 8 * sin(beat - i * 0.4)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rays-t",
+      "parent": "rays-h2",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.1,
+          0.016,
+          0.32
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.16
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          1.0,
+          0.72,
+          0.1
+        ],
+        "shininess": 30,
+        "emissive": [
+          0.1,
+          0.072,
+          0
+        ]
+      }
+    },
+    {
+      "id": "rays-back",
+      "instances": {
+        "count": 21
+      },
+      "rotation": [
+        0,
+        "i * 17.1429 + 8.571 + 6 * sin(P * tau)",
+        0
+      ]
+    },
+    {
+      "id": "rays-back-h",
+      "parent": "rays-back",
+      "translation": [
+        0,
+        -0.43,
+        1.55
+      ],
+      "rotation": [
+        "mix(-75, 28, bloom2) + 6 * sin(beat * 0.5 + i * 0.9)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rays-back-p",
+      "parent": "rays-back-h",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.2,
+          0.016,
+          1.05
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.525
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.92,
+          0.38,
+          0.06
+        ],
+        "shininess": 30,
+        "emissive": [
+          0.0736,
+          0.0304,
+          0
+        ]
+      }
+    },
+    {
+      "id": "rays-back-h2",
+      "parent": "rays-back-h",
+      "translation": [
+        0,
+        0,
+        1.05
+      ],
+      "rotation": [
+        "-30 * bloom2 + 8 * sin(beat - i * 0.4)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "rays-back-t",
+      "parent": "rays-back-h2",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.12,
+          0.016,
+          0.32
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.16
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.92,
+          0.38,
+          0.06
+        ],
+        "shininess": 30,
+        "emissive": [
+          0.09200000000000001,
+          0.038000000000000006,
+          0
+        ]
+      }
+    }
+  ],
+  "loop": {
+    "inSec": 0,
+    "outSec": 120
+  },
+  "markers": [
+    {
+      "t": 0,
+      "label": "golden angle: perfect spirals"
+    },
+    {
+      "t": 30,
+      "label": "angle drifts; spokes appear"
+    },
+    {
+      "t": 60,
+      "label": "back through golden"
+    },
+    {
+      "t": 90,
+      "label": "drifts the other way"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.4
+    }
+  }
+}

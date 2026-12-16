@@ -1901,6 +1901,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/fold-bloom/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/sequences/hoberman-breath/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1921,7 +1926,17 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/paper-snowflake/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/sequences/five-nets/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/fivefold-flaps/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1947,6 +1962,16 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/sequences/screen-door-recessional/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/hopf-lanterns/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/sequences/phyllotaxis-drift/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

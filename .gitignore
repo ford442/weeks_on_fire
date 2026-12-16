@@ -12,3 +12,4 @@ test-results/
 .lighthouseci/
 __pycache__/
 *.pyc
+/external-media-report.json

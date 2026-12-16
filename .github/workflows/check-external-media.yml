@@ -1,0 +1,53 @@
+name: Weekly external media audit
+
+on:
+  schedule:
+    - cron: '23 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: external-media-audit
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Offline checker tests
+        run: python3 -m unittest discover -s scripts/tests -p test_external_media.py
+      - name: Audit media (HEAD only, no GitHub token)
+        run: python3 scripts/check_external_media.py
+      - uses: actions/upload-artifact@v7
+        with:
+          name: external-media-report
+          path: external-media-report.json
+          retention-days: 14
+          if-no-files-found: error
+
+  report:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: external-media-report
+      - name: Update the single tracking issue
+        run: python3 scripts/check_external_media.py --publish external-media-report.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_HOST: github.com

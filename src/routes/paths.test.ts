@@ -19,6 +19,11 @@ describe('pathnameToView', () => {
   it('keeps cartoons distinct from sequences', () => {
     expect(pathnameToView('/show/cartoons')).toBe('cartoons');
   });
+
+  it('maps the edit-only health report route', () => {
+    expect(viewPaths.health).toBe('/show/health');
+    expect(pathnameToView('/show/health')).toBe('health');
+  });
 });
 
 describe('scene and video routes', () => {

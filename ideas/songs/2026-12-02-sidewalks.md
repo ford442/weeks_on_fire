@@ -221,6 +221,7 @@ Home
 
 ## Cross-links
 
+- [`../../prompts/sidewalks-segments.md`](../../prompts/sidewalks-segments.md): the picture pack (start / motion / last stills for all 14 segments, physics and mouth locks, generate-first order).
 - [`2026-12-02-wrong-partner.md`](2026-12-02-wrong-partner.md): same day, same Rubella-sings / Lillith-plays-guitar setup, same boom-bap collision and spoken two-bar breakdown. Never in the same packet.
 - [`../../songs/_drawer/Theres_a_Cloud_in_the_Dryer.md`](../../songs/_drawer/Theres_a_Cloud_in_the_Dryer.md): same "one small thing grows till it takes the whole place" shape. Separate by a packet.
 - [`../../songs/_drawer/Count_the_People.md`](../../songs/_drawer/Count_the_People.md): Pizza Guy uniform rotation (see seg 8).

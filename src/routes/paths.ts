@@ -62,6 +62,7 @@ export const viewPaths: Record<SiteView, string> = {
   characters: crewPath('/characters'),
   episodes: crewPath('/episodes'),
   crew: crewPath('/crew'),
+  health: crewPath('/health'),
   search: crewPath('/search'),
 };
 
@@ -103,6 +104,7 @@ export function pathnameToView(pathname: string): SiteView {
   if (bare === '/characters' || bare.startsWith('/characters/')) return 'characters';
   if (bare.startsWith('/episodes')) return 'episodes';
   if (bare === '/crew') return 'crew';
+  if (bare === '/health') return 'health';
   if (bare === '/search') return 'search';
 
   return 'overview';

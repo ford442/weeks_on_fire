@@ -39,6 +39,7 @@ export const SequenceEditor = lazy(loadSequenceEditor);
 export const Characters = lazy(viewLoaders.characters);
 export const Episodes = lazy(viewLoaders.episodes);
 export const Crew = lazy(viewLoaders.crew);
+export const CatalogHealth = lazy(viewLoaders.health);
 export const SearchPage = lazy(viewLoaders.search);
 export const PublicLayout = lazy(() => import('../public/PublicLayout'));
 export const Listen = lazy(() => import('../public/Listen'));

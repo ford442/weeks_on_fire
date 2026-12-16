@@ -9,6 +9,7 @@
   "scripts": {
     "codegen": "tsx scripts/content-index/index.ts",
     "codegen:check": "tsx scripts/content-index/index.ts --check",
+    "catalog:health": "tsx scripts/content-index/health.ts",
     "agent-docs": "tsx scripts/content-index/emit-agent-docs.ts",
     "agent-docs:check": "tsx scripts/content-index/emit-agent-docs.ts --check",
     "migrate:content": "tsx scripts/content-index/migrate-from-ts.ts",

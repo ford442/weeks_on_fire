@@ -39,6 +39,7 @@ const exempt: Record<string, string> = {
   '/index.html': 'the shell itself (dist/index.html), already served with a 200',
   '/show/sequences/:id/edit':
     'desktop graph editor: a tool with local drafts, not a crawlable page',
+  '/show/health': 'edit-mode-only local report viewer; not a crawlable or emitted page',
 };
 
 /** Where each `:id` comes from. A new parameterised route must be added here (or exempted). */

@@ -8,6 +8,7 @@ import {
   Clock,
   Film,
   Flame,
+  HeartPulse,
   Info,
   Music2,
   PenLine,
@@ -21,6 +22,7 @@ import {
 import { prefetchView } from '../routes/lazyViews';
 import { pathnameToView, viewPaths } from '../routes/paths';
 import { rememberedViewLocation, rememberViewLocation } from '../routes/viewSearch';
+import { useEditMode } from '../hooks/useEditMode';
 
 const SiteSearch = lazy(() => import('./SiteSearch'));
 
@@ -38,6 +40,7 @@ export type SiteView =
   | 'characters'
   | 'episodes'
   | 'crew'
+  | 'health'
   | 'search';
 
 const viewMeta: Record<SiteView, { title: string; description: string; icon: typeof Film }> = {
@@ -119,6 +122,12 @@ const viewMeta: Record<SiteView, { title: string; description: string; icon: typ
       'Meet the fictional writer, producer, director, and crew behind Weeks on Fire — bios, quotes, and series credits.',
     icon: Users,
   },
+  health: {
+    title: 'Catalog health',
+    description:
+      'Review a local catalog-health report artifact. Reports are generated in your checkout and are never published with the site.',
+    icon: HeartPulse,
+  },
   search: {
     title: 'Search',
     description:
@@ -141,11 +150,14 @@ const tabs: Array<{ view: SiteView; label: string }> = [
   { view: 'characters', label: 'Characters' },
   { view: 'episodes', label: 'Episodes' },
   { view: 'crew', label: 'Crew' },
+  { view: 'health', label: 'Catalog health' },
 ];
 
 export default function SiteHeader() {
   const { pathname, search } = useLocation();
-  const view = pathnameToView(pathname);
+  const editMode = useEditMode();
+  const matchedView = pathnameToView(pathname);
+  const view = matchedView === 'health' && !editMode ? 'overview' : matchedView;
   const meta = viewMeta[view];
   const TitleIcon = meta.icon;
   const [searchOpen, setSearchOpen] = useState(false);
@@ -230,21 +242,23 @@ export default function SiteHeader() {
           className="-mx-4 mt-2 overflow-x-auto px-4 [scrollbar-width:none] sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8"
         >
           <ul className="flex w-max gap-1 pb-2">
-            {tabs.map((tab) => (
-              <li key={tab.view}>
-                <TabLink
-                  view={tab.view}
-                  active={tab.view === view}
-                  to={
-                    tab.view === view
-                      ? pathname + search
-                      : rememberedViewLocation(tab.view, viewPaths[tab.view])
-                  }
-                >
-                  {tab.label}
-                </TabLink>
-              </li>
-            ))}
+            {tabs
+              .filter((tab) => tab.view !== 'health' || editMode)
+              .map((tab) => (
+                <li key={tab.view}>
+                  <TabLink
+                    view={tab.view}
+                    active={tab.view === view}
+                    to={
+                      tab.view === view
+                        ? pathname + search
+                        : rememberedViewLocation(tab.view, viewPaths[tab.view])
+                    }
+                  >
+                    {tab.label}
+                  </TabLink>
+                </li>
+              ))}
           </ul>
         </nav>
 
@@ -282,6 +296,7 @@ const tabIcons: Record<SiteView, typeof Film> = {
   characters: UserCircle,
   episodes: BookOpen,
   crew: Users,
+  health: HeartPulse,
   search: Search,
 };
 

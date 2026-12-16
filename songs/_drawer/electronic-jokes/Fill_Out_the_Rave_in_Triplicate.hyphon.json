@@ -1,0 +1,4566 @@
+{
+ "meta": {
+  "title": "Fill Out the Rave in Triplicate",
+  "author": "Claude for Noah",
+  "version": "1.1",
+  "createdAt": "2026-12-15T00:00:00Z",
+  "generator": "claude",
+  "prompt": "Ultra-upbeat, jokey hardstyle-leaning rave guide track at 150 BPM for MiniMax cover mode: dual 303s (synthA 303-saw lead on the vocal contour, bass2 303-sqr offbeat and gallop bass) with moving cutoff, resonance and decay lanes, four-on-the-floor drums, and eight TTS sampler banks carrying the lyric lines.",
+  "tags": [
+   "rave",
+   "hardstyle",
+   "uk-bass",
+   "guide-track",
+   "minimax-cover",
+   "weeks-on-fire"
+  ]
+ },
+ "globals": {
+  "tempo": 150,
+  "timeSignature": [
+   4,
+   4
+  ],
+  "swing": 52,
+  "stepCount": 32
+ },
+ "patterns": {
+  "intro": {
+   "tracks": {
+    "synthA": {
+     "notes": [
+      {
+       "step": 2,
+       "note": "C3",
+       "velocity": 0.6
+      },
+      {
+       "step": 10,
+       "note": "Eb3",
+       "velocity": 0.6,
+       "slide": true
+      },
+      {
+       "step": 18,
+       "note": "C3",
+       "velocity": 0.6
+      },
+      {
+       "step": 26,
+       "note": "G2",
+       "velocity": 0.6,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-saw",
+      "filterCutoff": 2200,
+      "filterResonance": 12,
+      "decay": 0.4,
+      "volume": 0.78
+     }
+    },
+    "bass2": {
+     "notes": [
+      {
+       "step": 2,
+       "note": "C1",
+       "velocity": 0.8
+      },
+      {
+       "step": 6,
+       "note": "C1",
+       "velocity": 0.7
+      },
+      {
+       "step": 10,
+       "note": "C2",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 14,
+       "note": "C1",
+       "velocity": 0.7,
+       "slide": true
+      },
+      {
+       "step": 18,
+       "note": "C1",
+       "velocity": 0.8
+      },
+      {
+       "step": 22,
+       "note": "C1",
+       "velocity": 0.7
+      },
+      {
+       "step": 26,
+       "note": "Eb1",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 30,
+       "note": "G1",
+       "velocity": 0.75,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-sqr",
+      "filterCutoff": 900,
+      "filterResonance": 11,
+      "decay": 0.28,
+      "volume": 0.85
+     }
+    },
+    "kick": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "closedHat": [
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "sampler": [
+     {
+      "bankIndex": 7,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 44
+       }
+      ],
+      "ttsText": "Attention please. The rave is closed for inventory.",
+      "params": {
+       "volume": 0.95,
+       "filterCutoff": 14000,
+       "delaySend": 0.12
+      }
+     },
+     {
+      "bankIndex": 0,
+      "steps": [],
+      "ttsText": "Fill out the rave in triplicate!",
+      "params": {
+       "volume": 0.95,
+       "filterCutoff": 14000,
+       "delaySend": 0.12
+      }
+     },
+     {
+      "bankIndex": 1,
+      "steps": [],
+      "ttsText": "Spin cycle! Tumble dry low!",
+      "params": {
+       "volume": 0.95,
+       "filterCutoff": 14000,
+       "delaySend": 0.12,
+       "playbackSpeed": 1.12
+      }
+     },
+     {
+      "bankIndex": 2,
+      "steps": [],
+      "ttsText": "Took the elevator up to floor ninety-nine. It only plays bangers and it won't wait in line.",
+      "params": {
+       "volume": 0.95,
+       "filterCutoff": 14000,
+       "delaySend": 0.12
+      }
+     },
+     {
+      "bankIndex": 3,
+      "steps": [],
+      "ttsText": "Brought my laundry in a basket and a form in a pen. Signed it in triplicate, then signed it again.",
+      "params": {
+       "volume": 0.95,
+       "filterCutoff": 14000,
+       "delaySend": 0.12
+      }
+     },
+     {
+      "bankIndex": 4,
+      "steps": [],
+      "ttsText": "The lobby has a fog machine, the fog is wearing lace. The lace has got a permit to be in this place.",
+      "params": {
+       "volume": 0.95,
+       "filterCutoff": 14000,
+       "delaySend": 0.12
+      }
+     },
+     {
+      "bankIndex": 5,
+      "steps": [],
+      "ttsText": "Fold your shirts, fold the building flat.",
+      "params": {
+       "volume": 0.95,
+       "filterCutoff": 14000,
+       "delaySend": 0.12
+      }
+     },
+     {
+      "bankIndex": 6,
+      "steps": [],
+      "ttsText": "Inventory says we have one hat.",
+      "params": {
+       "volume": 0.95,
+       "filterCutoff": 14000,
+       "delaySend": 0.12
+      }
+     }
+    ]
+   },
+   "automation": [
+    {
+     "target": "synthA",
+     "parameter": "filterCutoff",
+     "steps": [
+      8,
+      null,
+      null,
+      null,
+      10,
+      null,
+      null,
+      null,
+      12,
+      null,
+      null,
+      null,
+      13,
+      null,
+      null,
+      null,
+      15,
+      null,
+      null,
+      null,
+      17,
+      null,
+      null,
+      null,
+      19,
+      null,
+      null,
+      null,
+      21,
+      null,
+      null,
+      22
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "synthA",
+     "parameter": "filterResonance",
+     "steps": [
+      90,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      90
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "synthA",
+     "parameter": "decay",
+     "steps": [
+      30,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      30
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterCutoff",
+     "steps": [
+      5,
+      null,
+      null,
+      null,
+      6,
+      null,
+      null,
+      null,
+      8,
+      null,
+      null,
+      null,
+      9,
+      null,
+      null,
+      null,
+      11,
+      null,
+      null,
+      null,
+      12,
+      null,
+      null,
+      null,
+      14,
+      null,
+      null,
+      null,
+      15,
+      null,
+      null,
+      16
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterResonance",
+     "steps": [
+      60,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      60
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "bass2",
+     "parameter": "decay",
+     "steps": [
+      25,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      25
+     ],
+     "interpolation": "linear"
+    }
+   ]
+  },
+  "verse": {
+   "tracks": {
+    "synthA": {
+     "notes": [
+      {
+       "step": 0,
+       "note": "C3",
+       "velocity": 0.85,
+       "accent": true
+      },
+      {
+       "step": 2,
+       "note": "C3",
+       "velocity": 0.7
+      },
+      {
+       "step": 3,
+       "note": "Eb3",
+       "velocity": 0.75,
+       "slide": true
+      },
+      {
+       "step": 4,
+       "note": "C3",
+       "velocity": 0.7
+      },
+      {
+       "step": 6,
+       "note": "Bb2",
+       "velocity": 0.8,
+       "accent": true
+      },
+      {
+       "step": 7,
+       "note": "G2",
+       "velocity": 0.7,
+       "slide": true
+      },
+      {
+       "step": 8,
+       "note": "C3",
+       "velocity": 0.85
+      },
+      {
+       "step": 10,
+       "note": "Eb3",
+       "velocity": 0.75
+      },
+      {
+       "step": 12,
+       "note": "F3",
+       "velocity": 0.85,
+       "accent": true
+      },
+      {
+       "step": 14,
+       "note": "G3",
+       "velocity": 0.8
+      },
+      {
+       "step": 15,
+       "note": "F3",
+       "velocity": 0.7,
+       "slide": true
+      },
+      {
+       "step": 16,
+       "note": "Eb3",
+       "velocity": 0.8,
+       "length": 3
+      },
+      {
+       "step": 20,
+       "note": "C3",
+       "velocity": 0.7
+      },
+      {
+       "step": 22,
+       "note": "Ab2",
+       "velocity": 0.75,
+       "accent": true
+      },
+      {
+       "step": 24,
+       "note": "Eb3",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 26,
+       "note": "C3",
+       "velocity": 0.7
+      },
+      {
+       "step": 28,
+       "note": "Ab2",
+       "velocity": 0.75
+      },
+      {
+       "step": 30,
+       "note": "G2",
+       "velocity": 0.8,
+       "length": 2,
+       "accent": true,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-saw",
+      "filterCutoff": 2200,
+      "filterResonance": 12,
+      "decay": 0.4,
+      "volume": 0.78
+     }
+    },
+    "bass2": {
+     "notes": [
+      {
+       "step": 2,
+       "note": "C2",
+       "velocity": 0.9,
+       "accent": true
+      },
+      {
+       "step": 6,
+       "note": "C2",
+       "velocity": 0.8
+      },
+      {
+       "step": 10,
+       "note": "C3",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 14,
+       "note": "C2",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 18,
+       "note": "Ab1",
+       "velocity": 0.9
+      },
+      {
+       "step": 22,
+       "note": "Ab1",
+       "velocity": 0.8
+      },
+      {
+       "step": 26,
+       "note": "Ab2",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 30,
+       "note": "Ab1",
+       "velocity": 0.8,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-sqr",
+      "filterCutoff": 900,
+      "filterResonance": 11,
+      "decay": 0.28,
+      "volume": 0.85
+     }
+    }
+   },
+   "automation": [
+    {
+     "target": "synthA",
+     "parameter": "filterCutoff",
+     "steps": [
+      20,
+      null,
+      26,
+      null,
+      33,
+      null,
+      40,
+      null,
+      46,
+      null,
+      40,
+      null,
+      33,
+      null,
+      26,
+      null,
+      20,
+      null,
+      26,
+      null,
+      33,
+      null,
+      40,
+      null,
+      46,
+      null,
+      40,
+      null,
+      33,
+      null,
+      26,
+      20
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "synthA",
+     "parameter": "filterResonance",
+     "steps": [
+      89,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      89
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "synthA",
+     "parameter": "decay",
+     "steps": [
+      38,
+      null,
+      null,
+      null,
+      40,
+      null,
+      null,
+      null,
+      42,
+      null,
+      null,
+      null,
+      43,
+      null,
+      null,
+      null,
+      45,
+      null,
+      null,
+      null,
+      47,
+      null,
+      null,
+      null,
+      49,
+      null,
+      null,
+      null,
+      51,
+      null,
+      null,
+      52
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterCutoff",
+     "steps": [
+      12,
+      null,
+      16,
+      null,
+      19,
+      null,
+      22,
+      null,
+      26,
+      null,
+      22,
+      null,
+      19,
+      null,
+      16,
+      null,
+      12,
+      null,
+      16,
+      null,
+      19,
+      null,
+      22,
+      null,
+      26,
+      null,
+      22,
+      null,
+      19,
+      null,
+      16,
+      12
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterResonance",
+     "steps": [
+      70,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      70
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "bass2",
+     "parameter": "decay",
+     "steps": [
+      30,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      30
+     ],
+     "interpolation": "linear"
+    }
+   ]
+  },
+  "build": {
+   "tracks": {
+    "synthA": {
+     "notes": [
+      {
+       "step": 0,
+       "note": "C3",
+       "velocity": 0.7
+      },
+      {
+       "step": 2,
+       "note": "Eb3",
+       "velocity": 0.7
+      },
+      {
+       "step": 4,
+       "note": "G3",
+       "velocity": 0.75,
+       "accent": true
+      },
+      {
+       "step": 6,
+       "note": "C4",
+       "velocity": 0.75
+      },
+      {
+       "step": 8,
+       "note": "C3",
+       "velocity": 0.75
+      },
+      {
+       "step": 10,
+       "note": "Eb3",
+       "velocity": 0.75
+      },
+      {
+       "step": 12,
+       "note": "G3",
+       "velocity": 0.8,
+       "accent": true
+      },
+      {
+       "step": 14,
+       "note": "C4",
+       "velocity": 0.8
+      },
+      {
+       "step": 16,
+       "note": "C3",
+       "velocity": 0.8
+      },
+      {
+       "step": 17,
+       "note": "Eb3",
+       "velocity": 0.81
+      },
+      {
+       "step": 18,
+       "note": "G3",
+       "velocity": 0.8200000000000001,
+       "accent": true
+      },
+      {
+       "step": 19,
+       "note": "C4",
+       "velocity": 0.8300000000000001,
+       "slide": true
+      },
+      {
+       "step": 20,
+       "note": "D3",
+       "velocity": 0.8400000000000001
+      },
+      {
+       "step": 21,
+       "note": "F3",
+       "velocity": 0.8500000000000001
+      },
+      {
+       "step": 22,
+       "note": "Ab3",
+       "velocity": 0.8600000000000001,
+       "accent": true
+      },
+      {
+       "step": 23,
+       "note": "D4",
+       "velocity": 0.8700000000000001,
+       "slide": true
+      },
+      {
+       "step": 24,
+       "note": "Eb3",
+       "velocity": 0.88
+      },
+      {
+       "step": 25,
+       "note": "G3",
+       "velocity": 0.89
+      },
+      {
+       "step": 26,
+       "note": "Bb3",
+       "velocity": 0.9,
+       "accent": true
+      },
+      {
+       "step": 27,
+       "note": "Eb4",
+       "velocity": 0.91,
+       "slide": true
+      },
+      {
+       "step": 28,
+       "note": "F3",
+       "velocity": 0.92
+      },
+      {
+       "step": 29,
+       "note": "Ab3",
+       "velocity": 0.93
+      },
+      {
+       "step": 30,
+       "note": "C4",
+       "velocity": 0.9400000000000001,
+       "accent": true
+      },
+      {
+       "step": 31,
+       "note": "G4",
+       "velocity": 0.9500000000000001,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-saw",
+      "filterCutoff": 2200,
+      "filterResonance": 12,
+      "decay": 0.4,
+      "volume": 0.78
+     }
+    },
+    "bass2": {
+     "notes": [
+      {
+       "step": 0,
+       "note": "C2",
+       "velocity": 0.75
+      },
+      {
+       "step": 2,
+       "note": "C2",
+       "velocity": 0.77
+      },
+      {
+       "step": 4,
+       "note": "C2",
+       "velocity": 0.79,
+       "accent": true
+      },
+      {
+       "step": 6,
+       "note": "C2",
+       "velocity": 0.81
+      },
+      {
+       "step": 8,
+       "note": "C2",
+       "velocity": 0.83
+      },
+      {
+       "step": 10,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 12,
+       "note": "C2",
+       "velocity": 0.87,
+       "accent": true
+      },
+      {
+       "step": 14,
+       "note": "C2",
+       "velocity": 0.89
+      },
+      {
+       "step": 16,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 17,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 18,
+       "note": "C3",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 19,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 20,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 21,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 22,
+       "note": "C3",
+       "velocity": 0.85,
+       "accent": true,
+       "slide": true
+      },
+      {
+       "step": 23,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 24,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 25,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 26,
+       "note": "C3",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 27,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 28,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 29,
+       "note": "C2",
+       "velocity": 0.85
+      },
+      {
+       "step": 30,
+       "note": "C3",
+       "velocity": 0.85,
+       "accent": true,
+       "slide": true
+      },
+      {
+       "step": 31,
+       "note": "C2",
+       "velocity": 0.85
+      }
+     ],
+     "params": {
+      "waveform": "303-sqr",
+      "filterCutoff": 900,
+      "filterResonance": 11,
+      "decay": 0.28,
+      "volume": 0.85
+     }
+    }
+   },
+   "automation": [
+    {
+     "target": "synthA",
+     "parameter": "filterCutoff",
+     "steps": [
+      14,
+      null,
+      null,
+      null,
+      28,
+      null,
+      null,
+      null,
+      42,
+      null,
+      null,
+      null,
+      56,
+      null,
+      null,
+      null,
+      70,
+      null,
+      null,
+      null,
+      84,
+      null,
+      null,
+      null,
+      98,
+      null,
+      null,
+      null,
+      112,
+      null,
+      null,
+      122
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "synthA",
+     "parameter": "filterResonance",
+     "steps": [
+      80,
+      null,
+      null,
+      null,
+      85,
+      null,
+      null,
+      null,
+      89,
+      null,
+      null,
+      null,
+      94,
+      null,
+      null,
+      null,
+      99,
+      null,
+      null,
+      null,
+      103,
+      null,
+      null,
+      null,
+      108,
+      null,
+      null,
+      null,
+      113,
+      null,
+      null,
+      116
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "synthA",
+     "parameter": "decay",
+     "steps": [
+      25,
+      null,
+      null,
+      null,
+      30,
+      null,
+      null,
+      null,
+      34,
+      null,
+      null,
+      null,
+      39,
+      null,
+      null,
+      null,
+      43,
+      null,
+      null,
+      null,
+      48,
+      null,
+      null,
+      null,
+      52,
+      null,
+      null,
+      null,
+      57,
+      null,
+      null,
+      60
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterCutoff",
+     "steps": [
+      10,
+      null,
+      null,
+      null,
+      16,
+      null,
+      null,
+      null,
+      23,
+      null,
+      null,
+      null,
+      29,
+      null,
+      null,
+      null,
+      36,
+      null,
+      null,
+      null,
+      42,
+      null,
+      null,
+      null,
+      49,
+      null,
+      null,
+      null,
+      55,
+      null,
+      null,
+      60
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterResonance",
+     "steps": [
+      60,
+      null,
+      null,
+      null,
+      65,
+      null,
+      null,
+      null,
+      70,
+      null,
+      null,
+      null,
+      75,
+      null,
+      null,
+      null,
+      81,
+      null,
+      null,
+      null,
+      86,
+      null,
+      null,
+      null,
+      91,
+      null,
+      null,
+      null,
+      96,
+      null,
+      null,
+      100
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "bass2",
+     "parameter": "decay",
+     "steps": [
+      25,
+      null,
+      null,
+      null,
+      27,
+      null,
+      null,
+      null,
+      29,
+      null,
+      null,
+      null,
+      31,
+      null,
+      null,
+      null,
+      33,
+      null,
+      null,
+      null,
+      35,
+      null,
+      null,
+      null,
+      37,
+      null,
+      null,
+      null,
+      39,
+      null,
+      null,
+      40
+     ],
+     "interpolation": "linear"
+    }
+   ]
+  },
+  "chA": {
+   "tracks": {
+    "synthA": {
+     "notes": [
+      {
+       "step": 0,
+       "note": "G3",
+       "velocity": 0.85
+      },
+      {
+       "step": 2,
+       "note": "G3",
+       "velocity": 0.8
+      },
+      {
+       "step": 4,
+       "note": "Ab3",
+       "velocity": 0.8
+      },
+      {
+       "step": 6,
+       "note": "Bb3",
+       "velocity": 0.95,
+       "length": 3,
+       "accent": true,
+       "slide": true
+      },
+      {
+       "step": 10,
+       "note": "G3",
+       "velocity": 0.8
+      },
+      {
+       "step": 12,
+       "note": "C4",
+       "velocity": 0.95,
+       "accent": true,
+       "slide": true
+      },
+      {
+       "step": 14,
+       "note": "Bb3",
+       "velocity": 0.8
+      },
+      {
+       "step": 16,
+       "note": "G3",
+       "velocity": 0.9,
+       "length": 4,
+       "slide": true
+      },
+      {
+       "step": 20,
+       "note": "Ab3",
+       "velocity": 0.8
+      },
+      {
+       "step": 22,
+       "note": "C4",
+       "velocity": 0.8
+      },
+      {
+       "step": 24,
+       "note": "Eb4",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 26,
+       "note": "C4",
+       "velocity": 0.8
+      },
+      {
+       "step": 28,
+       "note": "Ab3",
+       "velocity": 0.8
+      },
+      {
+       "step": 30,
+       "note": "G3",
+       "velocity": 0.85,
+       "length": 2,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-saw",
+      "filterCutoff": 2200,
+      "filterResonance": 12,
+      "decay": 0.4,
+      "volume": 0.78
+     }
+    },
+    "bass2": {
+     "notes": [
+      {
+       "step": 2,
+       "note": "C2",
+       "velocity": 0.9,
+       "accent": true
+      },
+      {
+       "step": 6,
+       "note": "C2",
+       "velocity": 0.8
+      },
+      {
+       "step": 10,
+       "note": "C3",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 14,
+       "note": "C2",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 18,
+       "note": "Ab1",
+       "velocity": 0.9
+      },
+      {
+       "step": 22,
+       "note": "Ab1",
+       "velocity": 0.8
+      },
+      {
+       "step": 26,
+       "note": "Ab2",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 30,
+       "note": "Ab1",
+       "velocity": 0.8,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-sqr",
+      "filterCutoff": 900,
+      "filterResonance": 11,
+      "decay": 0.28,
+      "volume": 0.85
+     }
+    }
+   },
+   "automation": [
+    {
+     "target": "synthA",
+     "parameter": "filterCutoff",
+     "steps": [
+      55,
+      null,
+      65,
+      null,
+      76,
+      null,
+      86,
+      null,
+      96,
+      null,
+      86,
+      null,
+      76,
+      null,
+      65,
+      null,
+      55,
+      null,
+      65,
+      null,
+      76,
+      null,
+      86,
+      null,
+      96,
+      null,
+      86,
+      null,
+      76,
+      null,
+      65,
+      55
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "synthA",
+     "parameter": "filterResonance",
+     "steps": [
+      70,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      70
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "synthA",
+     "parameter": "decay",
+     "steps": [
+      50,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      50
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterCutoff",
+     "steps": [
+      20,
+      null,
+      24,
+      null,
+      28,
+      null,
+      32,
+      null,
+      36,
+      null,
+      32,
+      null,
+      28,
+      null,
+      24,
+      null,
+      20,
+      null,
+      24,
+      null,
+      28,
+      null,
+      32,
+      null,
+      36,
+      null,
+      32,
+      null,
+      28,
+      null,
+      24,
+      20
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterResonance",
+     "steps": [
+      75,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      75
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "bass2",
+     "parameter": "decay",
+     "steps": [
+      32,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      32
+     ],
+     "interpolation": "linear"
+    }
+   ]
+  },
+  "chB": {
+   "tracks": {
+    "synthA": {
+     "notes": [
+      {
+       "step": 0,
+       "note": "Bb3",
+       "velocity": 0.85
+      },
+      {
+       "step": 2,
+       "note": "Bb3",
+       "velocity": 0.8
+      },
+      {
+       "step": 4,
+       "note": "G3",
+       "velocity": 0.95,
+       "length": 2,
+       "accent": true
+      },
+      {
+       "step": 8,
+       "note": "Bb3",
+       "velocity": 0.85
+      },
+      {
+       "step": 10,
+       "note": "C4",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 12,
+       "note": "Bb3",
+       "velocity": 0.8
+      },
+      {
+       "step": 14,
+       "note": "G3",
+       "velocity": 0.8
+      },
+      {
+       "step": 16,
+       "note": "Eb3",
+       "velocity": 0.9,
+       "length": 4,
+       "accent": true,
+       "slide": true
+      },
+      {
+       "step": 20,
+       "note": "F3",
+       "velocity": 0.8
+      },
+      {
+       "step": 22,
+       "note": "Bb3",
+       "velocity": 0.8
+      },
+      {
+       "step": 24,
+       "note": "D4",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 26,
+       "note": "C4",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 28,
+       "note": "Bb3",
+       "velocity": 0.8
+      },
+      {
+       "step": 30,
+       "note": "F3",
+       "velocity": 0.85,
+       "length": 2,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-saw",
+      "filterCutoff": 2200,
+      "filterResonance": 12,
+      "decay": 0.4,
+      "volume": 0.78
+     }
+    },
+    "bass2": {
+     "notes": [
+      {
+       "step": 2,
+       "note": "Eb2",
+       "velocity": 0.9,
+       "accent": true
+      },
+      {
+       "step": 6,
+       "note": "Eb2",
+       "velocity": 0.8
+      },
+      {
+       "step": 10,
+       "note": "Eb3",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 14,
+       "note": "Eb2",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 18,
+       "note": "Bb1",
+       "velocity": 0.9
+      },
+      {
+       "step": 22,
+       "note": "Bb1",
+       "velocity": 0.8
+      },
+      {
+       "step": 26,
+       "note": "Bb2",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 30,
+       "note": "Bb1",
+       "velocity": 0.8,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-sqr",
+      "filterCutoff": 900,
+      "filterResonance": 11,
+      "decay": 0.28,
+      "volume": 0.85
+     }
+    }
+   },
+   "automation": [
+    {
+     "target": "synthA",
+     "parameter": "filterCutoff",
+     "steps": [
+      60,
+      null,
+      70,
+      null,
+      80,
+      null,
+      90,
+      null,
+      100,
+      null,
+      90,
+      null,
+      80,
+      null,
+      70,
+      null,
+      60,
+      null,
+      70,
+      null,
+      80,
+      null,
+      90,
+      null,
+      100,
+      null,
+      90,
+      null,
+      80,
+      null,
+      70,
+      60
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "synthA",
+     "parameter": "filterResonance",
+     "steps": [
+      70,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      70
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "synthA",
+     "parameter": "decay",
+     "steps": [
+      50,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      50
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterCutoff",
+     "steps": [
+      22,
+      null,
+      26,
+      null,
+      30,
+      null,
+      34,
+      null,
+      38,
+      null,
+      34,
+      null,
+      30,
+      null,
+      26,
+      null,
+      22,
+      null,
+      26,
+      null,
+      30,
+      null,
+      34,
+      null,
+      38,
+      null,
+      34,
+      null,
+      30,
+      null,
+      26,
+      22
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterResonance",
+     "steps": [
+      75,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      75
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "bass2",
+     "parameter": "decay",
+     "steps": [
+      32,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      32
+     ],
+     "interpolation": "linear"
+    }
+   ]
+  },
+  "dropA": {
+   "tracks": {
+    "synthA": {
+     "notes": [
+      {
+       "step": 0,
+       "note": "C4",
+       "velocity": 1.0,
+       "length": 2,
+       "accent": true
+      },
+      {
+       "step": 2,
+       "note": "C4",
+       "velocity": 0.85
+      },
+      {
+       "step": 3,
+       "note": "Eb4",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 6,
+       "note": "G4",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 8,
+       "note": "C5",
+       "velocity": 0.9,
+       "slide": true
+      },
+      {
+       "step": 10,
+       "note": "G4",
+       "velocity": 0.85
+      },
+      {
+       "step": 11,
+       "note": "Eb4",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 12,
+       "note": "C4",
+       "velocity": 0.95,
+       "length": 3,
+       "accent": true
+      },
+      {
+       "step": 16,
+       "note": "C4",
+       "velocity": 1.0,
+       "accent": true
+      },
+      {
+       "step": 18,
+       "note": "Eb4",
+       "velocity": 0.85
+      },
+      {
+       "step": 20,
+       "note": "G4",
+       "velocity": 0.9,
+       "slide": true
+      },
+      {
+       "step": 21,
+       "note": "G4",
+       "velocity": 0.8
+      },
+      {
+       "step": 22,
+       "note": "C5",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 23,
+       "note": "C5",
+       "velocity": 0.8
+      },
+      {
+       "step": 24,
+       "note": "G4",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 26,
+       "note": "Eb4",
+       "velocity": 0.85
+      },
+      {
+       "step": 28,
+       "note": "C4",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 30,
+       "note": "G4",
+       "velocity": 0.9,
+       "length": 2,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-saw",
+      "filterCutoff": 3200,
+      "filterResonance": 16,
+      "decay": 0.32,
+      "volume": 0.76
+     }
+    },
+    "bass2": {
+     "notes": [
+      {
+       "step": 2,
+       "note": "C2",
+       "velocity": 0.95
+      },
+      {
+       "step": 3,
+       "note": "C2",
+       "velocity": 0.75
+      },
+      {
+       "step": 6,
+       "note": "C2",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 7,
+       "note": "C2",
+       "velocity": 0.75
+      },
+      {
+       "step": 10,
+       "note": "C2",
+       "velocity": 0.95
+      },
+      {
+       "step": 11,
+       "note": "C2",
+       "velocity": 0.75
+      },
+      {
+       "step": 14,
+       "note": "C2",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 15,
+       "note": "C2",
+       "velocity": 0.75
+      },
+      {
+       "step": 18,
+       "note": "Ab1",
+       "velocity": 0.95
+      },
+      {
+       "step": 19,
+       "note": "Ab1",
+       "velocity": 0.75
+      },
+      {
+       "step": 22,
+       "note": "Ab1",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 23,
+       "note": "Ab1",
+       "velocity": 0.75
+      },
+      {
+       "step": 26,
+       "note": "Ab1",
+       "velocity": 0.95
+      },
+      {
+       "step": 27,
+       "note": "Ab1",
+       "velocity": 0.75
+      },
+      {
+       "step": 30,
+       "note": "Ab1",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 31,
+       "note": "Ab1",
+       "velocity": 0.75
+      }
+     ],
+     "params": {
+      "waveform": "303-sqr",
+      "filterCutoff": 1400,
+      "filterResonance": 14,
+      "decay": 0.22,
+      "volume": 0.86
+     }
+    }
+   },
+   "automation": [
+    {
+     "target": "synthA",
+     "parameter": "filterCutoff",
+     "steps": [
+      40,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      112,
+      40,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      112,
+      40,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      112,
+      40,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      112
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "synthA",
+     "parameter": "filterResonance",
+     "steps": [
+      100,
+      null,
+      null,
+      null,
+      105,
+      null,
+      null,
+      null,
+      110,
+      null,
+      null,
+      null,
+      115,
+      null,
+      null,
+      null,
+      120,
+      null,
+      null,
+      null,
+      115,
+      null,
+      null,
+      null,
+      110,
+      null,
+      null,
+      null,
+      105,
+      null,
+      null,
+      100
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "synthA",
+     "parameter": "decay",
+     "steps": [
+      30,
+      null,
+      null,
+      null,
+      38,
+      null,
+      null,
+      null,
+      46,
+      null,
+      null,
+      null,
+      38,
+      null,
+      null,
+      null,
+      30,
+      null,
+      null,
+      null,
+      38,
+      null,
+      null,
+      null,
+      46,
+      null,
+      null,
+      null,
+      38,
+      null,
+      null,
+      30
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterCutoff",
+     "steps": [
+      24,
+      null,
+      null,
+      52,
+      24,
+      null,
+      null,
+      52,
+      24,
+      null,
+      null,
+      52,
+      24,
+      null,
+      null,
+      52,
+      24,
+      null,
+      null,
+      52,
+      24,
+      null,
+      null,
+      52,
+      24,
+      null,
+      null,
+      52,
+      24,
+      null,
+      null,
+      52
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterResonance",
+     "steps": [
+      95,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      95
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "bass2",
+     "parameter": "decay",
+     "steps": [
+      22,
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      null,
+      30,
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      null,
+      22,
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      null,
+      30,
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      22
+     ],
+     "interpolation": "linear"
+    }
+   ]
+  },
+  "dropB": {
+   "tracks": {
+    "synthA": {
+     "notes": [
+      {
+       "step": 0,
+       "note": "Bb3",
+       "velocity": 1.0,
+       "length": 2,
+       "accent": true
+      },
+      {
+       "step": 2,
+       "note": "Bb3",
+       "velocity": 0.85
+      },
+      {
+       "step": 3,
+       "note": "D4",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 6,
+       "note": "F4",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 8,
+       "note": "Bb4",
+       "velocity": 0.9,
+       "slide": true
+      },
+      {
+       "step": 10,
+       "note": "F4",
+       "velocity": 0.85
+      },
+      {
+       "step": 11,
+       "note": "D4",
+       "velocity": 0.8,
+       "slide": true
+      },
+      {
+       "step": 12,
+       "note": "Bb3",
+       "velocity": 0.95,
+       "length": 3,
+       "accent": true
+      },
+      {
+       "step": 16,
+       "note": "Bb3",
+       "velocity": 1.0,
+       "accent": true
+      },
+      {
+       "step": 18,
+       "note": "D4",
+       "velocity": 0.85
+      },
+      {
+       "step": 20,
+       "note": "F4",
+       "velocity": 0.9,
+       "slide": true
+      },
+      {
+       "step": 21,
+       "note": "F4",
+       "velocity": 0.8
+      },
+      {
+       "step": 22,
+       "note": "Bb4",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 23,
+       "note": "Bb4",
+       "velocity": 0.8
+      },
+      {
+       "step": 24,
+       "note": "F4",
+       "velocity": 0.85,
+       "slide": true
+      },
+      {
+       "step": 26,
+       "note": "D4",
+       "velocity": 0.85
+      },
+      {
+       "step": 28,
+       "note": "Bb3",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 30,
+       "note": "F4",
+       "velocity": 0.9,
+       "length": 2,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-saw",
+      "filterCutoff": 3200,
+      "filterResonance": 16,
+      "decay": 0.32,
+      "volume": 0.76
+     }
+    },
+    "bass2": {
+     "notes": [
+      {
+       "step": 2,
+       "note": "Eb2",
+       "velocity": 0.95
+      },
+      {
+       "step": 3,
+       "note": "Eb2",
+       "velocity": 0.75
+      },
+      {
+       "step": 6,
+       "note": "Eb2",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 7,
+       "note": "Eb2",
+       "velocity": 0.75
+      },
+      {
+       "step": 10,
+       "note": "Eb2",
+       "velocity": 0.95
+      },
+      {
+       "step": 11,
+       "note": "Eb2",
+       "velocity": 0.75
+      },
+      {
+       "step": 14,
+       "note": "Eb2",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 15,
+       "note": "Eb2",
+       "velocity": 0.75
+      },
+      {
+       "step": 18,
+       "note": "Bb1",
+       "velocity": 0.95
+      },
+      {
+       "step": 19,
+       "note": "Bb1",
+       "velocity": 0.75
+      },
+      {
+       "step": 22,
+       "note": "Bb1",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 23,
+       "note": "Bb1",
+       "velocity": 0.75
+      },
+      {
+       "step": 26,
+       "note": "Bb1",
+       "velocity": 0.95
+      },
+      {
+       "step": 27,
+       "note": "Bb1",
+       "velocity": 0.75
+      },
+      {
+       "step": 30,
+       "note": "Bb1",
+       "velocity": 0.95,
+       "accent": true
+      },
+      {
+       "step": 31,
+       "note": "Bb1",
+       "velocity": 0.75
+      }
+     ],
+     "params": {
+      "waveform": "303-sqr",
+      "filterCutoff": 1400,
+      "filterResonance": 14,
+      "decay": 0.22,
+      "volume": 0.86
+     }
+    }
+   },
+   "automation": [
+    {
+     "target": "synthA",
+     "parameter": "filterCutoff",
+     "steps": [
+      44,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      118,
+      44,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      118,
+      44,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      118,
+      44,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      118
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "synthA",
+     "parameter": "filterResonance",
+     "steps": [
+      104,
+      null,
+      null,
+      null,
+      108,
+      null,
+      null,
+      null,
+      112,
+      null,
+      null,
+      null,
+      117,
+      null,
+      null,
+      null,
+      121,
+      null,
+      null,
+      null,
+      117,
+      null,
+      null,
+      null,
+      112,
+      null,
+      null,
+      null,
+      108,
+      null,
+      null,
+      104
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "synthA",
+     "parameter": "decay",
+     "steps": [
+      30,
+      null,
+      null,
+      null,
+      38,
+      null,
+      null,
+      null,
+      46,
+      null,
+      null,
+      null,
+      38,
+      null,
+      null,
+      null,
+      30,
+      null,
+      null,
+      null,
+      38,
+      null,
+      null,
+      null,
+      46,
+      null,
+      null,
+      null,
+      38,
+      null,
+      null,
+      30
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterCutoff",
+     "steps": [
+      26,
+      null,
+      null,
+      56,
+      26,
+      null,
+      null,
+      56,
+      26,
+      null,
+      null,
+      56,
+      26,
+      null,
+      null,
+      56,
+      26,
+      null,
+      null,
+      56,
+      26,
+      null,
+      null,
+      56,
+      26,
+      null,
+      null,
+      56,
+      26,
+      null,
+      null,
+      56
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterResonance",
+     "steps": [
+      95,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      95
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "bass2",
+     "parameter": "decay",
+     "steps": [
+      22,
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      null,
+      30,
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      null,
+      22,
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      null,
+      30,
+      null,
+      null,
+      null,
+      26,
+      null,
+      null,
+      22
+     ],
+     "interpolation": "linear"
+    }
+   ]
+  },
+  "bridge": {
+   "tracks": {
+    "synthA": {
+     "notes": [
+      {
+       "step": 0,
+       "note": "G3",
+       "velocity": 0.6,
+       "length": 8
+      },
+      {
+       "step": 8,
+       "note": "Ab3",
+       "velocity": 0.6,
+       "length": 8,
+       "slide": true
+      },
+      {
+       "step": 16,
+       "note": "Bb3",
+       "velocity": 0.6,
+       "length": 8,
+       "slide": true
+      },
+      {
+       "step": 24,
+       "note": "G3",
+       "velocity": 0.6,
+       "length": 8,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-saw",
+      "filterCutoff": 2200,
+      "filterResonance": 12,
+      "decay": 0.4,
+      "volume": 0.78
+     }
+    },
+    "bass2": {
+     "notes": [
+      {
+       "step": 0,
+       "note": "C2",
+       "velocity": 0.7,
+       "length": 8
+      },
+      {
+       "step": 8,
+       "note": "Ab1",
+       "velocity": 0.7,
+       "length": 8,
+       "slide": true
+      },
+      {
+       "step": 16,
+       "note": "Eb2",
+       "velocity": 0.7,
+       "length": 8,
+       "slide": true
+      },
+      {
+       "step": 24,
+       "note": "Bb1",
+       "velocity": 0.7,
+       "length": 8,
+       "slide": true
+      }
+     ],
+     "params": {
+      "waveform": "303-sqr",
+      "filterCutoff": 900,
+      "filterResonance": 11,
+      "decay": 0.28,
+      "volume": 0.85
+     }
+    }
+   },
+   "automation": [
+    {
+     "target": "synthA",
+     "parameter": "filterCutoff",
+     "steps": [
+      10,
+      null,
+      null,
+      null,
+      14,
+      null,
+      null,
+      null,
+      18,
+      null,
+      null,
+      null,
+      22,
+      null,
+      null,
+      null,
+      27,
+      null,
+      null,
+      null,
+      31,
+      null,
+      null,
+      null,
+      35,
+      null,
+      null,
+      null,
+      39,
+      null,
+      null,
+      42
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "synthA",
+     "parameter": "filterResonance",
+     "steps": [
+      110,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      110
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "synthA",
+     "parameter": "decay",
+     "steps": [
+      90,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      90
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterCutoff",
+     "steps": [
+      6,
+      null,
+      null,
+      null,
+      7,
+      null,
+      null,
+      null,
+      8,
+      null,
+      null,
+      null,
+      9,
+      null,
+      null,
+      null,
+      10,
+      null,
+      null,
+      null,
+      11,
+      null,
+      null,
+      null,
+      11,
+      null,
+      null,
+      null,
+      12,
+      null,
+      null,
+      13
+     ],
+     "interpolation": "linear"
+    },
+    {
+     "target": "bass2",
+     "parameter": "filterResonance",
+     "steps": [
+      50,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      50
+     ],
+     "interpolation": "smooth"
+    },
+    {
+     "target": "bass2",
+     "parameter": "decay",
+     "steps": [
+      70,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      70
+     ],
+     "interpolation": "linear"
+    }
+   ]
+  },
+  "four": {
+   "tracks": {
+    "kick": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "snare": [
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "closedHat": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false
+    ],
+    "openHat": [
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false
+    ]
+   }
+  },
+  "kdrop": {
+   "tracks": {
+    "kick": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false
+    ],
+    "snare": [
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true
+    ]
+   }
+  },
+  "roll1": {
+   "tracks": {
+    "kick": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "snare": [
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false
+    ],
+    "closedHat": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  "roll2": {
+   "tracks": {
+    "kick": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "snare": [
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false
+    ],
+    "closedHat": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  "hats": {
+   "tracks": {
+    "closedHat": [
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  "voc_v1a": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 2,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 62
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_v1b": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 3,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 62
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_v2": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 4,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 62
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_build1": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 0,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.9,
+        "length": 2
+       },
+       {
+        "step": 8,
+        "note": "C4",
+        "velocity": 0.9,
+        "length": 2
+       },
+       {
+        "step": 16,
+        "note": "C4",
+        "velocity": 0.9,
+        "length": 2
+       },
+       {
+        "step": 24,
+        "note": "C4",
+        "velocity": 0.9,
+        "length": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_build2": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 0,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.9,
+        "length": 2
+       },
+       {
+        "step": 4,
+        "note": "C4",
+        "velocity": 0.9,
+        "length": 2
+       },
+       {
+        "step": 8,
+        "note": "C4",
+        "velocity": 0.9,
+        "length": 2
+       },
+       {
+        "step": 12,
+        "note": "C4",
+        "velocity": 0.9,
+        "length": 2
+       },
+       {
+        "step": 16,
+        "note": "C4",
+        "velocity": 0.95
+       },
+       {
+        "step": 18,
+        "note": "C#4",
+        "velocity": 0.95
+       },
+       {
+        "step": 20,
+        "note": "D4",
+        "velocity": 0.95
+       },
+       {
+        "step": 22,
+        "note": "D#4",
+        "velocity": 0.95
+       },
+       {
+        "step": 24,
+        "note": "E4",
+        "velocity": 0.95
+       },
+       {
+        "step": 26,
+        "note": "F4",
+        "velocity": 0.95
+       },
+       {
+        "step": 28,
+        "note": "F#4",
+        "velocity": 0.95
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_hook": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 0,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 30
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_fold": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 5,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 30
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_inv": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 6,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 30
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_dropA": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 1,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 1.0,
+        "length": 19
+       },
+       {
+        "step": 20,
+        "note": "C4",
+        "velocity": 0.95
+       },
+       {
+        "step": 22,
+        "note": "Eb4",
+        "velocity": 0.95
+       },
+       {
+        "step": 24,
+        "note": "G4",
+        "velocity": 0.95
+       },
+       {
+        "step": 26,
+        "note": "C5",
+        "velocity": 0.95
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_dropB": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 1,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 1.0,
+        "length": 19
+       },
+       {
+        "step": 20,
+        "note": "Bb3",
+        "velocity": 0.95
+       },
+       {
+        "step": 22,
+        "note": "D4",
+        "velocity": 0.95
+       },
+       {
+        "step": 24,
+        "note": "F4",
+        "velocity": 0.95
+       },
+       {
+        "step": 26,
+        "note": "Bb4",
+        "velocity": 0.95
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_bridge": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 7,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 44
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_outro": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 0,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 30
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "voc_end": {
+   "tracks": {
+    "sampler": [
+     {
+      "bankIndex": 7,
+      "steps": [
+       {
+        "step": 0,
+        "note": "C4",
+        "velocity": 0.95,
+        "length": 44
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "song": [
+  {
+   "synthA": "intro",
+   "bass2": "intro",
+   "closedHat": "intro",
+   "sampler": "intro"
+  },
+  {
+   "synthA": "intro",
+   "bass2": "intro",
+   "kick": "intro",
+   "closedHat": "intro"
+  },
+  {
+   "synthA": "verse",
+   "bass2": "verse",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_v1a"
+  },
+  {
+   "synthA": "verse",
+   "bass2": "verse",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four"
+  },
+  {
+   "synthA": "verse",
+   "bass2": "verse",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_v1b"
+  },
+  {
+   "synthA": "verse",
+   "bass2": "verse",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four"
+  },
+  {
+   "synthA": "build",
+   "bass2": "build",
+   "kick": "roll1",
+   "snare": "roll1",
+   "closedHat": "roll1",
+   "sampler": "voc_build1"
+  },
+  {
+   "synthA": "build",
+   "bass2": "build",
+   "kick": "roll2",
+   "snare": "roll2",
+   "closedHat": "roll2",
+   "sampler": "voc_build2"
+  },
+  {
+   "synthA": "chA",
+   "bass2": "chA",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_hook"
+  },
+  {
+   "synthA": "chB",
+   "bass2": "chB",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_fold"
+  },
+  {
+   "synthA": "chA",
+   "bass2": "chA",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_hook"
+  },
+  {
+   "synthA": "chB",
+   "bass2": "chB",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_inv"
+  },
+  {
+   "synthA": "dropA",
+   "bass2": "dropA",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropA"
+  },
+  {
+   "synthA": "dropB",
+   "bass2": "dropB",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropB"
+  },
+  {
+   "synthA": "dropA",
+   "bass2": "dropA",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropA"
+  },
+  {
+   "synthA": "dropB",
+   "bass2": "dropB",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropB"
+  },
+  {
+   "synthA": "bridge",
+   "bass2": "bridge",
+   "sampler": "voc_bridge"
+  },
+  {
+   "synthA": "bridge",
+   "bass2": "bridge",
+   "closedHat": "hats"
+  },
+  {
+   "synthA": "verse",
+   "bass2": "verse",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_v2"
+  },
+  {
+   "synthA": "verse",
+   "bass2": "verse",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four"
+  },
+  {
+   "synthA": "build",
+   "bass2": "build",
+   "kick": "roll1",
+   "snare": "roll1",
+   "closedHat": "roll1",
+   "sampler": "voc_build1"
+  },
+  {
+   "synthA": "build",
+   "bass2": "build",
+   "kick": "roll2",
+   "snare": "roll2",
+   "closedHat": "roll2",
+   "sampler": "voc_build2"
+  },
+  {
+   "synthA": "chA",
+   "bass2": "chA",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_hook"
+  },
+  {
+   "synthA": "chB",
+   "bass2": "chB",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_fold"
+  },
+  {
+   "synthA": "chA",
+   "bass2": "chA",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_hook"
+  },
+  {
+   "synthA": "chB",
+   "bass2": "chB",
+   "kick": "four",
+   "snare": "four",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_inv"
+  },
+  {
+   "synthA": "dropA",
+   "bass2": "dropA",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropA"
+  },
+  {
+   "synthA": "dropB",
+   "bass2": "dropB",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropB"
+  },
+  {
+   "synthA": "dropA",
+   "bass2": "dropA",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropA"
+  },
+  {
+   "synthA": "dropB",
+   "bass2": "dropB",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropB"
+  },
+  {
+   "synthA": "chA",
+   "bass2": "dropA",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_hook"
+  },
+  {
+   "synthA": "chB",
+   "bass2": "dropB",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_fold"
+  },
+  {
+   "synthA": "chA",
+   "bass2": "dropA",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_hook"
+  },
+  {
+   "synthA": "chB",
+   "bass2": "dropB",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_inv"
+  },
+  {
+   "synthA": "dropA",
+   "bass2": "dropA",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropA"
+  },
+  {
+   "synthA": "dropB",
+   "bass2": "dropB",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropB"
+  },
+  {
+   "synthA": "dropA",
+   "bass2": "dropA",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropA"
+  },
+  {
+   "synthA": "dropB",
+   "bass2": "dropB",
+   "kick": "kdrop",
+   "snare": "kdrop",
+   "closedHat": "four",
+   "openHat": "four",
+   "sampler": "voc_dropB"
+  },
+  {
+   "synthA": "intro",
+   "bass2": "intro",
+   "kick": "intro",
+   "closedHat": "intro",
+   "sampler": "voc_outro"
+  },
+  {
+   "synthA": "bridge",
+   "bass2": "bridge",
+   "closedHat": "hats",
+   "sampler": "voc_end"
+  }
+ ]
+}

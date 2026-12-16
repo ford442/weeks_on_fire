@@ -65,3 +65,40 @@ no second (TypeScript) runner.
 There is no `srt-tools.py` or `update-index.py`.
 
 `deploy_storage.py` is a manual VPS deploy (`DEPLOY_TOKEN`, needs `pip install requests`); CI does not use it. Keep new Python tools dependency-free. Keep new hub logic in TypeScript.
+
+## Weekly external media audit
+
+`python3 scripts/check_external_media.py --list` counts media URLs offline.
+Without `--list`, it writes a redacted `external-media-report.json` (do not commit).
+Tests: `python3 -m unittest discover -s scripts/tests -p test_external_media.py`.
+
+The Monday 07:23 UTC workflow also supports manual dispatch. It checks authored
+`content/**/*.json`, Timeline `episodes/**/scenes.json`, and scalar song-frontmatter
+`audioFile`/`still` fields. Scene videos, cutaway preview/stills (including
+`segmentStills`), gallery media, cartoon clips and kiosk media are covered; prose,
+arbitrary links, generated duplicates, local paths and session blobs are excluded.
+Identical URLs share one check, retaining all source JSON pointers.
+
+Requests are sequential HEAD only, spaced one second apart, with 10-second socket
+timeouts, two retries for network errors/408/429/transient 5xx, exponential backoff
+and capped (60-second) Retry-After. There is no GET fallback or body download.
+Redirects are limited to five, validating each destination. Public HTTP(S) hosts
+on standard ports only: userinfo, control characters, private/reserved IPs, mixed
+DNS answers and HTTPS downgrades are rejected. Connections pin a validated public
+IP while TLS verifies the original hostname; proxies and ambient auth are unused.
+
+Network failures are findings, not green results; 401/403/405/501 are explicitly
+unverified because bot/HEAD restrictions may not mean dead media. Execution errors
+fail the workflow without publishing an incomplete report. A 1,000-URL ceiling
+and 30-minute job deadline bound work. Findings themselves do not fail the job.
+
+The separate reporting job alone gets `issues: write`, and never fetches media.
+It updates one bot-owned **External media URL health** issue with a stable marker,
+reopens for findings and closes on recovery. It neither creates clean-run issues
+nor updates unchanged reports; concurrency serializes runs. Ambiguous duplicate
+issues fail closed. Repository settings must allow Actions to create issues.
+Reports contain URL hashes, source pointers and fixed statuses, never full URLs,
+signed queries, redirects or exception text. Report artifacts expire in 14 days.
+Pathnames are omitted too: some hosts embed access tokens in paths, so
+removing only queries/userinfo cannot reliably make a dead-link listing safe.
+Use each finding's source pointer to locate the exact URL in the authored catalog.

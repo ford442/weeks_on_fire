@@ -1,0 +1,472 @@
+{
+  "vars": {
+    "beat": "t * tau / 2",
+    "bloom": "0.5 - 0.5 * cos(t * tau / 16)",
+    "pulse": "pow(0.5 + 0.5 * cos(beat), 6)"
+  },
+  "camera": {
+    "type": "orbit",
+    "target": [
+      0,
+      0.25,
+      0
+    ],
+    "radius": 3.0,
+    "height": "1.85 + 0.35 * sin(t * tau / 32)",
+    "angle": "-t * 360 / 64",
+    "fov": 42
+  },
+  "environment": {
+    "background": [
+      0.03,
+      0.018,
+      0.035
+    ],
+    "lightDir": [
+      0.35,
+      0.85,
+      0.4
+    ],
+    "lightColor": [
+      1,
+      0.86,
+      0.66
+    ],
+    "ambient": [
+      0.12,
+      0.09,
+      0.12
+    ],
+    "fogDensity": 0.05,
+    "fogColor": [
+      0.03,
+      0.018,
+      0.035
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        0.7,
+        0
+      ],
+      "color": [
+        1,
+        0.6,
+        0.25
+      ],
+      "range": "2.2 + 0.8 * pulse"
+    }
+  },
+  "nodes": [
+    {
+      "id": "outer",
+      "instances": {
+        "count": 12
+      },
+      "rotation": [
+        0,
+        "i * 30 + t * 360 / 32",
+        0
+      ],
+      "vars": {
+        "ph": "i / n * tau",
+        "alt": "mod(i, 2) * 2 - 1"
+      }
+    },
+    {
+      "id": "o-h1",
+      "parent": "outer",
+      "translation": [
+        0,
+        0,
+        0.2
+      ],
+      "rotation": [
+        "-(12 + 72 * bloom + 7 * pulse)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "o-p1",
+      "parent": "o-h1",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.24,
+          0.018,
+          0.46
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.23
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.86,
+          0.62,
+          0.26
+        ],
+        "shininess": 60,
+        "emissive": [
+          "0.05 + 0.1 * pulse",
+          "0.03 + 0.06 * pulse",
+          0.01
+        ]
+      }
+    },
+    {
+      "id": "o-h2",
+      "parent": "o-h1",
+      "translation": [
+        0,
+        0,
+        0.46
+      ],
+      "rotation": [
+        "-(mix(8, -100, bloom) + 10 * sin(beat * 0.5 + ph * 2))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "o-p2",
+      "parent": "o-h2",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.17,
+          0.018,
+          0.36
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.18
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.82,
+          0.46,
+          0.36
+        ],
+        "shininess": 60,
+        "emissive": [
+          0.03,
+          0.015,
+          0.01
+        ]
+      }
+    },
+    {
+      "id": "o-h3",
+      "parent": "o-h2",
+      "translation": [
+        0,
+        0,
+        0.36
+      ],
+      "rotation": [
+        "-(mix(4, 125, bloom * bloom) + alt * 16 * sin(beat * 0.25))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "o-p3",
+      "parent": "o-h3",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.09,
+          0.018,
+          0.26
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.13
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.96,
+          0.84,
+          0.6
+        ],
+        "shininess": 70,
+        "emissive": [
+          "0.2 * pulse",
+          "0.15 * pulse",
+          "0.06 * pulse"
+        ]
+      }
+    },
+    {
+      "id": "o-tip",
+      "parent": "o-h3",
+      "geometry": {
+        "type": "sphere",
+        "radius": 0.032,
+        "lat": 10,
+        "long": 14
+      },
+      "translation": [
+        0,
+        0,
+        0.28
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          1,
+          0.85,
+          0.5
+        ],
+        "shininess": 80,
+        "emissive": [
+          "0.3 + 0.7 * pow(0.5 + 0.5 * cos(beat - ph), 8)",
+          "0.2 + 0.45 * pow(0.5 + 0.5 * cos(beat - ph), 8)",
+          0.08
+        ]
+      }
+    },
+    {
+      "id": "inner",
+      "instances": {
+        "count": 8
+      },
+      "rotation": [
+        0,
+        "i * 45 + 22.5 - t * 11.25",
+        0
+      ]
+    },
+    {
+      "id": "i-h1",
+      "parent": "inner",
+      "translation": [
+        0,
+        0,
+        0.08
+      ],
+      "rotation": [
+        "-(58 + 24 * sin(t * tau / 16 + i))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "i-p1",
+      "parent": "i-h1",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.14,
+          0.016,
+          0.3
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.15
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.93,
+          0.9,
+          0.86
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.04,
+          0.035,
+          0.03
+        ]
+      }
+    },
+    {
+      "id": "i-h2",
+      "parent": "i-h1",
+      "translation": [
+        0,
+        0,
+        0.3
+      ],
+      "rotation": [
+        "-mix(70, -45, bloom)",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "i-p2",
+      "parent": "i-h2",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.08,
+          0.016,
+          0.2
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.1
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.9,
+          0.78,
+          0.7
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.03,
+          0.02,
+          0.02
+        ]
+      }
+    },
+    {
+      "id": "core",
+      "geometry": {
+        "type": "icosahedron",
+        "radius": 0.12
+      },
+      "translation": [
+        0,
+        0.16,
+        0
+      ],
+      "scale": [
+        "1 + 0.14 * pulse",
+        "1 + 0.14 * pulse",
+        "1 + 0.14 * pulse"
+      ],
+      "spin": [
+        20,
+        30,
+        0
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.9,
+          0.6,
+          0.2
+        ],
+        "shininess": 80,
+        "emissive": [
+          0.45,
+          0.26,
+          0.06
+        ]
+      }
+    },
+    {
+      "id": "core-cage",
+      "geometry": {
+        "type": "icosahedronLines",
+        "radius": 0.24
+      },
+      "translation": [
+        0,
+        0.16,
+        0
+      ],
+      "spin": [
+        -11.25,
+        22.5,
+        0
+      ],
+      "material": {
+        "kind": "line",
+        "color": [
+          0.95,
+          0.75,
+          0.4
+        ]
+      }
+    },
+    {
+      "id": "beads",
+      "geometry": {
+        "type": "icosahedron",
+        "radius": 0.03
+      },
+      "instances": {
+        "count": 48
+      },
+      "vars": {
+        "a": "i / n * tau",
+        "R": "1.32 + 0.06 * sin(a * 6 + t * tau / 8)"
+      },
+      "translation": [
+        "sin(a) * R",
+        "0.05 * sin(beat + a * 4)",
+        "cos(a) * R"
+      ],
+      "spin": [
+        0,
+        45,
+        0
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.8,
+          0.6,
+          0.3
+        ],
+        "shininess": 70,
+        "emissive": [
+          "0.6 * pow(0.5 + 0.5 * cos(beat - a * 2), 8)",
+          "0.4 * pow(0.5 + 0.5 * cos(beat - a * 2), 8)",
+          0.05
+        ]
+      }
+    }
+  ],
+  "loop": {
+    "inSec": 0,
+    "outSec": 32
+  },
+  "markers": [
+    {
+      "t": 0,
+      "label": "bud"
+    },
+    {
+      "t": 8,
+      "label": "first full bloom"
+    },
+    {
+      "t": 16,
+      "label": "refold"
+    },
+    {
+      "t": 24,
+      "label": "second bloom"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.4
+    },
+    "ghosts": {
+      "count": 2,
+      "decay": 0.35
+    }
+  }
+}

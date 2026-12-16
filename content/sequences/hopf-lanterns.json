@@ -1,0 +1,24 @@
+{
+  "id": "hopf-lanterns",
+  "added": "2026-12-09",
+  "title": "Hopf Lanterns",
+  "medium": "unreal",
+  "runtime": "~2 minutes (loops)",
+  "durationSec": 120,
+  "aspect": "16:9",
+  "register": "woven geometry",
+  "premise": "108 thin metal rings in three shells tilt in unison and weave a flat rosette into a linked toroidal cage (a Villarceau / Hopf-fibration look), then lay it flat again. A gold onion-dome lantern breathes at the centre.",
+  "visual": "A warm black void. Three nested shells of 24, 36 and 48 copper, brass and pale-gold rings. Glints chase around each shell on the beat, a lathe-turned gold lantern sits at the centre with a warm point light, and faint gold motes drift. No faces.",
+  "motion": "The tilt sweeps 3° → 87° → 3° twice in 120 s: flat lace rosette, woven torus, upright cage and back. The shells counter-rotate at 1×, 2× and 3× speed, each ring breathes a little out of phase, the lantern swells on every 2 s beat and the glints chase around. The camera orbits once and crests over the top twice. The loop is seamless at 120 s.",
+  "tags": [
+    "geometric",
+    "rings",
+    "hopf",
+    "woven",
+    "mathematical",
+    "loop",
+    "no-faces"
+  ],
+  "notes": "Procedural scene graph, no Imagine clip. Each ring stands in the plane of the radius and is tilted about the radial axis, so the neighbours interlink as the tilt grows. Every period divides 120 s, so it loops seamlessly for longer runs.",
+  "agent": "claude"
+}

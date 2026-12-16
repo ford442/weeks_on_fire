@@ -38,6 +38,26 @@ These are new interactions, each a single repeatable action, so every one can lo
 14. **Dot chase.** A single projected red dot jumps to a new place on the wall every bar. A dancer presses her palm onto it each time, slowly, a step behind.
 15. **Water jar caustics (optional, careful).** A dancer holds a clear jar of water in a red beam, and slow ripple caustics roll across the ceiling. It's abstract, not an ocean. Use it once at most, or not at all if it reads as illustrating the sea.
 
+### More ideas (16–30, added 2026-12-09)
+
+Same rules as 1–15: one repeating action each, loopable, UV + deep red, with green allowed only as a thin laser beam. Holograms are rendered in red or violet only (a fan-blade or gauze-scrim hologram, never a full-colour one). None of these is in the shot list yet; they're a **swap bank**. Any of them can replace a first-half hold, as long as its return in the second half uses the same idea in the same framing.
+
+16. **Scrim ghost.** A sheet of fine gauze hangs across the middle of the room, and a projector behind it throws a slow red wireframe of a dancer doing the same eight-count. A real dancer on the near side copies it a half-beat late, so you can't tell which one leads.
+17. **Fan hologram.** A small spinning LED-fan hologram on a stand shows a single violet rotating ring in mid-air. A dancer slowly puts a finger through the ring on every bar, and the ring is unbroken every time.
+18. **Beam relay.** Three dancers stand in a triangle, each holding a small palm mirror. One red beam bounces from mirror to mirror around the triangle and back to the start. They adjust their wrists slowly to keep it closed; when one drifts, the beam escapes onto the ceiling for a beat, then they catch it again.
+19. **Glow-stick tide.** Rows of UV-reactive white ribbons hang from the low ceiling like seaweed. A dancer walks slowly through them, and they part and close behind her in a slow ripple that keeps going after she's gone.
+20. **Ceiling stars.** A laser star-field projector covers the ceiling with tiny red points drifting one way. Two dancers lie flat on the floor looking up, each pointing at one star and following it across the ceiling with a fingertip.
+21. **Light skipping-stones.** A dancer flicks a small red LED puck across the polished concrete floor. It slides and stops in the same spot every time, and another dancer picks it up and flicks it back. Same distance, same stop, every 2 bars.
+22. **UV hand-print wall.** A dancer presses both palms against a wall painted with UV-reactive paint, and the prints glow and fade. She presses again a hand-width higher each bar, so she climbs the wall in prints that fade below her.
+23. **Laser loom.** Two dancers stand facing each other, each with a wrist-mounted thin red beam. They weave the beams over and under each other in a slow cat's-cradle pattern in the haze, and the same four figures repeat.
+24. **Hologram hand-off.** A violet hologram cube floats above a small projector pedestal. A dancer cups her hands around it as if lifting it, and the cube rises into her hands (the pedestal tilts its beam). She passes it to the next dancer, and the cube follows the hands down a line of four people and back.
+25. **Breath counter.** Each time a dancer breathes out into the haze in front of a green beam, a thin bright green patch blooms in the beam where the breath crosses. Five dancers in a row breathe in sequence down the line, so the bright patches travel like a wave.
+26. **LED necklace tide.** Everyone wears a single strand of small red LEDs. The strands are synced to light from left to right across the room and back, as if a slow wave is passing through all the necks at once.
+27. **Mirror-ball of one.** A dancer holds a small hand-sized mirror ball up to a single violet beam and turns it slowly. A few dozen points of light drift around the room, across walls, faces and other dancers. The others hold still and let the dots pass over them.
+28. **Silhouette stamp.** A dancer stands against a wall painted with UV-reactive paint while a strong UV flood hits her for one beat and switches off. Her silhouette stays on the wall as a dark shadow in the afterglow. She steps one pace left and repeats, leaving a row of fading selves.
+29. **Two-colour mask.** A thin red laser sheet and a thin green laser sheet cross the room at chest height at right angles. Where a dancer's hand crosses both, one bright line of each colour paints across her palm. She turns her hand slowly to bring the two lines together into a cross, apart, then together.
+30. **The last one on.** At the end of a phrase every light source in the room goes dark except one: the tiny red LED ring on a single dancer's finger. She draws one slow circle in the dark with it. Then everything comes back on exactly as before. Use it once, near the end, as the only "event" the cutaway allows itself.
+
 **Do not use:** prisms or diffraction gratings (they make rainbow colours outside the palette), white strobes, phone screens with white light, colour-changing RGB LEDs, beams into faces, or a crowd big enough to lose the room.
 
 ---

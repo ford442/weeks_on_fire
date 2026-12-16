@@ -1,0 +1,977 @@
+{
+  "vars": {
+    "P": "t / 36",
+    "beat": "t * tau / 1.5",
+    "grow": "smoothstep(0.0, 0.2, P) * (1 - smoothstep(0.88, 1, P))",
+    "sub": "smoothstep(0.15, 0.3, P) * (1 - smoothstep(0.8, 0.92, P))",
+    "fold": "smoothstep(0.3, 0.46, P) * (1 - smoothstep(0.64, 0.8, P))",
+    "twist": "sin(P * tau) * smoothstep(0.2, 0.4, P)"
+  },
+  "camera": {
+    "type": "perspective",
+    "eye": [
+      "3.1 * sin(rad(22 * sin(P * tau)))",
+      "3.0 - 0.6 * fold",
+      "3.1 * cos(rad(22 * sin(P * tau)))"
+    ],
+    "target": [
+      0,
+      0.1,
+      0
+    ],
+    "fov": 48
+  },
+  "environment": {
+    "background": [
+      0.01,
+      0.02,
+      0.06
+    ],
+    "lightDir": [
+      0.3,
+      0.9,
+      0.35
+    ],
+    "lightColor": [
+      0.85,
+      0.92,
+      1
+    ],
+    "ambient": [
+      0.12,
+      0.14,
+      0.22
+    ],
+    "fogDensity": 0.05,
+    "fogColor": [
+      0.01,
+      0.02,
+      0.06
+    ],
+    "pointLight": {
+      "position": [
+        0,
+        0.6,
+        0
+      ],
+      "color": [
+        1,
+        0.8,
+        0.4
+      ],
+      "range": "1.5 + 1.5 * fold"
+    }
+  },
+  "nodes": [
+    {
+      "id": "arm",
+      "instances": {
+        "count": 6
+      },
+      "rotation": [
+        0,
+        "i * 60 + 24 * twist",
+        0
+      ],
+      "scale": [
+        "max(0.02, grow)",
+        "max(0.02, grow)",
+        "max(0.02, grow)"
+      ]
+    },
+    {
+      "id": "spine",
+      "parent": "arm",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.06,
+          0.022,
+          1.25
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.625
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "spine-tip",
+      "parent": "arm",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.09,
+        "height": 0.02,
+        "radial": 6
+      },
+      "translation": [
+        0,
+        0,
+        1.28
+      ],
+      "spin": [
+        0,
+        40,
+        0
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.25,
+          0.32,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "b0l-y",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        0.3
+      ],
+      "rotation": [
+        0,
+        58,
+        0
+      ]
+    },
+    {
+      "id": "b0l-f",
+      "parent": "b0l-y",
+      "rotation": [
+        "-(fold * 48 + 5 * sin(beat - 0 - i))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "b0l-g",
+      "parent": "b0l-f",
+      "scale": [
+        1,
+        1,
+        "max(0.02, smoothstep(0.050, 0.220, P) * (1 - smoothstep(0.86, 0.98, P)))"
+      ]
+    },
+    {
+      "id": "b0l",
+      "parent": "b0l-g",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.045,
+          0.018,
+          0.44
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.22
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b0l-tw",
+      "parent": "b0l-f",
+      "translation": [
+        0,
+        0,
+        0.24200000000000002
+      ],
+      "rotation": [
+        0,
+        -50,
+        0
+      ],
+      "scale": [
+        "max(0.02, sub)",
+        "max(0.02, sub)",
+        "max(0.02, sub)"
+      ]
+    },
+    {
+      "id": "b0l-twig",
+      "parent": "b0l-tw",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.03,
+          0.016,
+          0.16
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.08
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b0r-y",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        0.3
+      ],
+      "rotation": [
+        0,
+        -58,
+        0
+      ]
+    },
+    {
+      "id": "b0r-f",
+      "parent": "b0r-y",
+      "rotation": [
+        "-(fold * 48 + 5 * sin(beat - 0 - i))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "b0r-g",
+      "parent": "b0r-f",
+      "scale": [
+        1,
+        1,
+        "max(0.02, smoothstep(0.050, 0.220, P) * (1 - smoothstep(0.86, 0.98, P)))"
+      ]
+    },
+    {
+      "id": "b0r",
+      "parent": "b0r-g",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.045,
+          0.018,
+          0.44
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.22
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b0r-tw",
+      "parent": "b0r-f",
+      "translation": [
+        0,
+        0,
+        0.24200000000000002
+      ],
+      "rotation": [
+        0,
+        50,
+        0
+      ],
+      "scale": [
+        "max(0.02, sub)",
+        "max(0.02, sub)",
+        "max(0.02, sub)"
+      ]
+    },
+    {
+      "id": "b0r-twig",
+      "parent": "b0r-tw",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.03,
+          0.016,
+          0.16
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.08
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b1l-y",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        0.55
+      ],
+      "rotation": [
+        0,
+        58,
+        0
+      ]
+    },
+    {
+      "id": "b1l-f",
+      "parent": "b1l-y",
+      "rotation": [
+        "-(fold * 62 + 5 * sin(beat - 1 - i))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "b1l-g",
+      "parent": "b1l-f",
+      "scale": [
+        1,
+        1,
+        "max(0.02, smoothstep(0.085, 0.255, P) * (1 - smoothstep(0.86, 0.98, P)))"
+      ]
+    },
+    {
+      "id": "b1l",
+      "parent": "b1l-g",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.045,
+          0.018,
+          0.36
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.18
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b1l-tw",
+      "parent": "b1l-f",
+      "translation": [
+        0,
+        0,
+        0.198
+      ],
+      "rotation": [
+        0,
+        -50,
+        0
+      ],
+      "scale": [
+        "max(0.02, sub)",
+        "max(0.02, sub)",
+        "max(0.02, sub)"
+      ]
+    },
+    {
+      "id": "b1l-twig",
+      "parent": "b1l-tw",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.03,
+          0.016,
+          0.16
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.08
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b1r-y",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        0.55
+      ],
+      "rotation": [
+        0,
+        -58,
+        0
+      ]
+    },
+    {
+      "id": "b1r-f",
+      "parent": "b1r-y",
+      "rotation": [
+        "-(fold * 62 + 5 * sin(beat - 1 - i))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "b1r-g",
+      "parent": "b1r-f",
+      "scale": [
+        1,
+        1,
+        "max(0.02, smoothstep(0.085, 0.255, P) * (1 - smoothstep(0.86, 0.98, P)))"
+      ]
+    },
+    {
+      "id": "b1r",
+      "parent": "b1r-g",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.045,
+          0.018,
+          0.36
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.18
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b1r-tw",
+      "parent": "b1r-f",
+      "translation": [
+        0,
+        0,
+        0.198
+      ],
+      "rotation": [
+        0,
+        50,
+        0
+      ],
+      "scale": [
+        "max(0.02, sub)",
+        "max(0.02, sub)",
+        "max(0.02, sub)"
+      ]
+    },
+    {
+      "id": "b1r-twig",
+      "parent": "b1r-tw",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.03,
+          0.016,
+          0.16
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.08
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b2l-y",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        0.8
+      ],
+      "rotation": [
+        0,
+        58,
+        0
+      ]
+    },
+    {
+      "id": "b2l-f",
+      "parent": "b2l-y",
+      "rotation": [
+        "-(fold * 76 + 5 * sin(beat - 2 - i))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "b2l-g",
+      "parent": "b2l-f",
+      "scale": [
+        1,
+        1,
+        "max(0.02, smoothstep(0.120, 0.290, P) * (1 - smoothstep(0.86, 0.98, P)))"
+      ]
+    },
+    {
+      "id": "b2l",
+      "parent": "b2l-g",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.045,
+          0.018,
+          0.27
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.135
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b2r-y",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        0.8
+      ],
+      "rotation": [
+        0,
+        -58,
+        0
+      ]
+    },
+    {
+      "id": "b2r-f",
+      "parent": "b2r-y",
+      "rotation": [
+        "-(fold * 76 + 5 * sin(beat - 2 - i))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "b2r-g",
+      "parent": "b2r-f",
+      "scale": [
+        1,
+        1,
+        "max(0.02, smoothstep(0.120, 0.290, P) * (1 - smoothstep(0.86, 0.98, P)))"
+      ]
+    },
+    {
+      "id": "b2r",
+      "parent": "b2r-g",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.045,
+          0.018,
+          0.27
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.135
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b3l-y",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        1.05
+      ],
+      "rotation": [
+        0,
+        58,
+        0
+      ]
+    },
+    {
+      "id": "b3l-f",
+      "parent": "b3l-y",
+      "rotation": [
+        "-(fold * 90 + 5 * sin(beat - 3 - i))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "b3l-g",
+      "parent": "b3l-f",
+      "scale": [
+        1,
+        1,
+        "max(0.02, smoothstep(0.155, 0.325, P) * (1 - smoothstep(0.86, 0.98, P)))"
+      ]
+    },
+    {
+      "id": "b3l",
+      "parent": "b3l-g",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.045,
+          0.018,
+          0.17
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.085
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "b3r-y",
+      "parent": "arm",
+      "translation": [
+        0,
+        0,
+        1.05
+      ],
+      "rotation": [
+        0,
+        -58,
+        0
+      ]
+    },
+    {
+      "id": "b3r-f",
+      "parent": "b3r-y",
+      "rotation": [
+        "-(fold * 90 + 5 * sin(beat - 3 - i))",
+        0,
+        0
+      ]
+    },
+    {
+      "id": "b3r-g",
+      "parent": "b3r-f",
+      "scale": [
+        1,
+        1,
+        "max(0.02, smoothstep(0.155, 0.325, P) * (1 - smoothstep(0.86, 0.98, P)))"
+      ]
+    },
+    {
+      "id": "b3r",
+      "parent": "b3r-g",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.045,
+          0.018,
+          0.17
+        ]
+      },
+      "translation": [
+        0,
+        0,
+        0.085
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.84,
+          0.92,
+          1.0
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.1,
+          0.16,
+          0.28
+        ]
+      }
+    },
+    {
+      "id": "hub",
+      "geometry": {
+        "type": "cylinder",
+        "radius": 0.2,
+        "height": 0.035,
+        "radial": 6
+      },
+      "rotation": [
+        0,
+        "30 + 24 * twist",
+        0
+      ],
+      "scale": [
+        "max(0.05, grow)",
+        1,
+        "max(0.05, grow)"
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          0.95,
+          0.78,
+          0.38
+        ],
+        "shininess": 90,
+        "emissive": [
+          0.3,
+          0.2,
+          0.05
+        ]
+      }
+    },
+    {
+      "id": "hub-cage",
+      "geometry": {
+        "type": "icosahedronLines",
+        "radius": 0.16
+      },
+      "translation": [
+        0,
+        0.05,
+        0
+      ],
+      "spin": [
+        0,
+        30,
+        20
+      ],
+      "scale": [
+        "max(0.02, grow)",
+        "max(0.02, grow)",
+        "max(0.02, grow)"
+      ],
+      "material": {
+        "kind": "line",
+        "color": [
+          1,
+          0.85,
+          0.45
+        ]
+      }
+    },
+    {
+      "id": "snow",
+      "geometry": {
+        "type": "field",
+        "count": 320,
+        "vars": {
+          "hx": "hash(i * 3.17 + 1)",
+          "hz": "hash(i * 7.31 + 2)",
+          "hy": "hash(i * 1.93 + 5)"
+        },
+        "position": [
+          "(hx - 0.5) * 7 + 0.08 * sin(t * 0.174533 * 2 + i)",
+          "2.4 - mod(t * 0.12 + hy * 4.32, 4.32)",
+          "(hz - 0.5) * 7"
+        ]
+      },
+      "material": {
+        "kind": "unlit",
+        "color": [
+          0.9,
+          0.94,
+          1
+        ],
+        "size": 3,
+        "alpha": 0.75
+      }
+    }
+  ],
+  "loop": {
+    "inSec": 0,
+    "outSec": 36
+  },
+  "markers": [
+    {
+      "t": 0,
+      "label": "seed"
+    },
+    {
+      "t": 7,
+      "label": "dendrites out"
+    },
+    {
+      "t": 13,
+      "label": "folds into a crown"
+    },
+    {
+      "t": 26,
+      "label": "flat again"
+    },
+    {
+      "t": 34,
+      "label": "melts back to seed"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.4
+    },
+    "ghosts": {
+      "count": 2,
+      "decay": 0.3
+    }
+  }
+}

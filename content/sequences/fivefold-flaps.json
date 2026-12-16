@@ -1,0 +1,23 @@
+{
+  "id": "fivefold-flaps",
+  "added": "2026-12-09",
+  "title": "Fivefold Flaps",
+  "medium": "unreal",
+  "runtime": "~40 seconds",
+  "durationSec": 40,
+  "aspect": "16:9",
+  "register": "mathematical",
+  "premise": "961 tiles flip over to draw a fivefold quasicrystal: five waves cross the floor at pentagon angles and never quite repeat.",
+  "visual": "A dark navy floor of square tiles. Where the summed waves peak, tiles flip over, rise, turn and warm from navy to amber. Peak tiles glow, troughs stay cold, and a brass line icosahedron hangs above the centre. No faces.",
+  "motion": "The five waves drift at slightly different speeds, so the rosettes bloom, rotate and dissolve. The wave frequency breathes once per film, so the pattern goes from wide petals to a tight lace and back. The camera sways ±28° and bobs. The loop is seamless at 40 s.",
+  "tags": [
+    "geometric",
+    "mathematical",
+    "quasicrystal",
+    "tiles",
+    "loop",
+    "no-faces"
+  ],
+  "notes": "Procedural scene graph, no Imagine clip. The field is sum(cos(k_j·x + φ_j))/5 with k_j at 72° steps, which gives fivefold quasi-periodic symmetry.",
+  "agent": "claude"
+}

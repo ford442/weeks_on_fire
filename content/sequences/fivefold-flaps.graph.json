@@ -1,0 +1,148 @@
+{
+  "vars": {
+    "w": "t * tau / 40",
+    "f": "3.4 + 0.9 * sin(w)",
+    "s": "w * 3"
+  },
+  "camera": {
+    "type": "perspective",
+    "eye": [
+      "4.3 * sin(rad(28 * sin(w)))",
+      "3.3 + 0.5 * cos(w * 2)",
+      "4.3 * cos(rad(28 * sin(w)))"
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "fov": 46
+  },
+  "environment": {
+    "background": [
+      0.015,
+      0.02,
+      0.04
+    ],
+    "lightDir": [
+      0.4,
+      0.8,
+      0.3
+    ],
+    "lightColor": [
+      1,
+      0.9,
+      0.75
+    ],
+    "ambient": [
+      0.1,
+      0.1,
+      0.14
+    ],
+    "fogDensity": 0.09,
+    "fogColor": [
+      0.015,
+      0.02,
+      0.04
+    ]
+  },
+  "nodes": [
+    {
+      "id": "tiles",
+      "geometry": {
+        "type": "box",
+        "size": [
+          0.17,
+          0.014,
+          0.17
+        ]
+      },
+      "instances": {
+        "count": 961,
+        "layout": "grid",
+        "columns": 31,
+        "spacing": [
+          0.19,
+          0,
+          0.19
+        ]
+      },
+      "vars": {
+        "x": "(mod(i, 31) - 15) * 0.19",
+        "z": "(floor(i / 31) - 15) * 0.19",
+        "q": "(cos(f * x + s) + cos(f * (0.309 * x + 0.951 * z) + s * 0.8) + cos(f * (-0.809 * x + 0.588 * z) + s * 1.2) + cos(f * (-0.809 * x - 0.588 * z) + s) + cos(f * (0.309 * x - 0.951 * z) + s * 0.6)) / 5",
+        "r": "sqrt(x * x + z * z)",
+        "c": "smoothstep(-0.3, 0.3, q)",
+        "hot": "smoothstep(0.45, 0.85, q)"
+      },
+      "translation": [
+        0,
+        "0.22 * q - 0.03 * r",
+        0
+      ],
+      "rotation": [
+        "180 * c",
+        "40 * hot",
+        0
+      ],
+      "material": {
+        "kind": "lit",
+        "color": [
+          "mix(0.06, 0.95, c)",
+          "mix(0.1, 0.64, c)",
+          "mix(0.32, 0.2, c)"
+        ],
+        "shininess": 45,
+        "emissive": [
+          "0.35 * hot",
+          "0.2 * hot",
+          "0.03 * hot"
+        ]
+      }
+    },
+    {
+      "id": "spine",
+      "geometry": {
+        "type": "icosahedronLines",
+        "radius": 0.35
+      },
+      "translation": [
+        0,
+        0.9,
+        0
+      ],
+      "spin": [
+        0,
+        9,
+        0
+      ],
+      "material": {
+        "kind": "line",
+        "color": [
+          0.9,
+          0.7,
+          0.35
+        ]
+      }
+    }
+  ],
+  "loop": {
+    "inSec": 0,
+    "outSec": 40
+  },
+  "markers": [
+    {
+      "t": 10,
+      "label": "pattern widest"
+    },
+    {
+      "t": 30,
+      "label": "pattern tightest"
+    }
+  ],
+  "post": {
+    "vignette": {
+      "strength": 0.45
+    }
+  }
+}

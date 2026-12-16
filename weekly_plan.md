@@ -6,7 +6,7 @@
 
 1. `codegen:check`: `prompts/short-packet-farm-2-segments.md` is not in `content/standalone-prompts.json` (#325).
 2. `test`: `route-table.test.ts` expects a page for `/show/health/`, which `routeCoverage.test.ts` exempts on purpose (#321).
-3. Bundle check: the `sequences-*.js` chunk is 240.1 KB against a 200 KB limit. This is the step that failed on every completed main run from 12-10 to 12-15.
+3. Bundle check: the `sequences-*.js` chunk is 240.1 KB against a 200 KB limit. This step failed on every completed main run from #301 (12-10) through #322 (12-15); #325 has since added five more films.
 4. Not yet reached in CI: axe colour contrast on the Listen pages, `text-zinc-500` at `src/public/TrackPlayer.tsx:269` (137 of the first 146 routes fail; `text-zinc-400` passed 86 of 86 sampled routes).
 
 Nobody was told because the `report-failure` job fails too: it runs `gh` with no checkout and no `GH_REPO`. Fix that in the same PR.
@@ -17,13 +17,13 @@ Nobody was told because the `report-failure` job fails too: it runs `gh` with no
 
 1. **Generate three, not twenty-four.** The ledger has 24 songs `queued` and 0 `generated` after five packets. This week's list is *Fitted*, *Secret Santa* and *Three Hundred and Sixty-Four*, in that order. *Fitted* comes first because it is a whole short in three 10s clips used uncut; the other two expire on 12-25. Everything else in packet 2026-12-15 waits.
 2. **Cut Secret Santa as a 28.5s short, not a 3:19 video.** It has three shot seeds and nine days. Use drop-map rows 4, 5 and 10: pre-chorus 0:40.7–0:48.8 (the queue from above), first half of chorus 1, 0:48.8–1:05.1 (unwrap, a mug; unwrap, a mug), then jump on the downbeat to the breakdown, 2:18.3–2:22.4 ("I have a mug."). Clips: 10s trimmed to 8.1, two 10s trimmed to 8.1 each, 6s trimmed to 4.1. End on her line; no bauble, since that is the long version's end reaction.
-3. **Check the cut with stills before paying for clips.** Write an assembly manifest (`docs/cutaway-assembly.md`, "An assembly manifest") for *Fitted* with three stills at 0:00, 0:10 and 0:20 and run `scripts/assemble-cutaway.py`. If the 0:20.00 silence and the 0:22.00 drop do not read against stills, fix the plan. Note the drop falls 2s inside clip C, so clip C's motion prompt must hold still for two seconds before the sheet moves.
+3. **Check the cut with stills before paying for clips.** Write an assembly manifest (`docs/cutaway-assembly.md`, "An assembly manifest") for *Fitted* with three stills at 0:00, 0:10 and 0:20 and run `scripts/assemble-cutaway.py`. If the 0:20.00 silence and the 0:22.00 drop do not read against stills, fix the plan. The drop falls 2.0s inside clip C: those two seconds are the handover only, so reject any take where the sheet starts folding early.
 
 **Pipeline steering**
 - Thu 12-17 review: promote at most one song. Two are already `reviewed` (*There's a Cloud in the Dryer*, *Pancake Hat*) and 17 drafts are waiting; cut or hold hard. Do not promote more Christmas material. Digest: report `queued` age, not only counts.
 - Mon 12-21 songs: one sketch only, non-kid, non-Christmas, and it must sit on a video that already has prompts in `prompts/` or `content/cutaways/`.
 - Tue 12-22 packet: three songs at most.
-- Fire **WoF · Picture ideas create** today, appending: "Two jobs only. (1) Fitted: paste-ready start stills and motion for clips A, B, C exactly as mapped in `songs/_drawer/Fitted.md`; locked tripod; clip C holds still for its first 2.0s, then the sheet folds her. (2) Secret Santa short, 28.5s, from drop-map rows 4, 5 and 10 of `ideas/songs/2026-12-10-secret-santa.md`: one 10s queue clip, two 10s unwrap clips, one 6s clip for 'I have a mug'. Same mug in every box. No new ideas, no other songs."
+- Fire **WoF · Picture ideas create** today, appending: "One job only: the Secret Santa short, 28.5s, from drop-map rows 4, 5 and 10 of `ideas/songs/2026-12-10-secret-santa.md`: one 10s queue clip, two 10s unwrap clips, one 6s clip for 'I have a mug'. Start still plus motion for each; same mug in every box; locked tripod. No new ideas, no other songs (Fitted already has its clips in `songs/_drawer/Fitted.md`)."
 - Fire **WoF · Lore create** on Friday 12-18 (the lore stream has never had an item), appending: "Three items only: one past Lace Waterfall Christmas album whose track list uses Secret Santa and Three Hundred and Sixty-Four, one SoundCloud bio under 60 words, one kid-friendly running-gag candidate. Propose only."
 
 ## Ideas

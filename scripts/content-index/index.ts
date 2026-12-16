@@ -5,6 +5,7 @@ import {
   loadCutaways,
   loadGallery,
   loadCharacters,
+  loadPersonalities,
   loadSceneBoards,
   loadCrew,
   loadEpisodes,
@@ -22,6 +23,7 @@ import {
   validateEpisodes,
   validateCartoons,
   validateCharacters,
+  validatePersonalities,
   characterBibleWarnings,
   validateSequences,
   validateScenes,
@@ -50,6 +52,7 @@ import {
   emitSongArtworkModule,
 } from './emit';
 import { buildCatalogGraph } from './catalog-graph';
+import { emitPersonaFiles, emitPersonaSchema, emitPersonalitiesModule } from './personalities';
 import { buildSearchDocuments } from './search-docs';
 import { buildWhatsNew } from './whats-new';
 import { syncOutputs, syncOwnedDirectory } from './output';
@@ -69,6 +72,8 @@ function main() {
   const cutaways = loadCutaways(repoRoot);
   const gallery = loadGallery(repoRoot);
   const characters = loadCharacters(repoRoot);
+  const personalities = loadPersonalities(repoRoot);
+  const personas = personalities.map(({ persona }) => persona);
   const sceneBoards = loadSceneBoards(repoRoot);
   const crew = loadCrew(repoRoot);
   const episodes = loadEpisodes(repoRoot);
@@ -87,6 +92,9 @@ function main() {
   validateSceneBoards(repoRoot, sceneBoards, new Set(songs.map((song) => song.id)));
   validateCharacters(repoRoot, characters);
   for (const warning of characterBibleWarnings(repoRoot, characters)) {
+    console.warn(`warning: ${warning}`);
+  }
+  for (const warning of validatePersonalities(personalities, characters)) {
     console.warn(`warning: ${warning}`);
   }
   validateSchedule(schedule, new Set(cutaways.map((cutaway) => cutaway.id)));
@@ -135,6 +143,7 @@ function main() {
     'cutaways.ts': emitCutawaysModule(cutawayRecords.summaries, cutawayRecords.stillPaths),
     'gallery.ts': emitGalleryModule(gallery),
     'characters.ts': emitCharactersModule(characters),
+    'personalities.ts': emitPersonalitiesModule(personas),
     'scene-boards.ts': emitSceneBoardsModule(sceneBoards),
     'crew.ts': emitCrewModule(crew),
     'episodes.ts': emitEpisodesModule(episodes),
@@ -179,8 +188,23 @@ function main() {
     });
   }
 
+  syncOwnedDirectory(join(repoRoot, 'public/personalities'), emitPersonaFiles(personas), {
+    check: checkMode,
+    label: 'public/personalities',
+    fixHint: 'Run npm run codegen and commit the changes.',
+  });
+  syncOutputs(
+    join(repoRoot, 'public/schemas'),
+    { 'neuro-persona-1.schema.json': emitPersonaSchema() },
+    {
+      check: checkMode,
+      label: 'public/schemas',
+      fixHint: 'Run npm run codegen and commit the changes.',
+    },
+  );
+
   console.log(
-    `Generated ${songs.length} songs, ${cutaways.length} cutaways, ${gallery.length} gallery scenes, ${characters.length} characters, ${crew.length} crew, ${sceneBoards.length} scene boards, ${episodes.length} episodes, ${cartoons.length} cartoons, ${sequences.length} sequences, ${schedule.blocks.reduce((n, block) => n + block.slots.length, 0)} schedule slots; ${graph.nodes.length} graph nodes, ${graph.edges.length} edges; checked ${productions.length} scenes.json files.`,
+    `Generated ${songs.length} songs, ${cutaways.length} cutaways, ${gallery.length} gallery scenes, ${characters.length} characters (${personas.length} personalities), ${crew.length} crew, ${sceneBoards.length} scene boards, ${episodes.length} episodes, ${cartoons.length} cartoons, ${sequences.length} sequences, ${schedule.blocks.reduce((n, block) => n + block.slots.length, 0)} schedule slots; ${graph.nodes.length} graph nodes, ${graph.edges.length} edges; checked ${productions.length} scenes.json files.`,
   );
 }
 

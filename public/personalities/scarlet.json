@@ -1,0 +1,54 @@
+{
+  "$schema": "https://ford442.github.io/weeks_on_fire/schemas/neuro-persona-1.schema.json",
+  "schema": "neuro-persona/1",
+  "id": "scarlet",
+  "name": "Scarlet",
+  "source": {
+    "project": "weeks_on_fire",
+    "characterId": "scarlet"
+  },
+  "summary": "The silent third: flanks Rubella in matching black lace, listens without reacting, and dodges utility poles in perfect sync on the button line.",
+  "promptFragments": {
+    "voice": [
+      "Almost no dialogue; a physical action instead of a line.",
+      "Listens without reacting."
+    ],
+    "visual": [
+      "Matching black lace; leans away from utility poles in unison"
+    ],
+    "avoid": [
+      "a speaking part"
+    ]
+  },
+  "regions": {
+    "frontal": 0.2,
+    "occipital": 0.6,
+    "temporal": 0.5,
+    "parietal": 0.9
+  },
+  "neuromodulators": {
+    "dopamine": 0.2,
+    "serotonin": 0.6,
+    "acetylcholine": 0.55,
+    "gaba": 0.8
+  },
+  "dynamics": {
+    "volatility": 0.05,
+    "recovery": 0.9
+  },
+  "seed": 3597920209,
+  "brainViz": {
+    "name": "Scarlet",
+    "color": "#599eb2",
+    "diffusionRate": 0.1384,
+    "decayRate": 0.9135,
+    "pulseSaturation": 0.7011,
+    "trailLength": 0.6837,
+    "retentionBias": {
+      "frontal": 0.2,
+      "occipital": 0.6,
+      "temporal": 0.5,
+      "parietal": 0.9
+    }
+  }
+}

@@ -4,11 +4,11 @@ Authoring sources for the React production hub. **`npm run codegen`** reads thes
 
 **Songs and cutaways get two outputs:**
 
-| Output | Holds | Loaded |
-| --- | --- | --- |
-| `src/data/generated/songs.ts`, `cutaways.ts` | List-view summaries (title, tags, status, episode, …; cutaways add `segmentCount` / `sightCount`) | Bundled with the list view |
-| `public/catalog/<kind>/index.json` | The same summaries as JSON | Precached by the service worker; for agents and search |
-| `public/catalog/<kind>/<id>.json` | The full record: style prompt, lyrics, notes / segments, prompts, sight bank | Fetched when a detail view opens |
+| Output                                       | Holds                                                                                             | Loaded                                                 |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| `src/data/generated/songs.ts`, `cutaways.ts` | List-view summaries (title, tags, status, episode, …; cutaways add `segmentCount` / `sightCount`) | Bundled with the list view                             |
+| `public/catalog/<kind>/index.json`           | The same summaries as JSON                                                                        | Precached by the service worker; for agents and search |
+| `public/catalog/<kind>/<id>.json`            | The full record: style prompt, lyrics, notes / segments, prompts, sight bank                      | Fetched when a detail view opens                       |
 
 Both are generated; commit them together. `npm run codegen` deletes the JSON of a removed record,
 and `codegen:check` fails on stale or orphaned files in `public/catalog/`.
@@ -120,6 +120,7 @@ The public site's persistent player (`src/public/player/`) reads three things co
   [0:05] Daisy, Daisy, give me your answer, do
   [0:09.50] I'm half crazy all for the love of you
   ```
+
 - **Artwork.** `still:` (a repo path) wins; otherwise the first keyframe of a scene board with this
   `songId`, then the first segment still of a cutaway with it. Codegen emits a 512px square of it
   into `src/data/generated/song-artwork.ts` (lock screen and player). With none, the player falls back
@@ -227,16 +228,34 @@ Suggestions is the Channel 12½ program guide. [`schedule.json`](schedule.json) 
 
 ## Gallery, characters, crew, scenes
 
-| File                                 | Purpose                                                           |
-| ------------------------------------ | ----------------------------------------------------------------- |
-| [`gallery.json`](gallery.json)       | Visual Archive cards (`imagePath` = repo-relative path)           |
-| [`characters.json`](characters.json) | Cast bios                                                         |
-| [`crew.json`](crew.json)             | Fictional crew bios (`imageFile` = filename under `public/cast/`) |
-| [`scenes/*.json`](scenes/)           | Scene boards (Scenes view) — one file per scene                   |
-| [`episodes.json`](episodes.json)     | Episode Bible index (Episodes view) — see below                   |
-| [`cartoons/*.json`](cartoons/)       | Short cartoon seeds (Cartoons view) — one file per idea           |
+| File                                     | Purpose                                                             |
+| ---------------------------------------- | ------------------------------------------------------------------- |
+| [`gallery.json`](gallery.json)           | Visual Archive cards (`imagePath` = repo-relative path)             |
+| [`characters.json`](characters.json)     | Cast bios                                                           |
+| [`crew.json`](crew.json)                 | Fictional crew bios (`imageFile` = filename under `public/cast/`)   |
+| [`scenes/*.json`](scenes/)               | Scene boards (Scenes view) — one file per scene                     |
+| [`episodes.json`](episodes.json)         | Episode Bible index (Episodes view) — see below                     |
+| [`cartoons/*.json`](cartoons/)           | Short cartoon seeds (Cartoons view) — one file per idea             |
+| [`personalities/*.json`](personalities/) | Neural descriptors (neuro-persona/1), one per character — see below |
 
 **The archive has three lanes: `scene`, `test`, `character`.** There is no `suggestion` lane. Cutaway, gag and scene ideas are authored once, in `content/cutaways/`, and shown on Suggestions; the archive's "Suggestions (N)" chip links there (carrying the current search). A still for one shot of a cutaway belongs on that cutaway's segment (`segmentStills` in the cutaway JSON), not in `gallery.json` — codegen rejects `imageKind: "suggestion"`.
+
+### Character personalities (neuro-persona/1)
+
+`personalities/<character-id>.json` is a character's personality as a compact tensor-brain
+descriptor: a summary, prompt fragments (`voice`, `visual`, `avoid`), per-lobe `regions` biases
+(-1…1), `neuromodulators` levels (0…1), `dynamics` (`volatility`, `recovery`) and a uint32
+`seed`. The schema is shared with ford442/brain_viz and ford442/the_jokesters; the spec, and how
+the brain_viz profile and the 32³ field are derived, is [`docs/personality-tensors.md`](../docs/personality-tensors.md).
+
+- File name = `id` = `source.characterId`, an id in `characters.json`; `source.project` is
+  `"weeks_on_fire"`. Codegen fails otherwise, and warns for an active or recurring character
+  with no file.
+- Author only the fields above. `brainViz` and `volume` are derived; codegen rejects them here.
+- Pull `voice` and `avoid` from the character's bible sheet (Voice guide) rather than inventing.
+- `npm run codegen` writes `src/data/generated/personalities.ts` (the Characters view panel),
+  `public/personalities/<id>.json` (record + brain_viz profile, for other projects) and
+  `public/schemas/neuro-persona-1.schema.json`. Never hand-edit those.
 
 ## Adding a scene (scene boards)
 
@@ -487,14 +506,14 @@ read `i`). A var may read only the vars above it; names may not shadow built-ins
 
 ```jsonc
 {
-  "camera": {},          // locked | perspective | orbit (below)
-  "environment": {},     // background, lightDir, lightColor, ambient, fogDensity, fogColor, pointLight
-  "vars": {},            // named values for every expression
-  "nodes": [],           // drawn in order; point sprites last
-  "clips": [],           // per-node keyframe tracks (translation, rotation, scale, emissive, alpha)
+  "camera": {}, // locked | perspective | orbit (below)
+  "environment": {}, // background, lightDir, lightColor, ambient, fogDensity, fogColor, pointLight
+  "vars": {}, // named values for every expression
+  "nodes": [], // drawn in order; point sprites last
+  "clips": [], // per-node keyframe tracks (translation, rotation, scale, emissive, alpha)
   "loop": { "inSec": 0, "outSec": 16 },
-  "markers": [{ "t": 5, "label": "big boom" }],     // named beats (Timeline)
-  "post": { "vignette": {}, "ghosts": {} }
+  "markers": [{ "t": 5, "label": "big boom" }], // named beats (Timeline)
+  "post": { "vignette": {}, "ghosts": {} },
 }
 ```
 
@@ -508,17 +527,17 @@ read `i`). A var may read only the vars above it; names may not shadow built-ins
 
 #### Nodes
 
-| Field | What it does |
-| --- | --- |
-| `id` | Letters, digits, `-`, `_`; unique; `scene` is reserved. |
-| `parent` | A node **earlier** in the list. Transforms compose; visibility and vars inherit. A node with no `geometry` / `material` is a **group**. |
-| `translation`, `rotation` (Euler XYZ, degrees), `scale` | Any form. `spin` (deg/s, constant) adds continuous rotation. |
-| `squash` | Volume-preserving: `0.5` is half height and wider. Children squash with it. |
-| `wobble` | `{ amp, freq, decay?, start? }` jelly: squash × `1 + amp·sin(2π·freq·(t−start))·e^(−decay·(t−start))`. |
-| `visible` | Drawn while > 0 (and while its parent is): `"skidT > 0.05"`, `"t < 6"`. |
-| `vars` | Named values for this node and its children. |
-| `instances` | Copies of the node (and its children): `{ count, layout?, spacing?, columns?, radius?, points?, jitter?, seed? }`. `line` (copy `i` at `i·spacing`), `grid` (XZ, centred), `ring` (around Y, `radius`), `explicit` (`points`), or none (place them with `i`). One instanced draw. |
-| `repeat` | Treadmill copies: `{ axis, period, copies? (3), speed?, offset? }`. Copy `k` sits at `k·period − mod(offset + speed·t, period)` and wraps. Can combine with `instances`. |
+| Field                                                   | What it does                                                                                                                                                                                                                                                                      |
+| ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `id`                                                    | Letters, digits, `-`, `_`; unique; `scene` is reserved.                                                                                                                                                                                                                           |
+| `parent`                                                | A node **earlier** in the list. Transforms compose; visibility and vars inherit. A node with no `geometry` / `material` is a **group**.                                                                                                                                           |
+| `translation`, `rotation` (Euler XYZ, degrees), `scale` | Any form. `spin` (deg/s, constant) adds continuous rotation.                                                                                                                                                                                                                      |
+| `squash`                                                | Volume-preserving: `0.5` is half height and wider. Children squash with it.                                                                                                                                                                                                       |
+| `wobble`                                                | `{ amp, freq, decay?, start? }` jelly: squash × `1 + amp·sin(2π·freq·(t−start))·e^(−decay·(t−start))`.                                                                                                                                                                            |
+| `visible`                                               | Drawn while > 0 (and while its parent is): `"skidT > 0.05"`, `"t < 6"`.                                                                                                                                                                                                           |
+| `vars`                                                  | Named values for this node and its children.                                                                                                                                                                                                                                      |
+| `instances`                                             | Copies of the node (and its children): `{ count, layout?, spacing?, columns?, radius?, points?, jitter?, seed? }`. `line` (copy `i` at `i·spacing`), `grid` (XZ, centred), `ring` (around Y, `radius`), `explicit` (`points`), or none (place them with `i`). One instanced draw. |
+| `repeat`                                                | Treadmill copies: `{ axis, period, copies? (3), speed?, offset? }`. Copy `k` sits at `k·period − mod(offset + speed·t, period)` and wraps. Can combine with `instances`.                                                                                                          |
 
 Only one node in a parent chain may have `instances` or `repeat`.
 

@@ -3,6 +3,7 @@ import { join } from 'node:path';
 
 import { z } from 'zod';
 
+import { NeuroPersonaSchema } from '../../src/neuroPersona/schema';
 import { EpisodeProductionSchema } from '../../src/schemas/production';
 
 import {
@@ -25,6 +26,7 @@ import { parseSongSections } from './parsers/song-sections';
 import { parseTimedLyrics } from './parsers/timed-lyrics';
 import { parseSegmentPromptsFile } from './parsers/segment-prompts';
 
+import type { NeuroPersona } from '../../src/neuroPersona/schema';
 import type { EpisodeProduction } from '../../src/schemas/production';
 import type { TimedLyric } from './record-schemas';
 import type {
@@ -192,6 +194,30 @@ export function loadCharacters(repoRoot: string): SeriesCharacterRecord[] {
   return readList(join(repoRoot, 'content/characters.json'), 'characters').map((item) =>
     SeriesCharacterSchema.parse(item),
   );
+}
+
+/** A `content/personalities/<id>.json` record (neuro-persona/1) and the file it came from. */
+export interface LoadedPersona {
+  file: string;
+  persona: NeuroPersona;
+}
+
+/** `content/personalities/*.json` — optional; no directory means no personalities. */
+export function loadPersonalities(repoRoot: string): LoadedPersona[] {
+  const dir = join(repoRoot, 'content/personalities');
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .filter((file) => file.endsWith('.json'))
+    .sort()
+    .map((file) => {
+      const parsed = NeuroPersonaSchema.safeParse(readJson(join(dir, file)));
+      if (!parsed.success) {
+        throw new Error(
+          `content/personalities/${file} is invalid:\n${z.prettifyError(parsed.error)}`,
+        );
+      }
+      return { file, persona: parsed.data };
+    });
 }
 
 export function loadSceneBoards(repoRoot: string): SceneBoardRecord[] {

@@ -146,6 +146,7 @@ ${viewLines}
 ### Search and catalog graph
 - Hub search: ${SITE_BASE}/show/search/?q=<terms> — one ranked list across songs, cutaways, scenes, stills, episodes, characters, cartoons, 3D sequences and crew (titles, tags, summaries, character names; not lyrics or prompts). Example: ${SITE_BASE}/show/search/?q=well
 - Catalog graph (JSON): ${SITE_BASE}/catalog-graph.json — every record with a page, and the typed links between them (song, character, episode, promotion, insert, related)
+- Character personalities (JSON): ${SITE_BASE}/personalities/index.json — one neuro-persona/1 descriptor per character (prompt fragments, brain-region biases, neuromodulator levels, brain_viz profile); schema ${SITE_BASE}/schemas/neuro-persona-1.schema.json
 
 ### Program schedule
 - EyeWash Station, Channel 12½: ${SITE_BASE}/show/suggestions/ — every cutaway in a time slot, with what is on now; \`?at=HH:MM\` pins a time of day

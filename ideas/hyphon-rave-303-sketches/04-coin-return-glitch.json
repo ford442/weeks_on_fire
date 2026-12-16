@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Coin Return Glitch",
+    "author": "Grok",
+    "version": "1.0",
+    "createdAt": "2026-12-14T16:50:00Z",
+    "generator": "grok-4.7",
+    "prompt": "Ultra-upbeat jokey rave short: glitchy short-decay 303 with random-feeling filter jumps, sparse drums.",
+    "tags": ["rave", "303", "glitch", "guide"]
+  },
+  "globals": {
+    "tempo": 140,
+    "swing": 48
+  },
+  "tracks": {
+    "synthA": {
+      "notes": [
+        {"step": 0, "note": "C3", "velocity": 0.9},
+        {"step": 1, "note": "C3", "slide": true, "velocity": 0.7},
+        {"step": 3, "note": "Eb3", "velocity": 0.8},
+        {"step": 4, "note": "C3", "accent": true, "velocity": 0.95},
+        {"step": 7, "note": "G3", "accent": true, "velocity": 0.9}
+      ],
+      "params": {
+        "waveform": "303-saw",
+        "filterCutoff": 900,
+        "filterResonance": 16,
+        "decay": 0.15,
+        "volume": 0.8,
+        "drive": 0.45
+      }
+    },
+    "kick": [true, false, false, false, false, false, true, false, false, false, false, false, true, false, false, false],
+    "snare": [false, false, false, false, true, false, false, false, false, false, false, false, false, false, true, false],
+    "closedHat": [false, true, false, true, false, false, true, false, false, true, false, true, false, false, true, false]
+  },
+  "automation": [
+    {
+      "target": "synthA",
+      "parameter": "filterCutoff",
+      "steps": [30, 90, null, 20, 110, null, 40, null, 100, 25, null, 115, 50, null, 35, 80],
+      "interpolation": "linear"
+    }
+  ]
+}

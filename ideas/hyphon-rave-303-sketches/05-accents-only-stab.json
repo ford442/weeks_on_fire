@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Accents Only Stab",
+    "author": "Grok",
+    "version": "1.0",
+    "createdAt": "2026-12-14T16:50:00Z",
+    "generator": "grok-4.7",
+    "prompt": "Ultra-upbeat jokey rave short: hard 303 stabs on accents only, with four-on-the-floor and hats.",
+    "tags": ["rave", "303", "stab", "guide"]
+  },
+  "globals": {
+    "tempo": 155,
+    "swing": 50
+  },
+  "tracks": {
+    "synthA": {
+      "notes": [
+        {"step": 0, "note": "C3", "accent": true, "velocity": 1.0},
+        {"step": 3, "note": "Eb3", "accent": true, "velocity": 0.9},
+        {"step": 8, "note": "G3", "accent": true, "velocity": 0.95},
+        {"step": 11, "note": "Bb3", "accent": true, "velocity": 0.9}
+      ],
+      "params": {
+        "waveform": "303-saw",
+        "filterCutoff": 1800,
+        "filterResonance": 10,
+        "decay": 0.18,
+        "volume": 0.9,
+        "drive": 0.5
+      }
+    },
+    "bass2": {
+      "notes": [
+        {"step": 0, "note": "C2", "accent": true, "velocity": 0.9},
+        {"step": 8, "note": "G1", "velocity": 0.8}
+      ],
+      "params": {
+        "waveform": "303-sqr",
+        "filterCutoff": 600,
+        "filterResonance": 8,
+        "decay": 0.25,
+        "volume": 0.7
+      }
+    },
+    "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+    "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+    "closedHat": [false, false, true, false, false, false, true, false, false, false, true, false, false, false, true, false],
+    "openHat": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, true]
+  },
+  "automation": [
+    {
+      "target": "synthA",
+      "parameter": "filterCutoff",
+      "steps": [110, null, null, 40, null, null, null, null, 120, null, null, 50, null, null, null, 30],
+      "interpolation": "linear"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Resonance Ladder",
+    "author": "Grok",
+    "version": "1.0",
+    "createdAt": "2026-12-14T16:50:00Z",
+    "generator": "grok-4.7",
+    "prompt": "Ultra-upbeat jokey rave short: long 303 slide ladder with rising resonance, four-on-the-floor and offbeat hats.",
+    "tags": ["rave", "303", "slide", "guide"]
+  },
+  "globals": {
+    "tempo": 152,
+    "swing": 50
+  },
+  "tracks": {
+    "synthA": {
+      "notes": [
+        {"step": 0, "note": "C2", "slide": true, "velocity": 0.85},
+        {"step": 2, "note": "Eb2", "slide": true, "velocity": 0.8},
+        {"step": 4, "note": "G2", "slide": true, "velocity": 0.85},
+        {"step": 6, "note": "Bb2", "slide": true, "velocity": 0.8},
+        {"step": 8, "note": "C3", "slide": true, "accent": true, "velocity": 0.95},
+        {"step": 10, "note": "Eb3", "slide": true, "velocity": 0.85},
+        {"step": 12, "note": "G3", "accent": true, "velocity": 0.9},
+        {"step": 14, "note": "Bb3", "velocity": 0.75}
+      ],
+      "params": {
+        "waveform": "303-saw",
+        "filterCutoff": 1300,
+        "filterResonance": 12,
+        "decay": 0.4,
+        "volume": 0.8
+      }
+    },
+    "kick": [true, false, false, false, true, false, false, false, true, false, false, false, true, false, false, false],
+    "snare": [false, false, false, false, true, false, false, false, false, false, false, false, true, false, false, false],
+    "closedHat": [false, true, false, true, false, true, false, true, false, true, false, true, false, true, false, true],
+    "openHat": [false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false]
+  },
+  "automation": [
+    {
+      "target": "synthA",
+      "parameter": "filterResonance",
+      "steps": [20, null, null, null, 40, null, null, null, 70, null, null, null, 110, null, 30, 25],
+      "interpolation": "linear"
+    },
+    {
+      "target": "synthA",
+      "parameter": "filterCutoff",
+      "steps": [90, null, null, null, 100, null, null, null, 115, null, null, null, 120, null, 100, 80],
+      "interpolation": "smooth"
+    }
+  ]
+}

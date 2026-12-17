@@ -18,7 +18,7 @@ held because Sidewalks was not generated).
 ## Video first
 
 **Sits on:** a new 32s stills-to-video packet on the **master control set** of
-`content/cutaways/master-control-4am.json` (four chained Grok Imagine clips, text only, no
+`content/cutaways/master-control-4am.json` (five chained Grok Imagine clips, text only, no
 `content/` file yet). It does **not** score the existing scene: *Master Control, 4 AM* keeps
 *Haunted or Unscheduled* and its hum-only beats. This is a separate 32s gag in the same room.
 One world: EyeWash Station, master control.
@@ -39,37 +39,40 @@ Rhodes loop that never develops; no visitor).
 - **Frame targets:** mm:ss.ff at **24 fps**.
 - **Target length:** 00:32.03 picture (32.125s). Song is 30.0s at 96 BPM, 4/4, one bar = 2.5s,
   12 bars, hard stop at 00:30.00; picture runs 2.125s past on room tone.
-- **Clips (chained; last frame of N = start still of N+1):**
+- **Clips (chained; last used frame of N, after its trim = start still of N+1):**
   - **A: 10s, used whole** (00:00.00–00:10.00). **Static camera, locked tripod.** Master control
     at 4 AM, wall of twenty CRTs, Oz at the console writing on the laminated log. Wall clock: 3:44.
     On the one monitor that shows this room, the Pizza Guy already stands in the doorway behind
     Oz with a box. The real doorway is empty. Oz, not looking, takes folded cash from his
     cardigan pocket and sets it on the console.
   - **B: 10s, used whole** (00:10.00–00:20.00). **Static camera, locked tripod.** Oz pours tea from
-    the thermos into his mug, caps the pencil, uncaps it. Three ordinary knocks on the real door
+    the thermos into his mug and writes one log entry. Three ordinary knocks on the real door
     at 00:17.12, 00:18.03, 00:18.18 (beats 1–3 of bar 8, in the silence). Oz says nothing.
-  - **C: 10s, used whole** (00:20.00–00:30.00). **Drop, camera moves.** Door opens on 00:20.00:
-    the Pizza Guy, box at chest height, phone at 23% for a moment. Every one of the twenty
-    monitors switches to him in the doorway, twenty angles, twenty stations. Slow push past
-    Oz's shoulder toward the wall, then a drift back to a locked medium of Oz. Mouths on:
-    "Order for… Ross?" (00:21.00) and, cash taken, "Extra napkins are in the bag." (00:25.00).
-    He exits at his pace. The monitors go back to twenty different stations as the door closes.
+  - **C1: 6s, trims to 5.0 off the tail** (00:20.00–00:25.00). **Drop, the only camera move.** Door
+    opens on 00:20.00: the Pizza Guy, box at chest height, phone at 23% for a moment. Every one of
+    the twenty monitors switches to him in the doorway, twenty angles, twenty stations. One slow
+    push in, from A and B's medium-wide to a medium of Oz with the doorway and the wall of monitors
+    behind him. Mouth on: "Order for… Ross?" (00:21.00).
+  - **C2: 6s, trims to 5.0 off the tail** (00:25.00–00:30.00). **Static camera, locked tripod**, on
+    the framing C1 ends on. The Pizza Guy leaves the box on the console, takes the cash, mouth on:
+    "Extra napkins are in the bag." (00:25.00). He exits at his pace. The monitors go back to
+    twenty different stations as the door closes.
   - **D: 6s, trims to 2.125** (00:30.00–00:32.03). **Static camera, locked tripod.** Oz alone, box
     on the console. Wall clock: 3:44 (same insert framing as A). At 00:30.00 he caps the pencil.
 - **Pattern:** verse-on-action, chorus on the multiplied wall, ducked for speech.
 - **Breaks:**
   1. **Written silence 00:17.12–00:20.00, unscored** (bar 8): band out on the attack frame of the
      last sung syllable ("-ly"). Only the rack hum and the three knocks.
-  2. **Drop 00:20.00** (bar 9, beat 1): door, full band, twenty monitors. Clip C starts on this
-     downbeat. If the clip boundary drifts, trim the head of C, never the silence.
+  2. **Drop 00:20.00** (bar 9, beat 1): door, full band, twenty monitors. Clip C1 starts on this
+     downbeat. If the clip boundary drifts, trim the head of C1, never the silence.
   3. **Speech ducks:** music −12 dB under 00:21.00–00:22.12 ("Order for… Ross?") and
-     00:25.00–00:26.18 (the napkin line). Chorus lines sit between them (see drop map).
+     00:25.00–00:26.18 (the napkin line). The first is in C1, the second opens C2. Chorus lines sit between them (see drop map).
   4. **Hard stop 00:30.00** (end of bar 12): trim MiniMax's tail so the cap click lands on silence.
 - **End reaction:** pencil cap 00:30.00, held to 00:31.12 (1.5s), cut a beat later at 00:32.03.
   Not on the click itself.
 - **Mouths:** Oz **off** (he never speaks in this piece). Pizza Guy **on** for exactly two lines.
   The song voice is an off-screen easy-listening crooner, not anyone in the room.
-- **Diegetic sound:** rack hum, grease pencil on laminate, the pencil cap, tea pouring, three
+- **Diegetic sound:** rack hum, grease pencil on laminate, tea pouring, three
   knocks, the door, the two lines, the door closing, the cap click.
 
 ## Start still (clip A)
@@ -85,23 +88,34 @@ between entries; Monitor-wall glow as his only light source; Never hurried; he w
 and does not look at the monitors, a wall clock reading 3:44, warm practical light against monitor
 glow, not creepy, static camera, locked tripod, filmic, Grok Imagine style"
 
-Pizza Guy (clip C), paste verbatim: Red delivery uniform, clean, correctly worn; Dead eyes — not
+Pizza Guy (clips C1 and C2; the phone is in C1 only), paste verbatim: Red delivery uniform, clean, correctly worn; Dead eyes — not
 menacing, not sad. The eyes of a man on his fourth stop of a normal shift; Perfect posture. He is
 the straightest vertical line in any frame he is in; Professionally neutral face; Phone held at
 chest height, screen visible for exactly long enough: 23%; name tag illegible.
+
+## Motion prompts (copy-ready)
+
+Camera + subject + one effect. Mute Imagine audio except the two Pizza Guy lines; lay the knocks in
+the edit.
+
+- **A (10s):** `Locked tripod, static camera + the older man in the cardigan writes on the laminated log with an uncapped grease pencil, then takes folded cash from his cardigan pocket and sets it on the console, never looking up at the monitors, mouth closed + on one monitor only, the delivery man stands perfectly still in the doorway while the real doorway stays empty`
+- **B (10s):** `Locked tripod, static camera + the older man pours tea from the thermos into his mug, then writes one line on the laminated log with the uncapped grease pencil, unhurried, mouth closed, the door behind him stays shut + steam rises from the mug`
+- **C1 (6s):** `One slow push in from medium-wide to a medium of the older man + the door behind him opens on the first frame and the delivery man in the red uniform stands in the doorway, box and phone at chest height, and says flatly "Order for... Ross?", neither man looks at the monitors + all twenty monitors switch at once to the delivery man in the doorway, each from a different angle`
+- **C2 (6s):** `Locked tripod, static camera + the delivery man sets the box on the console, takes the cash, says flatly "Extra napkins are in the bag." and walks out at an even pace without looking back, the older man stays calm, mouth closed + as the door closes all twenty monitors change back to twenty different stations`
+- **D (6s):** `Locked tripod, static camera + the older man, alone with the pizza box on the console, caps his grease pencil once right away, then holds still, mouth closed, eyes on the log + the monitor glow flickers softly across his cardigan`
 
 ## Drop map (picture time = song time, 24 fps)
 
 | time | bar | picture | sound / voice |
 |---|---|---|---|
 | 00:00.00–00:10.00 | 1–4 | A. Oz logs; ahead monitor shows the Pizza Guy; cash on the console. | Rhodes and flugelhorn. Verse 1. |
-| 00:10.00–00:17.12 | 5–7 | B. Tea poured; pencil capped and uncapped. | Pre-Chorus, title twice. Band out on "-ly". |
+| 00:10.00–00:17.12 | 5–7 | B. Tea poured; one log entry. | Pre-Chorus, title twice. Band out on "-ly". |
 | 00:17.12–00:20.00 | 8 | B. Three knocks (00:17.12, 00:18.03, 00:18.18). | **Written silence.** Hum and knocks. |
-| 00:20.00 | 9 b1 | **DROP. Multiplies.** Door opens; twenty monitors show him. | Full band, Chorus line 1. |
-| 00:21.00–00:22.12 | 9 | "Order for… Ross?" | Ducked −12 dB. |
-| 00:22.12–00:25.00 | 10 | Cash taken; push past Oz. | Chorus lines 2–3. |
-| 00:25.00–00:26.18 | 11 | "Extra napkins are in the bag." | Ducked −12 dB. |
-| 00:26.18–00:30.00 | 11–12 | Exit; door closes; monitors go back; locked on Oz. | Chorus line 4, Outro. Hard stop 00:30.00. |
+| 00:20.00 | 9 b1 | C1. **DROP. Multiplies.** Door opens; twenty monitors show him. | Full band, Chorus line 1. |
+| 00:21.00–00:22.12 | 9 | C1. "Order for… Ross?" Push in continues. | Ducked −12 dB. |
+| 00:22.12–00:25.00 | 10 | C1. Push in ends on the medium of Oz; monitors still show him. | Chorus lines 2–3. |
+| 00:25.00–00:26.18 | 11 | C2. Locked. Box down, cash taken, "Extra napkins are in the bag." | Ducked −12 dB. |
+| 00:26.18–00:30.00 | 11–12 | C2. Exit; monitors go back as the door closes; still locked. | Chorus line 4, Outro. Hard stop 00:30.00. |
 | 00:30.00–00:32.03 | — | D. Pencil capped. Clock 3:44. Hold. | Cap click, hum. Cut 00:32.03. |
 
 ## Callbacks spent
@@ -112,8 +126,8 @@ chest height, screen visible for exactly long enough: 23%; name tag illegible.
 2. **Pizza Guy says the order name almost right.** New miss: **"Ross"** (for Oz; one added
    sound). Not on the established or bible-sample list (Viviane, Vivien, Vivian, Lilith,
    Rebella, Rubelle, Justin, Karyn, Ozzie). Oz does not correct it.
-3. **Oz's laminated log, grease pencil, thermos (tea)**: he caps the pencil between entries (the
-   end reaction is the cap), tea not coffee, and he never looks at the monitor that shows the
+3. **Oz's laminated log, grease pencil, thermos (tea)**: the cap is seen once only, at
+   00:30.00 (it is the end reaction), tea not coffee, and he never looks at the monitor that shows the
    room ahead.
 4. **Sign-off at 3:44 (portable form):** the wall clock reads 3:44 in two inserts, A and D, same
    framing. Nobody mentions it.

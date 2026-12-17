@@ -1,11 +1,11 @@
 ---
 stream: video
-status: draft
+status: reviewed
 created: 2026-12-09
-reviewed:
+reviewed: 2026-12-17
 generated:
-links: [magical-mystery, cold-mouth]
-notes: "14 standalone 'the whole town hiccups' social shots to replace the ~8 string-light phone shots in the Magical Mystery test cut. Written for Google Flow (Gemini Omni Flash 1.2), not Grok, as short shot briefs: subject + action, setting, camera, light, audio. 10s each. No featured cast (no Rubella/Lillith); townspeople are one-off extras. Exactly one hiccup gag per shot. Kid-silly: 6 of 14 (dog park, pancakes, balloon animal, giant pumpkin, orange pyramid, ice-cream cones). Dedupe: no frogs, ponds or geese (content/cartoons/hiccup-frog.json owns those); no boba walk, bus, fish tank or string lights (already in the cut)."
+links: [songs/The_Magical_Mystery_of_Girl_Kissin_Girls.md, ideas/video/2026-12-09-magical-mystery-back-half.md]
+notes: "13 live standalone 'the whole town hiccups' social shots (14 written, #8 CUT 2026-12-17) to replace the ~8 string-light phone shots in the Magical Mystery test cut. Written for Google Flow (Gemini Omni Flash 1.2), not Grok, as short shot briefs: subject + action, setting, camera, light, audio. 10s each. No featured cast (no Rubella/Lillith); townspeople are one-off extras. Exactly one hiccup gag per shot. Kid-silly: 6 of 13 (dog park, pancakes, balloon animal, giant pumpkin, orange pyramid, ice-cream cones). Dedupe: no frogs, ponds or geese (content/cartoons/hiccup-frog.json owns those); no boba walk, bus, fish tank or string lights (already in the cut)."
 ---
 
 # Magical Mystery: Social B-Roll ("the whole town hiccups")
@@ -14,7 +14,7 @@ notes: "14 standalone 'the whole town hiccups' social shots to replace the ~8 st
 
 **Format (Flow):** each brief gives subject + action, then setting, camera, light and audio. 10s. Photoreal, 16:9. No readable brands or logos. The only text is the news chyron in #10.
 
-**Mix:** 6 day / 5 night / 3 evening or indoor-neutral. 8 indoor / 6 outdoor.
+**Mix (13 live shots, #8 cut):** 7 day / 3 night / 3 evening. 8 indoor / 5 outdoor.
 
 ---
 
@@ -67,7 +67,8 @@ notes: "14 standalone 'the whole town hiccups' social shots to replace the ~8 st
 - **Light:** stadium floodlights against a dusk sky.
 - **Audio:** ambient + hiccups, no music. Crowd murmur, a rolling chain of hiccups.
 
-### 8. Photo booth (night, indoor)
+### 8. CUT: Photo booth (night, indoor)
+- **CUT, do not generate:** four gags in one shot, and a giggle. The rule here is one gag and no reaction.
 - **Subject + action:** three friends squeezed into a photo booth pose for four flashes. On every flash they've all hiccupped into a different blurred jump, and on the last flash only the frame is left, with all three just out of shot.
 - **Setting:** inside a vintage photo booth in a bowling alley.
 - **Camera:** booth POV, locked, four flashes.

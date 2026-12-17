@@ -1,8 +1,8 @@
 ---
 stream: songs
-status: draft
+status: cut
 created: 2026-12-12
-reviewed:
+reviewed: 2026-12-17
 generated:
 links: [songs/_drawer/electronic-jokes/README.md, songs/_drawer/Softcore.md, characters/bible/rubella-vale.md, characters/bible/lillith-vale.md, notes/callback-bank.md]
 notes: "Joke anthem, non-wordy (chant), kid-silly. The AGGRESSIVE pitch-exact song of the 2026-12-12 set: the escalation is the voice count (1, 2, 4, 8, 16, 47 copies of Rubella, all exact transpositions, formant locked, A0 to G8 at the peak). Lace Waterfall: Rubella sings every copy, Lillith plays the stuttering guitar and is the only person in town who is not Rubella. NO NEW CANON: Rubella copying herself is this cutaway's premise only, not an ability; never reference it elsewhere (Lore Keeper, Script Editor). The number twelve bus is a one-off use of the Twelve family; the bus is not freight car 2. World is a fresh city plaza and stadium, not the building, not Big City (no hair skyline: the sky gets her face, not her hair). Callbacks: the Okayest mug (every copy holds one, three-quarters full), Twelve (the bus), 47 (forty-seven thousand in the stands, forty-seven copies), Lillith's unused safety glasses (micro-gesture). Dedupe: no copy/paste or clone song in songs/, ideas/ or the drawers; nearest engines are funny-rules pair 1 (chairs multiply) and silly-packet-farm pigeon-conga, both objects, not the singer. Helium owns the squeaky pitched chorus; this song never goes chipmunk. Lyrics use only the house tags, so the furthest stanza (stadium, sky) is the back half of Verse 2. MIDI guide rendered from the notation: ideas/songs/midi/2026-12-12-copy-and-paste.mid."

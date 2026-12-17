@@ -54,8 +54,8 @@ Rhodes loop that never develops; no visitor).
     push in, from A and B's medium-wide to a medium of Oz with the doorway and the wall of monitors
     behind him. Mouth on: "Order for… Ross?" (00:21.00).
   - **C2: 6s, trims to 5.0 off the tail** (00:25.00–00:30.00). **Static camera, locked tripod**, on
-    the framing C1 ends on. The Pizza Guy leaves the box on the console, takes the cash, mouth on:
-    "Extra napkins are in the bag." (00:25.00). He exits at his pace. The monitors go back to
+    the framing C1 ends on. Mouth on from the first frame: "Extra napkins are in the bag." (00:25.00), said while the
+    Pizza Guy sets the box on the console and takes the cash. He exits at his pace. The monitors go back to
     twenty different stations as the door closes.
   - **D: 6s, trims to 2.125** (00:30.00–00:32.03). **Static camera, locked tripod.** Oz alone, box
     on the console. Wall clock: 3:44 (same insert framing as A). At 00:30.00 he caps the pencil.
@@ -83,15 +83,15 @@ them showing this same room from behind with a delivery man in a clean red unifo
 the doorway holding a pizza box, while the real doorway behind the desk is empty; at the console a
 calm older man: Cardigan. Always. Over a collared shirt that has been through a lot of washes;
 Thermos, filled before the shift. A mug that is not from the station; Reading glasses pushed up
-on his forehead, used maybe twice a night; The laminated log sheet and a grease pencil he caps
-between entries; Monitor-wall glow as his only light source; Never hurried; he writes on the log
+on his forehead, used maybe twice a night; The laminated log sheet and an uncapped grease pencil
+in his hand; Monitor-wall glow as his only light source; Never hurried; he writes on the log
 and does not look at the monitors, a wall clock reading 3:44, warm practical light against monitor
 glow, not creepy, static camera, locked tripod, filmic, Grok Imagine style"
 
 Pizza Guy (clips C1 and C2; the phone is in C1 only), paste verbatim: Red delivery uniform, clean, correctly worn; Dead eyes — not
 menacing, not sad. The eyes of a man on his fourth stop of a normal shift; Perfect posture. He is
-the straightest vertical line in any frame he is in; Professionally neutral face; Phone held at
-chest height, screen visible for exactly long enough: 23%; name tag illegible.
+the straightest vertical line in any frame he is in; Professionally neutral face; name tag illegible.
+C1 only, add: Phone held at chest height, screen visible for exactly long enough: 23%.
 
 ## Motion prompts (copy-ready)
 
@@ -101,7 +101,7 @@ the edit.
 - **A (10s):** `Locked tripod, static camera + the older man in the cardigan writes on the laminated log with an uncapped grease pencil, then takes folded cash from his cardigan pocket and sets it on the console, never looking up at the monitors, mouth closed + on one monitor only, the delivery man stands perfectly still in the doorway while the real doorway stays empty`
 - **B (10s):** `Locked tripod, static camera + the older man pours tea from the thermos into his mug, then writes one line on the laminated log with the uncapped grease pencil, unhurried, mouth closed, the door behind him stays shut + steam rises from the mug`
 - **C1 (6s):** `One slow push in from medium-wide to a medium of the older man + the door behind him opens on the first frame and the delivery man in the red uniform stands in the doorway, box and phone at chest height, and says flatly "Order for... Ross?", neither man looks at the monitors + all twenty monitors switch at once to the delivery man in the doorway, each from a different angle`
-- **C2 (6s):** `Locked tripod, static camera + the delivery man sets the box on the console, takes the cash, says flatly "Extra napkins are in the bag." and walks out at an even pace without looking back, the older man stays calm, mouth closed + as the door closes all twenty monitors change back to twenty different stations`
+- **C2 (6s):** `Locked tripod, static camera + the delivery man says flatly "Extra napkins are in the bag." while setting the box on the console and taking the cash in one movement, then walks out at an even pace without looking back, the older man stays calm, mouth closed + as the door closes all twenty monitors change back to twenty different stations`
 - **D (6s):** `Locked tripod, static camera + the older man, alone with the pizza box on the console, caps his grease pencil once right away, then holds still, mouth closed, eyes on the log + the monitor glow flickers softly across his cardigan`
 
 ## Drop map (picture time = song time, 24 fps)
@@ -114,7 +114,7 @@ the edit.
 | 00:20.00 | 9 b1 | C1. **DROP. Multiplies.** Door opens; twenty monitors show him. | Full band, Chorus line 1. |
 | 00:21.00–00:22.12 | 9 | C1. "Order for… Ross?" Push in continues. | Ducked −12 dB. |
 | 00:22.12–00:25.00 | 10 | C1. Push in ends on the medium of Oz; monitors still show him. | Chorus lines 2–3. |
-| 00:25.00–00:26.18 | 11 | C2. Locked. Box down, cash taken, "Extra napkins are in the bag." | Ducked −12 dB. |
+| 00:25.00–00:26.18 | 11 | C2. Locked. "Extra napkins are in the bag." over box down, cash taken. | Ducked −12 dB. |
 | 00:26.18–00:30.00 | 11–12 | C2. Exit; monitors go back as the door closes; still locked. | Chorus line 4, Outro. Hard stop 00:30.00. |
 | 00:30.00–00:32.03 | — | D. Pencil capped. Clock 3:44. Hold. | Cap click, hum. Cut 00:32.03. |
 

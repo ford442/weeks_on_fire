@@ -1,0 +1,291 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema": {
+      "type": "string",
+      "const": "neuro-persona/1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Stable slug, unique within its project."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "project": {
+          "type": "string",
+          "minLength": 1,
+          "description": "e.g. \"weeks_on_fire\", \"the_jokesters\"."
+        },
+        "characterId": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The character’s id in that project."
+        }
+      },
+      "required": [
+        "project",
+        "characterId"
+      ],
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 280,
+      "description": "One-line personality summary."
+    },
+    "promptFragments": {
+      "type": "object",
+      "properties": {
+        "voice": {
+          "minItems": 1,
+          "maxItems": 6,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "description": "Dialogue / LLM conditioning lines."
+        },
+        "visual": {
+          "description": "Image / video prompt fragments.",
+          "maxItems": 6,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          }
+        },
+        "avoid": {
+          "description": "Words or moves the character refuses.",
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          }
+        }
+      },
+      "required": [
+        "voice"
+      ],
+      "additionalProperties": false
+    },
+    "regions": {
+      "type": "object",
+      "properties": {
+        "frontal": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "occipital": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "temporal": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "parietal": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "frontal",
+        "occipital",
+        "temporal",
+        "parietal"
+      ],
+      "additionalProperties": false,
+      "description": "Per-lobe activation / retention bias in [-1, 1]. Becomes brain_viz retentionBias verbatim and sets each lobe’s base level in the seeded field."
+    },
+    "neuromodulators": {
+      "type": "object",
+      "properties": {
+        "dopamine": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "serotonin": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "acetylcholine": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "gaba": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "dopamine",
+        "serotonin",
+        "acetylcholine",
+        "gaba"
+      ],
+      "additionalProperties": false,
+      "description": "Tonic neuromodulator levels in [0, 1]. Their ratios mix brain_viz’s preset profiles into one."
+    },
+    "dynamics": {
+      "type": "object",
+      "properties": {
+        "volatility": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "How far activity swings: field noise and pulse saturation."
+        },
+        "recovery": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "How fast activity returns to baseline: shorter trails when high."
+        }
+      },
+      "required": [
+        "volatility",
+        "recovery"
+      ],
+      "additionalProperties": false
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4294967295,
+      "description": "uint32 seed for the deterministic field (docs/personality-tensors.md)."
+    },
+    "brainViz": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9a-f]{6}$"
+        },
+        "diffusionRate": {
+          "type": "number"
+        },
+        "decayRate": {
+          "type": "number"
+        },
+        "pulseSaturation": {
+          "type": "number"
+        },
+        "trailLength": {
+          "type": "number"
+        },
+        "retentionBias": {
+          "type": "object",
+          "properties": {
+            "frontal": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "occipital": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "temporal": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            },
+            "parietal": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "frontal",
+            "occipital",
+            "temporal",
+            "parietal"
+          ],
+          "additionalProperties": false,
+          "description": "Per-lobe activation / retention bias in [-1, 1]. Becomes brain_viz retentionBias verbatim and sets each lobe’s base level in the seeded field."
+        }
+      },
+      "required": [
+        "name",
+        "color",
+        "diffusionRate",
+        "decayRate",
+        "pulseSaturation",
+        "trailLength",
+        "retentionBias"
+      ],
+      "additionalProperties": false,
+      "description": "Derived, never authored: the record as a brain_viz neuromodulator profile (the shape of its Custom profile)."
+    },
+    "volume": {
+      "type": "object",
+      "properties": {
+        "dim": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 256
+        },
+        "encoding": {
+          "type": "string",
+          "const": "u8-base64"
+        },
+        "data": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "dim",
+        "encoding",
+        "data"
+      ],
+      "additionalProperties": false,
+      "description": "Optional quantized activation volume: dim³ bytes (0–255 ↦ 0–1), index z·dim² + y·dim + x, base64. Absent when the field is regenerated from `seed`."
+    }
+  },
+  "required": [
+    "schema",
+    "id",
+    "name",
+    "source",
+    "summary",
+    "promptFragments",
+    "regions",
+    "neuromodulators",
+    "dynamics",
+    "seed"
+  ],
+  "additionalProperties": false,
+  "title": "neuro-persona/1",
+  "description": "A character personality as a compact tensor-brain descriptor (weeks_on_fire · brain_viz · the_jokesters).",
+  "$id": "https://ford442.github.io/weeks_on_fire/schemas/neuro-persona-1.schema.json"
+}

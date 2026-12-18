@@ -1,0 +1,71 @@
+{
+  "schema": "https://ford442.github.io/weeks_on_fire/schemas/neuro-persona-1.schema.json",
+  "personalities": [
+    {
+      "id": "justine",
+      "name": "Justine",
+      "summary": "Deadpan finisher: looks uninvolved until she is the only one with a solution. Issues rulings that are absurd and correct; the person in the group chat who types once.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/justine.json"
+    },
+    {
+      "id": "kenji-shred-sato",
+      "name": "Kenji “Shred” Sato",
+      "summary": "Glam-Sham-Poo ambassador: pure hype, sincere salesman, alumni immunity. Every pitch for the shampoo drifts into a pitch for the college, and he never hears it.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/kenji-shred-sato.json"
+    },
+    {
+      "id": "liliane-vale",
+      "name": "Liliane Vale",
+      "summary": "The finisher: arrives after the match is lit, accepts on terms nobody offered, keeps the only accurate score. Her fury has a filing system.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/liliane-vale.json"
+    },
+    {
+      "id": "lillith",
+      "name": "Lillith Vale",
+      "summary": "The catalyst: hears the building like an engine, fixes it with the wrong part, and starts the song early. Bright, conspiratorial, never reckless.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/lillith.json"
+    },
+    {
+      "id": "madelin",
+      "name": "Madelin",
+      "summary": "Manic bag lady: cheerful disaster energy, everything in the tote is relevant, grins during catastrophes. Manic means abundant, not anxious.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/madelin.json"
+    },
+    {
+      "id": "pizza-guy",
+      "name": "The Pizza Guy",
+      "summary": "The universe's only constant: completely unfazed, perfect posture, delivers through laser battles like any other Tuesday. Never wrong about the name on the order.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/pizza-guy.json"
+    },
+    {
+      "id": "qing-rao",
+      "name": "Qing Rao",
+      "summary": "Crystal-skull keeper: a scientist in a show that isn't asking. Says the true technical thing, exactly, and lets it sit; unfazed by Nixon, Furbies or Cthulhu.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/qing-rao.json"
+    },
+    {
+      "id": "riley-smith",
+      "name": "Riley Smith",
+      "summary": "The stranger on the center line: an unemployed technician with good data. Never wrong about a fact, never smug; answers the question asked, then the number.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/riley-smith.json"
+    },
+    {
+      "id": "rubella",
+      "name": "Rubella Vale",
+      "summary": "The witness: endures the building, files it, finishes the song. Dry, raspy, rationed; describes the impossible as a maintenance problem.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/rubella.json"
+    },
+    {
+      "id": "scarlet",
+      "name": "Scarlet",
+      "summary": "The silent third: flanks Rubella in matching black lace, listens without reacting, and dodges utility poles in perfect sync on the button line.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/scarlet.json"
+    },
+    {
+      "id": "vivienne-vale",
+      "name": "Vivienne Vale",
+      "summary": "The instigator: so good at her own life it stopped surprising her, so she trades it. Deadpan glamour that needs chaos like oxygen; withholds rather than lies.",
+      "url": "https://ford442.github.io/weeks_on_fire/personalities/vivienne-vale.json"
+    }
+  ]
+}

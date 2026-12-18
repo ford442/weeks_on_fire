@@ -40,7 +40,11 @@ describe('route table', () => {
       m[1] === '/' ? '/show' : `/show${m[1]}`,
     );
     expect(viewPaths.length).toBeGreaterThanOrEqual(10);
-    for (const path of viewPaths) expect(paths).toContain(routePath(path));
+    // Edit-mode-only views are not emitted pages (same exemption as src/routes/routeCoverage.test.ts).
+    const notPages = new Set(['/show/health']);
+    for (const path of viewPaths.filter((p) => !notPages.has(p))) {
+      expect(paths).toContain(routePath(path));
+    }
   });
 
   it('keeps titles and descriptions within unfurl limits', () => {

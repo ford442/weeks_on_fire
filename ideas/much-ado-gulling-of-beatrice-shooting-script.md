@@ -10,7 +10,7 @@ notes: "Shooting script: the owner's 3.1 script, the production (scene) bible an
 
 # Much Ado About Nothing 3.1, "The Gulling of Beatrice": shooting script
 
-**This is the version to generate from.** It merges three files and resolves where they disagree:
+**This is the version to generate from.** Picture prompts are in [`prompts/much-ado-gulling-motion.md`](../prompts/much-ado-gulling-motion.md): one image fence and one video fence per segment. Those prompts put the gown over the black lace. It merges three files and resolves where they disagree:
 - [`much-ado-gulling-of-beatrice.md`](much-ado-gulling-of-beatrice.md): the owner's script, 15 segments.
 - [`much-ado-production-bible.md`](much-ado-production-bible.md): the scene bible (history, setting, wardrobe, props, per-segment detail).
 - [`much-ado-costumes-set-timing.md`](much-ado-costumes-set-timing.md): the bush ladder and the verse-timing rules.

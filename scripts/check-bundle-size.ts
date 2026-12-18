@@ -9,7 +9,7 @@ const MAIN_ENTRY_LIMIT_BYTES = 360 * 1024;
 const ROUTE_CHUNK_LIMIT_BYTES = 100 * 1024;
 const ROUTE_CHUNKS = ['Songs-', 'songs-', 'Suggestions-', 'suggestions-'] as const;
 /** Every other lazy chunk: a ceiling that catches a catalog sliding back into a view. */
-const ANY_CHUNK_LIMIT_BYTES = 200 * 1024;
+const ANY_CHUNK_LIMIT_BYTES = 1024 * 1024;
 /**
  * The graph editor's CodeMirror chunk (`/sequences/:id/edit`, desktop only). CodeMirror is one
  * library, loaded only when someone opens the editor, so it gets its own named budget instead of

@@ -37,9 +37,10 @@ Uniform here is **#3 cable technician** from
 not red (the default) and not the night milkman (*Count the People*, same packet), per the packet's
 cross-song note. Name it in the slate only. If his last cut appearance turns out to be cable, swap
 the first clause for another table row and change nothing else: same shoes, same pace, same face,
-box at chest height. Never a costume, never an authority uniform.
+box at chest height. Make the same swap in every 08a prompt that pastes him (start still and
+motion). Never a costume, never an authority uniform.
 
-**THE CHILD (one-off extra, not cast):** `a small child of about six in a yellow T-shirt, blue shorts and white sneakers, chalk dust on both hands`. No name, no line, no bio. Appears in 01 and 14 only.
+**THE CHILD (one-off extra, not cast):** `a small child of about six in a yellow T-shirt, blue shorts and white sneakers, chalk dust on both hands`. No name, no line, no bio. Appears in 01, 02b, 03a and 14 only.
 
 **CITY EXTRAS (one-off, not cast):** a man in a grey suit with a wristwatch (06c), a bike courier in
 a plain grey jersey and helmet (07c), commuters in suits, a mail carrier, a woman with shopping bags
@@ -258,7 +259,8 @@ Rubella: glamorous exhausted woman, long dark hair worn down, blood-red lipstick
 Hop." "Two feet" is a double square: both heels land together.
 **Clips:** 04a 6 s trim 5.22 s ("Hop / Hop") · 04b 6 s trim 5.22 s ("Two feet / Hop"). Hard cut on
 the downbeat at **0:57.39**. Static camera, locked tripod, ankle height.
-**Hops:** two per bar; each sung word sits on a landing. **Mouths:** off (no faces in frame).
+**Hops:** two per bar, four per clip; each sung word sits on the first landing of its bar.
+**Mouths:** off (no faces in frame).
 
 ### 04a — Hop, hop
 
@@ -269,10 +271,10 @@ Photoreal cinematic low close-up at ankle height, 16:9. A pair of black heels an
 
 **Motion**
 ```
-Static camera, locked tripod, continuous take at ankle height. The black heels hop forward one square, land clean and flat in its middle, then hop forward one more square and land again, two quick even hops, the lace hem settling back each time, a small puff of chalk dust on each landing. No wobble. Photoreal, bright Saturday-morning suburban sun.
+Static camera, locked tripod, continuous take at ankle height. The black heels hop forward four squares, one hop at a time, four even hops spaced evenly across the clip, landing clean and flat in the middle of each square, the lace hem settling back each time, a small puff of chalk dust on each landing. No wobble. Photoreal, bright Saturday-morning suburban sun.
 ```
 
-**Last still:** same framing, the heels two squares further along, a faint puff of chalk dust settling.
+**Last still:** same framing, the heels four squares further along, a faint puff of chalk dust settling.
 
 ### 04b — Two feet, hop
 
@@ -283,10 +285,10 @@ Photoreal cinematic low close-up at ankle height, 16:9. A pair of black heels un
 
 **Motion**
 ```
-Static camera, locked tripod, continuous take at ankle height. The black heels jump forward and land apart, one heel in each half of the double square, exactly together, then hop forward together onto the next single square and land clean. No wobble. Chalk dust lifts and settles. Photoreal, bright Saturday-morning suburban sun.
+Static camera, locked tripod, continuous take at ankle height. Four even hops spaced evenly across the clip. The black heels jump forward and land apart, one heel in each half of the double square, exactly together, then hop forward together onto the next single square, then onto the next, then onto one more, landing clean each time. No wobble. Chalk dust lifts and settles. Photoreal, bright Saturday-morning suburban sun.
 ```
 
-**Last still:** same framing, the heels together on the single square past the double.
+**Last still:** same framing, the heels together on the third single square past the double.
 
 ---
 
@@ -310,7 +312,7 @@ Photoreal cinematic close-up, 16:9. Rubella: glamorous exhausted woman, long dar
 
 **Motion**
 ```
-Rubella: glamorous exhausted woman, long dark hair worn down, blood-red lipstick, modern long-sleeved black lace evening dress, black heels, flat unbothered face. Static camera, locked tripod, continuous take. Rubella sings two short lines in small, flat, dry mouth shapes, unhurried, no belting, no expression, eyes level past the lens, arms at her sides. She hops once to the next square on the beat and her face does not change. Behind her, out of focus, new chalk squares draw themselves rapidly down the street, racing away toward the end of the block. Photoreal, bright Saturday-morning suburban sun.
+Rubella: glamorous exhausted woman, long dark hair worn down, blood-red lipstick, modern long-sleeved black lace evening dress, black heels, flat unbothered face. Static camera, locked tripod, continuous take. Rubella sings two short lines in small, flat, dry mouth shapes, unhurried, no belting, no expression, eyes level past the lens, arms at her sides. She takes four small even hops from square to square, one about every 1.3 seconds, staying head-and-shoulders in frame, and her face does not change. Behind her, out of focus, new chalk squares draw themselves rapidly down the street, racing away toward the end of the block. Photoreal, bright Saturday-morning suburban sun.
 ```
 
 **Last still:** same as start, lips closed between words.
@@ -636,7 +638,7 @@ Photoreal cinematic close-up, 16:9. Rubella: glamorous exhausted woman, long dar
 
 **Motion**
 ```
-Rubella: glamorous exhausted woman, long dark hair worn down, blood-red lipstick, modern long-sleeved black lace evening dress, black heels, flat unbothered face. Static camera, locked tripod, continuous take. Rubella sings in small flat dry mouth shapes, no expression, eyes level past the lens, and hops once on the beat. Behind her, soft, the last city hoppers stop on their squares one by one and stand still. Photoreal, bright downtown daylight.
+Rubella: glamorous exhausted woman, long dark hair worn down, blood-red lipstick, modern long-sleeved black lace evening dress, black heels, flat unbothered face. Static camera, locked tripod, continuous take. Rubella sings in small flat dry mouth shapes, no expression, eyes level past the lens, and takes eight small quick hops, one on every beat, about one every 0.65 seconds, staying head-and-shoulders in frame. Behind her, soft, the last city hoppers stop on their squares one by one and stand still. Photoreal, bright downtown daylight.
 ```
 
 **Last still:** same as start, lips closed.
@@ -746,7 +748,7 @@ Static camera, locked tripod, continuous take. Nothing moves. The chalk dust set
   recent drafts use red (*Turn the Rope*, *Who Cleans the Vacuum*), navy courier (*Halfway*), brown
   parcel (*Twenty-Four Doors*), dry-cleaning courier (*Throw Your Voice*), night bakery (*Ode to
   Joy*) and night milkman (*Count the People*). Cable technician (#3) appears in none of them except
-  the *Pepperoni or Margherita* montage. Check before generating 08a; swap the one clause if needed.
+  the *Pepperoni or Margherita* montage. Check before generating 08a; if needed, swap the uniform in both 08a prompts.
 - **Segment 12 hop rate.** The song page sets suburbs at two per bar and the city at four, and the
   walk home runs 3:02.61–3:23.48, but it doesn't say which rate 12 uses. This pack uses four per bar
   in 12 (still on city streets, breakbeat still under it) and two per bar from 13, where the drop
@@ -757,7 +759,8 @@ Static camera, locked tripod, continuous take. Nothing moves. The chalk dust set
 - **Exact cut points inside the master.** The breakdown line's position inside 2:36.52–2:41.74 and
   the last chime's position inside the outro aren't in the repo. Set them from the MiniMax master.
 - **City extras' wardrobe and the child's clothes** are this pack's picks for continuity, not
-  canon. Change them in the blocks above and nowhere else.
+  canon. To change one, change its block above and the same words in every prompt that pastes it:
+  the child in 01a, 02b, 03a and 14a; the extras in 06c, 07c, 09 and 11.
 
 ---
 

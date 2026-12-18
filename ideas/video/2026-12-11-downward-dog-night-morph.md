@@ -68,4 +68,65 @@ notes: "Alternate lane for Downward Dog, from ideas/owner-video-ideas-2026-12-11
 no real dogs, no animals on the ground, no photoreal dog in the sky, no daylight, no studio walls, no flames touching skin, no burning, no scary fire, no explosions, no open mouths, no text
 ```
 
+## Dance ideas (added 2026-12-18)
+
+Proposed, not locked. Everything here fits inside the existing drop map: same 17 segments, same timestamps, same start stills, same chains (03 → 04, 13 → 14). The dance only fills the motion *between* the pose holds the map already names. Where a dance note and a drop-map cell disagree, the drop map wins.
+
+**Dance rules for this lane (proposed)**
+
+- **Elegant and slow.** Movement rides the half-time feel (one count ≈ 0.83 s, two counts to a bar). Nothing hits every kick. The dancers never bounce, jump or spin fast.
+- **The pose wins.** Each segment still arrives on the pose the drop map names, and the pose is held still while a morph happens (MORPH RULE). Dance happens on the way into a pose, or in the beats around it.
+- **One solid morph per clip.** Smoke and fire shapes may drift, ripple or travel, but a solid body never morphs twice in one clip. Smoke and fire also keep the pose's shape while they move.
+- **Travel stays on the mat.** The dancer moves on the single black mat; the group holds its loose arc behind her.
+- **Follow-through.** Her long dark hair and the wide lace trouser legs trail about half a beat behind every move and settle after she stops. Smoke and fire trail the same way.
+- **Faces.** Calm and focused throughout, mouths closed. No head turns toward camera. The group keeps calm faces too.
+- **Sky.** None of these beats adds a constellation action. The sky keeps only what the drop map gives it.
+
+### Solo half (01–09)
+
+| # | Section | Dance beat | Start frame pose → last frame pose |
+|---|---|---|---|
+| 01 | Intro (bowls) | No dancer. The mat lies folded at centre. | Empty terrace → empty terrace, stars a little brighter |
+| 02 | Intro (kick in) | **Unroll and rise.** She kneels, rolls the mat out with one slow push, stands at its top and lowers into mountain pose on the last bar. Lace trouser hems pool and settle around her feet. | Kneeling at the folded mat → mountain pose at the top of the mat |
+| 03 | Verse 1 (mountain) | **Breath sway.** Mountain pose: weight shifts barely side to side on the half-time count, arms stay by her sides, and her shoulders rise and fall with one slow breath every two bars. The dissolve starts at her feet and climbs, and the pose never changes shape. | Mountain, arms by sides → smoke figure in mountain, arms by sides |
+| 04 | Verse 1 (tree) | **Root and rise.** From the smoke mountain, the smoke figure lifts one foot to the inner thigh and brings the hands together at the chest, slowly, like a branch unfolding. As it catches fire, the fire flickers upward along the standing leg. | Smoke mountain → fire tree pose, hands at chest |
+| 05 | Pre-chorus ("hands to the floor") | **Fold, then step back to dog.** Solid again, she sweeps both arms overhead, folds forward from the hips with a flat back, hands walking down to the floor, hair falling forward. In the last two bars she steps one foot back, then the other, and lifts her hips into downward dog, so the cut into 06 lands on the DD-S1 pose. | Tree, solid → downward dog, solid |
+| 06 | **Chorus 1: DROP** | **Dog hold into the morph.** She is already in downward dog (DD-S1). She holds it, pressing the hips a fraction higher on the half-time count, and on the downbeat the solid → smoke → fire pass runs through the held pose. | Downward dog, solid → downward dog, fire |
+| 07 | Chorus 1 | **Dog hold, breath.** She holds the fire-dog. On each half-time count the hips press a fraction higher and the heels sink, very small. The constellation completes above. | Fire downward dog → fire downward dog, dog face complete |
+| 08 | Verse 2 (cat / cow) | **Cat–cow flow.** Solid, on all fours, she moves cat to cow and back once per two bars, spine leading, head following last. Her rounded back turns to smoke at the top of cat and settles as she drops to cow. | All fours, neutral → cow, settled |
+| 09 | Verse 2 (cobra / butterfly) | **Rise and sit.** From cow she slides forward onto her front, presses up into cobra on bent arms, then rolls back to sit with soles together for butterfly. The knees flutter slowly; two soft wings of fire open from them. | Lying on front → butterfly, fire wings open |
+
+### Group half (10–17)
+
+| # | Section | Dance beat | Start frame pose → last frame pose |
+|---|---|---|---|
+| 10 | Pre-chorus 2 | **Arrival.** She is in downward dog, solid. The six dancers walk in from the dark behind her, one pair at a time, and take their places on the arc; each appears as smoke first, then solid. | Her alone in dog → her plus six, all solid, standing |
+| 11 | **Chorus 2** | **Dog line, morph wave.** Everyone is already in downward dog in a line. They hold, with a small shared hip press on each half-time count, while the morph runs down the line one dancer per beat as the map says. Lace trouser hems and hair hang toward the mat and sway slightly with the press. | All in downward dog → all in downward dog, wave passed |
+| 12 | Breakdown (bowls only) | **Stillness.** Everyone seated as still smoke figures. No dance. The dog face blinks once. | Seated smoke figures → same, after the blink |
+| 13 | Solo (A) | **Warrior lines.** They begin in warrior lines, as fire. In unison on the half-time count they turn from warrior I (arms overhead) to warrior II (arms out level), front knees bending deeper, torsos turning to the side, then back to warrior I. Fire flows from each body into the next like a passed flame. | Warrior I, fire → warrior II, fire passing along the line |
+| 14 | Solo (B) | **Rise to tree.** From warrior, they straighten the front leg, lift the back foot to the inner thigh and bring hands to the chest, rising into tree pose together. The fire cools back to smoke, top to bottom. | Warrior II, fire → tree pose, smoke |
+| 15 | **Final chorus** | **Fire flare on the held dog.** The group is already in downward dog (DD-S3 wide). They hold it, bodies still, and on the downbeat every body flares to fire at once; the fire then breathes gently along the line on the half-time count. | Downward dog, solid → downward dog, all fire |
+| 16 | Final chorus | **Hold.** The line of fire-dogs holds. Only the constellation grin widens by one star. | Fire-dogs, wide → same, grin wider |
+| 17 | Outro ("Namaste") | **Bow.** Solid, standing, hands at chest, all bow their heads slowly. The constellation dog bows too. | Standing, hands at chest → heads bowed |
+
+### Paste-ready motion prompts (dance versions)
+
+Use these in place of the drop-map motion cell only where you want the dance visible. Each keeps the drop map's camera, subject and one effect, and adds the movement between poses. Append the Negatives block.
+
+- **02:** \`Locked wide, photoreal cinematic night terrace. [DANCER] [PLACE]. She kneels, unrolls the single black mat with one slow push, rises to stand at its top and settles into mountain pose, feet together, arms by her sides. The lace trouser hems settle around her bare feet, and the moonlight sharpens her outline. Slow, elegant, half-time. Calm focused face, mouth closed.\`
+- **05:** \`Slow tilt up from her to the sky, photoreal cinematic night terrace. [DANCER] [PLACE], solid. She sweeps both arms overhead, folds forward from the hips with a flat back, hands walking down to the floor, long dark hair falling forward, then steps one foot back, then the other, and lifts her hips into downward dog. Stars drift together into loose clusters. Slow, elegant. Calm focused face, mouth closed.\`
+- **06:** \`Locked side-on, photoreal cinematic night terrace. [DANCER] [PLACE] holding downward dog on the black mat. She holds the pose, hips pressing a fraction higher on a slow half-time count; on the downbeat her body goes solid to swirling smoke to soft amber fire in one smooth pass, keeping the pose's shape. Calm focused face, mouth closed.\`
+- **08:** \`Slow dolly along her, photoreal cinematic night terrace. [DANCER] [PLACE] on all fours on the black mat. She flows from cat, back rounded, to cow, belly dropped, once every two slow counts; her rounded back turns to smoke at the top of cat and settles as she drops to cow. Slow, elegant. Calm focused face, mouth closed.\`
+- **11:** \`Locked wide, photoreal cinematic night terrace. [DANCER] [GROUP] [PLACE], all in downward dog in a line. They hold the pose, hips pressing a fraction higher together on a slow half-time count; the morph runs down the line like a wave, solid to smoke to fire, one dancer per beat. Slow, elegant. Calm faces, mouths closed.\`
+- **13:** \`Slow orbit, photoreal cinematic night terrace. [DANCER] [GROUP] [PLACE]. They begin in warrior lines as fire and turn in unison from warrior I, arms overhead, to warrior II, arms out level, on a slow half-time count, front knees bending deeper; fire flows from each body into the next like a passed flame. Calm faces, mouths closed.\`
+- **15:** \`Slow crane up, photoreal cinematic night terrace. [DANCER] [GROUP] [PLACE], the full group holding downward dog, the constellation dog face above. They hold the pose, completely still, and on the downbeat every body flares to soft amber fire at once; the fire then breathes gently along the line. Calm faces, mouths closed.\`
+
+### Open choices
+
+- **Dancer:** Rubella by default. If the owner picks Lillith, swap the name only; the DANCER block's wardrobe stays as written unless the owner changes it.
+- **How much dance:** the drop map is built on holds. These beats add travel between poses; if the owner wants the original stillness, drop the beats and keep the map as is.
+- **Group count:** six, as in the GROUP block.
+- **Segment 02 start:** the drop map's start still has her unrolling the mat and standing at its top; the beat above starts her kneeling at the folded mat, which is a small liberty. If the start still shows her standing, drop the kneel.
+- **Generate-first stills** DD-S1, DD-S2 and DD-S3 are still referenced by role only; their filenames are not in the repo.
+
 Farm: picture → #22, song pairing → #18/#33, never #42

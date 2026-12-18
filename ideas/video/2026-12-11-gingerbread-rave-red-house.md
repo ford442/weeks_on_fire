@@ -60,4 +60,65 @@ notes: "Alternate lane for Gingerbread Rave: red-haired, freckled young women in
 no Santa hats, no white trim, no fur borders, no Santa character, no gingerbread men coming alive, no laundromat, no washing machines, no men, no logos, no text, no suggestive dancing, no blue light dominating
 ```
 
+## Group dance routine (added 2026-12-18)
+
+A concrete routine for the six bakers, laid over the drop map above. It does not change any row, block, lock or negative. Where a row already names a move (04 tight synchronised dance, 08 out the door in a line, 09 circle in the snow, 10 frozen mid-dance, 11 same move inside and outside, 12 finish in unison), the routine fills that move in rather than replacing it.
+
+**Grid:** 170 BPM, 1 beat = 0.353 s, 1 bar = 1.412 s. Each dance clip is 8 bars = 32 beats = 11.29 s. Moves are counted in bars from the clip's first frame (bar 1 starts at 0.0 s of the clip). Cuts stay on the 8-bar boundaries.
+
+### Shared vocabulary (keep these identical across clips so the cuts match)
+
+- **Bounce step:** a light two-step on the spot, weight changing every beat, knees soft, shoulders loose. The base groove under everything.
+- **Roll:** both forearms roll over each other in front of the waist, like rolling dough, one full roll per bar. The baking-becomes-dance gag in body form.
+- **Stamp-cut:** a sharp stamp of one foot with a flat hand pressing down in front of the hips, like a cookie cutter. Lands on beats 2 and 4.
+- **Tray present:** both hands flat at waist height, palms up, pushed forward on the downbeat, as if offering a tray.
+- **Kick-ball-change:** small, low, clean. Red sneakers and boots tap on the kitchen floor and press into the snow.
+- **Follow-through:** red hair swings a half-beat behind every turn and settles; the pleated skirt flares on turns; knits and the puffer vest move a little late; flour dust and kicked-up snow hang in the warm light after the feet stop.
+- **Faces:** bright, joyful, open smiles are fine. Mouths stay closed except the plan's existing lip-sync rule (05 close-ups, optional moments in 11). Nobody looks into the lens on purpose, and nobody waves at the camera.
+- **Spacing:** arm's length apart in every formation, so limbs never merge in Imagine.
+
+### Routine by row
+
+| Row | Section | Formation | Routine (bars counted inside the clip) | Start pose | Last pose |
+|---|---|---|---|---|---|
+| 02 | Verse 1 (baking) | Along the island, three per side | No dance. Hands work in rhythm: rolling pins push forward on 1 and 3, cutters press on 2 and 4. A preview of the Roll and Stamp-cut. | GR-S1 | Hands mid-press |
+| 03 | Build ("open the door") | Two bakers at the oven | No dance. They open the oven together on the last bar (locked). | Close on oven | Oven open, golden light |
+| 04 | **Chorus 1: DROP** | Counter → line of six → two rows of three | **Bars 1–2 Turn and Bounce:** on the downbeat all six set the trays down and pivot 180° away from the counter into one line between island and oven, hair swinging. Bounce step in unison. **Bars 3–4 Roll Wave:** the Roll travels down the line as a canon, one baker per beat, left to right, then back right to left. Feet keep bouncing. **Bars 5–6 Stamp-cut rows:** the line splits into a front row and a back row of three; the front row stamps on 2, the back row answers on 4. **Bars 7–8 Tray present:** all six Tray present on each downbeat, then on the last beat hit a wide stance with arms swept out low. Ceiling lights pulse on the kicks (locked). | Trays just set down, facing the counter | Two rows of three, wide stance, arms swept low |
+| 05 | Chorus 1 (close-ups) | Front row / back row | Call and response under the close-ups. **Bars 1–4:** front row kick-ball-changes left, back row answers right a beat later. **Bars 5–8:** all six quarter-turn in place on each downbeat, hair and skirt flaring, and land facing camera. The two featured bakers sing "Gingerbread, gingerbread" to each other mid-dance (locked; mouths on, close-up only). | Two rows, wide stance | Facing camera, mid-bounce |
+| 06 | Verse 2 (macro icing) | Hands only | No dance. | Macro | Macro |
+| 07 | Build ("more of you") | Single file in the hallway | No dance. Coats and boots on, line up behind the front door (locked). | Hallway | Line behind the door |
+| 08 | **Chorus 2** | Single file → V on the path | **Bars 1–2 Door canon:** the door swings open and they dance out onto the snowy path in a line (locked), one baker crossing the threshold every two beats, each doing a Roll as she steps out. **Bars 3–5 Path march:** bounce step forward in single file, arms swinging as if carrying trays. **Bars 6–8 Fan into a V:** the line splits alternately left and right into a V pointing at the door, and all six Stamp-cut twice. Porch lights chase from door to trees (locked). Footprints appear behind them. | GR-S2, door about to open | V on the path, stamp landed |
+| 09 | Chorus 2 (circle) | V → circle | **Bars 1–2:** the V closes into a circle, hands joined at shoulder height. **Bars 3–6 Grapevine circle:** the circle rotates clockwise with a grapevine step, one step per beat; skirts and hair flare outward; kicked-up snow glitters red and gold (locked). **Bars 7–8:** they release hands, turn to face the centre and bounce in place, then on the last beat all six jump and land together. Crane up (locked). | V on the path | Circle facing centre, just landed |
+| 10 | Break | Inside, frozen mid-dance holding trays | **No movement.** Everyone frozen mid-dance holding trays; only the oven light pulses with the kick (locked). The frozen pose is a mid-Roll, tray held at the waist. | Frozen | Frozen, identical |
+| 11 | **Final chorus** (inside ↔ outside every 4 bars) | Two rows of three inside / V or circle outside | One matched phrase, repeated, so it reads continuous through the wall (locked match-cut). **Each 4-bar half:** **Bar 1** Roll in unison. **Bar 2** Stamp-cut on 2 and 4. **Bar 3** kick-ball-change right, then left. **Bar 4** quarter-turn and Tray present on the downbeat into the cut, so the pose at the cut is the same inside and outside. Flour bursts on the downbeat inside; lights pulse on the kicks outside (locked). | Matched pose at the cut | Matched pose at the cut |
+| 12 | Final chorus (porch steps) | All six on the porch steps, staggered by step height | **Bars 1–2:** bounce step in unison. **Bars 3–4:** Roll Wave from the top step down, one baker per beat. **Bars 5–6:** Stamp-cut on 2 and 4, then a kick-ball-change. **Bars 7–8 Finish:** all six turn half outward and back, then on the last downbeat hit the final pose: feet wide, arms up in a V, chins up. Every light on the house flashes once on that downbeat (locked). Slow push out (locked). | On the steps, bounce step | Final pose, arms up in a V |
+| 13 | Outro (piano) | Sitting on the kitchen floor | No dance. The last tray cools, one baker sets the final cookie on the rack, oven light clicks off (locked). | Seated, flushed | Oven light off |
+
+### Start/last still notes for the dance rows
+
+- **04 start:** \`[BAKERS]\` \`[KITCHEN]\`, six bakers at the island, three-quarter backs to camera, trays just set down on the floured wood. **04 last:** two rows of three between island and oven, wide stance, arms swept low, hair settled, flour dust in the air.
+- **08 start:** GR-S2, front door shut, lights on. **08 last:** the six on the snowy path in a V pointing at the door, feet just landed from a stamp, snow dust kicked up, footprints behind them.
+- **09 start:** the V from 08 last. **09 last:** circle facing the centre, knees bent from landing the jump, snow glitter settling.
+- **12 start:** all six on the porch steps, staggered, facing camera. **12 last:** final pose, feet wide, arms up in a V, every light at full brightness.
+- Chain where the rows allow it (04 → 05 inside; 08 → 09 outside). Row 10 is a hard cut back inside, and row 11 alternates.
+
+### Paste-ready Grok Imagine motion prompts (dance rows)
+
+Use the row's start still. Mute all Imagine audio. Append the file's Negatives block and the dance negatives below.
+
+- **04:** \`Photoreal cinematic 16:9, locked wide. [BAKERS] [KITCHEN]. On the downbeat all six set their trays down and turn 180 degrees away from the counter into one line between the island and the oven, red hair swinging. They bounce in step, then roll their forearms over each other in a wave down the line, one baker per beat. The line splits into two rows of three; the front row stamps on the off-beats and the back row answers. All push flat palms forward at waist height, then hit a wide stance with arms swept low. The ceiling lights pulse on the kicks. Flour dust hangs in the warm reddish-gold light. Joyful smiles, mouths closed.\`
+- **05:** \`Photoreal cinematic 16:9, handheld-smooth orbit. [BAKERS] [KITCHEN], two rows of three. The front row does small kick-ball-changes to the left and the back row answers to the right a beat later, then all six quarter-turn in place on each downbeat, skirts and red hair flaring. Two bakers in close-up sing the hook line to each other mid-dance. Flour sparkles in the light. Joyful.\`
+- **08:** \`Photoreal cinematic 16:9, low wide. [HOUSE] exterior entrance at night. The front door swings open and [BAKERS], in red coats and boots, dance out onto the snowy path one by one, each rolling her forearms as she crosses the threshold. They bounce forward in single file, then split alternately left and right into a V pointing at the door and stamp twice together. The porch lights chase from the door to the trees. Snow kicks up and glitters red and gold, footprints trail behind them, soft snow falling. Joyful smiles, mouths closed.\`
+- **09:** \`Photoreal cinematic 16:9, slow crane up. [BAKERS] [HOUSE] wide. The V closes into a circle, hands joined at shoulder height, and the circle rotates clockwise with a grapevine step; red hair and skirts flare outward and kicked-up snow glitters red and gold. They release hands, face the centre, bounce, and on the last beat jump and land together. Joyful smiles, mouths closed.\`
+- **11 inside:** \`Photoreal cinematic 16:9, locked wide. [BAKERS] [KITCHEN]. In unison: forearms roll over each other, a stamp with a flat hand pressing down, a small kick-ball-change right then left, a quarter-turn and flat palms pushed forward at waist height on the downbeat. A flour burst on the downbeat. Joyful smiles, mouths closed.\`
+- **11 outside:** \`Photoreal cinematic 16:9, low wide. [BAKERS] [HOUSE], snowy path. The same moves in the same order and on the same beats as inside: forearm roll, stamp with flat hand, kick-ball-change right then left, quarter-turn and flat palms pushed forward on the downbeat. The lights pulse on the kicks. Snow glitters red and gold. Joyful smiles, mouths closed.\`
+- **12:** \`Photoreal cinematic 16:9, slow push out. [HOUSE] hero wide, [BAKERS] all six on the porch steps, staggered by height. They bounce in unison, a forearm-roll wave runs from the top step down one baker per beat, they stamp on the off-beats and kick-ball-change, turn half outward and back, and on the last downbeat hit a final pose with feet wide and arms up in a V. Every light on the house flashes once on that downbeat. Soft snow falling. Joyful smiles, mouths closed.\`
+
+**Dance negatives (append):** \`no extra limbs, no merged bodies or arms, no duplicated bakers, no outfit changes between clips, no waving at camera, no daylight\`
+
+### Notes
+
+- Row 05 is listed as "10s → 11.3 retimed" in the drop map. The bar counts above assume the retimed 11.3 s clip; if it stays a raw 10 s, drop roughly the last bar and a half.
+- Keep each of the six outfits in \`[BAKERS]\` on the same woman from clip to clip, so the canon positions (who leads each wave) stay readable.
+
 Farm: picture → #22, song pairing → #18/#33, never #42

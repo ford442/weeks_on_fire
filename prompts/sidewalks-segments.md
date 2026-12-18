@@ -760,7 +760,8 @@ Static camera, locked tripod, continuous take. Nothing moves. The chalk dust set
   the last chime's position inside the outro aren't in the repo. Set them from the MiniMax master.
 - **City extras' wardrobe and the child's clothes** are this pack's picks for continuity, not
   canon. To change one, change its block above and the same words in every prompt that pastes it:
-  the child in 01a, 02b, 03a and 14a; the extras in 06c, 07c, 09 and 11.
+  the child in 01a, 02b, 03a and 14a; the extras in 06c, 07c, 09 and 11. Change short mentions too,
+  like "the man in the grey suit" in the 06c start still and motion.
 
 ---
 

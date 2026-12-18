@@ -5,15 +5,15 @@ created: 2026-12-09
 reviewed:
 generated:
 links: [double-double]
-notes: "Owner script: Much Ado About Nothing 3.1 'The Gulling of Beatrice', the sibling to the Double, Double cold open. NAME FIX: the script's Beatrice is cast as MADELIN (with an i), the Episode 3 character from characters/bible/madelin.md, not Madelyn (with a y), who is the building's HOA voice and is never seen (characters/bible/README.md, rename hazard). Every Madelyn in the source script is spelled Madelin here. Prompts are not yet written; this file is the script to turn into Grok Imagine packets."
+notes: "Owner script: Much Ado About Nothing 3.1 'The Gulling of Beatrice', the sibling to the Double, Double cold open. NAME FIX: the script's Beatrice is cast as MADELIN (with an i), the Episode 3 character from characters/bible/madelin.md, not Madelyn (with a y), who is the building's HOA voice and is never seen (characters/bible/README.md, rename hazard). Every Madelyn in the source script is spelled Madelin here. Imagine image and video prompts: prompts/much-ado-gulling-motion.md."
 ---
 
 # Script — Much Ado About Nothing 3.1, "The Gulling of Beatrice"
 
 **Follows:** the "Double, Double" song (58s cold open) → transition → this scene. `links: double-double`
-**Shooting script (merged, timed, locked):** [`much-ado-gulling-of-beatrice-shooting-script.md`](much-ado-gulling-of-beatrice-shooting-script.md). Generate from that one.
+**Shooting script (merged, timed, locked):** [`much-ado-gulling-of-beatrice-shooting-script.md`](much-ado-gulling-of-beatrice-shooting-script.md).
+**Imagine prompts:** [`prompts/much-ado-gulling-motion.md`](../prompts/much-ado-gulling-motion.md). Paste those. The gown goes over the black lace.
 **Production bible:** [`much-ado-production-bible.md`](much-ado-production-bible.md) (history, setting, wardrobe, prop calibration, per-segment visual detail, open decisions on the reel choice).
-**For:** the Visual Gag Writer / Script Editor agent, or Claude Code, to turn into paste-ready Grok Imagine prompts.
 **Source text:** Much Ado About Nothing, public domain. The real lines, trimmed.
 **Premise:** Hero and Ursula stage a fake conversation so that Beatrice, hiding in the arbor, overhears that Benedick loves her. In the play they're meant to overact for their eavesdropper. Here they deliver the "passionate" speeches completely flat, while Madelin's hiding bush creeps closer on every line.
 **Length:** about 2:30 (15 segments × 10s).

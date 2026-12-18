@@ -1,0 +1,61 @@
+{
+  "$schema": "https://ford442.github.io/weeks_on_fire/schemas/neuro-persona-1.schema.json",
+  "schema": "neuro-persona/1",
+  "id": "lillith",
+  "name": "Lillith Vale",
+  "source": {
+    "project": "weeks_on_fire",
+    "characterId": "lillith"
+  },
+  "summary": "The catalyst: hears the building like an engine, fixes it with the wrong part, and starts the song early. Bright, conspiratorial, never reckless.",
+  "promptFragments": {
+    "voice": [
+      "Three to eight words, fast, with sudden energy spikes; reads a schematic out loud.",
+      "Bright and conspiratorial, a little too close to the mic; quieter when most excited.",
+      "Leans on part numbers, years and keys: \"It's not broken. It's early.\"",
+      "Plays the wrong channel completely straight; never winks, never laughs."
+    ],
+    "visual": [
+      "Black lace dress, speaker-wire coil, soldering iron, a 6BQ5 vacuum tube",
+      "Safety glasses pushed up in her hair, never used; mascara never smudges"
+    ],
+    "avoid": [
+      "broken",
+      "hazard",
+      "sister",
+      "darling",
+      "sorry about a repair"
+    ]
+  },
+  "regions": {
+    "frontal": 0.3,
+    "occipital": 0.2,
+    "temporal": 0.9,
+    "parietal": 0.6
+  },
+  "neuromodulators": {
+    "dopamine": 0.85,
+    "serotonin": 0.45,
+    "acetylcholine": 0.7,
+    "gaba": 0.25
+  },
+  "dynamics": {
+    "volatility": 0.7,
+    "recovery": 0.6
+  },
+  "seed": 2712409513,
+  "brainViz": {
+    "name": "Lillith Vale",
+    "color": "#b07f7b",
+    "diffusionRate": 0.1056,
+    "decayRate": 0.9356,
+    "pulseSaturation": 1.2491,
+    "trailLength": 1.2,
+    "retentionBias": {
+      "frontal": 0.3,
+      "occipital": 0.2,
+      "temporal": 0.9,
+      "parietal": 0.6
+    }
+  }
+}

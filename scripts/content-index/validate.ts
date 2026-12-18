@@ -19,7 +19,7 @@ import type {
   SequenceRecord,
   SeriesCharacterRecord,
 } from './schemas';
-import type { LoadedProduction, ParsedSong } from './load';
+import type { LoadedPersona, LoadedProduction, ParsedSong } from './load';
 
 /**
  * Explicit opt-out for long-form prompt docs that intentionally have no cutaway
@@ -237,6 +237,49 @@ export function validateCharacters(repoRoot: string, characters: SeriesCharacter
       `Character validation failed:\n${errors.map((error) => `  - ${error}`).join('\n')}`,
     );
   }
+}
+
+/**
+ * `content/personalities/<id>.json`: the file name, `id` and `source.characterId` agree, the
+ * character exists, and the derived fields (`brainViz`, `volume`) are left to codegen. Returns
+ * warnings for active or recurring characters with no personality yet.
+ */
+export function validatePersonalities(
+  personalities: readonly LoadedPersona[],
+  characters: readonly SeriesCharacterRecord[],
+): string[] {
+  const errors: string[] = [];
+  const characterIds = new Set(characters.map((character) => character.id));
+  for (const { file, persona } of personalities) {
+    const where = `content/personalities/${file}`;
+    if (file !== `${persona.id}.json`)
+      errors.push(`${where}: id "${persona.id}" must match the file name`);
+    if (persona.source.project !== 'weeks_on_fire') {
+      errors.push(`${where}: source.project must be "weeks_on_fire"`);
+    }
+    if (persona.source.characterId !== persona.id) {
+      errors.push(`${where}: source.characterId must equal id ("${persona.id}")`);
+    }
+    if (!characterIds.has(persona.source.characterId)) {
+      errors.push(
+        `${where}: unknown character "${persona.source.characterId}" (content/characters.json)`,
+      );
+    }
+    if (persona.brainViz || persona.volume) {
+      errors.push(`${where}: brainViz and volume are derived by codegen; do not author them`);
+    }
+  }
+  if (errors.length > 0) {
+    throw new Error(`Personality validation failed:\n${errors.map((e) => `  - ${e}`).join('\n')}`);
+  }
+  const covered = new Set(personalities.map(({ persona }) => persona.id));
+  return characters
+    .filter(
+      (c) => (c.bibleStatus === 'active' || c.bibleStatus === 'recurring') && !covered.has(c.id),
+    )
+    .map(
+      (c) => `character ${c.id} is ${c.bibleStatus} but has no content/personalities/${c.id}.json`,
+    );
 }
 
 /** Files in `characters/bible/` that are guides, not cast sheets. */

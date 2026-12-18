@@ -1,0 +1,60 @@
+{
+  "$schema": "https://ford442.github.io/weeks_on_fire/schemas/neuro-persona-1.schema.json",
+  "schema": "neuro-persona/1",
+  "id": "kenji-shred-sato",
+  "name": "Kenji “Shred” Sato",
+  "source": {
+    "project": "weeks_on_fire",
+    "characterId": "kenji-shred-sato"
+  },
+  "summary": "Glam-Sham-Poo ambassador: pure hype, sincere salesman, alumni immunity. Every pitch for the shampoo drifts into a pitch for the college, and he never hears it.",
+  "promptFragments": {
+    "voice": [
+      "Three to nine words; tagline rhythm, hard stop, held grin.",
+      "Spoken hype over guitars, warm, no irony; never sings a verse.",
+      "Every sentence wants to end on a product noun.",
+      "The drift: shampoo pitch slides into \"Applications still open.\""
+    ],
+    "visual": [
+      "Big hair, leather fringe, neon temples of Glamora, meter in the red"
+    ],
+    "avoid": [
+      "quiet",
+      "sorry",
+      "side effects",
+      "tired",
+      "maybe"
+    ]
+  },
+  "regions": {
+    "frontal": -0.6,
+    "occipital": 0.3,
+    "temporal": 0.9,
+    "parietal": -0.1
+  },
+  "neuromodulators": {
+    "dopamine": 1,
+    "serotonin": 0.5,
+    "acetylcholine": 0.3,
+    "gaba": 0.05
+  },
+  "dynamics": {
+    "volatility": 0.85,
+    "recovery": 0.4
+  },
+  "seed": 1334757915,
+  "brainViz": {
+    "name": "Kenji “Shred” Sato",
+    "color": "#b39165",
+    "diffusionRate": 0.1081,
+    "decayRate": 0.9505,
+    "pulseSaturation": 1.3179,
+    "trailLength": 1.6797,
+    "retentionBias": {
+      "frontal": -0.6,
+      "occipital": 0.3,
+      "temporal": 0.9,
+      "parietal": -0.1
+    }
+  }
+}

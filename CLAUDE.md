@@ -57,6 +57,8 @@ tab only: the Timeline editor can attach one to a scene for the session, but sav
 JSON and the clip_stacker export never carry a `blob:` URL — host the file and paste the link. Never
 commit takes. See `docs/capture.md`; `scripts/assemble-cutaway.py` stays the quality path.
 
+**Character personalities.** `content/personalities/<character-id>.json` holds each character's neuro-persona/1 descriptor (prompt fragments, lobe biases, neuromodulator levels, dynamics, seed), shared with ford442/brain_viz and ford442/the_jokesters. The Zod schema in `src/neuroPersona/schema.ts` is the single source; codegen emits `public/schemas/neuro-persona-1.schema.json` and `public/personalities/`. The brain_viz profile and the 32³ field are derived (`src/neuroPersona/field.ts`), never authored. The character profile shows it as "Neural descriptor". See `docs/personality-tensors.md`.
+
 Overview copy (logline, synopsis, tone, format) lives in `src/data/about.ts`; episodes, cast and crew come from the catalog. "What's new" is codegen'd into `src/data/generated/whats-new.ts` from each record's `added: YYYY-MM-DD` (songs require it; cutaways, cartoons, sequences and gallery items take it optionally — set it when you add one).
 
 Every item uses one production status set (`suggested → ready-to-generate → generated → in-edit →

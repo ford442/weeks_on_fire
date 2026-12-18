@@ -98,7 +98,7 @@ export const pictureKey = (urlKey: string): string => urlKey.replace(/Url$/, 'Pi
 
 const identifier = /^[A-Za-z_$][\w$]*$/;
 
-function formatLiteral(value: unknown, depth: number): string {
+export function formatLiteral(value: unknown, depth: number): string {
   if (value instanceof Raw) return value.code;
   if (value === null || typeof value !== 'object') return JSON.stringify(value);
 

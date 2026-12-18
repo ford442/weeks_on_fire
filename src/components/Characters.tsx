@@ -3,10 +3,12 @@ import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { ExternalLink, Search, UserCircle } from 'lucide-react';
 
 import { seriesCharacters, type SeriesCharacter } from '../data/characters';
+import { personaForCharacter } from '../data/personalities';
 import { firstCatalogItem } from '../lib/catalog';
 import { useUrlParam } from '../hooks/useUrlState';
 import { viewPaths } from '../routes/paths';
 
+import NeuroPersonaPanel from './NeuroPersonaPanel';
 import RelatedLinks from './RelatedLinks';
 import Still from './Still';
 
@@ -251,6 +253,8 @@ export default function Characters() {
 }
 
 function CharacterDetail({ character }: { character: SeriesCharacter }) {
+  const persona = personaForCharacter(character.id);
+
   return (
     <div className="space-y-5 rounded-lg border border-zinc-800 bg-zinc-950 p-5">
       {character.imageUrl ? (
@@ -324,6 +328,8 @@ function CharacterDetail({ character }: { character: SeriesCharacter }) {
           ))}
         </div>
       </div>
+
+      {persona ? <NeuroPersonaPanel persona={persona} /> : null}
 
       <div>
         <p className="text-sm font-semibold text-zinc-400">Props</p>

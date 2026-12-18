@@ -4,6 +4,10 @@
     "reason": "Drawer song (Lace Waterfall); no cutaway JSON, no codegen by design."
   },
   {
+    "path": "prompts/short-packet-farm-2-segments.md",
+    "reason": "Boards for the three generate-first packets of short packet farm 2; no cutaway JSON yet, no codegen."
+  },
+  {
     "path": "prompts/sidewalks-segments.md",
     "reason": "Promoted song (Lace Waterfall) music-video pack; no cutaway JSON yet, no codegen."
   },

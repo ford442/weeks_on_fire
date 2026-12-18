@@ -4,7 +4,7 @@ status: reviewed
 created: 2026-12-07
 reviewed: 2026-12-07
 generated: 
-links: []
+links: [ideas/video/2026-12-09-cold-mouth-seg6-regen.md, ideas/video/2026-12-09-magical-mystery-back-half.md, songs/The_Magical_Mystery_of_Girl_Kissin_Girls.md]
 notes: Promote. Needs a song pairing — a slow-build track with a single huge drop near 0:46. short-farm 3D: the scarf bacteria in the fridge would work as a standalone loop. Kiss read as kid-silly, not adult. Farm: songs → #18/#33, picture → #22, never #42.
 ---
 

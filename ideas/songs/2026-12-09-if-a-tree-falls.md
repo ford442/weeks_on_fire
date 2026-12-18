@@ -1,8 +1,8 @@
 ---
 stream: songs
-status: draft
+status: cut
 created: 2026-12-09
-reviewed:
+reviewed: 2026-12-17
 generated:
 links: [songs/Ten_Pins.md, ideas/waterslide.md, notes/callback-bank.md]
 notes: "Non-wordy conundrum anthem in the Waterslide / Ten Pins lane: no people on screen for two thirds of the song. Kid-silly: rule of three with a wrong fourth. The voice is Rubella's, off-screen until she walks in at the breakdown. Lillith is not on screen; her guitar is on the track only. No new canon: the forests are one-off sets. Callback: 'Nothing happening, extremely well', the written silences. Here three timed, unscored silent bars land exactly where the drops should be. Dedupe: the only 'tree falls' line in the repo is a pitch title in notes/scenes/versions/riley-rosencrantz-dialog.md (about the wordy episode), so there is no song premise to clash with. Trees fall safely: nobody is under them, and the fourth falls beside Rubella, never toward her. No chainsaw, no lumberjack; trees just fall."

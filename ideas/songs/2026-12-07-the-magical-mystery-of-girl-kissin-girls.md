@@ -1,10 +1,10 @@
 ---
 stream: songs
-status: draft
+status: generated
 created: 2026-12-07
 reviewed:
 generated:
-links: [characters/bible/rubella-vale.md, characters/bible/lillith-vale.md, characters/bible/relationship-map.md, notes/callback-bank.md, songs/Nine_Percent_Battery.md]
+links: [songs/The_Magical_Mystery_of_Girl_Kissin_Girls.md, ideas/video/2026-12-09-magical-mystery-back-half.md, prompts/magical-mystery-social-broll.md, notes/scenes/cold-mouth.md, characters/bible/rubella-vale.md, characters/bible/lillith-vale.md, characters/bible/relationship-map.md, notes/callback-bank.md, songs/Nine_Percent_Battery.md]
 notes: "Owner idea (2026-12-07): a song that follows a scene where Lillith kisses Rubella during a medical debacle. NEW LORE, flagged for the Lore Keeper and the Script Editor: (1) Lillith kisses Rubella, once, on screen in the preceding scene, as a cure. This is the first kiss between the building pair in canon. (2) It spends Rubella's bible beat 'What would break her on screen: someone doing something for her without being asked, and it working. Use never, or once, very late.' This is that once, so the scene must be placed late in the run, and the beat cannot be used again. (3) Whether the kiss was medical or something else is NEVER adjudicated, like haunted vs. unscheduled and malfunction vs. negotiation. Rubella files it under medical, Lillith under magic, and both stay in the drawer. Nobody confesses, nobody hugs, nobody discusses it; the warmth stays procedural. Canon checks: 'nobody is a sister' (bible decision 2026-11-15) holds, so no relation is implied. On screen they are still 'roommates'. No third voice in the song: the doctor is an unnamed, silent extra. The preceding scene is NOT written yet; the beats it needs are listed in the body. Dedupe: Hic, Up He Goes and the hiccup-frog cartoon are a frog's hiccups (kid block); Helium and Thank You for the Lava mention hiccups in passing. None is this premise. Callback: forty-seven (the hiccup interval, the same number as the smoke-detector chirp; never explained)."
 ---
 

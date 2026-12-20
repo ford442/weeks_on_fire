@@ -33,11 +33,11 @@ export default function PlayerLyrics({
     });
   }, [active]);
 
-  if (status === 'loading') return <p className="text-sm text-zinc-500">Loading lyrics…</p>;
+  if (status === 'loading') return <p className="text-sm text-zinc-400">Loading lyrics…</p>;
   if (status === 'error')
-    return <p className="text-sm text-zinc-500">Lyrics unavailable offline.</p>;
+    return <p className="text-sm text-zinc-400">Lyrics unavailable offline.</p>;
   if (record.instrumental || !record.lyrics?.trim()) {
-    return <p className="text-sm text-zinc-500">Instrumental.</p>;
+    return <p className="text-sm text-zinc-400">Instrumental.</p>;
   }
 
   if (!timed || timed.length === 0) {
@@ -67,7 +67,7 @@ export default function PlayerLyrics({
               index === active
                 ? 'bg-fuchsia-500/15 font-semibold text-white'
                 : index < active
-                  ? 'text-zinc-500'
+                  ? 'text-zinc-400'
                   : 'text-zinc-300 hover:text-white'
             }`}
           >

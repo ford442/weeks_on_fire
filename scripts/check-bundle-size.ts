@@ -176,6 +176,39 @@ if (heavy.length > 0) {
 
 console.log('check-bundle-size: Timeline chunk has no full lyrics or segment prompts');
 
+// Headroom report: every budgeted chunk as a percent of its limit, highest first. At WARN_AT a chunk
+// gets a CI annotation, so a content author sees the ceiling coming before a push fails the build.
+const WARN_AT = 0.85;
+function limitFor(name: string): number {
+  if (name === mainEntry) return MAIN_ENTRY_LIMIT_BYTES;
+  if (name.startsWith(EDITOR_CHUNK)) return EDITOR_CHUNK_LIMIT_BYTES;
+  if (ROUTE_CHUNKS.some((prefix) => name.startsWith(prefix))) return ROUTE_CHUNK_LIMIT_BYTES;
+  return ANY_CHUNK_LIMIT_BYTES;
+}
+const usage = files
+  .map((name) => {
+    const size = statSync(join(DIST_DIR, name)).size;
+    const limit = limitFor(name);
+    return { name, size, limit, share: size / limit };
+  })
+  .sort((a, b) => b.share - a.share);
+console.log('\nBudget use (top 10):');
+for (const { name, size, limit, share } of usage.slice(0, 10)) {
+  console.log(
+    `  ${(share * 100).toFixed(0).padStart(3)}%  ${name}: ${formatKb(size)} of ${formatKb(limit)}`,
+  );
+}
+const nearLimit = usage.filter(({ share }) => share >= WARN_AT && share <= 1);
+for (const { name, size, limit, share } of nearLimit) {
+  const message = `${name} is ${formatKb(size)}, ${(share * 100).toFixed(0)}% of its ${formatKb(limit)} budget`;
+  // GitHub Actions turns this line into a warning annotation; elsewhere it is a plain warning.
+  console.warn(
+    process.env.GITHUB_ACTIONS
+      ? `::warning title=Bundle budget::${message}`
+      : `warning: ${message}`,
+  );
+}
+
 // Route chunks stay small: the list views bundle summaries, not records.
 const overBudget: string[] = [];
 for (const prefix of ROUTE_CHUNKS) {

@@ -8,12 +8,11 @@ import { episodes, episodeStatusMeta } from '../data/episodes';
 import { crewPath } from '../routes/paths';
 import { loadMarkdownFile } from '../lib/episodeMarkdown';
 import { AVAILABLE_EPISODES } from '../data/production';
+import { repoBlobUrl } from '../lib/repo';
 
 import RelatedLinks from './RelatedLinks';
 
 import type { EpisodeFiles } from '../data/episodes';
-
-const REPO_BASE = 'https://github.com/ford442/weeks_on_fire';
 
 type MarkdownTabKey = 'synopsis' | 'scenes' | 'screenplay' | 'notes' | 'seasonArc';
 
@@ -225,7 +224,7 @@ export default function EpisodeDetail({ id }: EpisodeDetailProps) {
           {fileEntries.map(([key, path]) => (
             <li key={key}>
               <a
-                href={`${REPO_BASE}/blob/main/${path}`}
+                href={repoBlobUrl(path)}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1.5 text-sm text-zinc-300 transition hover:text-orange-300"

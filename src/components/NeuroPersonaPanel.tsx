@@ -9,10 +9,10 @@ import {
   personaField,
 } from '../neuroPersona/field';
 import { PERSONA_FIELD_DIM, PERSONA_MODULATORS, PERSONA_REGIONS } from '../neuroPersona/schema';
+import { repoBlobUrl } from '../lib/repo';
 
 import type { NeuroPersona } from '../neuroPersona/schema';
 
-const REPO_BASE = 'https://github.com/ford442/weeks_on_fire';
 const LEVELS = 12;
 
 const VIEWS = [
@@ -246,7 +246,7 @@ export default function NeuroPersonaPanel({ persona }: { persona: NeuroPersona }
           JSON
         </a>
         <a
-          href={`${REPO_BASE}/blob/main/docs/personality-tensors.md`}
+          href={repoBlobUrl('docs/personality-tensors.md')}
           target="_blank"
           rel="noreferrer"
           className="text-zinc-400 transition hover:text-orange-300"

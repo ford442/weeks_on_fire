@@ -1,5 +1,7 @@
 import { join } from 'node:path';
 
+import { syncFrontPage } from './front-page';
+
 import {
   loadSongs,
   loadCutaways,
@@ -40,6 +42,7 @@ import {
   emitSceneBoardsModule,
   emitCrewModule,
   emitEpisodesModule,
+  emitEpisodeMarkdownModule,
   emitCartoonsModule,
   emitSequencesModule,
   emitScheduleModule,
@@ -156,6 +159,7 @@ async function main() {
     'scene-boards.ts': emitSceneBoardsModule(sceneBoards),
     'crew.ts': emitCrewModule(crew),
     'episodes.ts': emitEpisodesModule(episodes),
+    'episode-markdown.ts': emitEpisodeMarkdownModule(episodes),
     'cartoons.ts': emitCartoonsModule(cartoons),
     'sequences.ts': emitSequencesModule(sequences),
     'schedule.ts': emitScheduleModule(schedule),
@@ -182,6 +186,7 @@ async function main() {
       }),
     ),
   };
+  syncFrontPage(repoRoot, songs, episodes, checkMode);
   syncOutputs(generatedDir, outputs, {
     check: checkMode,
     label: 'Generated files',

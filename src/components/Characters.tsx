@@ -8,12 +8,11 @@ import { firstCatalogItem } from '../lib/catalog';
 import { transitionFrom } from '../lib/viewTransition';
 import { useUrlParam } from '../hooks/useUrlState';
 import { viewPaths } from '../routes/paths';
+import { repoBlobUrl } from '../lib/repo';
 
 import NeuroPersonaPanel from './NeuroPersonaPanel';
 import RelatedLinks from './RelatedLinks';
 import Still from './Still';
-
-const REPO_BASE = 'https://github.com/ford442/weeks_on_fire';
 
 /** Order follows the cluster table in characters/bible/relationship-map.md. */
 const CLUSTER_ORDER = [
@@ -68,7 +67,7 @@ function BibleSheetLink({ path }: { path?: string }) {
 
   return (
     <a
-      href={`${REPO_BASE}/blob/main/${path}`}
+      href={repoBlobUrl(path)}
       target="_blank"
       rel="noreferrer"
       className="inline-flex items-center gap-1.5 text-sm text-zinc-300 transition hover:text-orange-300"

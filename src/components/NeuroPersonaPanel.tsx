@@ -60,7 +60,7 @@ function FieldProjection({
           <path key={level} d={d} fill={color} fillOpacity={(level + 1) / LEVELS} />
         ))}
       </svg>
-      <figcaption className="text-center text-xs text-zinc-500">{label}</figcaption>
+      <figcaption className="text-center text-xs text-zinc-400">{label}</figcaption>
     </figure>
   );
 }
@@ -152,7 +152,7 @@ export default function NeuroPersonaPanel({ persona }: { persona: NeuroPersona }
       </div>
 
       <div className="space-y-1.5">
-        <p className="text-xs font-semibold text-zinc-500">Neuromodulators</p>
+        <p className="text-xs font-semibold text-zinc-400">Neuromodulators</p>
         {PERSONA_MODULATORS.map((m) => (
           <Bar
             key={m}
@@ -164,7 +164,7 @@ export default function NeuroPersonaPanel({ persona }: { persona: NeuroPersona }
       </div>
 
       <div className="space-y-1.5">
-        <p className="text-xs font-semibold text-zinc-500">Regional bias</p>
+        <p className="text-xs font-semibold text-zinc-400">Regional bias</p>
         {PERSONA_REGIONS.map((region) => (
           <Bar
             key={region}
@@ -177,7 +177,7 @@ export default function NeuroPersonaPanel({ persona }: { persona: NeuroPersona }
       </div>
 
       <div className="space-y-1.5">
-        <p className="text-xs font-semibold text-zinc-500">Dynamics</p>
+        <p className="text-xs font-semibold text-zinc-400">Dynamics</p>
         <Bar label="volatility" value={persona.dynamics.volatility} color="#fb923c" />
         <Bar label="recovery" value={persona.dynamics.recovery} color="#38bdf8" />
       </div>
@@ -196,7 +196,7 @@ export default function NeuroPersonaPanel({ persona }: { persona: NeuroPersona }
       </dl>
 
       <div className="space-y-2">
-        <p className="text-xs font-semibold text-zinc-500">Prompt fragments</p>
+        <p className="text-xs font-semibold text-zinc-400">Prompt fragments</p>
         <ul className="list-disc space-y-1 pl-4 text-sm leading-6 text-zinc-300">
           {voice.map((line) => (
             <li key={line}>{line}</li>
@@ -206,7 +206,7 @@ export default function NeuroPersonaPanel({ persona }: { persona: NeuroPersona }
           <ul className="space-y-1 text-sm leading-6 text-zinc-400">
             {visual.map((line) => (
               <li key={line}>
-                <span className="text-zinc-500">Visual · </span>
+                <span className="text-zinc-400">Visual · </span>
                 {line}
               </li>
             ))}
@@ -214,7 +214,7 @@ export default function NeuroPersonaPanel({ persona }: { persona: NeuroPersona }
         ) : null}
         {avoid?.length ? (
           <div className="flex flex-wrap gap-1.5">
-            <span className="text-xs text-zinc-500">Never:</span>
+            <span className="text-xs text-zinc-400">Never:</span>
             {avoid.map((word) => (
               <span
                 key={word}

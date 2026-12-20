@@ -17,7 +17,7 @@ Use these blocks when writing Imagine video prompts or when generating the maste
   - **Hero (Rubella)**: exhausted, bored, reading a cue card. Almost no inflection. Sounds like she is confirming a grocery list.
   - **Ursula (Lillith)**: calm, conspiratorial half-smile in the voice. Slightly warmer than Hero but still flat. Treats the gossip like a fishing report.
   - **Margaret (young Rubella)**: identical flat bored tone as adult Hero, just a little higher and quicker on the exit line.
-  - **Beatrice (Madelin)**: interior voice-over. Wide genuine fixed grin never changes the voice. Clear, steady, almost cheerful in a blank way. No sudden realization peaks until the final “reportingly.”
+  - **Beatrice (Madelyn)**: interior voice-over. Wide genuine fixed grin never changes the voice. Clear, steady, almost cheerful in a blank way. No sudden realization peaks until the final “reportingly.”
 
 **Sync rule for video prompts:**  
 Every picture gag (bush move, zoom, petal burst, glove, etc.) lands on a stressed syllable or a full stop. Never mid-word.

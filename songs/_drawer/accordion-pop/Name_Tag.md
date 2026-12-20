@@ -90,7 +90,7 @@ Why it is not the neighbors:
 - **Not Left the Light / Inventory of the Weather / The Other Button.** Bank-mates with their own beds (nylon, reed organ, accordion). This one is a toy piano and a pair of horns.
 - **Not Ground Rent / Article Seven.** No floor line, no fourteen minutes, no clock.
 
-Callbacks pulled (`notes/callback-bank.md`): *Pizza Guy says the order name almost right* (the near-miss is an unsung name here, and nobody corrects the brass) · *Names that recur: Brad / Bradley, Madelin / Madelyn* (a roster that is wrong, a letter off; this is a whole room of those) · *Shared structural flaw* (one cue, one wrongness, never corrected).
+Callbacks pulled (`notes/callback-bank.md`): *Pizza Guy says the order name almost right* (the near-miss is an unsung name here, and nobody corrects the brass) · *Names that recur: Brad / Bradley* (a roster that is wrong, a letter off; this is a whole room of those) · *Shared structural flaw* (one cue, one wrongness, never corrected).
 
 Bed for: a coat-rail or sign-in table insert at the building. Promote only after a Nova pass. She sets the fade; she does not set a mashup.
 

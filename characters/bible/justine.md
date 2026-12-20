@@ -97,17 +97,17 @@ Play it completely flat. The sincerity is a structural accident, exactly like th
 > **JACKALYN:** I can't, it's linked to the car.
 > **JUSTINE:** (beat; drinks) Then breathe.
 
-### Sample exchange — with Madelin (the register: chaos presents, finisher rules)
+### Sample exchange — with Madelyn (the register: chaos presents, finisher rules)
 
-> **MADELIN:** My bag's got extra gravity. Might help us.
+> **MADELYN:** My bag's got extra gravity. Might help us.
 > **JUSTINE:** With the snake.
-> **MADELIN:** With the snake!
+> **MADELYN:** With the snake!
 > **JUSTINE:** Is it a bag of things, or a bag of gravity.
-> **MADELIN:** (opening it) …It's both, and it's offended you asked.
+> **MADELYN:** (opening it) …It's both, and it's offended you asked.
 > **JUSTINE:** (looking in) Corkscrew, receipt, a second bag.
-> **MADELIN:** The receipt's from Thursday!
+> **MADELYN:** The receipt's from Thursday!
 > **JUSTINE:** It's Tuesday.
-> **MADELIN:** *(delighted)* Yes!
+> **MADELYN:** *(delighted)* Yes!
 > **JUSTINE:** (taking the corkscrew) Fine. Hold the gravity.
 
 ### Sample exchange — with Qing Rao (the register: two quiet people, no competition)

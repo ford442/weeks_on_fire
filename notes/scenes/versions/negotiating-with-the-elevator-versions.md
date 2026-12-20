@@ -97,7 +97,7 @@ inside the car instead of carried in.
   double it in dialogue)*
 - RUBELLA: "It's not refusing. Nothing in a building refuses. It's holding."
 - LILLITH: "What does it want?" / RUBELLA: "Twelve. It's been extremely clear."
-- MADELYN (V.O.): "Dwell is not detention. Detention is a different page."
+- PHYLLIS (V.O.): "Dwell is not detention. Detention is a different page."
 - RUBELLA, on the thirteenth floor in the diagram: *nothing.* Keep the fragment
   unused. If she says anything about it, the beat is gone.
 

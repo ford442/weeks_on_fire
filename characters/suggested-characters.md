@@ -112,9 +112,9 @@ Character concepts ready to adopt, merge, or reject. **The Two** (Vivienne & Lil
 
 ---
 
-### Madelin
+### Madelyn
 
-**🎓 Graduated — full sheet:** [`bible/madelin.md`](bible/madelin.md)
+**🎓 Graduated — full sheet:** [`bible/madelyn.md`](bible/madelyn.md)
 
 **Role:** Manic bag lady energy. Gravity, magnets, and overstuffed tote as plot devices.
 
@@ -156,7 +156,7 @@ Character concepts ready to adopt, merge, or reject. **The Two** (Vivienne & Lil
 
 **Props:** Glowing transparent crystal skull (may pass to Justine on couch shots).
 
-**Episode fit:** Ep3 Monster Mash finale. Natural pairing with Madelin's skull tote — two skull energies, different registers.
+**Episode fit:** Ep3 Monster Mash finale. Natural pairing with Madelyn's skull tote — two skull energies, different registers.
 
 ---
 
@@ -458,8 +458,8 @@ Sheet: [`bible/christina.md`](bible/christina.md). Full "who does not visit" tab
 | **Kenji "Shred" Sato** | He would pitch the ivory shag as a before-and-after. Ultra Screech is the interrupt and it does not interrupt this house. | ❌ Thrown |
 | **The Radio Voice** | There is no radio in the house. If a draft puts the Radio Voice under the aria, the draft is wrong. | ❌ Not on the hill |
 | **The Continuity Voice** | Same: no station on the hill. And **Continuity Voice vs. Radio Voice stays unresolved** — the Christina house is not the place it gets settled. | ❌ Not on the hill |
-| **Madelin** *(Ep3, the tote)* | She would give the house a shipwreck. Out loud. In the atrium. **Not Madelyn** — different person, one letter apart. | ❌ Not on the hill |
-| **Madelyn** *(building, never seen)* | A laminated card on the carved wood, nobody to enforce it. **Not Madelin.** | ❌ Not on the hill |
+| **Madelyn** *(Ep3, the tote)* | She would give the house a shipwreck. Out loud. In the atrium. **Not Phyllis** — different person. | ❌ Not on the hill |
+| **Phyllis** *(building, never seen)* | A laminated card on the carved wood, nobody to enforce it. **Not Madelyn.** | ❌ Not on the hill |
 | **Peggy Babcock** | She would second the motion to leave before anyone made it. Wrong register, right instinct. | ❌ Not on the hill |
 | **Black Cat** | She would sit in the gilt throat and refuse to choose a century. Cute; not this house. | ❌ Not on the hill |
 | **Kestrel Ridge / Riley** | See [`riley-smith.md`](riley-smith.md#at-christinas-door-she-is-not-there). | ❌ Not on the hill |

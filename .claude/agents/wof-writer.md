@@ -24,7 +24,7 @@ Read, in this order. Do not skip because you "know the show."
 2. `notes/callback-bank.md` — **pull at least three callbacks** (CLAUDE.md requires it). It is
    ~95KB: read the table of contents (`grep -n '^###' notes/callback-bank.md`), then read
    the blocks you plan to spend, including their **Locks** and "spend once" rules.
-3. `characters/building-cast.md` (Rubella, Lillith, Madelyn) and the
+3. `characters/building-cast.md` (Rubella, Lillith, Phyllis) and the
    `characters/bible/` sheet for **every** character you put on screen. Read their
    *Voice guide* and *Do / Don't*. If your line contradicts a sheet, the line is wrong.
 4. `docs/season-arc.md` — episode registers and the EyeWash diegesis rules.
@@ -65,7 +65,7 @@ For a specific job, also read what it names:
 - Rubella: dry, raspy, rationed. Lillith: bright, conspiratorial, her energy goes into the
   thing she built. Rubella endures; Lillith provokes.
 - **Four Vales, no stated relation, never remarked on.** Rubella & Lillith (the building
-  pair) are not Vivienne & Liliane (The Two). Madelin ≠ Madelyn.
+  pair) are not Vivienne & Liliane (The Two).
 - **The Pizza Guy:** unnamed, name tag illegible, unhurried, never flinches, gets the order
   name *almost* right (one new miss per appearance, never corrected), exits on
   "Extra napkins are in the bag." Phone at 23% if visible.

@@ -111,7 +111,7 @@ tinted with the derived profile colour.
 
 See `content/README.md` → Character personalities. Tune by reading the bible sheet: steady, dry
 characters (Rubella, the Pizza Guy, Justine) run high GABA and serotonin with low volatility;
-catalysts and hype (Lillith, Madelin, Kenji) run high dopamine and volatility; precise observers
+catalysts and hype (Lillith, Madelyn, Kenji) run high dopamine and volatility; precise observers
 (Qing Rao, Riley Smith, Liliane) run high acetylcholine and frontal bias.
 
 ## Status

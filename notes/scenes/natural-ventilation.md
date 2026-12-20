@@ -387,7 +387,7 @@ Out.)
 5. **The rectangle of rain on the parquet**, nobody moving
 
 **Cast rules:**
-- **Two-hander. Nobody else.** No Madelyn, no memo, no intercom, no Continuity Voice, no Pizza Guy, no Qing, no Riley.
+- **Two-hander. Nobody else.** No Phyllis, no memo, no intercom, no Continuity Voice, no Pizza Guy, no Qing, no Riley.
 - **Lillith accepts the no and never raises it again.** The change is not marked, thanked, or discussed — same mechanism as Rubella's pseudoscience being corrected exactly once.
 - **Neither of them sings on camera.** The vocal is not diegetic; the room echo is a mix decision.
 

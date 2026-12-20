@@ -192,7 +192,7 @@ black lace with flawless, never-smudged mascara and a bright, conspiratorial hal
   is all unnamed animals.
 - Not the 12-A roof, not the laundry room, not the Two's ballroom runway. No chandelier,
   champagne or paddles.
-- The extinguisher is never used. The E X I sign is not fixed. Madelyn is not seen or
+- The extinguisher is never used. The E X I sign is not fixed. Phyllis is not seen or
   heard.
 - Pizza Guy: never named, name tag illegible, unhurried, never looks at the animals, says
   only the order line and the napkin line. The napkins really are in the garment bag.

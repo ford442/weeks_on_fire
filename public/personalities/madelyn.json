@@ -1,11 +1,11 @@
 {
   "$schema": "https://ford442.github.io/weeks_on_fire/schemas/neuro-persona-1.schema.json",
   "schema": "neuro-persona/1",
-  "id": "madelin",
-  "name": "Madelin",
+  "id": "madelyn",
+  "name": "Madelyn",
   "source": {
     "project": "weeks_on_fire",
-    "characterId": "madelin"
+    "characterId": "madelyn"
   },
   "summary": "Manic bag lady: cheerful disaster energy, everything in the tote is relevant, grins during catastrophes. Manic means abundant, not anxious.",
   "promptFragments": {
@@ -44,7 +44,7 @@
   },
   "seed": 1579430419,
   "brainViz": {
-    "name": "Madelin",
+    "name": "Madelyn",
     "color": "#9f8e7d",
     "diffusionRate": 0.1122,
     "decayRate": 0.9467,

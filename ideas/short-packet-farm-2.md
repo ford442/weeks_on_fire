@@ -46,7 +46,7 @@ The first farm's three generate-first packets (`bag-at-chest-height`, `we-will-s
 
 These sound fun. They're killed here so nobody farms them again.
 
-1. **"Now serving: Madelin."** The take-a-number display calls her name and she walks in with the skull tote. **Killed:** it needs a spoken line, brings Ep3 cast into a packet that's about the object, and stands right next to the Madelin/Madelyn naming hazard. The dispenser serves no one.
+1. **"Now serving: Madelyn."** The take-a-number display calls her name and she walks in with the skull tote. **Killed:** it needs a spoken line, brings Ep3 cast into a packet that's about the object, and once stood next to the old Madelin/Madelyn naming hazard. The dispenser serves no one.
 2. **"The queue rope catches the Pizza Guy."** He walks into the switchbacks at his even pace and gets routed forever. **Killed:** he stays off camera in this farm (first farm rule), and it turns a running gag into a crossover.
 3. **"The suggestion box contains a note from Christina's house."** **Killed:** Christina's house is its own world. A slip from there makes the box a portal, and that's a plot.
 4. **"The form orrery grows a sun."** A glowing core appears at the hub and the forms become planets. **Killed:** a new planet means a fourth world and a nebula, which breaks both locks. The hub stays marble.

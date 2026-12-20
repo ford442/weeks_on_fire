@@ -22,8 +22,8 @@ this pass. Callbacks spent are indexed in [`../callback-bank.md`](../callback-ba
 |---|---|---|---|
 | Item Three | Dale, Karen, Brad, Patricia, Gary, Vivienne, Liliane, Pizza Guy | — | any face for the light; anyone frightened (until Dale, E) |
 | Master Control | Oz, Marguerite (doorway, one step in) | **Continuity Voice** (B, E, F ×2, G) | a face for the Voice; a ruling on haunted vs. unscheduled |
-| Car Twelve | Lillith, Rubella | **The Elevator** — floor numbers only, sung or spoken, in tune · **Madelyn** — intercom, Beat D, once | Madelyn's face, silhouette, or shoe; Qing's voice; Riley |
-| Ambient Lighting | Lillith, Rubella, Pizza Guy (D, one pass) | — | Madelyn's voice (she is the memo) |
+| Car Twelve | Lillith, Rubella | **The Elevator** — floor numbers only, sung or spoken, in tune · **Phyllis** — intercom, Beat D, once | Phyllis's face, silhouette, or shoe; Qing's voice; Riley |
+| Ambient Lighting | Lillith, Rubella, Pizza Guy (D, one pass) | — | Phyllis's voice (she is the memo) |
 | Natural Ventilation | **Lillith, Rubella. Nobody else.** | **none** — no intercom, no memo, no Continuity Voice | any third voice, prop-voice, or delivery |
 
 - **The Elevator** says integers and nothing else. — Car Twelve, hard rules; Production Notes, cast rules.
@@ -59,7 +59,7 @@ this pass. Callbacks spent are indexed in [`../callback-bank.md`](../callback-ba
 | Five-pound extinguisher | Rubella | **Ambient Lighting only** | Comes to repairs Lillith sets out to do; full in, full out, never mentioned. Not in Car Twelve (riding), not in 12-A (nothing repaired). | Ambient Lighting A, E; NV hard rules |
 | Alarm button | the car | Car Twelve | In frame, **never mentioned, never pressed** | Car Twelve hard rules |
 | 6BQ5 from the ping-pong table, dish towel, ladder | Lillith | Ambient Lighting | Ladder lives under the sign | Ambient Lighting B, E |
-| Laminated memo | Madelyn (absent) | Ambient Lighting A | Her only form in that scene | Ambient Lighting A |
+| Laminated memo | Phyllis (absent) | Ambient Lighting A | Her only form in that scene | Ambient Lighting A |
 | Two mismatched chairs, two glasses, blackberries | Rubella brought them | Natural Ventilation | Berries move six inches, once. Plaster never swept. | NV A, E |
 
 ## 4. Keeper lines (spend once, as written)
@@ -84,7 +84,7 @@ this pass. Callbacks spent are indexed in [`../callback-bank.md`](../callback-ba
 1. **Car Twelve** → 2. **Ambient Lighting** → 3. **Natural Ventilation** — play order **and** story order, same week. — [`README.md`](README.md) (Building-Cast Set; Promotion Path)
 - Natural Ventilation plays **last**: the no costs something only after two fixes. — NV, Promotion path.
 - **Regulation Powder** is outside the building and outside this block (Episode 2 candidate insert). — [`regulation-powder.md`](regulation-powder.md); README.
-- **Madelyn is never seen**: an intercom in Car Twelve, a memo in Ambient Lighting, absent in 12-A. — README.
+- **Phyllis is never seen**: an intercom in Car Twelve, a memo in Ambient Lighting, absent in 12-A. — README.
 - *Neon Exit Sign*: hum plus Verse 1 only; the chorus belongs to Episode 1. — Ambient Lighting, music rule.
 - Not a wordy episode. **The Long Way Up stays the only one.** — README.
 

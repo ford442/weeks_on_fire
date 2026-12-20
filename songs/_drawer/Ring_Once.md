@@ -54,7 +54,7 @@ allowed here because the *silence* is the drop and the knock is the event). Thir
 the band is **gone**, reversed.
 `end reaction:` Lillith, whispered, "It's early." (spent once; Rubella gets none).
 `do-not:` correct the name; let the Pizza Guy look at any instrument; name the horror; show a
-band that Rubella or Lillith reacts to with fear or surprise; give Madelyn a face.
+band that Rubella or Lillith reacts to with fear or surprise; give Phyllis a face.
 `promote?:` no.
 
 ## Video use map

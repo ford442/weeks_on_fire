@@ -5,7 +5,7 @@
 > **Room note (2026-09-28):** The laundry intercom is **v1 picture**. The current room is the
 > **stage lock (2026-09-12):** small dark stage, one warm spotlight, brass stand mic, audience at
 > tables and chairs in low light, sparse; they sit, they do not clap. Lillith at one back table.
-> Madelyn's clipboard on a dark table, no gavel. Not Lace Waterfall warehouse, not Big City /
+> Phyllis's clipboard on a dark table, no gavel. Not Lace Waterfall warehouse, not Big City /
 > Glamora club, and not the laundry intercom as the only room. **Take B** (stage room,
 > yank timing, ~85–90s) stays an unpromoted picture alt on
 > [`versions/rubella-stand-up-versions.md`](versions/rubella-stand-up-versions.md#take-b--stage--yank-timing-2026-09-28).
@@ -20,9 +20,9 @@
 **Status:** punched v1 · heckle-setup 2026-09-12 · humor pass 2026-10-07  
 **Cast lock:** Grok Imagine building-cast. No real actor names.
 
-**Cast:** RUBELLA (Item Seven, did not sign up), LILLITH (one heckle, off-mic, back row), MADELYN (clipboard silhouette, last chair, no gavel), QING (optional: noodles, wrong-time laugh, no line)
+**Cast:** RUBELLA (Item Seven, did not sign up), LILLITH (one heckle, off-mic, back row), PHYLLIS (clipboard silhouette, last chair, no gavel), QING (optional: noodles, wrong-time laugh, no line)
 
-**Spine:** The designated podium is a laundry-room intercom. Madelyn put her on the list. The audience is folding chairs. Building bureaucracy is the comic engine.
+**Spine:** The designated podium is a laundry-room intercom. Phyllis put her on the list. The audience is folding chairs. Building bureaucracy is the comic engine.
 
 **Emotional notes:** She is not discovering comedy. She is filing a complaint that happens to have a mic. Dry, not rapid-fire. Do not look at Lillith. Chairs creak; they do not clap.
 
@@ -48,7 +48,7 @@ only. World's Okayest Tenant mug, half empty. Contraband detergent
 bottle in reach. Rows of empty folding chairs. They creak. They do
 not clap.
 
-Madelyn is a clipboard silhouette in the last chair. No gavel.
+Phyllis is a clipboard silhouette in the last chair. No gavel.
 
 Rubella sets the mug down like evidence.
 ```
@@ -89,7 +89,7 @@ That's my roommate. I'll file that under lighting.
 
 If the floor is on fire again, I'm charging it for emotional
 damages. I already have the form. The duplicate is dated next
-Thursday. Madelyn sent a memo. "Item Four remains tabled."
+Thursday. Phyllis sent a memo. "Item Four remains tabled."
 The table is on fire.
 
                       (sets the mug down; it is empty)
@@ -97,7 +97,7 @@ The table is on fire.
 That's my time. The chairs can creak. I'm waiting for a dryer that
 does not summon anything.
 
-                      (Madelyn's clipboard ticks a box. No line.)
+                      (Phyllis's clipboard ticks a box. No line.)
 ```
 
 ```
@@ -148,5 +148,5 @@ Shoot **A** (podium lock) and **D** (land) first. Mouths on. Stack silent pictur
 Qing optional on 3 only: noodles, one wrong-time laugh, no line.
 
 **Stage twin:** shoot each of 1–4 again in the stage room (spotlight, brass stand mic, sparse
-tables in the falloff, Lillith at the back table under the pink tube, Madelyn's clipboard on a
+tables in the falloff, Lillith at the back table under the pink tube, Phyllis's clipboard on a
 dark table). Same order, same beats, mouths on; the laundry stills stay as the v1 set.

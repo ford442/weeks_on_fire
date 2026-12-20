@@ -110,7 +110,7 @@ delivery, the signature is spent. Kept here only so nobody re-proposes it.
 ## Fragments (orphan lines, not yet a version)
 
 - LILLITH: "It's rated for a quieter life."
-- RUBELLA: "You laminated is not a verb I can get past."  *(Madelyn, Beat A)*
+- RUBELLA: "You laminated is not a verb I can get past."  *(Phyllis, Beat A)*
 - LILLITH, on the annex guy: "He thinks they're speakers."
 - PIZZA GUY variants — none corrected: "Lilith" *(in the parent)* · "Lilyth" ·
   "Six-C, order for... the sign lady?" *(too aware; shelved)*

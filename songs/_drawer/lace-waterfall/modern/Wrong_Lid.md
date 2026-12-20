@@ -75,7 +75,7 @@ LILLITH: It was already on it.
 
 NOTES:
 
-**Callback:** **"Not in this one."** That's Madelin's bag line, said by someone else about a
+**Callback:** **"Not in this one."** That's Madelyn's bag line, said by someone else about a
 different container (a portable form from the bank). Rubella goes through three cupboards
 with it.
 

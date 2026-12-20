@@ -130,7 +130,7 @@ Paste on [#22](https://github.com/ford442/weeks_on_fire/issues/22). Picture and 
 live here. **Do not dump on #42.**
 
 Not a musical. Not Ultra Screech. Not Lace Waterfall stage. Not Big City club. Rubella is
-already doing stand-up in the bios; this is Item Seven, Resident Comments, and Madelyn put
+already doing stand-up in the bios; this is Item Seven, Resident Comments, and Phyllis put
 her name on the list. The audience is folding chairs. They creak. They do not clap.
 
 Locked lines kept, punched to ~70s at her pace:

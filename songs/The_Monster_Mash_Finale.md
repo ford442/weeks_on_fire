@@ -15,7 +15,7 @@ STYLE:
 Halloween novelty-rock cover of Bobby "Boris" Pickett's "The Monster Mash" (~2:30–3:00 total). Rubella lead vocal — theatrical, slightly camp, spooky cabaret energy without losing the original's deadpan Boris Karloff-adjacent charm. Mid-tempo (~138 BPM). Vintage 1962 go-go beat updated with subtle modern sheen: brushed snare, walking bass, Farfisa-style organ stabs, twangy guitar on accents, light reverb on vocals. Crowd chant layer on cold open ("Sing us out!"). Party ambience bleed optional under choruses — distant lawn chaos, not overpowering.
 
 Key elements:
-- Cold open dialog (Lillith, Madelin, crowd + jack-o'-lantern chant) before music kicks
+- Cold open dialog (Lillith, Madelyn, crowd + jack-o'-lantern chant) before music kicks
 - Full original lyrics through all verses and choruses — Rubella voice throughout
 - Verse 2 plays under parallel bedroom heist (song continues, no ducking)
 - Brief glitch/static dip on hologram reveal bridge (~2:10) then resume
@@ -118,7 +118,7 @@ Licensing: "Monster Mash" © Pickett & Capizzi — confirm cover rights before d
 
 ## Minimax Music 3.0 — paste blocks
 
-Copy **STYLE** into the style prompt field, then paste **LYRICS** below it. Cold-open dialog (Lillith / Madelin / jack-o'-lantern chant) is on-screen only in the video — the `[Intro]` crowd chant is optional; trim if the model sings it too prominently.
+Copy **STYLE** into the style prompt field, then paste **LYRICS** below it. Cold-open dialog (Lillith / Madelyn / jack-o'-lantern chant) is on-screen only in the video — the `[Intro]` crowd chant is optional; trim if the model sings it too prominently.
 
 ### STYLE (Music 3.0)
 

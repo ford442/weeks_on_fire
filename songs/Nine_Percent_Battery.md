@@ -69,7 +69,7 @@ You just keep the appointment
 [Bridge — half-time, floor tom only]
 Everyone in Unit 4B says the sound is haunted
 Everyone in Unit 6 says it's the pipes
-Madelyn issued a notice about "recurring tones"
+Phyllis issued a notice about "recurring tones"
 Nobody said it was dying
 Nobody said it was doing its job
 

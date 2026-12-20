@@ -42,7 +42,7 @@ This pass mints **no** cutaway id, **no** Suggestions id, **no** `content/` file
 | 11 | joke / laundry | `laundry-coin-return` | quarter returned and held at chest height | no | #22 note |
 | 12 | joke / intercom | `intercom-yawn` | buzz, one Rubella yawn, click | no | #22 note |
 | 13 | joke commercial | `chest-height-delivery-academy` | Pizza Guy, bag through three doorways at one height | no | #22 note |
-| 14 | joke commercial | `neutral-zone-laundry-minutes` | Madelyn laminate + dryer dial, 40 → 39 | no | #22 note |
+| 14 | joke commercial | `neutral-zone-laundry-minutes` | Phyllis laminate + dryer dial, 40 → 39 | no | #22 note |
 | 15 | joke commercial | `elevator-inspection-notice` | certificate dated next year; "inspected, not approved, inspected" | no | #22 note |
 | 16 | joke commercial | `decorative-accent-removal` | Lillith peels one purple LED strip in one pull (20s, not #19) | no | #22 note |
 | 17 | ladies' house / laundry | `intercom-vs-laundry-music` | chime vs dryer; Rubella turns it down one notch | no | #22 note |
@@ -64,7 +64,7 @@ This pass mints **no** cutaway id, **no** Suggestions id, **no** `content/` file
 8. HOA meeting in the laundry — that is #19; house cards are 20–40s micros.
 
 Also declined from the commercial menu: *Crystal Skull Continuity Polish* (Qing never gets
-a sting; the skull stays in Ep3) and *Intercom Courtesy Course* (Madelyn narrating the
+a sting; the skull stays in Ep3) and *Intercom Courtesy Course* (Phyllis narrating the
 building; she gets one laminate spot instead).
 
 ## Rules enforced
@@ -72,7 +72,7 @@ building; she gets one laminate spot instead).
 - Worlds do not mix. Every card names one world; none uses night-lot (Roley's), Christina
   hill, Annex, HSV table, Night Grove, Glamora, or the Lightning warehouse.
 - Max 3 bodies in any house card. Qing identifies and leaves. Pizza Guy arrives and does
-  not ask. Madelyn is voice + laminate. Kenji, Riley absent. Christina = postcard.
+  not ask. Phyllis is voice + laminate. Kenji, Riley absent. Christina = postcard.
 - One echo per joke. Echoes used: the Riley line (on paper), chest height, the yawn. The
   planet line enters via card 7 as an off-hub echo.
 - Song sketches keep the 8-key `songs/` frontmatter at the top so a promote is a copy,

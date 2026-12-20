@@ -135,7 +135,7 @@ Chain the clips: the last frame of each is the start still of the next. Mute all
 - **Decorative accent / the purple light:** the orange cone in front of the purple glow on Juniper gets a crown, like any other seasonal décor. Nobody names the light.
 - **Brad's bin is the wrong blue:** three bins in three blues each get a crown, in the background only. It is not resolved.
 - **EyeWash is always on somewhere in frame:** the clubhouse CRT on its AV cart. Nobody looks at it.
-- **Locks respected:** Karen never seated when she speaks (she never speaks), never raises her voice, keeps the clipboard (never the ledger). Dale always seated, never first to react. Brad never called Bradley (nobody says anything). Madelyn is not in the HOA clubhouse. No Riley, no cat indoors.
+- **Locks respected:** Karen never seated when she speaks (she never speaks), never raises her voice, keeps the clipboard (never the ledger). Dale always seated, never first to react. Brad never called Bradley (nobody says anything). Phyllis is not in the HOA clubhouse. No Riley, no cat indoors.
 - Dedupe: *Flying South* is the other HOA Christmas song: outside on the lawns, plastic reindeer flying away, Karen putting out cones. This one is indoors, nothing leaves, and things fall *onto* the street instead of off it. No Christmas crackers or paper crowns elsewhere in `songs/`; the drawer's *Good King Wenceslas* gives Lillith a paper cracker crown as a costume, and the wrapping-paper idea bans paper crowns from its own picture. Here the crowns are the drop.
 - Lyrics are original and MiniMax-safe: sung words and official section tags only. No carol is quoted.
 

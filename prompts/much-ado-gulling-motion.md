@@ -13,7 +13,7 @@ Not a cutaway. This file does not end in `-segments.md`, so it is not on the cat
 
 ## Costume call
 
-The shooting script's paste blocks replace the lace with full period gowns and a structured bodice. The Vale sheets say **no corset, no century costume**. These prompts use the costume companion's fix, the same one *Double, Double* uses for the witch robes: the garden gown goes **over** the modern black lace. Lace shows at the throat and the wrists. The bodice is loose, high-waisted and unboned. Lillith's safety glasses stay pushed up and are never used. Everything else follows the shooting script: wooden pole, no reel, no hook; Margaret a waiting-gentlewoman with no apron; Madelyn in sage with the skull tote; sun from camera-left; mouths off.
+The shooting script's paste blocks replace the lace with full period gowns and a structured bodice. The Vale sheets say **no corset, no century costume**. These prompts use the costume companion's fix, the same one *Double, Double* uses for the witch robes: the garden gown goes **over** the modern black lace. Lace shows at the throat and the wrists. The bodice is loose, high-waisted and unboned. Lillith's safety glasses stay pushed up and are never used. The looks follow the production bible: Rubella's hair down under a thin gold circlet; Madelyn in warm mustard and rust with a green scarf and the skull tote; Margaret a waiting-gentlewoman with no apron. Everything else follows the shooting script: wooden pole, no reel, no hook; sun from camera-left; mouths off.
 
 ## How to generate
 
@@ -31,11 +31,11 @@ Repeat these inside every prompt that needs them. The fences below already conta
 
 **[SET]** `a late-16th-century Messina villa garden, pale limestone loggia soft in the background, a straight pale-cream gravel walk, low clipped boxwood parterres, slender Italian cypresses, lemon trees in terracotta pots, a dense honeysuckle arbor on the left of the walk, a distant carved white marble fountain, warm late-afternoon sun from camera-left, long soft shadows`
 
-**[RUBELLA]** `Rubella as Hero, a glamorous exhausted woman with long dark hair worn down, blood-red lipstick, expression of patient resignation, lids slightly low, mouth closed, a muted ivory-cream silk damask garden gown with a loose unboned high waist worn over a modern black lace long-sleeve evening dress, the black lace one stop darker than Lillith's and showing at the throat and the wrists, black heels, a glossy clear-laminated cue card held up at mouth height so the mouth is covered`
+**[RUBELLA]** `Rubella as Hero, a glamorous exhausted woman with long dark hair worn down under a thin gold circlet, blood-red lipstick, expression of patient resignation, lids slightly low, mouth closed, a muted ivory-cream silk damask garden gown with a loose unboned high waist worn over a modern black lace long-sleeve evening dress, the black lace one stop darker than Lillith's and showing at the throat and the wrists, black heels, a glossy clear-laminated cue card held up at mouth height so the mouth is covered`
 
 **[LILLITH]** `Lillith as Ursula, a glamorous woman with long dark hair worn down, flawless never-smudged mascara, a bright conspiratorial half-smile, safety glasses pushed up into her hair and never used, mouth closed, a muted sage linen garden gown with a loose unboned high waist worn over a modern black lace dress one stop lighter than Rubella's, black lace showing at the throat and the cuffs, black heels, a slender tapered wooden fishing pole with a fine horsehair line and a small cork float, no reel, no hook`
 
-**[MADELYN]** `Madelyn as Beatrice, a cheerful woman with hair doing whatever it is doing, a wide genuine fixed grin, mouth closed, a soft sage-green silk velvet garden gown, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder, the tote never set down and never opened toward the camera`
+**[MADELYN]** `Madelyn as Beatrice, a cheerful woman with hair doing whatever it is doing, a wide genuine fixed grin, mouth closed, a layered, slightly mismatched garden gown in warm muted mustard and rust with a green scarf, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder, the tote never set down and never opened toward the camera`
 
 **[YOUNG RUBELLA]** `young Rubella as Margaret, a young woman with long dark hair in a neat low plait under a white linen cap, the same flat bored face as adult Rubella, mouth closed, a waiting-gentlewoman's muted sage linen bodice over a pale cream pleated skirt, black lace at the collar, no apron`
 
@@ -54,6 +54,7 @@ Reroll when any of these happen. Paste the matching line onto the end and run it
 - A face reacts, smiles wider, or turns toward the bush → `faces stay exactly as they started, nobody turns toward the bush`
 - Rubella's mouth is visible or moving → `the laminated card covers her mouth, mouth closed behind it`
 - The lace disappears, or a corset appears → `black lace visible at the throat and the wrists, loose unboned high waist, no corset`
+- Madelyn's gown comes back sage, green or velvet → `a layered garden gown in warm muted mustard and rust with a green scarf`
 - The tote leaves her shoulder, or we see inside it → `the beige skull tote stays on her shoulder, we never see inside the bag`
 - The bush slides across open gravel, or the pot lifts → `the pot stays on the gravel at the hedge line, it never lifts, it never crosses the open walk`
 - Lillith puts the glasses on, or the line has a hook or a reel → `safety glasses stay pushed up in her hair, cork float only, no hook, no reel`
@@ -68,7 +69,7 @@ Grey studio, 9:16. Lock these before any garden shot. No video.
 **R1 · Rubella**
 
 ```
-Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even light. Rubella as Hero, a glamorous exhausted woman with long dark hair worn down, blood-red lipstick, expression of patient resignation, lids slightly low, mouth closed, a muted ivory-cream silk damask garden gown with a loose unboned high waist worn over a modern black lace long-sleeve evening dress, the black lace showing at the throat and the wrists, black heels, a glossy clear-laminated cue card held up at mouth height so the mouth is covered. Standing straight, facing camera, card blank. No corset, no logos, no set.
+Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even light. Rubella as Hero, a glamorous exhausted woman with long dark hair worn down under a thin gold circlet, blood-red lipstick, expression of patient resignation, lids slightly low, mouth closed, a muted ivory-cream silk damask garden gown with a loose unboned high waist worn over a modern black lace long-sleeve evening dress, the black lace showing at the throat and the wrists, black heels, a glossy clear-laminated cue card held up at mouth height so the mouth is covered. Standing straight, facing camera, card blank. No corset, no logos, no set.
 ```
 
 **R2 · Lillith**
@@ -80,7 +81,7 @@ Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even 
 **R3 · Madelyn**
 
 ```
-Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even light. Madelyn as Beatrice, a cheerful woman with hair doing whatever it is doing, a wide genuine fixed grin, mouth closed, a soft sage-green silk velvet garden gown, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder. Standing straight, facing camera, one hand resting on the tote strap. The tote is not open. No logos, no set.
+Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even light. Madelyn as Beatrice, a cheerful woman with hair doing whatever it is doing, a wide genuine fixed grin, mouth closed, a layered, slightly mismatched garden gown in warm muted mustard and rust with a green scarf, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder. Standing straight, facing camera, one hand resting on the tote strap. The tote is not open. No logos, no set.
 ```
 
 **R4 · young Rubella**
@@ -144,7 +145,7 @@ Photoreal cinematic film still, 16:9. The steam is gone. A late-16th-century Mes
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, medium wide, eye level, 35mm. Rubella as Hero, a glamorous exhausted woman with long dark hair worn down, blood-red lipstick, expression of patient resignation, lids slightly low, mouth closed, a muted ivory-cream silk damask garden gown with a loose unboned high waist worn over a modern black lace long-sleeve evening dress, the black lace showing at the throat and the wrists, black heels, a glossy clear-laminated cue card held up at mouth height so the mouth is covered. Beside her, facing her, young Rubella as Margaret, a young woman with long dark hair in a neat low plait under a white linen cap, the same flat bored face as adult Rubella, mouth closed, a waiting-gentlewoman's muted sage linen bodice over a pale cream pleated skirt, black lace at the collar, no apron. They stand on a pale-cream gravel walk. Arched limestone loggia steps behind them. Warm late-afternoon sun from camera-left, long soft shadows, honeysuckle arbor at frame left, lemon pots at frame right. Shallow depth of field. Mouths closed. No corset, no logos, no words on the card.
+Photoreal cinematic film still, 16:9, medium wide, eye level, 35mm. Rubella as Hero, a glamorous exhausted woman with long dark hair worn down under a thin gold circlet, blood-red lipstick, expression of patient resignation, lids slightly low, mouth closed, a muted ivory-cream silk damask garden gown with a loose unboned high waist worn over a modern black lace long-sleeve evening dress, the black lace showing at the throat and the wrists, black heels, a glossy clear-laminated cue card held up at mouth height so the mouth is covered. Beside her, facing her, young Rubella as Margaret, a young woman with long dark hair in a neat low plait under a white linen cap, the same flat bored face as adult Rubella, mouth closed, a waiting-gentlewoman's muted sage linen bodice over a pale cream pleated skirt, black lace at the collar, no apron. They stand on a pale-cream gravel walk. Arched limestone loggia steps behind them. Warm late-afternoon sun from camera-left, long soft shadows, honeysuckle arbor at frame left, lemon pots at frame right. Shallow depth of field. Mouths closed. No corset, no logos, no words on the card.
 ```
 
 **Video**
@@ -167,7 +168,7 @@ Photoreal cinematic film still, 16:9, the same medium wide. Rubella has not move
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, two-shot, eye level, 40mm. Rubella as Hero, glamorous exhausted woman, long dark hair worn down, blood-red lipstick, patient resignation, mouth closed, ivory-cream silk damask gown loose and unboned over a black lace long-sleeve dress, lace at the throat and wrists, black heels, holding a glossy laminated card out toward Lillith. The card shows a simple top-down stick diagram: a straight walk, an arbor, and one little round bush. No words. Lillith as Ursula, glamorous woman, long dark hair worn down, flawless mascara, conspiratorial half-smile, safety glasses pushed up in her hair, mouth closed, sage linen gown loose and unboned over a black lace dress one stop lighter, lace at the throat and cuffs, black heels, wooden fishing pole with a cork float, no reel, no hook. They stand side by side on the gravel walk. Honeysuckle arbor left, lemon pots right, sun from camera-left, long soft shadows. Shallow depth of field. Nobody looks at the camera. No corset, no logos.
+Photoreal cinematic film still, 16:9, two-shot, eye level, 40mm. Rubella as Hero, glamorous exhausted woman, long dark hair worn down under a thin gold circlet, blood-red lipstick, patient resignation, mouth closed, ivory-cream silk damask gown loose and unboned over a black lace long-sleeve dress, lace at the throat and wrists, black heels, holding a glossy laminated card out toward Lillith. The card shows a simple top-down stick diagram: a straight walk, an arbor, and one little round bush. No words. Lillith as Ursula, glamorous woman, long dark hair worn down, flawless mascara, conspiratorial half-smile, safety glasses pushed up in her hair, mouth closed, sage linen gown loose and unboned over a black lace dress one stop lighter, lace at the throat and cuffs, black heels, wooden fishing pole with a cork float, no reel, no hook. They stand side by side on the gravel walk. Honeysuckle arbor left, lemon pots right, sun from camera-left, long soft shadows. Shallow depth of field. Nobody looks at the camera. No corset, no logos.
 ```
 
 **Video**
@@ -190,7 +191,7 @@ Photoreal cinematic film still, 16:9, the same two-shot a little further along t
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, deep-focus wide, 28mm. In the soft foreground, facing camera and not looking back: Rubella as Hero, exhausted, blood-red lipstick, ivory-cream damask gown over black lace, card at mouth height; and Lillith as Ursula, mascara, half-smile, safety glasses pushed up, sage linen gown over black lace, wooden pole with a cork float. Far behind them at the hedge edge, Madelyn as Beatrice, cheerful, hair doing whatever it is doing, wide genuine fixed grin, mouth closed, sage-green silk velvet gown, an enormous beige canvas tote with a moulded 3D skull on her shoulder, crouched low as if about to run. A late-16th-century Messina garden, honeysuckle arbor to the left, gravel walk, sun from camera-left. She has not dived yet. Mouths closed. No corset, no logos.
+Photoreal cinematic film still, 16:9, deep-focus wide, 28mm. In the soft foreground, facing camera and not looking back: Rubella as Hero, exhausted, thin gold circlet, blood-red lipstick, ivory-cream damask gown over black lace, card at mouth height; and Lillith as Ursula, mascara, half-smile, safety glasses pushed up, sage linen gown over black lace, wooden pole with a cork float. Far behind them at the hedge edge, Madelyn as Beatrice, cheerful, hair doing whatever it is doing, wide genuine fixed grin, mouth closed, mustard-and-rust gown with a green scarf, an enormous beige canvas tote with a moulded 3D skull on her shoulder, crouched low as if about to run. A late-16th-century Messina garden, honeysuckle arbor to the left, gravel walk, sun from camera-left. She has not dived yet. Mouths closed. No corset, no logos.
 ```
 
 **Video**
@@ -259,7 +260,7 @@ Photoreal cinematic film still, 16:9, same locked frame. Lillith's head is turne
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, medium on Rubella, 65mm, shallow depth of field. Rubella as Hero, exhausted, blood-red lipstick, ivory-cream damask over black lace, lace at throat and wrists, card held at mouth height, blank side out, mouth covered. Behind her, soft, the topiary is about five metres off at the hedge, skull corner just readable in the blur. Lemon pots, sun from camera-left catching her pearls and the laminate edge. A grease pencil is in her other hand, not yet used. Mouth closed. No corset, no logos, no words.
+Photoreal cinematic film still, 16:9, medium on Rubella, 65mm, shallow depth of field. Rubella as Hero, exhausted, thin gold circlet, blood-red lipstick, ivory-cream damask over black lace, lace at throat and wrists, card held at mouth height, blank side out, mouth covered. Behind her, soft, the topiary is about five metres off at the hedge, skull corner just readable in the blur. Lemon pots, sun from camera-left catching her pearls and the laminate edge. A grease pencil is in her other hand, not yet used. Mouth closed. No corset, no logos, no words.
 ```
 
 **Video**
@@ -428,7 +429,7 @@ Photoreal cinematic film still, 16:9, wide to medium, 35mm. An empty pale-cream 
 **Video**
 
 ```
-10-second clip, image to video, static camera, no cut. The walk stays empty for about four seconds. Then Madelyn rises straight up out of the topiary: sage-green velvet gown, hair doing whatever it is doing with leaves and honeysuckle petals caught in it, wide genuine fixed grin, mouth closed, the enormous beige skull tote already on her shoulder. She does not look surprised. Two boxwood leaves drift down and settle on her shoulder. The pot stays upright. Photoreal, sun from camera-left. No logos.
+10-second clip, image to video, static camera, no cut. The walk stays empty for about four seconds. Then Madelyn rises straight up out of the topiary: mustard-and-rust gown with a green scarf, hair doing whatever it is doing with leaves and honeysuckle petals caught in it, wide genuine fixed grin, mouth closed, the enormous beige skull tote already on her shoulder. She does not look surprised. Two boxwood leaves drift down and settle on her shoulder. The pot stays upright. Photoreal, sun from camera-left. No logos.
 ```
 
 **Last still**
@@ -446,7 +447,7 @@ Photoreal cinematic film still, 16:9, medium. Madelyn stands up out of the topia
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, medium close-up, 65mm, locked. Madelyn as Beatrice stands beside the topiary, sage velvet, leaves in her hair, wide genuine fixed grin, mouth closed, beige skull tote on her shoulder, one hand not yet on the pot. Golden backlight from camera-left. The garden behind her is cream, sage, limestone and evergreen. No petals yet. No logos.
+Photoreal cinematic film still, 16:9, medium close-up, 65mm, locked. Madelyn as Beatrice stands beside the topiary, mustard-and-rust gown and green scarf, leaves in her hair, wide genuine fixed grin, mouth closed, beige skull tote on her shoulder, one hand not yet on the pot. Golden backlight from camera-left. The garden behind her is cream, sage, limestone and evergreen. No petals yet. No logos.
 ```
 
 **Video**
@@ -470,7 +471,7 @@ Short version: hold the last four seconds and cut to black in the edit at 2:36. 
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, medium, 50mm. Madelyn faces camera, sage velvet, leaves in her hair, wide genuine fixed grin, mouth closed. A few crimson and blush petals still drift. Her right arm is inside the beige skull tote up to the elbow. The bag's opening faces her body, not the lens, so the inside is hidden. The tote hangs from her shoulder. Garden soft behind, sun from camera-left. No logos.
+Photoreal cinematic film still, 16:9, medium, 50mm. Madelyn faces camera, mustard-and-rust gown and green scarf, leaves in her hair, wide genuine fixed grin, mouth closed. A few crimson and blush petals still drift. Her right arm is inside the beige skull tote up to the elbow. The bag's opening faces her body, not the lens, so the inside is hidden. The tote hangs from her shoulder. Garden soft behind, sun from camera-left. No logos.
 ```
 
 **Video**

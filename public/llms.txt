@@ -30,6 +30,7 @@ Weeks on Fire is a personal cinematic experiment combining:
 - Characters (https://ford442.github.io/weeks_on_fire/show/characters/) — Recurring cast and lawn-ensemble roles — including Qing Rao (清饶), the crystal-skull keeper on the Episode 03 Monster Mash lawn.
 - Episodes (https://ford442.github.io/weeks_on_fire/show/episodes/) — Loglines, status, and in-app synopses for every episode — read-only home for scripts and scene breakdowns. Timeline stays the editor.
 - Search (https://ford442.github.io/weeks_on_fire/show/search/) — Search every catalog at once — songs, cutaways, scenes, stills, episodes, characters, cartoons, 3D sequences and crew — by title, tag, summary or character name. Deep-linkable: /show/search?q=<terms>.
+- Map (https://ford442.github.io/weeks_on_fire/show/map/) — The whole catalog graph as one picture — songs, cutaways, scenes, stills, episodes, characters, cartoons and 3D sequences as discs (colour = kind, ring = production status, size = links), joined by their links. Filter by kind, status or episode, search, scrub the timeline of added dates, or read it as a list (/show/map?view=list).
 - Crew (https://ford442.github.io/weeks_on_fire/show/crew/) — Meet the fictional writer, producer, director, and crew behind Weeks on Fire — bios, quotes, and series credits.
 
 ### Search and catalog graph

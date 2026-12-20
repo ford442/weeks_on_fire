@@ -623,6 +623,11 @@ cartoon, cutaway and sequence pages show the result as an **Appears in** / **Lin
   segments name them), not for a passing mention. Lists may not repeat an id and are never `[]`.
 - The `sceneId` keys in `src/data/sceneDialogVersions.ts` must be cutaway ids.
 
+**Map.** `npm run codegen` also lays the graph out (`src/data/generated/catalog-map.ts`) for the
+catalog map at `/show/map`: discs coloured by kind, ringed by status, sized by links, with unlinked
+records on the outer "bench". The layout is deterministic and checked by `codegen:check`; see
+`docs/catalog-map.md`.
+
 **Search.** `npm run codegen` also writes `src/data/generated/search-index.ts`: one slim document
 per record (title, subtitle, tags, summary clipped to 360 characters, linked character names, route)
 — no lyrics, style prompts or Grok prompts. The header search (`/`, Ctrl/⌘-K) and

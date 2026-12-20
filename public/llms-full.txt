@@ -34,7 +34,8 @@ The hub is a single-page app. Views are toggled in-app:
 11. **Characters** (Character Bible) — Recurring cast and lawn-ensemble roles — including Qing Rao (清饶), the crystal-skull keeper on the Episode 03 Monster Mash lawn.
 12. **Episodes** (Episode Bible) — Loglines, status, and in-app synopses for every episode — read-only home for scripts and scene breakdowns. Timeline stays the editor.
 13. **Search** (Hub search) — Search every catalog at once — songs, cutaways, scenes, stills, episodes, characters, cartoons, 3D sequences and crew — by title, tag, summary or character name. Deep-linkable: /show/search?q=<terms>.
-14. **Crew** (Bios & credits) — Meet the fictional writer, producer, director, and crew behind Weeks on Fire — bios, quotes, and series credits.
+14. **Map** (Catalog map) — The whole catalog graph as one picture — songs, cutaways, scenes, stills, episodes, characters, cartoons and 3D sequences as discs (colour = kind, ring = production status, size = links), joined by their links. Filter by kind, status or episode, search, scrub the timeline of added dates, or read it as a list (/show/map?view=list).
+15. **Crew** (Bios & credits) — Meet the fictional writer, producer, director, and crew behind Weeks on Fire — bios, quotes, and series credits.
 
 Crawlers that do not execute JavaScript still receive a content-rich HTML shell (title, description, Open Graph, JSON-LD `TVSeries`, and static lists of scenes/songs/episodes inside `#root`).
 

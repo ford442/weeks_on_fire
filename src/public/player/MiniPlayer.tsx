@@ -335,7 +335,7 @@ function ExpandedView({
             Up next
           </h3>
           {upNext.length === 0 ? (
-            <p className="text-sm text-zinc-500">
+            <p className="text-sm text-zinc-400">
               {queue?.repeat === 'one' ? 'Repeating this track.' : 'End of the queue.'}
             </p>
           ) : (
@@ -351,7 +351,7 @@ function ExpandedView({
                       className="flex w-full items-center justify-between gap-3 px-3 py-2 text-left text-sm hover:bg-zinc-900/70 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-fuchsia-300"
                     >
                       <span className="min-w-0 truncate text-zinc-200">{item.title}</span>
-                      <span className="shrink-0 text-xs tabular-nums text-zinc-500">
+                      <span className="shrink-0 text-xs tabular-nums text-zinc-400">
                         {item.duration ? formatTimecode(item.duration) : ''}
                       </span>
                     </button>

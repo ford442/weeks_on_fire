@@ -266,7 +266,7 @@ function TrackList({
                   </span>
                 </span>
                 {song.durationSec ? (
-                  <span className="text-xs tabular-nums text-zinc-500">
+                  <span className="text-xs tabular-nums text-zinc-400">
                     {formatTimecode(song.durationSec)}
                   </span>
                 ) : null}

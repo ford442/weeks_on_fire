@@ -38,7 +38,8 @@
     />
     <meta name="twitter:image" content="https://ford442.github.io/weeks_on_fire/og-image.webp" />
 
-    <!-- JSON-LD: CreativeWork / TVSeries -->
+    <!-- JSON-LD: TVSeries, generated from content/episodes.json and songs/ -->
+    <!-- codegen:front-page:jsonld:start (do not edit; npm run codegen) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -48,7 +49,12 @@
         "description": "A short-film series blending musical cutaways (Minimax Music) with AI-generated visuals (Grok Imagine / xAI). Open production hub with scene prompts, screenplays, and a visual archive.",
         "url": "https://ford442.github.io/weeks_on_fire/",
         "image": "https://ford442.github.io/weeks_on_fire/og-image.webp",
-        "genre": ["Short film", "Science fiction", "Musical", "Experimental"],
+        "genre": [
+          "Short film",
+          "Science fiction",
+          "Musical",
+          "Experimental"
+        ],
         "inLanguage": "en",
         "isAccessibleForFree": true,
         "creator": {
@@ -63,35 +69,47 @@
         "sameAs": [
           "https://github.com/ford442/weeks_on_fire"
         ],
+        "numberOfEpisodes": 5,
         "hasPart": [
           {
             "@type": "TVEpisode",
-            "name": "Episode 1",
+            "name": "The Burning Town",
             "episodeNumber": 1,
-            "url": "https://github.com/ford442/weeks_on_fire/blob/main/episodes/episode-01/synopsis.md"
+            "description": "House of mirrors, burning town, corset and ping-pong. The Two are bored and want more fire. Lives get swapped; mascara must not smudge.",
+            "url": "https://ford442.github.io/weeks_on_fire/show/episodes/01/"
           },
           {
             "@type": "TVEpisode",
             "name": "Episode 2",
             "episodeNumber": 2,
-            "url": "https://github.com/ford442/weeks_on_fire/blob/main/episodes/episode-02/synopsis.md"
+            "description": "Dashboard glow, Radio Voice in the static, wildflowers, a factory skull, the caffeinated melon. Studio Huddle seeds the HOA weather system.",
+            "url": "https://ford442.github.io/weeks_on_fire/show/episodes/02/"
           },
           {
             "@type": "TVEpisode",
-            "name": "Episode 3 — Laser Snakes",
+            "name": "Laser Serpent Skirmish",
             "episodeNumber": 3,
-            "description": "A curious black cat triggers a laser battle between glowing serpents and an animated skeleton — until a pizza delivery guy shows up.",
-            "url": "https://github.com/ford442/weeks_on_fire/blob/main/episodes/episode-03/synopsis.md"
+            "description": "A curious black cat triggers a laser battle between glowing serpents and an animated skeleton — until a completely unfazed pizza delivery guy shows up and the camera pulls back to reveal the true scale of the madness.",
+            "url": "https://ford442.github.io/weeks_on_fire/show/episodes/03/"
+          },
+          {
+            "@type": "TVEpisode",
+            "name": "Episode 4",
+            "episodeNumber": 4,
+            "description": "The morning after the portal, the HOA reclassifies cosmic horror as seasonal décor.",
+            "url": "https://ford442.github.io/weeks_on_fire/show/episodes/04/"
+          },
+          {
+            "@type": "TVEpisode",
+            "name": "The Long Way Up",
+            "episodeNumber": 5,
+            "description": "The Long Way Up + No Other Human Sounds. Riley Smith. One wordy episode per season. Score withheld until the saddle. The EyeWash transmitter stays offscreen.",
+            "url": "https://ford442.github.io/weeks_on_fire/show/episodes/05/"
           }
-        ],
-        "associatedMedia": {
-          "@type": "CreativeWork",
-          "name": "Weeks on Fire Visual Archive",
-          "description": "Grok Imagine stills, prompt variations, and Minimax soundtrack catalog.",
-          "url": "https://ford442.github.io/weeks_on_fire/"
-        }
+        ]
       }
     </script>
+    <!-- codegen:front-page:jsonld:end (do not edit; npm run codegen) -->
   </head>
   <body>
     <!--
@@ -99,6 +117,7 @@
       React replaces this tree on client mount.
     -->
     <div id="root">
+      <!-- codegen:front-page:body:start (do not edit; npm run codegen) -->
       <header>
         <h1>Weeks on Fire</h1>
         <p>
@@ -107,12 +126,13 @@
         </p>
         <nav aria-label="Site sections">
           <ul>
-            <li>Visual Archive (gallery)</li>
-            <li>Production Timeline</li>
-            <li>Songs (Minimax catalog)</li>
-            <li>Cartoon Ideas (agent parking lot)</li>
-            <li>3D Sequences (in-hub WebGL players)</li>
-            <li>Crew</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/">Listen</a></li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/">Production hub</a></li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/episodes/">Episodes</a></li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/songs/">Songs</a></li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/archive/">Visual Archive</a></li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/sequences/">3D Sequences</a></li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/crew/">Crew</a></li>
           </ul>
         </nav>
       </header>
@@ -126,81 +146,166 @@
             Grok Imagine (xAI). This site is the live production hub: visual
             archive, soundtrack browser, scene timeline, and crew notes.
           </p>
-          <p>
-            Source repository:
-            <a href="https://github.com/ford442/weeks_on_fire"
-              >github.com/ford442/weeks_on_fire</a
-            >
-          </p>
         </section>
 
-        <section aria-labelledby="gallery-heading">
-          <h2 id="gallery-heading">Visual Archive — featured scenes</h2>
+        <section aria-labelledby="episodes-heading">
+          <h2 id="episodes-heading">Episodes (5)</h2>
           <ul>
-            <li>
-              <strong>Laser Serpent Awakening</strong> (Episode 03) — Night
-              desert, glowing laser serpent rising from dunes; Minimax Halloween
-              Snake Battle cue.
-            </li>
-            <li>
-              <strong>Rubella Signal</strong> (Episode 03) — Defiant character
-              under red scanner light; haunted synth cutaway.
-            </li>
-            <li>
-              <strong>Snake Battle Canyon</strong> (Episode 03) — Canyon battle
-              with laser snakes; dark trap build.
-            </li>
-            <li>
-              <strong>Static Altar</strong> (Episode 03) — Broadcast-equipment
-              altar in the desert; Les Ondes Courtes shortwave swell.
-            </li>
-            <li>
-              <strong>Fireline Exit</strong> (Episode 03) — Dawn walkout along a
-              fireline; Whatever Lets Us Be final refrain.
-            </li>
-            <li>
-              <strong>The Two</strong> (Character Archive) — Recurring lead
-              reference portraits for prompt continuity.
-            </li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/episodes/01/">Episode 1: The Burning Town</a> — House of mirrors, burning town, corset and ping-pong. The Two are bored and want more fire. Lives get swapped; mascara must not smudge.</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/episodes/02/">Episode 2: Episode 2</a> — Dashboard glow, Radio Voice in the static, wildflowers, a factory skull, the caffeinated melon. Studio Huddle seeds the HOA weather system.</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/episodes/03/">Episode 3: Laser Serpent Skirmish</a> — A curious black cat triggers a laser battle between glowing serpents and an animated skeleton — until a completely unfazed pizza delivery guy shows up and the camera pulls back to reveal the true scale of the madness.</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/episodes/04/">Episode 4: Episode 4</a> — The morning after the portal, the HOA reclassifies cosmic horror as seasonal décor.</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/show/episodes/05/">Episode 5: The Long Way Up</a> — The Long Way Up + No Other Human Sounds. Riley Smith. One wordy episode per season. Score withheld until the saddle. The EyeWash transmitter stays offscreen.</li>
           </ul>
         </section>
 
         <section aria-labelledby="songs-heading">
-          <h2 id="songs-heading">Minimax Music catalog</h2>
+          <h2 id="songs-heading">Songs (144)</h2>
           <ul>
-            <li>Halloween Snake Battle — comedic thrash metal (instrumental)</li>
-            <li>Les Ondes Courtes — French electro-chanson / night-drive lullaby</li>
-            <li>Mysterium — bubblegum Italo-pop</li>
-            <li>Mysterium (A Cappella) — vocal-only variant</li>
-            <li>Twilight Time — 90s rave / eurodance character motif</li>
-            <li>Whatever Lets Us Be — dark cabaret piano ballad</li>
-          </ul>
-        </section>
-
-        <section aria-labelledby="episodes-heading">
-          <h2 id="episodes-heading">Episodes (markdown in repo)</h2>
-          <ul>
-            <li>
-              <a
-                href="https://github.com/ford442/weeks_on_fire/tree/main/episodes/episode-01"
-                >Episode 1</a
-              >
-              — synopsis, screenplay, scene production JSON
-            </li>
-            <li>
-              <a
-                href="https://github.com/ford442/weeks_on_fire/tree/main/episodes/episode-02"
-                >Episode 2</a
-              >
-              — synopsis
-            </li>
-            <li>
-              <a
-                href="https://github.com/ford442/weeks_on_fire/tree/main/episodes/episode-03"
-                >Episode 3</a
-              >
-              — laser snakes synopsis, scenes, screenplay, SNL sketch
-            </li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/after-is-a-floor/">After Is a Floor</a> — Art Deco noir pop</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/anybody-there/">Anybody There</a> — Chicago footwork × woodland kalimba</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/aria-thirty-night/">Aria Thirty (Night)</a> — Melodic techno</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/article-seven/">Article Seven</a> — Dusty union lounge / paused funk</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/big-city/">Big City</a> — Late-80s glam strut</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/blow-them-out/">Blow Them Out</a> — Hardcore-trance crossover (hands-up happy hardcore)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/both-coats/">Both Coats</a> — 1970s spy-riff heavy rock</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/box-box-hat/">Box, Box, Hat</a> — Jump-swing cartoon walking tune</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/build-it-back/">Build It Back</a> — Uplifting trance (dream-trance piano intro)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/caffeinated-melon/">Caffeinated Melon</a> — Absurdist chamber pop</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/call-forty-seven/">Call Forty-Seven</a> — Hold-music accretion / civic dispatch ballad</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/cant-stop-wont-move/">Can't Stop, Won't Move</a> — Jump-up drum &amp; bass (MC patter, wobble reese)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/catch-and-release/">Catch and Release</a> — Dream trance (instrumental)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/choose-your-basalt/">Choose Your Basalt</a> — Educational cabaret duet</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/closed-for-cosmic-reasons/">Closed for Cosmic Reasons</a> — Hotel-lobby downtempo</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/closed-since-ninety-eight/">Closed Since Ninety-Eight</a> — Nocturnal electro-chanson / dead-station duet</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/coat-check/">Coat Check</a> — Bass house × 1940s supper-club swing</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/come-further/">Come Further</a> — Minimal rising FM electronic</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/condition-report/">Condition Report</a> — Museum-hushed chamber noir</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/cue-out-scene-continues/">Cue Out, Scene Continues</a> — Ambient soul</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/cue-sheets/">Cue Sheets</a> — Ledger soul</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/daisy-bell/">Daisy Bell</a> — Barbershop waltz duet</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/deep-space-drift/">Deep Space Drift</a> — Weightless ambient pedal-steel</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/desert-rose-horizon/">Desert Rose Horizon</a> — Atmospheric pedal-steel</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/downward-dog/">Downward Dog</a> — Psytrance × spa yoga ambient × electric sitar</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/e-x-i/">E X I</a> — 1970s twin-guitar boogie metal</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/early-not-broken/">Early, Not Broken</a> — 1973 pulse-rock anthem</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/eight-seconds/">Eight Seconds</a> — Slow organ-and-slide anthem</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/eleven-stops-since-thursday/">Eleven Stops Since Thursday</a> — Minimal sad-pop breakup anthem with a key change</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/empty-parking-lot-waltz/">Empty Parking Lot Waltz</a> — Slow cinematic waltz / dark cabaret</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/end-card-holds/">End Card Holds</a> — Deep progressive</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/exhibit-a/">Exhibit A</a> — Courtroom doo-wop / vanished choir</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/first-light-salt-flats/">First Light Salt Flats</a> — Luminous dawn pedal-steel</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/flying-south/">Flying South</a> — Dream trance (Christmas)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/from-the-west/">From the West</a> — Plainchant</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/g-train-fluorescent/">G Train Fluorescent</a> — Commute techno</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/ghost-in-the-reverb/">Ghost in the Reverb</a> — Spectral slide-steel nocturne</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/gingerbread-rave/">Gingerbread Rave</a> — 1990s UK happy hardcore (Christmas, piano rave)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/groove-break-earned/">Groove Break (Earned)</a> — Progressive / melodic techno</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/ground-rent/">Ground Rent</a> — Passacaglia duet</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/halfway/">Halfway</a> — Liquid drum &amp; bass × elevator bossa nova</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/halloween-snake-battle/">Halloween Snake Battle</a> — Comedic thrash metal</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/hallway-hum/">Hallway Hum</a> — Four-on-the-floor techno</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/hands-up/">Hands Up</a> — Big-room festival EDM (2013 main stage)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/hanshaw-underscore/">Hanshaw Underscore (12-inch)</a> — Deep house</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/haunted-or-unscheduled/">Haunted or Unscheduled</a> — Sparse institutional electro-lounge</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/heart-rate-optimal/">Heart Rate Optimal</a> — Spa-pop / wellness-notification ballad</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/heavy-water/">Heavy Water</a> — 1970s organ-metal</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/heels-or-no-entry/">Heels or No Entry</a> — Slow-disco dress-code liturgy</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/helium/">Helium</a> — 1990s UK happy hardcore (pitched-up vocal, piano rave)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/here-they-are/">Here They Are</a> — Luminous ambient electronic</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/hold-for-eight/">Hold for Eight</a> — Dry downtempo / counted soul</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/hold-the-note/">Hold the Note</a> — Slow heavy rock</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/home-sweet-void-dialog/">Home Sweet Void (Dialog)</a> — Hull-hum table dialog</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/i-second-peggy-babcock/">I Second Peggy Babcock</a> — Parliamentary patter / clubhouse organ</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/is-it-christmas-yet/">Is It Christmas Yet</a> — Jersey club (Christmas)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/just-a-sunday/">Just a Sunday</a> — Toy-piano lullaby / music-box nursery record</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/lace-waterfall/">Lace Waterfall</a> — 1971 space-rock anthem</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/les-ondes-courtes/">Les Ondes Courtes</a> — French electro-chanson</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/marble-tick-tack/">Marble Tick Tack</a> — Experimental tick-tock instrumental</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/moth-hour/">Moth Hour</a> — 1970s galloping space-metal</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/motif-refuses-the-peak/">Motif Refuses the Peak</a> — Melodic techno</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/mysterium/">Mysterium</a> — Bubblegum Italo-pop</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/mysterium-a-cappella/">Mysterium (A Cappella)</a> — A cappella bubblegum pop</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/napkin-plane/">Napkin Plane</a> — Late-1990s dream trance (solo piano lead)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/needle-drop-source/">Needle Drop, Source</a> — Diegetic soul</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/negotiating-with-the-elevator/">Negotiating with the Elevator</a> — Argentine tango duet</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/neon-exit-sign/">Neon Exit Sign</a> — 80s dark synth-pop / neon noir</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/neon-nightfall/">Neon Nightfall</a> — cyberpunk chase synth-wave</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/nine-percent-battery/">Nine Percent Battery</a> — Sincere indie-folk ballad</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/no-music-here/">No Music Here</a> — Sparse soul</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/nofo-i-te-vai/">Nofo i te Vai</a> — Wallis and Futuna islander</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/one-hamsterpower/">One Hamsterpower</a> — Trancecore / freeform UK hardcore</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/one-noodle/">One Noodle</a> — Freeform hardcore (trance-lead, happy hardcore piano)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/open-gate/">Open Gate</a> — Bright twin-guitar metal</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/out-on-the-cut/">Out on the Cut</a> — Clipped downtempo</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/pad-kid-poured-curd/">Pad Kid Poured Curd (Pulled Cold)</a> — Cold patter electro / recall bulletin</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/pans-down/">Pans Down</a> — Jazzy boom-bap hip-hop (drumless bed, the kitchen is the kit)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/paper-lung/">Paper Lung</a> — Instrumental chamber / bellows miniature</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/passing-lane/">Passing Lane</a> — Outlaw country chase song at walking speed</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/pearls-in-the-ashtray/">Pearls in the Ashtray</a> — Smoked midnight jazz</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/pepperoni-or-margherita/">Pepperoni or Margherita</a> — Commercial jingle → minor-key piano ballad</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/permit-for-the-purple-light/">Permit for the Purple Light</a> — Bureaucratic bossa nova / clipboard lounge</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/pigs-in-blankets/">Pigs in Blankets</a> — Hypertechno with a eurodance hook (Christmas)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/porch-light-meridian/">Porch Light Meridian</a> — Progressive downtempo</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/pull-the-cracker/">Pull the Cracker</a> — Happy hardcore × dream trance hybrid (Christmas)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/quarter-to-seventy-five/">Quarter to Seventy-Five</a> — Ambient lullaby / detuned soft rock</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/receipt-dated-thursday/">Receipt Dated Thursday</a> — Institutional receipt recitation</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/recycling-bin-rebellion/">Recycling Bin Rebellion</a> — Absurd punk-ska</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/rinse-cycle/">Rinse Cycle (Fifteen Minutes, Do Not Blink)</a> — Institutional soft rock / sign-off theme</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/rubella-stand-up/">Rubella Stand-Up (Voice Bed)</a> — Spoken gag / Voice bed</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/said-and-left/">Said and Left</a> — Sprechstimme</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/same-boat/">Same Boat</a> — Glitch-hop × sea shanty</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/same-sentence/">Same Sentence</a> — Phase-music duet</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/say-cheese/">Say Cheese</a> — Amapiano</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/second-sun/">Second Sun</a> — Warm rock anthem</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/slide-between-stations/">Slide Between Stations</a> — Broadcast dream-pop / test-pattern shoegaze</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/snow-on-glass/">Snow on Glass</a> — Driving techno</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/soft-pull-forward/">Soft Pull-Forward</a> — Progressive house</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/spooky-telephone-poles-dialog/">Spooky Telephone Poles (Dialog)</a> — Halloween sidewalk pseudoscience</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/standing-room/">Standing Room</a> — 1975 acoustic-and-slide stadium anthem</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/static-between-stations/">Static Between Stations</a> — Nocturnal electro-indie</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/sting-four-frames-late/">Sting, Four Frames Late</a> — Deadpan lounge funk</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/strange-light/">Strange Light</a> — Celestial downtempo electro</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/studio-huddle-dialog/">Studio Huddle (Dialog)</a> — Production meta-dialog</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/tattarrattat/">Tattarrattat</a> — Smoked midnight jazz / locked-door</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/temp-love/">Temp Love</a> — Cassette soul</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/ten-pins/">Ten Pins</a> — Hard techno × 1960s bowling-alley lounge</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/terms-and-conditions/">Terms and Conditions (Complete Recording)</a> — Vegas big-band showstopper</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/thank-you-for-the-lava/">Thank You for the Lava</a> — Melodic death-metal gallop / joke metal</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/the-clause/">The Clause</a> — Secco recitative</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/the-cold-side/">The Cold Side</a> — Mid-1990s dream trance (piano-led)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/the-laundromat-saints/">The Laundromat Saints</a> — Slow liminal waltz</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/the-light-in-the-stair/">The Light in the Stair</a> — Motet</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/the-long-goodbye/">The Long Goodbye</a> — Sentimental pedal-steel ballad</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/magical-mystery-of-girl-kissin-girls/">The Magical Mystery of Girl Kissin' Girls</a> — Psychedelic pop × synth-pop (1967 wonder filed as procedure)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/monster-mash-finale/">The Monster Mash (Finale)</a> — Halloween novelty-rock cover</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/the-moon-is-collect/">The Moon Is Collect</a> — Nocturnal torch song</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/the-most-refreshing-drink/">The Most Refreshing Drink</a> — Industrial ASMR lounge / fake sponsor bed</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/the-pour/">The Pour</a> — Industrial cabaret</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/the-roof-knows-how-to-wait/">The Roof Knows How to Wait</a> — Dark cabaret ruin ballad</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/third-shift-porcelain/">Third Shift Porcelain</a> — Heel-click electro / cold disco</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/this-program-contains-dialogue/">This Program Contains Dialogue</a> — Institutional torch / legal-bumper hymn</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/through-the-lace/">Through the Lace</a> — Pastoral rock anthem</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/top-of-the-tree/">Top of the Tree</a> — Happy hardcore (Christmas)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/triphthong-table/">Triphthong Table</a> — Educational cabaret duet</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/turn-the-rope/">Turn the Rope</a> — Happy hardcore</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/twenty-fireplaces/">Twenty Fireplaces</a> — Eurodance-tinged dream trance (Christmas)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/twenty-four-doors/">Twenty-Four Doors</a> — Makina-tinged UK hardcore × music box (Christmas)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/twilight-time/">Twilight Time</a> — 90s rave / eurodance</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/two-chairs-one-mirror/">Two Chairs, One Mirror</a> — Torch-song waltz / dressing-room chamber pop</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/two-db-and-dont-tell-me/">Two dB and Don't Tell Me</a> — Fader blues</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/two-left/">Two Left</a> — Vending-machine Motown / girl-group soul</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/two-of-three/">Two of Three</a> — Tintinnabuli duet</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/ultra-screech/">Ultra Screech (Glam-Sham-Poo)</a> — Glam metal joke commercial</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/under-dialogue/">Under Dialogue</a> — Ducked soul / room-tone ballad</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/unspent/">Unspent</a> — Lied</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/well-fall/">Well Fall</a> — Instrumental heavy metal</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/whatever-lets-us-be/">Whatever Lets Us Be</a> — Dark cabaret piano ballad</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/which-came-first/">Which Came First</a> — Drift phonk × county-fair race call</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/who-cleans-the-vacuum/">Who Cleans the Vacuum</a> — Hyperpop (patter conundrum)</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/yacht-guitar-orchestra/">Yacht Guitar Orchestra</a> — Strange guitar orchestra</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/zero-g-click/">Zero-G Click</a> — Trance-adjacent techno</li>
+            <li><a href="https://ford442.github.io/weeks_on_fire/listen/seoul-at-night/">서울의 밤</a> — K-pop</li>
           </ul>
         </section>
       </main>
@@ -208,11 +313,11 @@
       <footer>
         <p>
           Made with Grok Imagine ·
-          <a href="https://ford442.github.io/weeks_on_fire/">Live site</a> ·
-          <a href="https://github.com/ford442/weeks_on_fire">GitHub</a> ·
+          <a href="https://github.com/ford442/weeks_on_fire">Source on GitHub</a> ·
           <a href="./llms.txt">llms.txt</a>
         </p>
       </footer>
+      <!-- codegen:front-page:body:end (do not edit; npm run codegen) -->
     </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

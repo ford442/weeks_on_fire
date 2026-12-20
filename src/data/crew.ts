@@ -1,17 +1,12 @@
+import { publicPath } from '../lib/basePath';
+
 import { crewRecords } from './generated/crew';
 
 import type { CrewMember } from './types';
 
 export type { CrewMember, CrewRecord, CrewRole } from './types';
 
-/** Cast portraits live in public/cast and ship via deploy.py with the site. */
-function sitePrefix(): string {
-  if (typeof window === 'undefined' || !import.meta.env.PROD) return '';
-  const first = window.location.pathname.split('/').filter(Boolean)[0];
-  if (first === 'weeks-on-fire' || first === 'weeks_on_fire') return `/${first}`;
-  return '';
-}
-
+/** Cast portraits live in public/cast and ship with the site. */
 export const crewMembers: CrewMember[] = crewRecords.map((member) => ({
   id: member.id,
   name: member.name,
@@ -22,5 +17,5 @@ export const crewMembers: CrewMember[] = crewRecords.map((member) => ({
   bio: member.bio,
   quote: member.quote,
   credits: member.credits,
-  imageUrl: `${sitePrefix()}/cast/${member.imageFile}`,
+  imageUrl: publicPath(`cast/${member.imageFile}`),
 }));

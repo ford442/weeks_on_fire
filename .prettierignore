@@ -1,3 +1,5 @@
 dist/
 src/data/generated/
 node_modules/
+# The front page's body and JSON-LD are written by codegen (scripts/content-index/front-page.ts).
+index.html

@@ -317,7 +317,7 @@ export const characterRefs: CatalogRef[] = [
   { id: "liliane-vale", title: "Liliane Vale" },
   { id: "qing-rao", title: "Qing Rao" },
   { id: "justine", title: "Justine" },
-  { id: "madelin", title: "Madelin" },
+  { id: "madelyn", title: "Madelyn" },
   { id: "scarlet", title: "Scarlet" },
   { id: "pizza-guy", title: "The Pizza Guy" },
   { id: "riley-smith", title: "Riley Smith" },

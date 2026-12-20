@@ -119,7 +119,7 @@ face one at a time; hold on the doorway, snow falling. Trim the first second.
   disaster and it lands wrong (he is wearing a sandwich). Plainest true statement, no
   punchline read; the Pizza Guy does not appear.
 - **Bag at chest height** — Mom's knitted bag held level at chest height, uncommented.
-- *Cut in revision (2026-11-26):* the Madelin "Not in this one" callback; it no longer appears in the lyrics.
+- *Cut in revision (2026-11-26):* the Madelyn "Not in this one" callback; it no longer appears in the lyrics.
 
 ## Why it is not the neighbors
 

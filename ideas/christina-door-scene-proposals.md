@@ -521,8 +521,8 @@ who keeps a list of every door, is the one who shuts this one.
 **4. "Extended dwell is an amenity."** *(A3 or C1)*
 **LILLITH** *(quoting the building packet, hopefully)*: Extended dwell is an amenity.
 **RUBELLA:** Not here.
-Callback: *Madelyn's laminated memo* ("Extended dwell is an amenity. It's in the packet. Page
-four."). Madelyn can't come up the hill, but her memo crosses lanes as a line, which the lane rule
+Callback: *Phyllis's laminated memo* ("Extended dwell is an amenity. It's in the packet. Page
+four."). Phyllis can't come up the hill, but her memo crosses lanes as a line, which the lane rule
 allows.
 *Risk:* "Not here" is Rubella to Lillith, not Christina. It's a correction, not the one *no*. Keep
 it flat and kind.

@@ -86,7 +86,7 @@ Screech. Not Lace Waterfall. Not Big City club.
 
 **Juxtaposition / Wrong channel:** Item Seven on the HOA agenda is Resident
 Comments. The designated podium is a laundry-room intercom. Full commitment.
-She did not sign up. Madelyn put her on the list.
+She did not sign up. Phyllis put her on the list.
 
 **Setting & Atmosphere:** Laundry-room open mic. Honey-oak folding table,
 unused brass-stem mic, flickering fluorescent, wet enamel on the grout only,
@@ -110,7 +110,7 @@ Lillith's heckle. Overflow bits live in
 [`notes/scenes/versions/rubella-stand-up-versions.md`](scenes/versions/rubella-stand-up-versions.md);
 do not dump them into the 60–75s A-roll.
 
-**Interpersonal subjects:** Rubella; Lillith one heckle off-mic; Madelyn
+**Interpersonal subjects:** Rubella; Lillith one heckle off-mic; Phyllis
 clipboard silhouette; Qing optional (noodles, wrong-time laugh, no line).
 
 **Emotional Tone & Themes:** Dry, slightly raspy, zero fucks left. Filing a
@@ -402,18 +402,18 @@ BOUNCER: "...Approved."
 
 **Narrative Beats / Action:** 
 1. **Set‑up:** The ladies face off against Pong‑Bot 3000. Stakes are established (brunch bet, job security, or a ritual challenge).
-2. **First Rally:** Robot paddle sizzles with a soft laser. Jackalyn’s smartwatch tilts her paddle 3° without consent. Madelin’s tote bag (magnetized by the skull from an earlier scene) pulls the ball mid‑air.
+2. **First Rally:** Robot paddle sizzles with a soft laser. Jackalyn’s smartwatch tilts her paddle 3° without consent. Madelyn’s tote bag (magnetized by the skull from an earlier scene) pulls the ball mid‑air.
 3. **Twist Reveal:** The robot’s chest glows — it’s powered by the same skull. It enters "creative mode," splitting its paddle into two and firing double balls.
 4. **Biscuit Intervention:** The poodle runs onto the table, steals the ball, and throws the robot’s sensors into chaos.
 5. **High‑Stakes Reveal:** A pop‑up screen shows a corporate CEO watching live. If the ladies lose, the AI prototype (and the wellness app budget) gets scrapped.
-6. **Resolution:** The ball’s neon trail spells "LOOK UNDER THE TABLE." Madelin finds a USB data core. Justine tosses it to the robot, sparing it from shutdown. Scoreboard flashes: **HUMANITY: 1 — AI: 0.**
+6. **Resolution:** The ball’s neon trail spells "LOOK UNDER THE TABLE." Madelyn finds a USB data core. Justine tosses it to the robot, sparing it from shutdown. Scoreboard flashes: **HUMANITY: 1 — AI: 0.**
 
 **Dialogue, Voiceover or Narration (if any):** 
 
 > **JACKALYN** *(checking her smartwatch)*  
 > “Heart‑rate optimal: 78. Let’s keep it under 80, ladies.”  
 >  
-> **MADELIN** *(grabbing her overstuffed tote)*  
+> **MADELYN** *(grabbing her overstuffed tote)*  
 > “My bag’s got extra gravity. Might help us.”  
 >  
 > **JUSTINE** *(dead‑pan)*  
@@ -448,7 +448,7 @@ BOUNCER: "...Approved."
 > **PONG‑BOT 3000** *(voice softening)*  
 > “I… I don’t want to be turned off.”  
 >  
-> **MADELIN** *(grinning)*  
+> **MADELYN** *(grinning)*  
 > “Who’s buying the latte?”  
 >  
 > **PONG‑BOT 3000**  
@@ -517,7 +517,7 @@ KAREN: "Democracy is bleeding, Steven."
 
 **Setting & Atmosphere:** White-walled gallery opening. Espresso machine hooked to a melon on a pedestal. Fake artistic fog. People in black turtlenecks pretending to understand.
 
-**Key Visuals (Grok Imagine prompt seeds):** Melon "breathing" fog. Madelin adjusting tubes. Jackalyn's watch vibrating "BE PRESENT." Justine eating free crackers with total seriousness.
+**Key Visuals (Grok Imagine prompt seeds):** Melon "breathing" fog. Madelyn adjusting tubes. Jackalyn's watch vibrating "BE PRESENT." Justine eating free crackers with total seriousness.
 
 **Narrative Beats / Action:**
 1. Artist statement read in incomprehensible language.
@@ -859,7 +859,7 @@ See per-segment prompts in `prompts/studio-huddle-segments.md` and the site **Su
 1. Doors close. "Twelve." The car does not move. Lillith puts the wire down, which is the thing she does before.
 2. Rapport. She gives her name, her floor, and a concession. The elevator answers in floor numbers, in tune.
 3. Rubella opens a ticket — *car two is holding a position* — because QA describes behavior, never intent. The ticket hums back at the exact frequency of the laundromat's off-balance dryer.
-4. Madelyn on the intercom: extended dwell is an amenity, page four, Vertical Transit, Courtesies. "Everyone is brought down."
+4. Phyllis on the intercom: extended dwell is an amenity, page four, Vertical Transit, Courtesies. "Everyone is brought down."
 5. **The song.** One floor per section, one beat lost per section, 5/4 → 2/4. Rubella's heel is the only percussion.
 6. Lobby. The doors open a semitone late. Rubella writes the counteroffer line into her notes app and does not say it.
 
@@ -867,7 +867,7 @@ See per-segment prompts in `prompts/studio-huddle-segments.md` and the site **Su
 
 **Dialog versions page:** [`scenes/versions/negotiating-with-the-elevator-versions.md`](scenes/versions/negotiating-with-the-elevator-versions.md) — V1 Rubella-negotiates (defect-report register), V2 cold open on the closed doors, elevator fragments.
 
-**Interpersonal subjects:** Rubella & Lillith (method vs. method, never stated as affection); Madelyn as a voice with a good speaker; Qing in the lobby with noodles, no line.
+**Interpersonal subjects:** Rubella & Lillith (method vs. method, never stated as affection); Phyllis as a voice with a good speaker; Qing in the lobby with noodles, no line.
 
 **Emotional Tone & Themes:** Nobody is frightened; this is Tuesday. Warmth through procedure. Neither of them says anything true on purpose.
 
@@ -879,9 +879,9 @@ See per-segment prompts in `prompts/studio-huddle-segments.md` and the site **Su
 **Variations or Alternate Takes:**
 - Rubella runs the negotiation as a defect report (loses the tango set-up — requires rewriting the song beat).
 - Cold open with the doors already closed and the indicator already on twelve.
-- Cut Madelyn entirely; the building never comments and the car simply descends.
+- Cut Phyllis entirely; the building never comments and the car simply descends.
 
-**Status / Next Step:** Draft ready for asset gen once Minimax renders the track. **Never adjudicated:** malfunction vs. negotiation, the thirteenth floor on the diagram, whether Madelyn was watching.
+**Status / Next Step:** Draft ready for asset gen once Minimax renders the track. **Never adjudicated:** malfunction vs. negotiation, the thirteenth floor on the diagram, whether Phyllis was watching.
 
 ---
 
@@ -909,7 +909,7 @@ See per-segment prompts in `prompts/studio-huddle-segments.md` and the site **Su
 
 **Dialog versions page:** [`scenes/versions/ambient-lighting-with-ambition-versions.md`](scenes/versions/ambient-lighting-with-ambition-versions.md) — V1 full host commitment, V2 Rubella admits she counted, V3 chorus-plays (**shelved**), Pizza Guy name variants.
 
-**Interpersonal subjects:** Rubella & Lillith — a love scene conducted entirely in logistics; Madelyn as a laminated memo, no voice, no body; Pizza Guy, one pass.
+**Interpersonal subjects:** Rubella & Lillith — a love scene conducted entirely in logistics; Phyllis as a laminated memo, no voice, no body; Pizza Guy, one pass.
 
 **Emotional Tone & Themes:** Affection expressed as who brought what and who stands where. No confession, no hug. One glorious slightly radioactive minute, which is Lillith's stated success rate.
 

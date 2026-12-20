@@ -13,7 +13,7 @@ Not a cutaway. This file does not end in `-segments.md`, so it is not on the cat
 
 ## Costume call
 
-The shooting script's paste blocks replace the lace with full period gowns and a structured bodice. The Vale sheets say **no corset, no century costume**. These prompts use the costume companion's fix, the same one *Double, Double* uses for the witch robes: the garden gown goes **over** the modern black lace. Lace shows at the throat and the wrists. The bodice is loose, high-waisted and unboned. Lillith's safety glasses stay pushed up and are never used. Everything else follows the shooting script: wooden pole, no reel, no hook; Margaret a waiting-gentlewoman with no apron; Madelin in sage with the skull tote; sun from camera-left; mouths off.
+The shooting script's paste blocks replace the lace with full period gowns and a structured bodice. The Vale sheets say **no corset, no century costume**. These prompts use the costume companion's fix, the same one *Double, Double* uses for the witch robes: the garden gown goes **over** the modern black lace. Lace shows at the throat and the wrists. The bodice is loose, high-waisted and unboned. Lillith's safety glasses stay pushed up and are never used. Everything else follows the shooting script: wooden pole, no reel, no hook; Margaret a waiting-gentlewoman with no apron; Madelyn in sage with the skull tote; sun from camera-left; mouths off.
 
 ## How to generate
 
@@ -35,7 +35,7 @@ Repeat these inside every prompt that needs them. The fences below already conta
 
 **[LILLITH]** `Lillith as Ursula, a glamorous woman with long dark hair worn down, flawless never-smudged mascara, a bright conspiratorial half-smile, safety glasses pushed up into her hair and never used, mouth closed, a muted sage linen garden gown with a loose unboned high waist worn over a modern black lace dress one stop lighter than Rubella's, black lace showing at the throat and the cuffs, black heels, a slender tapered wooden fishing pole with a fine horsehair line and a small cork float, no reel, no hook`
 
-**[MADELIN]** `Madelin as Beatrice, a cheerful woman with hair doing whatever it is doing, a wide genuine fixed grin, mouth closed, a soft sage-green silk velvet garden gown, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder, the tote never set down and never opened toward the camera`
+**[MADELYN]** `Madelyn as Beatrice, a cheerful woman with hair doing whatever it is doing, a wide genuine fixed grin, mouth closed, a soft sage-green silk velvet garden gown, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder, the tote never set down and never opened toward the camera`
 
 **[YOUNG RUBELLA]** `young Rubella as Margaret, a young woman with long dark hair in a neat low plait under a white linen cap, the same flat bored face as adult Rubella, mouth closed, a waiting-gentlewoman's muted sage linen bodice over a pale cream pleated skirt, black lace at the collar, no apron`
 
@@ -77,10 +77,10 @@ Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even 
 Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even light. Lillith as Ursula, a glamorous woman with long dark hair worn down, flawless never-smudged mascara, a bright conspiratorial half-smile, safety glasses pushed up into her hair and never used, mouth closed, a muted sage linen garden gown with a loose unboned high waist worn over a modern black lace dress, black lace showing at the throat and the cuffs, black heels, a slender tapered wooden fishing pole with a fine horsehair line and a small cork float, no reel, no hook. Standing straight, facing camera. No corset, no logos, no set.
 ```
 
-**R3 · Madelin**
+**R3 · Madelyn**
 
 ```
-Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even light. Madelin as Beatrice, a cheerful woman with hair doing whatever it is doing, a wide genuine fixed grin, mouth closed, a soft sage-green silk velvet garden gown, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder. Standing straight, facing camera, one hand resting on the tote strap. The tote is not open. No logos, no set.
+Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even light. Madelyn as Beatrice, a cheerful woman with hair doing whatever it is doing, a wide genuine fixed grin, mouth closed, a soft sage-green silk velvet garden gown, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder. Standing straight, facing camera, one hand resting on the tote strap. The tote is not open. No logos, no set.
 ```
 
 **R4 · young Rubella**
@@ -96,7 +96,7 @@ Photoreal full-length costume still, 9:16, plain neutral grey studio, soft even 
 | 00 | 0:00–0:06 | 6 s | Steam clears onto the arbor | clear at 5 s |
 | 01 | 0:06–0:16 | 10 s | Margaret walks off at Rubella's pace | first step at 2 s |
 | 02 | 0:16–0:26 | 10 s | The diagram on the card | tap at 4 s |
-| 03 | 0:26–0:36 | 10 s | Madelin crouch-sprints and dives | sprint at 3 s, dive at 7 s |
+| 03 | 0:26–0:36 | 10 s | Madelyn crouch-sprints and dives | sprint at 3 s, dive at 7 s |
 | 04 | 0:36–0:46 | 10 s | The cast; the bush is out | float lands at 4 s |
 | 05 | 0:46–0:56 | 10 s | The bush is closer | bush already there on frame 1 |
 | 06 | 0:56–1:06 | 10 s | One tick on the card | tick at 4 s |
@@ -184,25 +184,25 @@ Photoreal cinematic film still, 16:9, the same two-shot a little further along t
 
 ## 03 — Like a lapwing · 0:26–0:36
 
-**Job:** Madelin crouch-sprints the hedge line and dives into the arbor. The two women in front do not turn.
+**Job:** Madelyn crouch-sprints the hedge line and dives into the arbor. The two women in front do not turn.
 **Clip:** 10 s. **Mouths:** none.
 
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, deep-focus wide, 28mm. In the soft foreground, facing camera and not looking back: Rubella as Hero, exhausted, blood-red lipstick, ivory-cream damask gown over black lace, card at mouth height; and Lillith as Ursula, mascara, half-smile, safety glasses pushed up, sage linen gown over black lace, wooden pole with a cork float. Far behind them at the hedge edge, Madelin as Beatrice, cheerful, hair doing whatever it is doing, wide genuine fixed grin, mouth closed, sage-green silk velvet gown, an enormous beige canvas tote with a moulded 3D skull on her shoulder, crouched low as if about to run. A late-16th-century Messina garden, honeysuckle arbor to the left, gravel walk, sun from camera-left. She has not dived yet. Mouths closed. No corset, no logos.
+Photoreal cinematic film still, 16:9, deep-focus wide, 28mm. In the soft foreground, facing camera and not looking back: Rubella as Hero, exhausted, blood-red lipstick, ivory-cream damask gown over black lace, card at mouth height; and Lillith as Ursula, mascara, half-smile, safety glasses pushed up, sage linen gown over black lace, wooden pole with a cork float. Far behind them at the hedge edge, Madelyn as Beatrice, cheerful, hair doing whatever it is doing, wide genuine fixed grin, mouth closed, sage-green silk velvet gown, an enormous beige canvas tote with a moulded 3D skull on her shoulder, crouched low as if about to run. A late-16th-century Messina garden, honeysuckle arbor to the left, gravel walk, sun from camera-left. She has not dived yet. Mouths closed. No corset, no logos.
 ```
 
 **Video**
 
 ```
-10-second clip, image to video, static deep-focus wide, no cut. About three seconds in, Madelin crouch-sprints along behind the low hedges from the right toward the honeysuckle arbor, the tote riding her shoulder without her steadying it, grin unchanged. About seven seconds in she dives into the arbor. A puff of gravel dust kicks up behind her heels. Rubella and Lillith do not turn and do not react. Mouths closed. Photoreal, sun from camera-left. No logos.
+10-second clip, image to video, static deep-focus wide, no cut. About three seconds in, Madelyn crouch-sprints along behind the low hedges from the right toward the honeysuckle arbor, the tote riding her shoulder without her steadying it, grin unchanged. About seven seconds in she dives into the arbor. A puff of gravel dust kicks up behind her heels. Rubella and Lillith do not turn and do not react. Mouths closed. Photoreal, sun from camera-left. No logos.
 ```
 
 **Last still**
 
 ```
-Photoreal cinematic film still, 16:9, same wide. Rubella and Lillith still face camera, unchanged. The arbor leaves are still shivering. Madelin is gone. A little gravel dust hangs in the sun from camera-left. No logos.
+Photoreal cinematic film still, 16:9, same wide. Rubella and Lillith still face camera, unchanged. The arbor leaves are still shivering. Madelyn is gone. A little gravel dust hangs in the sun from camera-left. No logos.
 ```
 
 ## 04 — Angling · 0:36–0:46
@@ -306,7 +306,7 @@ Photoreal cinematic film still, 16:9, the topiary filling the frame. Waist-high 
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, extreme close-up, 100mm macro. Madelin's eyes peer through a gap in dark boxwood leaves and pale honeysuckle buds, unblinking, the rest of her face hidden. The eyes are calm. No glints yet. A sliver of beige canvas at the edge of the leaves. Soft garden bokeh, warm sun from camera-left. No text, no logos.
+Photoreal cinematic film still, 16:9, extreme close-up, 100mm macro. Madelyn's eyes peer through a gap in dark boxwood leaves and pale honeysuckle buds, unblinking, the rest of her face hidden. The eyes are calm. No glints yet. A sliver of beige canvas at the edge of the leaves. Soft garden bokeh, warm sun from camera-left. No text, no logos.
 ```
 
 **Video**
@@ -416,7 +416,7 @@ Photoreal cinematic film still, 16:9, the same static wide, now empty of people.
 
 ## 13 — What fire is in mine ears · 2:06–2:16
 
-**Job:** the walk is empty. Then Madelin stands up out of the bush. The tote comes up with her.
+**Job:** the walk is empty. Then Madelyn stands up out of the bush. The tote comes up with her.
 **Clip:** 10 s. **Mouths:** none. Her speech is voice-over.
 
 **Image**
@@ -428,13 +428,13 @@ Photoreal cinematic film still, 16:9, wide to medium, 35mm. An empty pale-cream 
 **Video**
 
 ```
-10-second clip, image to video, static camera, no cut. The walk stays empty for about four seconds. Then Madelin rises straight up out of the topiary: sage-green velvet gown, hair doing whatever it is doing with leaves and honeysuckle petals caught in it, wide genuine fixed grin, mouth closed, the enormous beige skull tote already on her shoulder. She does not look surprised. Two boxwood leaves drift down and settle on her shoulder. The pot stays upright. Photoreal, sun from camera-left. No logos.
+10-second clip, image to video, static camera, no cut. The walk stays empty for about four seconds. Then Madelyn rises straight up out of the topiary: sage-green velvet gown, hair doing whatever it is doing with leaves and honeysuckle petals caught in it, wide genuine fixed grin, mouth closed, the enormous beige skull tote already on her shoulder. She does not look surprised. Two boxwood leaves drift down and settle on her shoulder. The pot stays upright. Photoreal, sun from camera-left. No logos.
 ```
 
 **Last still**
 
 ```
-Photoreal cinematic film still, 16:9, medium. Madelin stands up out of the topiary, leaves and a honeysuckle petal in her hair, grin fixed, mouth closed, beige skull tote on her shoulder. The pot is upright around her. Sun from camera-left. No logos.
+Photoreal cinematic film still, 16:9, medium. Madelyn stands up out of the topiary, leaves and a honeysuckle petal in her hair, grin fixed, mouth closed, beige skull tote on her shoulder. The pot is upright around her. Sun from camera-left. No logos.
 ```
 
 ## 14 — Drop · adieu · 2:16–2:26
@@ -446,7 +446,7 @@ Photoreal cinematic film still, 16:9, medium. Madelin stands up out of the topia
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, medium close-up, 65mm, locked. Madelin as Beatrice stands beside the topiary, sage velvet, leaves in her hair, wide genuine fixed grin, mouth closed, beige skull tote on her shoulder, one hand not yet on the pot. Golden backlight from camera-left. The garden behind her is cream, sage, limestone and evergreen. No petals yet. No logos.
+Photoreal cinematic film still, 16:9, medium close-up, 65mm, locked. Madelyn as Beatrice stands beside the topiary, sage velvet, leaves in her hair, wide genuine fixed grin, mouth closed, beige skull tote on her shoulder, one hand not yet on the pot. Golden backlight from camera-left. The garden behind her is cream, sage, limestone and evergreen. No petals yet. No logos.
 ```
 
 **Video**
@@ -458,7 +458,7 @@ Photoreal cinematic film still, 16:9, medium close-up, 65mm, locked. Madelin as 
 **Last still**
 
 ```
-Photoreal cinematic film still, 16:9, same medium close-up. Madelin unchanged, grin fixed, tote on her shoulder, the bush gone. Crimson and blush rose petals hang in the air around her, backlit from camera-left. No logos.
+Photoreal cinematic film still, 16:9, same medium close-up. Madelyn unchanged, grin fixed, tote on her shoulder, the bush gone. Crimson and blush rose petals hang in the air around her, backlit from camera-left. No logos.
 ```
 
 ## 15 — Taming my wild heart · 2:26–2:36
@@ -470,7 +470,7 @@ Short version: hold the last four seconds and cut to black in the edit at 2:36. 
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, medium, 50mm. Madelin faces camera, sage velvet, leaves in her hair, wide genuine fixed grin, mouth closed. A few crimson and blush petals still drift. Her right arm is inside the beige skull tote up to the elbow. The bag's opening faces her body, not the lens, so the inside is hidden. The tote hangs from her shoulder. Garden soft behind, sun from camera-left. No logos.
+Photoreal cinematic film still, 16:9, medium, 50mm. Madelyn faces camera, sage velvet, leaves in her hair, wide genuine fixed grin, mouth closed. A few crimson and blush petals still drift. Her right arm is inside the beige skull tote up to the elbow. The bag's opening faces her body, not the lens, so the inside is hidden. The tote hangs from her shoulder. Garden soft behind, sun from camera-left. No logos.
 ```
 
 **Video**
@@ -482,7 +482,7 @@ Photoreal cinematic film still, 16:9, medium, 50mm. Madelin faces camera, sage v
 **Last still**
 
 ```
-Photoreal cinematic film still, 16:9, closer medium. Madelin looks into the lens, grin fixed, mouth closed, leaves in her hair, a brown leather falconer's glove on her left hand, the beige skull tote still on her shoulder and closed to camera. A few petals out of focus. Sun from camera-left. No logos.
+Photoreal cinematic film still, 16:9, closer medium. Madelyn looks into the lens, grin fixed, mouth closed, leaves in her hair, a brown leather falconer's glove on her left hand, the beige skull tote still on her shoulder and closed to camera. A few petals out of focus. Sun from camera-left. No logos.
 ```
 
 ## 16 — Better than reportingly · 2:36–2:51
@@ -493,7 +493,7 @@ Photoreal cinematic film still, 16:9, closer medium. Madelin looks into the lens
 **Image**
 
 ```
-Photoreal cinematic film still, 16:9, extreme close-up, 85mm. Madelin's face fills the frame, looking straight into the lens, wide genuine fixed grin, mouth closed, a honeysuckle petal and a few boxwood leaves still in her hair. The brown leather glove is raised beside her cheek, not touching it. Garden soft behind. Warm sun from camera-left. No text, no logos.
+Photoreal cinematic film still, 16:9, extreme close-up, 85mm. Madelyn's face fills the frame, looking straight into the lens, wide genuine fixed grin, mouth closed, a honeysuckle petal and a few boxwood leaves still in her hair. The brown leather glove is raised beside her cheek, not touching it. Garden soft behind. Warm sun from camera-left. No text, no logos.
 ```
 
 **Video**

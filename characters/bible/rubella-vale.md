@@ -119,11 +119,11 @@ Rubella, alone, to the laundry, while dryer forty-seven hums the note that attra
 
 *(One new miss per appearance. The miss is his; she never corrects it.)*
 
-### Sample exchange: with Madelyn (intercom only, never a face)
+### Sample exchange: with Phyllis (intercom only, never a face)
 
-> **MADELYN (V.O.):** Unit Six-C, a reminder that the laundry room closes at midnight.
+> **PHYLLIS (V.O.):** Unit Six-C, a reminder that the laundry room closes at midnight.
 > **RUBELLA:** It's open.
-> **MADELYN (V.O.):** It closes at midnight.
+> **PHYLLIS (V.O.):** It closes at midnight.
 > **RUBELLA:** *(to the dryer)* You heard her.
 > *(Dryer forty-seven keeps humming. Nobody rules on it.)*
 
@@ -202,7 +202,7 @@ Seeds, not scenes. Each one keeps the locks above.
 - Don't let her laugh, run, scream, or name the horror.
 - Don't give her the telephone-pole lecture after *The Long Way Up* Beat D.
 - Don't put Kenji in a Lace Waterfall song. The band is the two of them only.
-- Don't give her Madelyn's or Karen's lines, or a scene with Madelyn's face (there is none).
+- Don't give her Phyllis's or Karen's lines, or a scene with Phyllis's face (there is none).
 
 ---
 

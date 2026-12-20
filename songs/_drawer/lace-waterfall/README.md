@@ -53,7 +53,7 @@ younger. Rubella was already dry, and Lillith was already setting things on fire
 
 - **"Indoor weather."** (*Bring a Cardigan*, the restaurant air conditioning)
 - **Rubella's smoke detector chirp at nine percent**, one bare chirp at 0:47 (*Indoor Voice*)
-- **"Not in this one."** Madelin's bag line, said by someone else about a cupboard (*Wrong Lid*)
+- **"Not in this one."** Madelyn's bag line, said by someone else about a cupboard (*Wrong Lid*)
 - **Three plain knocks at the worst moment**, cut before the door opens (*Power Nap*)
 - **"…lighting with ambition,"** the early shape of Lillith's repair creed (*Three Sectors*)
 

@@ -5,7 +5,7 @@
 **Role in one sentence (the unit):** Three people *(and the woman taking the minutes)* who processed a cosmic event as a zoning matter, correctly, according to their own bylaws, and were changed by it in ways none of them will ever mention.
 
 > **Peggy Babcock**, recording secretary, has her own sheet [after Dale's](#peggy-babcock) (graduated 2026-10-10). Also in the room, documented elsewhere: **Patricia** (raises her hand about height) · **Gary Johnson** (has not looked up since 2019; seconds everything) · **Biscuit** ([animals-and-bots.md](animals-and-bots.md)) · **The Two**, at the back wall, non-voting ([vivienne-vale.md](vivienne-vale.md), [liliane-vale.md](liliane-vale.md)).
-> **Not this file:** **Madelyn**, the *building's* laminated enforcer, is a different character in a different location — [`../building-cast.md`](../building-cast.md). She shares three lines with Karen, which is the [standing rename problem](README.md#3-madelin-and-madelyn-are-two-different-people).
+> **Not this file:** **Phyllis**, the *building's* laminated enforcer, is a different character in a different location — [`../building-cast.md`](../building-cast.md). She was spelled *Madelyn* until 2026-12-18 ([rename note](README.md#3-madelyn-and-phyllis-were-renamed)). She shares three lines with Karen; if a line appears in both files, it belongs to Karen.
 
 ---
 
@@ -307,7 +307,7 @@ less than the whole meeting.
 - **Overuses:** *the recording secretary has the floor* · *is there a second* · *so moved* · *the minutes reflect* · *as read* · her own full name, always both words
 - **Refuses:** abbreviations · "Peg" · "Mrs. B" · any adjective for the light · *um* · looking up. She will not shorten her name to make the second easier. **That would be a different motion.**
 - **Humor type:** **procedural deadpan by endurance.** Dale's comedy is escalation, once. Peggy's comedy is that nothing escalates at all, ever: same tempo, same bars, the whole motion again.
-- **Delivery note:** deadpan female, precise, unhurried, zero vibrato. Not Rubella, not the Continuity Voice, not Madelyn's intercom. *(Voice direction from [`I Second Peggy Babcock`](../../songs/I_Second_Peggy_Babcock.md).)*
+- **Delivery note:** deadpan female, precise, unhurried, zero vibrato. Not Rubella, not the Continuity Voice, not Phyllis's intercom. *(Voice direction from [`I Second Peggy Babcock`](../../songs/I_Second_Peggy_Babcock.md).)*
 - **Established lines (do not rewrite):** "The recording secretary has the floor." · "The thistle strip shall stay short." · "Is there a second?" · *(after Dale breaks on the name)* "Peggy Babcock has the floor."
 
 **Sample monologue: "As Read"** *(the motion, after the third failed second)*
@@ -372,7 +372,7 @@ less than the whole meeting.
 ## Do / Don't
 
 **Do** — let her read the whole motion again at the same tempo; let her out-procedure Dale without ever raising the volume; let the pen click do a gavel's job; let her be kind only inside the record.
-**Don't** — don't let her look up, don't let anyone call her "Peg," don't let anyone say "tongue twister," don't let her help Dale finish the name, don't give her the clipboard, don't use her voice for Rubella, the Continuity Voice, or Madelyn, don't import Peter Piper or woodchucks *(the song's craft notes)*, and don't ever read the old minutes.
+**Don't** — don't let her look up, don't let anyone call her "Peg," don't let anyone say "tongue twister," don't let her help Dale finish the name, don't give her the clipboard, don't use her voice for Rubella, the Continuity Voice, or Phyllis, don't import Peter Piper or woodchucks *(the song's craft notes)*, and don't ever read the old minutes.
 
 ---
 
@@ -406,7 +406,7 @@ on the gavel. **Play it as feedback, not as a ghost.**
 - Don't let anyone in this file name the horror. Everything is a zoning issue.
 - Don't shoot the clubhouse as fear. Fluorescent versus violet blinds; golden-hour bathrobes.
 - Don't give the HOA a win over the cosmic that feels like a victory. Karen's renaming works *because nobody was ever fighting.*
-- Don't merge Karen and Madelyn's dialog. If a line appears in both files, it belongs to Karen and the other copy is the bug.
+- Don't merge Karen and Phyllis's dialog. If a line appears in both files, it belongs to Karen and the other copy is the bug.
 
 ---
 

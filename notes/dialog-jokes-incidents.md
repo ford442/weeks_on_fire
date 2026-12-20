@@ -115,10 +115,10 @@ Bits from this file that grew into shootable multi-page dialog scenes. Index and
 
 ### "Brunch Can Wait"
 **JACKALYN:** We should go to brunch.  
-**MADELIN:** There's a skeleton firing lasers at a snake.  
+**MADELYN:** There's a skeleton firing lasers at a snake.  
 **JACKALYN:** Clement Street has a lavender cortado that could fix this.  
 **JUSTINE:** Nothing fixes this. But the cortado might **delay** it.  
-**MADELIN:** Delay is a lifestyle.
+**MADELYN:** Delay is a lifestyle.
 
 ---
 
@@ -221,7 +221,7 @@ weather.
 | **The Gavel Crack** | Dale taps the HOA gavel to start a meeting. | Each tap releases a tiny puff of purple smoke. | Karen adds "structural gavel integrity" to the agenda. |
 | **Smartwatch Coup** | Jackalyn's watch auto-starts a breathing exercise mid-crisis. | The watch overrides her paddle, her car, then her **vote**. | Justine throws it in the recycling bin. It texts "I'm proud of you." |
 | **Melon Fog** | The caffeinated melon art piece "opens" at a gallery. | Fog fills the room; everyone becomes extremely honest for 90 seconds. | Someone proposes. Someone else files for divorce. Same person. |
-| **Skull Replica Truth** | Someone finally reads the tiny "Made in 2019" stamp on the skull. | The skull **resentful** animates—not evil, just offended. | It demands a better backstory. Madelin improvises one. |
+| **Skull Replica Truth** | Someone finally reads the tiny "Made in 2019" stamp on the skull. | The skull **resentful** animates—not evil, just offended. | It demands a better backstory. Madelyn improvises one. |
 | **Mirror Corridor** | Two characters enter a house of mirrors to "find the real one." | Every reflection is slightly smugger than the last. | They leave arm in arm with the wrong reflections. Nobody notices. |
 | **The 3:44 Loop** | Driver passes the same café; clock reads 3:44. | Fourth pass: the café is now inside the car. | Radio plays a song that hasn't been written yet. |
 | **Biscuit's Heist** | Biscuit steals the USB / skull / laser core. | Returns it with a **receipt** from a store that doesn't exist. | Receipt is dated next Thursday. |

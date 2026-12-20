@@ -5,7 +5,7 @@ created: 2026-12-09
 reviewed:
 generated:
 links: [much-ado-gulling-of-beatrice]
-notes: "Costume, set and timing pass on ideas/much-ado-gulling-of-beatrice.md (owner script, 15 x 10s). Does not rewrite the script. CANON CONFLICT FLAGGED: characters/bible/rubella-vale.md and lillith-vale.md both say 'no corset, no century costume'; the script asks for Renaissance gowns in creams and sage. Resolution used here (owner to confirm): the period gown goes OVER the canon black lace, the way the Double, Double witch robes do. Lace shows at the throat (partlet) and sleeves; Florentine gamurra cut (loose, high-waisted, unboned), so no corset. Rubella's lace one stop darker than Lillith's, as in the bible. Lillith's safety glasses stay pushed up in her hair (never used, as always): the deliberate anachronism, matching Rubella's laminated card. Madelin's Beatrice follows characters/bible/madelin.md and keeps the skull tote."
+notes: "Costume, set and timing pass on ideas/much-ado-gulling-of-beatrice.md (owner script, 15 x 10s). Does not rewrite the script. CANON CONFLICT FLAGGED: characters/bible/rubella-vale.md and lillith-vale.md both say 'no corset, no century costume'; the script asks for Renaissance gowns in creams and sage. Resolution used here (owner to confirm): the period gown goes OVER the canon black lace, the way the Double, Double witch robes do. Lace shows at the throat (partlet) and sleeves; Florentine gamurra cut (loose, high-waisted, unboned), so no corset. Rubella's lace one stop darker than Lillith's, as in the bible. Lillith's safety glasses stay pushed up in her hair (never used, as always): the deliberate anachronism, matching Rubella's laminated card. Madelyn's Beatrice follows characters/bible/madelyn.md and keeps the skull tote."
 ---
 
 # Much Ado 3.1: Costumes, Set, Timing
@@ -31,15 +31,15 @@ Companion to [`ideas/much-ado-gulling-of-beatrice.md`](../much-ado-gulling-of-be
 `Lillith as Ursula, a glamorous woman with long dark hair worn down, flawless never-smudged mascara and a bright conspiratorial half-smile, safety glasses pushed up into her hair, wearing an Italian Renaissance gentlewoman's high-waisted gown in soft sage-green linen with a loose unboned bodice, a square neckline filled with a fine black lace partlet, sage sleeves tied on with black ribbon points ending in black lace cuffs, a small wicker fishing creel on a leather strap across her body, the black lace one shade lighter than Rubella's, sage platform chopine shoes, holding a long wooden fishing rod with a cork float, face calm, mouth closed, no corset`
 
 - **Why it reads as Ursula:** sage linen is a lady-in-waiting, a step below Hero. The creel and rod come from her own line ("the pleasant'st angling…"), so the fishing prop is straight from Shakespeare.
-- **Why it reads as Lillith:** the never-used safety glasses, the mascara, and her energy going into the gear: she handles the rod like an instrument she built. **No hook on the line, only a cork float.** Nothing gets caught, and Madelin is never touched by it.
+- **Why it reads as Lillith:** the never-used safety glasses, the mascara, and her energy going into the gear: she handles the rod like an instrument she built. **No hook on the line, only a cork float.** Nothing gets caught, and Madelyn is never touched by it.
 - **Heels:** chopines (Renaissance platform shoes) keep the bible's "heels on every surface", and she never slips on the gravel.
 
 ### Cameo: [MARGARET — YOUNG RUBELLA] (seg 1, optional)
 `young Rubella as the maid Margaret, long dark hair in a simple low plait, a plain undyed linen kirtle with a black lace collar, a white apron, the same flat bored face as adult Rubella, mouth closed`
 The plainer version of Hero's gown, with the same black lace at the collar. She walks off at exactly Hero's pace.
 
-### Beatrice (Madelin), for consistency only
-Her look comes from `characters/bible/madelin.md`: layered mismatched warm colours, built as a period gown in mustard and rust with a green scarf. The **skull tote stays on her shoulder, even inside the bush** (bag rule 5: never on the ground). Leaves in her hair from seg 13 on. Her grin is her still face.
+### Beatrice (Madelyn), for consistency only
+Her look comes from `characters/bible/madelyn.md`: layered mismatched warm colours, built as a period gown in mustard and rust with a green scarf. The **skull tote stays on her shoulder, even inside the bush** (bag rule 5: never on the ground). Leaves in her hair from seg 13 on. Her grin is her still face.
 
 **Colour plan for the frame:** cream (Hero) + sage (Ursula) + mustard/rust (Beatrice) against garden greens, plus the black lace on the two sisters. They're the only black in the garden, as they're the only dark shapes on the white yacht in the other video.
 
@@ -75,7 +75,7 @@ It's the same object in every shot, and it's the only thing in the garden that's
 
 | Seg | Bush position |
 |---|---|
-| 3 | Madelin dives into the arbor. No bush yet; she's under the honeysuckle. |
+| 3 | Madelyn dives into the arbor. No bush yet; she's under the honeysuckle. |
 | 4 | The bush appears just outside the arbor mouth, far background. |
 | 5 | About 6 m back, at the hedge edge. |
 | 7 | About 4 m. The camera hard-zooms onto it, and it is very still. |
@@ -84,7 +84,7 @@ It's the same object in every shot, and it's the only thing in the garden that's
 | 10 | Gliding behind them down the walk, a steady 2 m. |
 | 11 | About 0.5 m, directly behind them. |
 | 12 | They exit. The bush stays exactly where they were standing. |
-| 13–14 | Madelin rises out of it, then tosses it aside. It lands upright and doesn't spill. |
+| 13–14 | Madelyn rises out of it, then tosses it aside. It lands upright and doesn't spill. |
 
 ### Transition from Double, Double
 The cauldron steam clears into the garden from the **arbor side**. The first readable shape through the steam is the honeysuckle tunnel, so the eye already knows where Beatrice will hide.
@@ -105,7 +105,7 @@ The cauldron steam clears into the garden from the **arbor side**. The first rea
 ### What that means for *this* video
 - **Deadpan is flat pitch, not flat rhythm.** Rubella and Lillith should drop all the colour and keep the metre exactly. A perfectly metronomic, emotionless pentameter is funnier than a slow, dead one, because it sounds like a machine reading a love poem. Record the bed to a click if possible: one stressed syllable per beat.
 - **Land each sight gag on a stressed syllable or a full stop, never mid-word:**
-  - seg 3: Madelin starts her crouch-sprint on "**RUNS**" and dives on "con-**FER**-ence".
+  - seg 3: Madelyn starts her crouch-sprint on "**RUNS**" and dives on "con-**FER**-ence".
   - seg 7 (the drop): the hard zoom hits on "**PROUD**-er", the stressed first syllable. That's the line's emotional peak and the music hit.
   - seg 9: Lillith's demonstration sigh goes in the comma gap after "cover'd fire," which is the only natural breath in the line.
   - seg 11: the reel-in finishes on "**MA**-dam".

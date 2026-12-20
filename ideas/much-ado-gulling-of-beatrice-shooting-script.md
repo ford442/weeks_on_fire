@@ -5,7 +5,7 @@ created: 2026-12-11
 reviewed:
 generated:
 links: [much-ado-gulling-of-beatrice, much-ado-production-bible, much-ado-costumes-set-timing, double-double]
-notes: "Shooting script: the owner's 3.1 script, the production (scene) bible and the costumes/set/timing companion merged into one locked, visualizable document with a master mm:ss timeline. Decisions taken (owner can overrule, see 'What I decided'): rod = (B) strict 1590s pole, hand-over-hand; Q1 'limed' kept; costumes follow the scene bible's blocks (period costume for one cutaway, as with the Ep3 spy trenches); Margaret is a waiting-gentlewoman, no apron (scene bible wins over the companion); Madelin keeps the beige skull tote (madelin.md: never changed without a story reason), which fits the palette; sun from camera-left (scene bible wins). Added real public-domain lines from 3.1 (Margaret's exit line, Ursula's 'madam' line, the 'tickling' couplet, the full Hero exit couplet, and the rest of Beatrice's soliloquy as a new segment 16). Zero required lip-sync: Rubella reads every line from the card held at mouth height, Lillith's lines are framed from behind or three-quarter, and Beatrice's soliloquy is interior voice-over with her face still. Callbacks: Double, Double steam transition and laminated card; Madelin's skull tote (visible in the bush, one retrieval). No new canon."
+notes: "Shooting script: the owner's 3.1 script, the production (scene) bible and the costumes/set/timing companion merged into one locked, visualizable document with a master mm:ss timeline. Decisions taken (owner can overrule, see 'What I decided'): rod = (B) strict 1590s pole, hand-over-hand; Q1 'limed' kept; costumes follow the scene bible's blocks (period costume for one cutaway, as with the Ep3 spy trenches); Margaret is a waiting-gentlewoman, no apron (scene bible wins over the companion); Madelyn keeps the beige skull tote (madelyn.md: never changed without a story reason), which fits the palette; sun from camera-left (scene bible wins). Added real public-domain lines from 3.1 (Margaret's exit line, Ursula's 'madam' line, the 'tickling' couplet, the full Hero exit couplet, and the rest of Beatrice's soliloquy as a new segment 16). Zero required lip-sync: Rubella reads every line from the card held at mouth height, Lillith's lines are framed from behind or three-quarter, and Beatrice's soliloquy is interior voice-over with her face still. Callbacks: Double, Double steam transition and laminated card; Madelyn's skull tote (visible in the bush, one retrieval). No new canon."
 ---
 
 # Much Ado About Nothing 3.1, "The Gulling of Beatrice": shooting script
@@ -45,7 +45,7 @@ scene runs 0:58–3:49.
 | "She's limed" or "Shee's tane"? | **"She's limed"** (Q1). | Both earlier files agree. |
 | Period gowns vs. Rubella's and Lillith's black lace | **Period gowns, from the scene bible.** | Their character sheets allow a costume for one cutaway (the Ep3 spy trenches are the precedent). I couldn't find the companion's "no century costume" line in either sheet. |
 | Margaret: maid with an apron, or waiting-gentlewoman? | **Waiting-gentlewoman. No apron, no maid's uniform.** | The scene bible's rank rule. Margaret is a gentlewoman in the play. |
-| Madelin: sage velvet (bible) or mustard and rust (companion)? | **Sage velvet, plus her beige skull tote on her shoulder in every shot.** | The palette rule holds and her character lock holds. The beige tote fits the muted palette, and it gives the bush a tell: the moulded skull peeks out of the topiary. |
+| Madelyn: sage velvet (bible) or mustard and rust (companion)? | **Sage velvet, plus her beige skull tote on her shoulder in every shot.** | The palette rule holds and her character lock holds. The beige tote fits the muted palette, and it gives the bush a tell: the moulded skull peeks out of the topiary. |
 | Sun direction | **Camera-left**, warm late afternoon, in every shot. | The scene bible's continuity checklist. The companion said frame right; one direction had to win. |
 | Last line | **Finish the soliloquy** in a new segment 16, ending on "reportingly." | You asked for more lines. "Believe it better than reportingly" is the punchline of the whole noting gag: she believes hearsay. The short version above still exists. |
 | Lip-sync | **None required.** | Rubella reads every line off the card held at mouth height. Lillith's lines are shot from behind or three-quarter. Margaret speaks walking away. Beatrice's soliloquy is interior voice-over, a standard film way to shoot a soliloquy, so her face never has to move. |
@@ -68,8 +68,8 @@ Paste the **STYLE** line and **SET** into every garden shot, then each character
 **[URSULA — LILLITH]**
 `Lillith as Ursula, a glamorous woman with long dark hair pulled back under a neat linen coif, flawless never-smudged mascara and a bright conspiratorial half-smile, a late 16th-century Italian waiting-gentlewoman's structured gown in muted sage-green matte wool-silk, front lacing over a cream linen underdress, fitted sleeves with cream linen cuffs, an understated woven belt, no jewellery, holding a slender tapered wooden fishing pole with a fine horsehair line and a small cork float, no reel, no hook, face calm`
 
-**[BEATRICE — MADELIN]**
-`Madelin as Beatrice, a cheerful woman with a wide, genuine, fixed grin, hair doing whatever it is doing under a pearl-pinned hairnet, a late 16th-century Sicilian noblewoman's gown in soft sage-green silk velvet, a structured pointed bodice, slashed sleeves tied with muted cream ribbon over puffed white linen, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder`
+**[BEATRICE — MADELYN]**
+`Madelyn as Beatrice, a cheerful woman with a wide, genuine, fixed grin, hair doing whatever it is doing under a pearl-pinned hairnet, a late 16th-century Sicilian noblewoman's gown in soft sage-green silk velvet, a structured pointed bodice, slashed sleeves tied with muted cream ribbon over puffed white linen, an enormous beige canvas tote bag with a large moulded 3D skull on the side hanging from her shoulder`
 
 **[MARGARET — YOUNG RUBELLA]** (seg 1 only)
 `young Rubella as Margaret, a young woman with long dark hair in a neat low plait under a white linen cap, a waiting-gentlewoman's muted sage linen-and-wool fitted bodice over a pale cream pleated skirt, rolled linen sleeves, the same flat bored face as adult Rubella, no apron`
@@ -105,7 +105,7 @@ on camera except in seg 10, when it glides.
 
 | Seg | Where the bush is |
 |---|---|
-| 3 | No bush yet. Madelin dives into the arbor. |
+| 3 | No bush yet. Madelyn dives into the arbor. |
 | 4 | Just outside the arbor mouth, far background. |
 | 5 | About 6 m behind the pair, at the hedge edge. |
 | 6 | About 5 m. |
@@ -115,7 +115,7 @@ on camera except in seg 10, when it glides.
 | 10 | Gliding 2 m behind them down the walk. |
 | 11 | About 0.5 m, almost touching Lillith's skirt. |
 | 12 | They exit. The bush stays exactly where they stood. |
-| 13–14 | Madelin rises out of it, then tosses it aside. It lands upright and doesn't spill. |
+| 13–14 | Madelyn rises out of it, then tosses it aside. It lands upright and doesn't spill. |
 
 **The tell:** from seg 4 to 12, a corner of the beige tote and its moulded skull show through
 the leaves on the bush's left side. Nobody looks at it.
@@ -129,17 +129,17 @@ the leaves on the bush's left side. Nobody looks at it.
 | 0 | 0:00–0:06 | 6 s | — | Cauldron steam clears into the sunlit garden, arbor side first | steam fully clear at 0:05 |
 | 1 | 0:06–0:16 | 10 s | Hero, Margaret | Margaret is sent off and walks away at Rubella's pace | first step on "**RUN** thee" |
 | 2 | 0:16–0:26 | 10 s | Hero | Rubella briefs Lillith from the card's diagram | card turned on "**BEN**-edick" |
-| 3 | 0:26–0:36 | 10 s | Hero | Madelin crouch-sprints behind them and dives into the arbor | sprint on "**RUNS**", dive on "con-**FER**-ence" |
+| 3 | 0:26–0:36 | 10 s | Hero | Madelyn crouch-sprints behind them and dives into the arbor | sprint on "**RUNS**", dive on "con-**FER**-ence" |
 | 4 | 0:36–0:46 | 10 s | Ursula | Lillith casts toward the arbor; the bush is out | cast on "**SIL**-ver" |
 | 5 | 0:46–0:56 | 10 s | Ursula | The quiz question; the bush is closer | the bush visible on the cut |
 | 6 | 0:56–1:06 | 10 s | Hero, Ursula | Rubella checks the card | tick on "**MA**-dam" |
 | 7 | 1:06–1:16 | 10 s | Hero | **DROP 1:** crash-zoom onto the bush, which goes still | **zoom on "PROUD-er", ≈ 1:10** |
-| 8 | 1:16–1:26 | 10 s | Hero | Insert: Madelin's eyes through the leaves, with tiny glints | glints on "**SPARK**-ling" |
+| 8 | 1:16–1:26 | 10 s | Hero | Insert: Madelyn's eyes through the leaves, with tiny glints | glints on "**SPARK**-ling" |
 | 9 | 1:26–1:36 | 10 s | Hero | Lillith demonstrates one flat sigh | the sigh after "**SIGHS**" |
 | 10 | 1:36–1:46 | 10 s | Hero | The walk; the bush glides behind them | "**TICK**-ling" |
 | 11 | 1:46–1:56 | 10 s | Ursula | Lillith draws in the line; the bush is right behind them | last pull on "**MA**-dam" |
 | 12 | 1:56–2:06 | 10 s | Hero | They exit; THE END on the card | flip on "**TRAPS**" |
-| 13 | 2:06–2:16 | 10 s | Beatrice (VO) | Madelin rises out of the bush, leaves in her hair, tote on her shoulder | rises after "**TRUE**?" |
+| 13 | 2:06–2:16 | 10 s | Beatrice (VO) | Madelyn rises out of the bush, leaves in her hair, tote on her shoulder | rises after "**TRUE**?" |
 | 14 | 2:16–2:26 | 10 s | Beatrice (VO) | **DROP 2:** she tosses the bush; rose petals burst | **petals on "a-DIEU", ≈ 2:19** |
 | 15 | 2:26–2:36 | 10 s | Beatrice (VO) | Push-in; she takes a falconer's glove from the tote | glove on on "**HAND**" |
 | 16 | 2:36–2:51 | 15 s | Beatrice (VO) | Extreme close-up, the stare; cut to black | black 3 s after "re-**PORT**-ing-ly" |
@@ -185,8 +185,8 @@ or a full stop, never mid-word.
 > **HERO:** For look where Beatrice, like a lapwing, runs
 > Close by the ground, to hear our conference.
 
-**Start still:** `[STYLE]` `[SET]` `[HERO — RUBELLA]` `[URSULA — LILLITH]` `[BEATRICE — MADELIN]`. Deep-focus two-shot: Rubella and Lillith in the foreground, facing camera, in soft focus. Far behind them, Madelin crouched low at the edge of the hedges, tote on her shoulder.
-**Motion:** static deep-focus + Madelin crouch-sprints along behind the low hedges from left toward the arbor and dives into the honeysuckle tunnel, grin unchanged + a puff of gravel dust kicks up behind her heels. Neither woman in front turns.
+**Start still:** `[STYLE]` `[SET]` `[HERO — RUBELLA]` `[URSULA — LILLITH]` `[BEATRICE — MADELYN]`. Deep-focus two-shot: Rubella and Lillith in the foreground, facing camera, in soft focus. Far behind them, Madelyn crouched low at the edge of the hedges, tote on her shoulder.
+**Motion:** static deep-focus + Madelyn crouch-sprints along behind the low hedges from left toward the arbor and dives into the honeysuckle tunnel, grin unchanged + a puff of gravel dust kicks up behind her heels. Neither woman in front turns.
 **Mouths:** none.
 
 ### 4 · Angling · 0:36–0:46 · 10 s
@@ -230,7 +230,7 @@ or a full stop, never mid-word.
 > **HERO:** Disdain and scorn ride sparkling in her eyes,
 > Misprising what they look on.
 
-**Start still:** `[STYLE]`. Extreme close-up framed by dark boxwood leaves and pale honeysuckle buds: Madelin's eyes peering through a gap in the bush, unblinking, the rest of her face hidden.
+**Start still:** `[STYLE]`. Extreme close-up framed by dark boxwood leaves and pale honeysuckle buds: Madelyn's eyes peering through a gap in the bush, unblinking, the rest of her face hidden.
 **Motion:** locked macro + her eyes don't move or blink + on "sparkling", tiny crisp four-point glints flash on both eyes, restrained, not cartoonish.
 **Mouths:** none (hidden).
 
@@ -277,7 +277,7 @@ or a full stop, never mid-word.
 > `+` Stand I condemn'd for pride and scorn so much?
 
 **Start still:** `[STYLE]` `[SET]` `[BUSH]`. Wide-to-medium of the empty gravel walk, the bush alone in the middle.
-**Motion:** static medium + after "true?", Madelin rises straight up out of the bush, sage gown, leaves and honeysuckle petals in her hair, tote still on her shoulder, grin fixed + two boxwood leaves drift down onto her shoulder.
+**Motion:** static medium + after "true?", Madelyn rises straight up out of the bush, sage gown, leaves and honeysuckle petals in her hair, tote still on her shoulder, grin fixed + two boxwood leaves drift down onto her shoulder.
 **Mouths:** none (VO).
 
 ### 14 · DROP 2 · 2:16–2:26 · 10 s
@@ -285,7 +285,7 @@ or a full stop, never mid-word.
 > **BEATRICE (VO):** Contempt, farewell! and maiden pride, adieu!
 > `+` No glory lives behind the back of such.
 
-**Start still:** `[STYLE]` `[SET]` `[BEATRICE — MADELIN]` `[BUSH]`. Locked medium close-up, Madelin standing beside the bush, golden backlight from camera-left.
+**Start still:** `[STYLE]` `[SET]` `[BEATRICE — MADELYN]` `[BUSH]`. Locked medium close-up, Madelyn standing beside the bush, golden backlight from camera-left.
 **Motion:** locked camera + she lifts the bush by one handle and sets it aside out of frame left with minimal effort + **on "a-DIEU" (≈2:19) a high-speed burst of crimson Gallica and blush Damask rose petals erupts around her against the golden backlight**, her face unchanged. The only vivid colour in the scene.
 **Mouths:** none (VO).
 
@@ -294,7 +294,7 @@ or a full stop, never mid-word.
 > **BEATRICE (VO):** And, Benedick, love on; I will requite thee,
 > `+` Taming my wild heart to thy loving hand.
 
-**Start still:** `[STYLE]` `[SET]` `[BEATRICE — MADELIN]`. Medium, petals still drifting, Madelin facing camera, one arm already inside the tote to the elbow.
+**Start still:** `[STYLE]` `[SET]` `[BEATRICE — MADELYN]`. Medium, petals still drifting, Madelyn facing camera, one arm already inside the tote to the elbow.
 **Motion:** slow, relentless push in + she draws a brown leather falconer's glove out of the tote and pulls it onto her left hand, landing on "hand", without looking at it + the last petals drift past out of focus. *(This is her one bag retrieval in the scene. It's plausible, and the joke is "why does she have that.")*
 **Mouths:** none (VO).
 
@@ -307,7 +307,7 @@ or a full stop, never mid-word.
 > For others say thou dost deserve, and I
 > Believe it better than reportingly.
 
-**Start still:** `[STYLE]` `[BEATRICE — MADELIN]`. Extreme close-up of her face and the gloved hand raised beside it, leaves still in her hair, looking straight into the lens, grin fixed, garden soft behind.
+**Start still:** `[STYLE]` `[BEATRICE — MADELYN]`. Extreme close-up of her face and the gloved hand raised beside it, leaves still in her hair, looking straight into the lens, grin fixed, garden soft behind.
 **Motion:** locked + she holds direct eye contact into the lens, perfectly still + one honeysuckle petal settles on her cheek and stays. Hard cut to black 3 s after "reportingly."
 **Mouths:** none (VO).
 **Why it ends here:** "better than reportingly" means "more than just on report." She has decided to believe a staged conversation, which is the whole *Much Ado* "noting" joke. It's also the real end of the scene in the play.
@@ -319,7 +319,7 @@ or a full stop, never mid-word.
 **Voices.** Record all lines dry, close-mic, to an **84 BPM click: one stressed syllable per
 beat**, so each pentameter line is about 3.6 s. Flat pitch, exact rhythm, cue pickups tight
 (the next speaker starts almost on the last word). Voices: Rubella (dry, slightly raspy),
-Lillith (bright, precise), young Rubella (the same dry voice, younger), Madelin (warm, quick and
+Lillith (bright, precise), young Rubella (the same dry voice, younger), Madelyn (warm, quick and
 smiling, but here slowed and level; there's still no MiniMax reference for her, as with
 *Double, Double*).
 
@@ -343,7 +343,7 @@ Lillith's sigh (seg 9); the petal burst is the music hit, with no extra effect.
 - **Drops explicit:** seg 7 (crash-zoom on "PROUD-er", ≈1:10) and seg 14 (petals on "a-DIEU", ≈2:19). ✓
 - **Nobody mugs.** No one looks at the bush, the tote, the line in the leaves or the petals. ✓
 - **Lip-sync:** none. ✓
-- **Name rule:** Beatrice is **Madelin**. Madelyn (the HOA voice) is never in this scene. ✓
+- **Name rule:** Beatrice is **Madelyn**. Phyllis (the HOA voice) is never in this scene. ✓
 - **Tote rule:** on her shoulder in every shot, never on the ground or in the pot, never opened to camera; one retrieval (the glove). ✓
 - **Palette:** muted except the seg 14 petals. ✓
 

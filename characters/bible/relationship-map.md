@@ -15,8 +15,8 @@ name the two methods, the scene is two characters talking.
 | Cluster | Members | Register | Home |
 |---|---|---|---|
 | **The Two** | Vivienne Vale · Liliane Vale | Glamour-apocalypse. Ballrooms, galas, burning towns, back walls. | [`vivienne-vale.md`](vivienne-vale.md) · [`liliane-vale.md`](liliane-vale.md) |
-| **The building pair** | Rubella Vale · Lillith Vale *(+ Madelyn, unseen)* | Exhausted domestic. Elevators, corridors, laundry rooms. | [`../building-cast.md`](../building-cast.md) |
-| **The Ep3 ensemble** | Justine · Jackalyn · Madelin · Qing Rao | Suburban Halloween. Lawns, cafés, ping-pong. | this folder |
+| **The building pair** | Rubella Vale · Lillith Vale *(+ Phyllis, unseen)* | Exhausted domestic. Elevators, corridors, laundry rooms. | [`../building-cast.md`](../building-cast.md) |
+| **The Ep3 ensemble** | Justine · Jackalyn · Madelyn · Qing Rao | Suburban Halloween. Lawns, cafés, ping-pong. | this folder |
 | **The HOA** | Karen · Brad · Dale · Peggy Babcock *(+ Patricia, Gary)* | Bureaucracy afterglow. Clubhouse, cul-de-sac. | [`hoa-cast.md`](hoa-cast.md) |
 | **EyeWash Station** | Oz · Continuity Voice · Marguerite Flood · S&P Skeleton | Institutional liminal. Master control, idents, sign-off. | [`eyewash-staff.md`](eyewash-staff.md) |
 | **Animals & bots** | The Black Cat · Biscuit · Pong-Bot 3000 | Silent / literal. Everywhere. | [`animals-and-bots.md`](animals-and-bots.md) |
@@ -46,12 +46,12 @@ The only relationship in the series with a **score**, and the only one that isn'
 - **Continuity:** the score was **9–7** at the end of *We Play to Win*. If they appear again, it has moved, and **neither will say by how much.**
 - **Never:** a normal conversation · either of them flustered · either of them naming a feeling · a winner.
 
-### Jackalyn ↔ Madelin — seventeen years
+### Jackalyn ↔ Madelyn — seventeen years
 
-- **Methods:** Jackalyn keeps the count; Madelin invents the lives. Both started in the same windowless room on the same temp contract and neither has stopped.
-- **Mechanism:** Madelin produces; Jackalyn measures what was produced; neither has ever required the other to change.
-- **Asymmetry:** Jackalyn is secretly keeping score of the friendship in a note called "gratitude log." Madelin would be thrilled, which is worse.
-- **Best beat:** a unit of measurement dispute where **both are right** and Jackalyn goes with Madelin's.
+- **Methods:** Jackalyn keeps the count; Madelyn invents the lives. Both started in the same windowless room on the same temp contract and neither has stopped.
+- **Mechanism:** Madelyn produces; Jackalyn measures what was produced; neither has ever required the other to change.
+- **Asymmetry:** Jackalyn is secretly keeping score of the friendship in a note called "gratitude log." Madelyn would be thrilled, which is worse.
+- **Best beat:** a unit of measurement dispute where **both are right** and Jackalyn goes with Madelyn's.
 - **Never:** a falling-out · Jackalyn winning an argument by being correct · either of them alone for a whole scene if it can be avoided.
 
 ### Karen ↔ Brad — petty vs. tired righteous
@@ -82,7 +82,7 @@ the thing you can't get back if you use it badly.
 | **Karen + Brad** | Renaming vs. documenting | HOA / Morning After Portal | Established and reliable. Don't resolve the bin. |
 | **Justine + Pong-Bot** | Four-word verdicts vs. sincere machine | Ping-pong cutaway | Her one sincere line lives here. **Spend it once.** |
 | **Jackalyn + the smartwatch** | Wellness language vs. a metric that is never wrong | Ep3 · Telethon | The watch never speaks in words and is **never removed.** |
-| **Qing Rao + Madelin** | Identification vs. generosity | Monster Mash lawn · anywhere with an insulted object | **Underused and the best pairing in the ensemble.** Two skull energies, different registers. Let Qing Rao let a story stand, once. |
+| **Qing Rao + Madelyn** | Identification vs. generosity | Monster Mash lawn · anywhere with an insulted object | **Underused and the best pairing in the ensemble.** Two skull energies, different registers. Let Qing Rao let a story stand, once. |
 | **Justine + Jackalyn** | Two words vs. fourteen | Ping-pong · lawn | Reliable engine. Justine gets the last line. Always. |
 | **Black Cat + S&P Skeleton** | Silent judge vs. dancing chaos on a mandated break | Ep3 lawn | The union sign is the traditional knock. One knock only. |
 | **Marguerite + Karen** | Bureaucracy vs. bureaucracy | Telethon / HOA crossover | **Save it.** `docs/season-arc.md` parks this deliberately. They should never share a scene until it counts. |
@@ -104,7 +104,7 @@ the thing you can't get back if you use it badly.
 | **Peggy Babcock + Dale** | The minutes vs. the gavel | Ep4 clubhouse | She is the only person who can out-procedure him. Song: [`I Second Peggy Babcock`](../../songs/I_Second_Peggy_Babcock.md). **Their two breaks are the same document** (the minutes from nine years ago) — [her sheet](hoa-cast.md#peggy-babcock). Never read them. |
 | **Peggy Babcock + Karen** | The record vs. the clipboard | Ep4 clubhouse | Karen renames everything except the ledger. Peggy's one turn of Karen's own vocabulary ("It is a decorative accent.") is a spend-once. |
 | **Peggy Babcock + Gary Johnson** | The motion vs. the one second he has never given | Ep4 clubhouse | Gary seconds everything, without looking up, except Peggy. Nobody says why. |
-| **Biscuit + Madelin** | Impossible receipts, same impossible store | Ep3 / Ep4 | They are shopping at the same place. **The series will never find out.** One shot, no line. |
+| **Biscuit + Madelyn** | Impossible receipts, same impossible store | Ep3 / Ep4 | They are shopping at the same place. **The series will never find out.** One shot, no line. |
 | **Brad + Pizza Guy** | Genuine gratitude vs. no procedure for being thanked | Ep4 morning | **This is where the Pizza Guy's one permitted crack lives.** Spend it once, late, or never. |
 | **Justine + Pizza Guy** | The two flattest people in the series | Any doorway | Either the best cutaway in the show or unusable. Ninety seconds. Nothing escalates. |
 | **Liliane + Qing Rao** | Precision about people vs. precision about materials | Untested | Mutual wariness, mutual respect, no alliance. High potential, no home yet. |
@@ -125,7 +125,7 @@ The clusters are tonal. Crossing them is a deliberate move, not a default.
 | **EyeWash → everywhere** | ✅ Always | The station is on somewhere in frame in every scene. **Nobody changes the channel and nobody comments on the frame.** |
 | **Riley → anywhere below the ridge** | ❌ | No HOA, no studio huddle, no gavel rooms. Episode 5 candidate, above five thousand feet. |
 | **Black Cat → the ridge** | ❌ | Keep her in town. |
-| **Madelyn (building) → HOA clubhouse** | ❌ | **Never seen.** Intercom voice and a piece of laminate only. Do not cast a face, and do not let her dialog merge with Karen's. |
+| **Phyllis (building) → HOA clubhouse** | ❌ | **Never seen.** Intercom voice and a piece of laminate only. Do not cast a face, and do not let her dialog merge with Karen's. |
 | **Continuity Voice → any two-hander** | ❌ | *Natural Ventilation* and *Regulation Powder* have no third voice. If a draft adds one, the draft is wrong. |
 | **Kenji → anywhere** | ⚠️ As a screen, sting, or card only | The 4-second "GLAM-SHAM-POO!" sting may interrupt anything. **He is never a resident** and never enters the building, the HOA, the ridge, or the lawn in person. One commercial, forever. |
 | **Liminal cutaways → anywhere** | ⚠️ Portable forms only | A hi-vis vest mopping past in a 2 AM background · a velvet rope at any line (two lines max) · "Thursdays." / "Usually." once a season · a glittered cheekbone never in close-up. Not a second laundromat episode. |
@@ -151,9 +151,9 @@ re-decide it at the snow.
 | **The Pizza Guy** | He would deliver, correctly, and never ask — but the bag is a second leak. | ❌ Not on the hill |
 | **Kenji** | He would pitch the gown. Ultra Screech stays the interrupt. | ❌ Thrown |
 | **Qing Rao** | She would not fail it. She would identify it. | ✅ Her own night only |
-| **Madelin / Jackalyn / Justine** | Madelin would invent the house a backstory out loud; Jackalyn would check her watch; Justine would be fine, and that is not a reason to go. | ❌ Not on the hill |
+| **Madelyn / Jackalyn / Justine** | Madelyn would invent the house a backstory out loud; Jackalyn would check her watch; Justine would be fine, and that is not a reason to go. | ❌ Not on the hill |
 | **The HOA** | Karen would classify the snow roof as an unapproved hardscape feature. | ❌ Not on the hill |
-| **Madelyn (building)** | Never seen. A laminate on a door with no HOA is just a card. | ❌ Not on the hill |
+| **Phyllis (building)** | Never seen. A laminate on a door with no HOA is just a card. | ❌ Not on the hill |
 | **EyeWash** | The station is not on in this house. No TV, no Continuity Voice, no Radio Voice. | ❌ Not on the hill |
 | **Peggy Babcock** | She would take minutes of the song. The house does not keep a record. | ❌ Not on the hill |
 | **The Attendant · the Bouncer · the Saints** | The Attendant would mop the threshold, the Bouncer would check Christina's shoes, and the Saints would need the house to be a room that doesn't want anything. It wants something. | ❌ Not on the hill |

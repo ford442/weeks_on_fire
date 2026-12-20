@@ -8,7 +8,7 @@
 **Status:** draft
 **Dialog versions (alts):** [`versions/negotiating-with-the-elevator-versions.md`](versions/negotiating-with-the-elevator-versions.md)
 
-**Cast:** LILLITH (lead; negotiates) · RUBELLA (lead; documents) · THE ELEVATOR (vocoded low tenor, PA bandwidth, **floor numbers only**) · MADELYN (V.O., car intercom, one interruption, never seen) · QING (optional; lobby, noodles, no line)
+**Cast:** LILLITH (lead; negotiates) · RUBELLA (lead; documents) · THE ELEVATOR (vocoded low tenor, PA bandwidth, **floor numbers only**) · PHYLLIS (V.O., car intercom, one interruption, never seen) · QING (optional; lobby, noodles, no line)
 
 **Spine:** The car stops between floors with both of them in it. Lillith opens negotiations. Rubella opens a ticket. The building splits the difference and the doors eventually work, and no one establishes why.
 
@@ -22,7 +22,7 @@
 - **Rubella does not say the counteroffer line in this scene.** She writes it down. "The elevator just tried to negotiate. I told it I already pay rent." is a **stand-up line** ([`rubella-stand-up.md`](rubella-stand-up.md)) and this scene is where it was *filed*, not where it was *told*. If the line is spoken here, the gag is spent twice.
 - **No one presses the alarm button.** Nobody reaches for it and nobody mentions it. It is in frame on the panel and it stays unpressed.
 
-**Refs:** `characters/building-cast.md` (Rubella, Lillith, Madelyn) · `songs/Negotiating_with_the_Elevator.md` (lyrics + STYLE) · `notes/dialog-jokes-incidents.md` (elevator-counteroffer) · [`rubella-stand-up.md`](rubella-stand-up.md) (Item Seven, the mic) · [`ambient-lighting-with-ambition.md`](ambient-lighting-with-ambition.md) (next in the set — the sixth-floor corridor this car serves) · [`continuity.md`](continuity.md) (set order, prop owners)
+**Refs:** `characters/building-cast.md` (Rubella, Lillith, Phyllis) · `songs/Negotiating_with_the_Elevator.md` (lyrics + STYLE) · `notes/dialog-jokes-incidents.md` (elevator-counteroffer) · [`rubella-stand-up.md`](rubella-stand-up.md) (Item Seven, the mic) · [`ambient-lighting-with-ambition.md`](ambient-lighting-with-ambition.md) (next in the set — the sixth-floor corridor this car serves) · [`continuity.md`](continuity.md) (set order, prop owners)
 
 ---
 
@@ -251,14 +251,14 @@ Both of them look down.
 INT. CAR 2 — CONTINUOUS
 
 The car intercom crackles — the good kind of crackle, the kind that
-costs money. MADELYN's voice arrives at conversational volume, which
+costs money. PHYLLIS's voice arrives at conversational volume, which
 is worse than a shout and she knows it.
 
 She is never seen. Not a silhouette, not a shoe.
 ```
 
 ```
-                         MADELYN (V.O.)
+                         PHYLLIS (V.O.)
           Good evening, car two.
 
                          LILLITH
@@ -268,7 +268,7 @@ She is never seen. Not a silhouette, not a shoe.
                          RUBELLA
           I wasn't going to.
 
-                         MADELYN (V.O.)
+                         PHYLLIS (V.O.)
           This is not an emergency. I want to be clear,
           because two residents have used that word in the
           portal this month and neither of them had a fire.
@@ -281,7 +281,7 @@ She is never seen. Not a silhouette, not a shoe.
                     (flat, to Lillith)
           We're being hosted.
 
-                         MADELYN (V.O.)
+                         PHYLLIS (V.O.)
           I'll add it to the agenda. Item Seven, resident
           comments. You're welcome to bring it.
           (beat)
@@ -304,7 +304,7 @@ comes back.)
 ```
 
 > <!-- GROK: "A scratched stainless intercom grille and call button inside an old elevator car, lit hard from a caged bulb above, two women's reflections faintly visible in the brushed metal, nobody speaking, institutional dread, cinematic, Grok Imagine style" -->
-> <!-- MUSIC: Under Madelyn's last line, the nylon guitar finds the tonic and sits on it. No rhythm yet. The car is deciding on a key. -->
+> <!-- MUSIC: Under Phyllis's last line, the nylon guitar finds the tonic and sits on it. No rhythm yet. The car is deciding on a key. -->
 
 `CUT TO:`
 
@@ -450,7 +450,7 @@ The doors close behind her.)
 
 **Cast rules:**
 - **The Elevator — Appears:** V.O. only. **Floor numbers only.** Vocoded low tenor, 250 Hz–3.5 kHz, nothing outside the band. In tune. Never a word.
-- **Madelyn — Appears:** V.O., intercom, Beat D, one interruption. **Never seen in this scene.** No clipboard silhouette, no gavel — she is a voice with a good speaker.
+- **Phyllis — Appears:** V.O., intercom, Beat D, one interruption. **Never seen in this scene.** No clipboard silhouette, no gavel — she is a voice with a good speaker.
 - **Qing — Appears:** Beat F, lobby, noodles, no line, wrong-time look-up.
 - **Riley does not appear.** Wrong county, wrong register.
 
@@ -458,7 +458,7 @@ The doors close behind her.)
 
 **Running gags used:** elevator-counteroffer (**filed here, told at the mic**) · "The ticket hummed back" · Item Seven, resident comments · the dryer-hum frequency (same note as the Laundromat's off-balance machine)
 
-**Never adjudicated:** malfunction vs. negotiation · the thirteenth floor on the diagram · whether Madelyn was watching
+**Never adjudicated:** malfunction vs. negotiation · the thirteenth floor on the diagram · whether Phyllis was watching
 
 **Promotion path:** Building-cast connective tissue — works between any two Rubella/Lillith cutaways, same job Master Control does for EyeWash. **Plays first in the building set**, ahead of [`ambient-lighting-with-ambition.md`](ambient-lighting-with-ambition.md) (the sixth floor this car serves) and a clean set-up for [`rubella-stand-up.md`](rubella-stand-up.md), which spends the line this scene banks.
 

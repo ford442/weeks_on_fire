@@ -17,7 +17,7 @@ Series-wide rules that govern everything below (cite `characters/bible/README.md
 - Open files stay open: haunted vs. unscheduled · Continuity Voice vs. Radio Voice · whether the
   Pizza Guy knows · the Kestrel Ridge antenna · why the skull glows · Biscuit smart vs. assigned ·
   the red lamp pulse · the thirteenth floor.
-- Four Vales, no stated relation, never remarked on. Madelin ≠ Madelyn.
+- Four Vales, no stated relation, never remarked on.
 - No copyrighted lyrics. Original Minimax tracks or `[Section]` tags only.
 
 ---
@@ -128,10 +128,10 @@ source before spending; each line names who owns the bit.
 ### "Item [N]" — everything is a zoning issue
 - **Bit:** Item one is the bin. Item two is the bin under three lighting conditions. Item three is the light. Item four is the purple light / decorative accent. Item six is hands. Item seven is resident comments (the building's version).
 - **Source:** `notes/scenes/item-three-decorative-accent.md` · Ep4 synopsis · `characters/bible/hoa-cast.md` · `notes/scenes/negotiating-with-the-elevator.md` Beat D (Item Seven) · `notes/scenes/rubella-stand-up.md` · Studio Huddle ("Item four got… louder")
-- **Who/where:** HOA clubhouse (Karen/Dale) and the building (Madelyn intercom). Two bureaucracies, same grammar.
+- **Who/where:** HOA clubhouse (Karen/Dale) and the building (Phyllis intercom). Two bureaucracies, same grammar.
 - **Rules:** Karen wins by renaming, never by arguing. Dale repeats ("Item one. Item one. ITEM ONE."), volume escalates once only. The meeting never adjourns; it persists.
 - **Portable forms:** a barista or stranger references "item four" as weather · an agenda in frame with the horror listed as a line item · a character tables something cosmic.
-- **Locks:** Don't resolve the bin. Don't let the HOA "win" over the cosmic as a victory. Madelyn's lines that match Karen's belong to Karen.
+- **Locks:** Don't resolve the bin. Don't let the HOA "win" over the cosmic as a victory. Phyllis's lines that match Karen's belong to Karen.
 
 ### Decorative accent / cul-de-sac feature / unapproved hardscape
 - **Bit:** Karen's reclassification vocabulary. "It isn't a fixture… that leaves us with a *finish*. Consistent since Thursday."
@@ -163,23 +163,23 @@ source before spending; each line names who owns the bit.
 - **Locks:** Smart vs. cosmically assigned: never ruled. Never a reaction shot from her. Never a rescue.
 
 ### Receipts from stores that don't exist
-- **Bit:** Biscuit's returns and Madelin's bag share a vendor. Dated in the future. Nobody in the series finds out.
-- **Source:** `animals-and-bots.md` rule 4 · `characters/bible/madelin.md` bag rule 7 · `characters/bible/justine.md` arc 2 (latte budget) · `songs/Receipt_Dated_Thursday.md`
+- **Bit:** Biscuit's returns and Madelyn's bag share a vendor. Dated in the future. Nobody in the series finds out.
+- **Source:** `animals-and-bots.md` rule 4 · `characters/bible/madelyn.md` bag rule 7 · `characters/bible/justine.md` arc 2 (latte budget) · `songs/Receipt_Dated_Thursday.md`
 - **Rules:** At least one receipt per bag is future-dated. Pong-Bot's latte budget ends with a receipt from the same store (arc endpoint, `animals-and-bots.md`).
-- **Portable forms:** a receipt dated next Thursday in any prop pile · Justine reads one and says nothing · Madelin recognizes the store on Biscuit's receipt, one shot, no line.
+- **Portable forms:** a receipt dated next Thursday in any prop pile · Justine reads one and says nothing · Madelyn recognizes the store on Biscuit's receipt, one shot, no line.
 - **Locks:** Never explain the store. Never show it. Rubella Stand-Up spends the date on the duplicate damages form: next Thursday, and "Nobody filed this Thursday." No store name. No explanation.
 
-### Madelin's bag has extra gravity
+### Madelyn's bag has extra gravity
 - **Bit:** Enormous beige tote with a moulded 3D skull. Elbow-deep, no rummaging. Produces a clock, a stool, twine, a second bag. "Not in this one."
-- **Source:** `madelin.md` (The bag — rules of holding) · `episodes/episode-03/monster-mash-finale.md` · `justine.md` sample exchange
+- **Source:** `madelyn.md` (The bag — rules of holding) · `episodes/episode-03/monster-mash-finale.md` · `justine.md` sample exchange
 - **Rules:** Plausible, never impossible. One retrieval per beat, two per scene. Never solves the stakes. Never on the ground. Contents persist for the episode. Never inventoried or opened to camera.
 - **Portable forms:** an object from the bag still being held by someone who didn't ask for it, in a later scene · "Not in this one" from someone else, meaning another bag · a kitchen timer already running when asked to timebox.
 - **Locks:** The third retrieval is a finale spend. If the bag touches the ground, the scene must mean it.
 
-### Madelin improvises backstories for offended objects
+### Madelyn improvises backstories for offended objects
 - **Bit:** The skull's shipwreck ("a box on a boat"), the stapler's marriage, the ficus's lawsuit. "We're not saying replica. We're saying early work."
-- **Source:** `madelin.md` · `characters/bible/qing-rao.md` (The skull) · `notes/dialog-jokes-incidents.md` ("Skull Replica Truth")
-- **Rules:** The object never confirms the story. Qing Rao says "that's not supported" once per story and lets it stand. Madelin knows none of it is true; nobody suspects.
+- **Source:** `madelyn.md` · `characters/bible/qing-rao.md` (The skull) · `notes/dialog-jokes-incidents.md` ("Skull Replica Truth")
+- **Rules:** The object never confirms the story. Qing Rao says "that's not supported" once per story and lets it stand. Madelyn knows none of it is true; nobody suspects.
 - **Portable forms:** she gives a dignified life to any insulted prop in anyone's scene (a gavel, a bin, a dryer) · a character repeats one of her object-biographies as fact · Qing Rao's "Hm."
 - **Locks:** The one time an object answers ("Early Work" incident) is spent once, ever.
 
@@ -207,7 +207,7 @@ source before spending; each line names who owns the bit.
 ### Qing Rao identifies the material, slightly wrong for the moment
 - **Bit:** "It's glycol. There's a machine behind the hedge." "Six hundred and forty grams." "That's not supported." She answers the question she was working on, not the one the room is screaming.
 - **Source:** `qing-rao.md` (Why she never flinches; voice guide) · Monster Mash finale · Car Twelve Beat F (lobby, noodles, no line)
-- **Rules:** Exact numbers, never rounded. Both hands on the skull; two-handed handoff to Justine with ceremony; never to Madelin. Never flinches, never mystical, never explains plot.
+- **Rules:** Exact numbers, never rounded. Both hands on the skull; two-handed handoff to Justine with ceremony; never to Madelyn. Never flinches, never mystical, never explains plot.
 - **Portable forms:** a correct technical statement arriving mid-catastrophe in anyone's scene · the lobby noodles cameo (no line, looks up *after*) · she identifies the chandelier.
 - **Locks:** The glow is never adjudicated. No museum/conservator posting (that's the Vales' gag). No *Condition Report* for her.
 
@@ -238,7 +238,7 @@ source before spending; each line names who owns the bit.
 - **Source:** HoM Rally Beat C (Vivienne) · `notes/scenes/natural-ventilation.md` Beat D (Rubella, "load-bearing, not a punchline") · `notes/dialog-jokes-incidents.md`
 - **Who/where:** Both Vale pairs own a version; the ballroom and 12-A are cousins with separate beds.
 - **Rules:** Deliver flat. Name the aesthetic of a disaster before anyone names the disaster (Vivienne rule 9).
-- **Portable forms:** plaster falls in any interior and someone relocates a glass / a clamshell of berries six inches · a character calls structural failure "early" or "an amenity" · Madelyn's packet: extended dwell is an amenity.
+- **Portable forms:** plaster falls in any interior and someone relocates a glass / a clamshell of berries six inches · a character calls structural failure "early" or "an amenity" · Phyllis's packet: extended dwell is an amenity.
 - **Locks:** Don't import ballroom dressing into the building (no chandelier, paddles, flute in 12-A). Nobody sweeps the plaster. Nobody rules the building safe or unsafe. In 12-A it is the one lyric line spoken as dialogue — the song sings it in the pre-chorus, Rubella says it once in Beat D; nothing else from the lyric crosses over.
 
 ### "Don't smudge the mascara."
@@ -272,7 +272,7 @@ source before spending; each line names who owns the bit.
 ### "It's not a fire hazard. It's ambient lighting with ambition."
 - **Bit:** Lillith's repair creed. Neon EXIT sign reads **E X I** for three weeks; she fixes it with a 6BQ5 from the weather-predicting ping-pong table; forty-one seconds of red corridor; the tube dies before the chorus.
 - **Source:** `notes/scenes/ambient-lighting-with-ambition.md` · `characters/building-cast.md` (Lillith sample lines) · Rubella Stand-Up (Lillith's one heckle)
-- **Rules:** The extinguisher Rubella carries never discharges (every repair, in full, out full, never mentioned). *Neon Exit Sign* chorus belongs to Ep1; the corridor gets hum + one verse. Madelyn is a laminated memo taped up a ladder.
+- **Rules:** The extinguisher Rubella carries never discharges (every repair, in full, out full, never mentioned). *Neon Exit Sign* chorus belongs to Ep1; the corridor gets hum + one verse. Phyllis is a laminated memo taped up a ladder.
 - **Portable forms:** a full extinguisher standing by in any Lillith scene · "The neon sign only works if you insult it first. I have the data." → "That's a control." · "Put that in the portal. Category: other." · EXI visible at the end of any building corridor.
 - **Locks:** Whether the insult works is never adjudicated. The ladder lives under the sign.
 
@@ -310,7 +310,7 @@ source before spending; each line names who owns the bit.
 - **Bit:** "This is the most talking I've done in a car since 2019." "We're not in the car." "I'm counting the car." Called back in the woods.
 - **Source:** Long Way Up Beat F · No Other Human Sounds Beat F
 - **Rules:** Rubella's; Riley answers; Lillith relays it uphill.
-- **Portable forms:** "I'm counting the ___" as a unit dispute in another pair (Jackalyn/Madelin own the unit-of-measurement bit; "since the cat" vs. "one hour and six minutes").
+- **Portable forms:** "I'm counting the ___" as a unit dispute in another pair (Jackalyn/Madelyn own the unit-of-measurement bit; "since the cat" vs. "one hour and six minutes").
 - **Locks:** Keep it out of the gavel rooms with the rest of Riley.
 
 ### One boot, one stiletto
@@ -494,18 +494,18 @@ source before spending; each line names who owns the bit.
 
 ### Rubella's smoke detector (nine percent)
 - **Source:** `songs/Nine_Percent_Battery.md`
-- **Rules:** Chirps every forty-seven seconds, the only in-tune pitch in the building. Madelyn issued a notice RE: RECURRING TONES. Unit 4B says it's haunted; Unit 6 says it's the pipes. Ends on a bare chirp, no fade.
+- **Rules:** Chirps every forty-seven seconds, the only in-tune pitch in the building. Phyllis issued a notice RE: RECURRING TONES. Unit 4B says it's haunted; Unit 6 says it's the pipes. Ends on a bare chirp, no fade.
 - **Portable forms:** one chirp from off-screen in any 4 AM building scene · the laminated notice on a corkboard.
 - **Locks:** Not the Pizza Guy's 23%. Never quantize or gate the chirp.
 
-### Madelin's skull tote
-- **Source:** `madelin.md` · Monster Mash finale
+### Madelyn's skull tote
+- **Source:** `madelyn.md` · Monster Mash finale
 - **Rules:** Beige canvas, huge moulded 3D skull, heavier than possible, never adjusted for, never on the ground.
 - **Portable forms:** the bag visible on a shoulder in a wide she's barely in · an object "from the bag" in another character's hands two scenes later.
 - **Locks:** Never opened to camera.
 
 ### The glowing crystal skull
-- See **The skull is from 2019** above. Prop rules: both hands, two-handed handoff to Justine only, never to Madelin (`qing-rao.md`, `monster-mash-finale.md`).
+- See **The skull is from 2019** above. Prop rules: both hands, two-handed handoff to Justine only, never to Madelyn (`qing-rao.md`, `monster-mash-finale.md`).
 
 ### Jackalyn's smartwatch and green smoothie
 - **Source:** `jackalyn.md`
@@ -543,18 +543,18 @@ source before spending; each line names who owns the bit.
 - **Source:** `building-cast.md` (Rubella) · Car Twelve · Ambient Lighting · Rubella Stand-Up
 - **Rules:** Detergent stands in the basket like a trophy, never used ("regulated cleansing agent #47" is the state alternative). Extinguisher in full, out full, never mentioned — it comes to repairs Lillith *sets out* to do (Ambient Lighting). Not in Car Twelve (riding, not repairing), not in Natural Ventilation (nothing repaired). Mug three-quarters full → empty as the scene's clock (cousin of Justine's cup).
 - **Portable forms:** the mug on a windowsill in a scene Rubella isn't in · a detergent bottle held like a relic.
-- **Locks:** Madelyn's "World's Best Supervisor" mug (small crack, unacknowledged) is a different mug.
+- **Locks:** Phyllis's "World's Best Supervisor" mug (small crack, unacknowledged) is a different mug.
 
 ### Lillith's speaker wire, safety glasses, soldering iron, the 6BQ5
 - **Source:** Car Twelve (wire as dance partner) · Ambient Lighting (6BQ5, 1962, Dutch, from the ping-pong table)
 - **Rules:** Safety glasses pushed up, never used. Parts that don't belong together work for one night.
 - **Portable forms:** a coil of speaker wire over a shoulder in any corridor · a vacuum tube wrapped in a dish towel like an egg.
 
-### Madelyn's laminated memo
+### Phyllis's laminated memo
 - **Source:** Ambient Lighting Beat A ("may not be serviced, modified, improved, or encouraged by residents") · `notes/scenes/README.md`
 - **Rules:** She is a memo or an intercom voice. Never a face. Never a silhouette with a gavel in Car Twelve; a clipboard silhouette is allowed only in Rubella Stand-Up.
 - **Portable forms:** a laminated notice taped at a height that required intent, in any building corridor · "Extended dwell is an amenity. It's in the packet. Page four."
-- **Locks:** Rename proposal open (`bible/README.md`). Her lines that duplicate Karen's are the bug.
+- **Locks:** Renamed from Madelyn on 2026-12-18 (`bible/README.md`). Her lines that duplicate Karen's are the bug.
 
 ### The piano in the woods / the bathing cabinet
 - See **Haunted furniture in the woods**.
@@ -616,7 +616,7 @@ source before spending; each line names who owns the bit.
 - **Source:** `building-cast.md` · the four building-cast scenes · Rubella Stand-Up
 - **Rules:** Elevators have opinions (floor numbers only); hallways rearrange; the laundry room is a neutral zone until the music starts; a service diagram shows thirteen floors (two seconds, never mentioned); 6-C is Lillith's; the laundry room is rented out to a shampoo company (Ultra Screech). "The annex guy" has four transformers and a roll of EPDM.
 - **Portable forms:** E X I at the end of any corridor · Qing eating noodles on the lobby bench · the resident portal loading in under a second (alarming) · "Category: other."
-- **Locks:** Madelyn never seen. Set order is story order: Car Twelve → Ambient Lighting → Natural Ventilation, same week (the old "three days earlier / two days earlier" refs were removed — they contradicted the order). Regulation Powder is outside the block. Never establish the building as safe or unsafe.
+- **Locks:** Phyllis never seen. Set order is story order: Car Twelve → Ambient Lighting → Natural Ventilation, same week (the old "three days earlier / two days earlier" refs were removed — they contradicted the order). Regulation Powder is outside the block. Never establish the building as safe or unsafe.
 
 ### The abandoned ballroom / house of mirrors
 - **Source:** Ep1 screenplay · HoM Rally
@@ -654,7 +654,7 @@ source before spending; each line names who owns the bit.
 
 ### The gallery (caffeinated melon, truth fog)
 - **Source:** Ep2 synopsis 09:46 · `notes/dialog-jokes-incidents.md` ("Melon Fog") · `songs/Caffeinated_Melon.md`
-- **Rules:** Fog = ninety seconds of enforced honesty. Justine is the one person it does nothing to. Madelin would admit she knows the stories aren't true. Stays Ep2-adjacent; link, don't absorb into Ep4.
+- **Rules:** Fog = ninety seconds of enforced honesty. Justine is the one person it does nothing to. Madelyn would admit she knows the stories aren't true. Stays Ep2-adjacent; link, don't absorb into Ep4.
 - **Portable forms:** melon fog drifting into a neighboring set for ninety seconds · "Someone proposes. Someone else files for divorce. Same person."
 
 ### The velvet rope rooftop
@@ -722,10 +722,10 @@ source before spending; each line names who owns the bit.
 - **Portable:** Rubella at a laundry-room mic (Item Seven) · Lillith fixing something with a wrong part · the two of them as Ultra Screech frontwomen · Scarlet (silent third, button line only) on a sidewalk.
 - **Never:** Rubella's lecture after Long Way Up Beat D. Lillith arguing a no after 12-A. A third voice in their two-handers.
 
-### Justine · Jackalyn · Madelin · Qing Rao (the Ep3 ensemble)
-- **Reaction shot:** Justine gets no reaction shot after her own line; cut on the line. Jackalyn's panic = more enthusiasm. Madelin grins *during* the disaster. Qing Rao leans fractionally closer while everyone leaves.
-- **Portable:** Jackalyn at the telethon phone bank (canon) · Madelin giving a biography to any insulted prop · Qing Rao in the lobby with noodles · Justine's "Here's your heart. Keep it beating." register at any aftermath.
-- **Never:** Justine + Qing Rao + Pizza Guy all speaking in one beat (give two a physical action). Justine at an HOA meeting yet (she'd end it in one line). Madelin's bag on the ground. Vivienne on their lawn.
+### Justine · Jackalyn · Madelyn · Qing Rao (the Ep3 ensemble)
+- **Reaction shot:** Justine gets no reaction shot after her own line; cut on the line. Jackalyn's panic = more enthusiasm. Madelyn grins *during* the disaster. Qing Rao leans fractionally closer while everyone leaves.
+- **Portable:** Jackalyn at the telethon phone bank (canon) · Madelyn giving a biography to any insulted prop · Qing Rao in the lobby with noodles · Justine's "Here's your heart. Keep it beating." register at any aftermath.
+- **Never:** Justine + Qing Rao + Pizza Guy all speaking in one beat (give two a physical action). Justine at an HOA meeting yet (she'd end it in one line). Madelyn's bag on the ground. Vivienne on their lawn.
 
 ### Biscuit · The Black Cat · Pong-Bot 3000
 - **Reaction shot:** none for Biscuit, none for the cat after a knock. Pong-Bot's glitch gets no human reaction.
@@ -755,7 +755,7 @@ source before spending; each line names who owns the bit.
 - **Reaction shot:** attendant mops around intimacy, speaks to the floor once. Bouncer: "I don't care if the sky is on fire." *(beat)* "…Approved." Saints: no names, anywhere.
 - **Portable:** attendant as Greek chorus in any 2 AM set · bouncer anywhere there's a line.
 
-### Madelyn (building)
+### Phyllis (building)
 - **Reaction shot:** there is no face. Intercom voice, laminated memo, or a clipboard silhouette (Stand-Up only).
 - **Never:** HOA clubhouse. Dialog merged with Karen's.
 
@@ -785,7 +785,7 @@ Name-drop = a title on a card, a corner-TV cue, a line of chatter, or a station 
 - **Permit for the Purple Light** — the HOA anthem, sung by the minutes in order. (`songs/Permit_for_the_Purple_Light.md`)
 - **Recycling Bin Rebellion** — Brad's protest; cheap horns, gavel snare, one flat trumpet, no wink. (`songs/Recycling_Bin_Rebellion.md`)
 - **I Second Peggy Babcock** — the recording secretary has the floor. (`songs/I_Second_Peggy_Babcock.md`)
-- **Receipt Dated Thursday** — Biscuit/Madelin paperwork; barcode one digit short. (`songs/Receipt_Dated_Thursday.md`)
+- **Receipt Dated Thursday** — Biscuit/Madelyn paperwork; barcode one digit short. (`songs/Receipt_Dated_Thursday.md`)
 - **Heart Rate Optimal** — Justine lead, Jackalyn's wrist; 78 BPM; nobody removes the watch; no Continuity Voice. (`songs/Heart_Rate_Optimal.md`)
 - **Caffeinated Melon** — gallery fog as truth serum. (`songs/Caffeinated_Melon.md`)
 - **Twilight Time** — the ping-pong rally cue; the Two's arrival motif. (`songs/Twilight_Time.md`)
@@ -820,7 +820,7 @@ Name-drop = a title on a card, a corner-TV cue, a line of chatter, or a station 
 - **Strange Light** · **Well Fall** · **Marble Tick Tack** — Qing Rao's temperature; objects in motion, no vocal. (`songs/`)
 - **The Honest Height** — withheld for nine minutes, then one voice at the fire. Title candidate: "Southwest. Ten, maybe twelve." (`songs/`, lyric pending)
 - **Glam-Sham-Poo: Ultra Screech** — the commercial; the 4-second "GLAM-SHAM-POO!" sting is a hard interrupt. (`songs/Glam_Sham_Poo_Ultra_Screech.md`)
-- **The Monster Mash (Finale)** — Rubella's cover; Madelin starts the sing-us-out chant. Copyrighted lyrics stay in the song file, never in scenes. (`songs/The_Monster_Mash_Finale.md`)
+- **The Monster Mash (Finale)** — Rubella's cover; Madelyn starts the sing-us-out chant. Copyrighted lyrics stay in the song file, never in scenes. (`songs/The_Monster_Mash_Finale.md`)
 - **Condition Report** — the Vale conservator gag; never Qing Rao's. (`songs/Condition_Report.md`)
 - **Groove Break (Earned)** · **Terms and Conditions** · **Out on the Cut** · **The Long Goodbye** — Jackalyn / Justine / the break beat. (`songs/`)
 - **Weeks on Fire cereal** — "cinnamon and battery acid"; "Weeks on Fire Overnight Oats." The world sells the apocalypse in breakfast form. (`episodes/episode-02/studio-huddle.md`)
@@ -867,7 +867,7 @@ Name-drop = a title on a card, a corner-TV cue, a line of chatter, or a station 
 - **Locks:** Nobody wins any of these out loud.
 
 ### Fifteen minutes (the rinse duration) / fourteen
-- **Where:** "Everyone gets fifteen minutes. That's not fame, that's the rinse duration." · "Rinse for fifteen minutes. Do not blink." · the Rinse Timer ident resets at 14:59 · "Skeleton union on a fifteen" (*Pepperoni*) · Madelin: "That's a rinse! That's a whole rinse." · **fourteen:** the S&P clock stuck at fourteen minutes, "Fourteen minutes remaining" always (*Article Seven*) · the fourteen-second silence at the saddle · Marguerite's fourteen complaints, eleven of them the same · "Fourteen feet of nothing" (*Nine Percent*) · "the door at fourteen twenty-two" (*Hold for Eight*) · fourteen stops on the Pizza Guy's route, nine is the long one.
+- **Where:** "Everyone gets fifteen minutes. That's not fame, that's the rinse duration." · "Rinse for fifteen minutes. Do not blink." · the Rinse Timer ident resets at 14:59 · "Skeleton union on a fifteen" (*Pepperoni*) · Madelyn: "That's a rinse! That's a whole rinse." · **fourteen:** the S&P clock stuck at fourteen minutes, "Fourteen minutes remaining" always (*Article Seven*) · the fourteen-second silence at the saddle · Marguerite's fourteen complaints, eleven of them the same · "Fourteen feet of nothing" (*Nine Percent*) · "the door at fourteen twenty-two" (*Hold for Eight*) · fourteen stops on the Pizza Guy's route, nine is the long one.
 - **Portable:** anyone timing their life by the rinse and arriving fifteen minutes into things · a clock that is always one minute short.
 
 ### Eleven
@@ -893,7 +893,6 @@ Name-drop = a title on a card, a corner-TV cue, a line of chatter, or a station 
 
 ### Names that recur
 - **Vale** ×4 (Vivienne, Liliane, Rubella, Lillith); never remarked on; Qing Rao is not a Vale (Yun Vale rejected); "Vale is on the license. Tonight it is." (Rubella to Riley).
-- **Madelin / Madelyn** — one letter, two people; production hazard; rename proposal open.
 - **Brad / Bradley** — the roster is wrong.
 - **Smith** — aggressively adequate.
 - **Steven** — "Democracy is bleeding, Steven." The bible says he is Karen's unseen husband, addressed to someone who isn't him (`hoa-cast.md`); the cutaway JSON and song credit Steven as the 911 operator (`content/cutaways/911-wrong-shade.json`, `songs/Call_Forty-Seven.md`). Both readings are live; don't resolve which on screen.

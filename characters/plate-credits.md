@@ -18,7 +18,7 @@ Added 2026-10-05. Pictures for these pages were generated as info stills and are
 
 If a plate starts to look like a known person, throw the still. Christina's house already uses a promo-likeness *as location costume*, not as a credited singer. Her plate credit is not that singer's name.
 
-Madelyn still has no face. Her credit is voice only.
+Phyllis still has no face. Her credit is voice only.
 
 ---
 
@@ -33,8 +33,8 @@ Madelyn still has no face. Her credit is voice only.
 | Christina | **Linnea Holt** | shag gown, snow-dome door | Hospitable, not a royal visit. Credit is not the opera singer. |
 | Kenji "Shred" Sato | **Ren Okada** | fringe, bottle at the side | Not a resident. Not a second ad. Character keeps Sato. |
 | The Pizza Guy | **Otto Fenn** | red jacket, bag at chest height | The show never gives him a character name. The plate credit is the only name. |
-| Madelyn | **Harriet Pell** (voice) | intercom, clipboard, cracked mug | Never seen. Do not cast a face. Not Madelin. |
-| Madelin | **Cora Vint** | owed | Ep3 lawn and ping-pong. One letter away from Madelyn and not her. |
+| Phyllis | **Harriet Pell** (voice) | intercom, clipboard, cracked mug | Never seen. Do not cast a face. Not Madelyn. |
+| Madelyn | **Cora Vint** | owed | Ep3 lawn and ping-pong. Spelled Madelin until 2026-12-18. |
 | Vivienne Vale | **Adela March** | owed | The Two. Glamour-apocalypse. Nobody remarks on the surname. |
 | Liliane Vale | **Bess Calder** | owed | The other half of the swap. |
 | Justine | **Fran Pellet** | owed | Ep3. Buys the robot a latte. |
@@ -104,7 +104,7 @@ Not yet on `content/crew.json` (no portrait in `public/cast/`). Owns Marble Tick
 
 **The Pizza Guy (Otto Fenn).** Red jacket, dead eyes, bag at chest height, phone at 23 percent. The universe's only constant. He crosses a paused battlefield like a crossing guard. He and the black cat do not exit in the same shot.
 
-**Madelyn (Harriet Pell, voice).** Laminate and the intercom. Twenty years of middle management. The mug is cracked and she will not say so. Three of the old sample lines on the building page belong to Karen. Do not merge her with Madelin, and do not give Pell a face.
+**Phyllis (Harriet Pell, voice).** Laminate and the intercom. Twenty years of middle management. The mug is cracked and she will not say so. Three of the old sample lines on the building page belong to Karen. Do not merge her with Madelyn, and do not give Pell a face.
 
 ---
 
@@ -119,7 +119,7 @@ Not yet on `content/crew.json` (no portrait in `public/cast/`). Owns Marble Tick
 - **Pizza Guy:** red jacket, bag at chest height, porch, unfazed.
 - **Strand:** pale snake seated, coffee, warm eyes, jumbo bag, white cat stopped. Not a monster.
 - **Black cat:** yellow eyes, wet pavement, pumpkins, not cute.
-- **Madelyn:** intercom and clipboard only. No person.
+- **Phyllis:** intercom and clipboard only. No person.
 - **Roley:** canvas jacket, night lot, open cabinet on a road case, brass lamp.
 
 ---

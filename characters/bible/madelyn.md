@@ -1,17 +1,17 @@
-# Madelin
+# Madelyn
 
 **Status:** active
 **Primary episodes:** Episode 3 — *Monster Mash Finale* (lawn, starts the sing-us-out chant) · Episode 3 — *Ping-Pong vs. AI Robot Showdown* · candidate for any scene that needs an impossible object produced cheerfully
 **Role in one sentence:** Manic bag-lady energy — a woman with an overstuffed tote, a talent for improvising backstories for offended objects, and a cheerful refusal to be alarmed by any of it.
 
-> **Not Madelyn.** The building's laminated HOA enforcer in [`../building-cast.md`](../building-cast.md) is a different character whose name is one letter away. See the bible [README](README.md#3-madelin-and-madelyn-are-two-different-people) — this is a production hazard with a standing rename proposal.
+> **Name:** spelled *Madelin* until 2026-12-18, when the owner settled it as **Madelyn**. The building's laminated HOA enforcer, who used to be Madelyn, is now **Phyllis** ([`../building-cast.md`](../building-cast.md)). See the bible [README](README.md#3-madelyn-and-phyllis-were-renamed).
 > Paired for life with [Jackalyn](jackalyn.md). Their linked origin is documented on both sheets and should not be re-invented.
 
 ---
 
 ## Logline bio
 
-Madelin arrives at every disaster with a giant beige tote and the unshakeable conviction
+Madelyn arrives at every disaster with a giant beige tote and the unshakeable conviction
 that something in it will help. She grins during catastrophes, improvises dignified life
 stories for inanimate objects that she feels have been insulted, and is right about the bag
 more often than probability allows.
@@ -24,7 +24,7 @@ more often than probability allows.
 - Hair doing whatever it is doing. This is not a note to fix
 - Wide, genuine, undimmable grin. She grins *during* the disaster, not after
 - **The tote:** an enormous beige canvas bag with a huge moulded 3D skull on the side. It is heavier than it can possibly be and she never adjusts her posture for it
-- Both hands busy. Madelin is always mid-retrieval
+- Both hands busy. Madelyn is always mid-retrieval
 - **Signature props:** the skull tote · a corkscrew paddle · receipts from stores that do not exist · whatever the bag has produced this scene, which she keeps for the rest of the episode
 - **Never change without a story reason:** the tote (size, color, the moulded skull) · the grin · she never puts the bag down, on any surface, for any reason
 
@@ -45,7 +45,7 @@ seasons; break it and it becomes a magic wand in one scene.
 4. **The bag never resolves the stakes.** It buys thirty seconds, changes the geometry, or gives somebody something to hold. Justine finishes; the bag furnishes.
 5. **She never puts it down.** Not on a couch, not on a table, not while playing ping-pong. If a shot requires both hands, the bag goes on the shoulder, never on the ground. **If the bag is ever on the ground, something is badly wrong and the scene should mean it.**
 6. **Contents persist.** Whatever comes out stays out for the rest of the episode, in frame, usually being held by someone who did not ask for it. Nobody gives anything back.
-7. **The receipts are from stores that don't exist**, and at least one is dated in the future. *(Shared property with Biscuit's heist gag — `notes/dialog-jokes-incidents.md`, "Biscuit's Heist" / [`Receipt Dated Thursday`](../../songs/Receipt_Dated_Thursday.md). Madelin and the poodle are quietly shopping at the same place and nobody in the series will ever find out.)*
+7. **The receipts are from stores that don't exist**, and at least one is dated in the future. *(Shared property with Biscuit's heist gag — `notes/dialog-jokes-incidents.md`, "Biscuit's Heist" / [`Receipt Dated Thursday`](../../songs/Receipt_Dated_Thursday.md). Madelyn and the poodle are quietly shopping at the same place and nobody in the series will ever find out.)*
 8. **"Extra gravity" is a claim, not a power.** She says the bag has extra gravity. It behaves like a heavy bag. She is not lying — she is describing it the way she describes everything, which is generously.
 9. **The bag is never explained, never opened to camera, and never inventoried.** We see what comes out. We never see in.
 
@@ -53,15 +53,15 @@ seasons; break it and it becomes a magic wand in one scene.
 
 ## Improvising backstories for offended objects
 
-Madelin's actual skill, and the reason she works. When an object has been insulted — called
+Madelyn's actual skill, and the reason she works. When an object has been insulted — called
 fake, called broken, called ugly, called *a replica* — she gives it a better life, out loud,
 immediately, in detail, with total conviction.
 
 - It started as a game to survive a windowless room *(see [Backstory](#backstory-committed))* and it never stopped.
 - The stories are specific and warm: the stapler's marriage, the ficus's legal trouble, the skull's shipwreck.
 - **She is never doing a bit.** She believes the object deserves the dignity, and she is the only character in the series who extends that courtesy to anything that cannot leave a tip.
-- **The skull** is her masterwork in progress. It was identified on camera as a 2019 injection-moulded replica *(`episodes/episode-02/synopsis.md`)* and Madelin has been rebuilding its reputation ever since. Qing Rao does not participate and does not stop her. *(See [Qing Rao's sheet](qing-rao.md#the-skull--committed-origin).)*
-- **Rule:** the object never confirms the story. Not a glow, not a rattle, not a lucky bounce. The one exception in the series is the "Skull Replica Truth" incident, where a resentful — not evil, **offended** — skull demands a better backstory and Madelin provides one on the spot. Use once.
+- **The skull** is her masterwork in progress. It was identified on camera as a 2019 injection-moulded replica *(`episodes/episode-02/synopsis.md`)* and Madelyn has been rebuilding its reputation ever since. Qing Rao does not participate and does not stop her. *(See [Qing Rao's sheet](qing-rao.md#the-skull--committed-origin).)*
+- **Rule:** the object never confirms the story. Not a glow, not a rattle, not a lucky bounce. The one exception in the series is the "Skull Replica Truth" incident, where a resentful — not evil, **offended** — skull demands a better backstory and Madelyn provides one on the spot. Use once.
 
 ---
 
@@ -71,7 +71,7 @@ immediately, in detail, with total conviction.
 |------|--------|--------|----------------|
 | Control | Controls events | Furnishes events | **Furnishes.** She has never tried to steer anything in her life. She hands you what you need and stays delighted. |
 | Empathy | For people | For objects | **Both, and the objects are winning.** Her empathy for people is real but distractible; her empathy for a maligned stapler is absolute. |
-| Chaos tolerance | High | Low | **Highest in the ensemble and for the simplest reason: she isn't tracking the stakes.** Jackalyn measures the danger. Madelin measures nothing. |
+| Chaos tolerance | High | Low | **Highest in the ensemble and for the simplest reason: she isn't tracking the stakes.** Jackalyn measures the danger. Madelyn measures nothing. |
 | Verbal style | short | ornate | **Fast, exclamatory, run-on.** She talks in bursts with the punctuation on the outside. |
 | Accuracy | Precise | Generous | **Generous.** She is not wrong so much as *kind about the facts*, which in this show is a different crime. |
 | Self-doubt | Present | Absent | **Absent, structurally.** Not arrogance — she has simply never had a reason and nobody has given her one. |
@@ -109,43 +109,43 @@ Delivered to the skull, at a party, with total sincerity, while holding it up.
 
 ### Sample exchange — with Justine (the register: abundance meets verdict)
 
-> **MADELIN:** I've got something for this.
+> **MADELYN:** I've got something for this.
 > **JUSTINE:** For the snake.
-> **MADELIN:** For the *situation.*
+> **MADELYN:** For the *situation.*
 > **JUSTINE:** It's a snake.
-> **MADELIN:** (elbow-deep) It's a situation **containing** a snake, and I have a stool.
+> **MADELYN:** (elbow-deep) It's a situation **containing** a snake, and I have a stool.
 > **JUSTINE:** A stool.
-> **MADELIN:** *(producing it, delighted)* For height!
+> **MADELYN:** *(producing it, delighted)* For height!
 > **JUSTINE:** (a long beat; takes the stool) …Fine.
 
 ### Sample exchange — with Qing Rao (the register: generosity meets identification; the best pairing she has)
 
 > **QING RAO:** Two-part mould. The seam's along the temporal.
-> **MADELIN:** That's where it was *repaired.*
+> **MADELYN:** That's where it was *repaired.*
 > **QING RAO:** That's where it was made.
-> **MADELIN:** Both things can be where something happened!
+> **MADELYN:** Both things can be where something happened!
 > **QING RAO:** …That's not supported.
-> **MADELIN:** (undimmed) Not *yet.*
+> **MADELYN:** (undimmed) Not *yet.*
 > **QING RAO:** (a pause; she lets it stand) Hm.
-> **MADELIN:** *(to the skull, thrilled)* She said "hm"!
+> **MADELYN:** *(to the skull, thrilled)* She said "hm"!
 
 ### Sample exchange — with Jackalyn (the register: seventeen years, two methods, one joke)
 
 > **JACKALYN:** I need us to timebox this.
-> **MADELIN:** Ooh — how long's a box?
+> **MADELYN:** Ooh — how long's a box?
 > **JACKALYN:** Fifteen minutes.
-> **MADELIN:** (already digging) That's a rinse! That's a whole rinse.
+> **MADELYN:** (already digging) That's a rinse! That's a whole rinse.
 > **JACKALYN:** That's — okay, yes, that's actually a really useful frame.
-> **MADELIN:** *(producing a kitchen timer that is already running)* Started it before you asked.
+> **MADELYN:** *(producing a kitchen timer that is already running)* Started it before you asked.
 > **JACKALYN:** (checking her wrist, then the timer, then her wrist) They don't agree.
-> **MADELIN:** (warmly) They never do! Pick one!
+> **MADELYN:** (warmly) They never do! Pick one!
 
 ---
 
 ## Backstory (committed)
 
-- **Origin — shared with Jackalyn, and this is the load-bearing fact about both of them.** Seventeen years ago they were on the same temp assignment: eleven weeks of data entry in a windowless room on the fourth floor of a building neither can now find. They split the job. **Madelin invented lives for the objects on the desks; Jackalyn kept the count.** They have been doing exactly those two things ever since.
-- **Formative incident (series-relevant).** Week six, a supervisor threw out the ficus. Not maliciously — it was dead, and it went in a skip, and nobody said anything about it. Madelin had given that plant a divorce, a lawsuit, and a sister in Perth, and she sat in a windowless room and understood, permanently, that **nothing gets to keep its story unless somebody carries it.** That is the whole engine of the character and it is never, ever stated on camera. It is why the bag is so heavy.
+- **Origin — shared with Jackalyn, and this is the load-bearing fact about both of them.** Seventeen years ago they were on the same temp assignment: eleven weeks of data entry in a windowless room on the fourth floor of a building neither can now find. They split the job. **Madelyn invented lives for the objects on the desks; Jackalyn kept the count.** They have been doing exactly those two things ever since.
+- **Formative incident (series-relevant).** Week six, a supervisor threw out the ficus. Not maliciously — it was dead, and it went in a skip, and nobody said anything about it. Madelyn had given that plant a divorce, a lawsuit, and a sister in Perth, and she sat in a windowless room and understood, permanently, that **nothing gets to keep its story unless somebody carries it.** That is the whole engine of the character and it is never, ever stated on camera. It is why the bag is so heavy.
 - **How the bag started.** After the contract ended she began carrying things people might need, because the room had taught her that the difference between a catastrophe and an inconvenience is usually whether anybody thought ahead. Seventeen years of thinking ahead, in one tote. It is not magic. It is **dread, sorted.**
 - **Secret she protects.** She knows the stories aren't true. All of them. She has never once believed the skull was in a shipwreck. She does it because the alternative is a world where objects get thrown in a skip mid-divorce, and she has decided, deliberately and daily, to live in the other one. **Nobody suspects she is choosing. They think she's delightful.** She would be humiliated to be caught being deliberate.
 - **What would break her on screen.** Somebody she likes correcting a story **unkindly** — not Qing Rao's "that's not supported," which is a fact and lands as weather, but a real one, meant to make her stop. She would agree, immediately and pleasantly, and put the story away, and the grin would stay on exactly as it is, and **that is the horror.** Bring it back the following episode without comment.
@@ -154,11 +154,11 @@ Delivered to the skull, at a party, with total sincerity, while holding it up.
 
 ## Arc hooks
 
-1. **"Early Work"** — The Skull Replica Truth incident, played properly *(`notes/dialog-jokes-incidents.md`)*. An offended skull demands a better backstory. Madelin improvises one, on the lawn, at length. The skull is satisfied. **This is the only time an object ever confirms one of her stories and it must never happen again.**
-2. **"The Ficus"** *(late season, 45 seconds, no music)* — Madelin, alone, in an ordinary corridor, talking to a plant on a windowsill that nobody has watered. She gives it a life. She waters it. She leaves. The audience does not need the backstory above to feel it, and must never be told it.
-3. **"Not in This One"** — One episode, the bag has nothing. The whole ensemble has to manage without a prop. Madelin stays cheerful the entire time, and it is the most anxious the show ever gets, and nobody names why.
+1. **"Early Work"** — The Skull Replica Truth incident, played properly *(`notes/dialog-jokes-incidents.md`)*. An offended skull demands a better backstory. Madelyn improvises one, on the lawn, at length. The skull is satisfied. **This is the only time an object ever confirms one of her stories and it must never happen again.**
+2. **"The Ficus"** *(late season, 45 seconds, no music)* — Madelyn, alone, in an ordinary corridor, talking to a plant on a windowsill that nobody has watered. She gives it a life. She waters it. She leaves. The audience does not need the backstory above to feel it, and must never be told it.
+3. **"Not in This One"** — One episode, the bag has nothing. The whole ensemble has to manage without a prop. Madelyn stays cheerful the entire time, and it is the most anxious the show ever gets, and nobody names why.
 4. **"The Third Retrieval"** *(finale)* — Bag rule 3, spent. Three retrievals in one scene, escalating, the last one impossible enough that somebody almost asks. Justine doesn't ask. Nobody asks. Retire the gag for a season.
-5. **"Receipts"** — Biscuit returns a stolen object with a receipt from a store that doesn't exist, dated next Thursday. Madelin reads it, recognizes the store, and says nothing. One shot. **Never explain.**
+5. **"Receipts"** — Biscuit returns a stolen object with a receipt from a store that doesn't exist, dated next Thursday. Madelyn reads it, recognizes the store, and says nothing. One shot. **Never explain.**
 
 ---
 
@@ -167,7 +167,7 @@ Delivered to the skull, at a party, with total sincerity, while holding it up.
 | Track | Fit |
 |---|---|
 | [`Receipt Dated Thursday`](../../songs/Receipt_Dated_Thursday.md) | Impossible-store bureaucracy, barcode always one digit short. Her paperwork, and the poodle's. |
-| [`Marble Tick Tack`](../../songs/Marble_Tick_Tack.md) | Pure object-chorus animation. Objects with lives, moving on their own, no vocal — Madelin's inner world rendered without her in it. |
+| [`Marble Tick Tack`](../../songs/Marble_Tick_Tack.md) | Pure object-chorus animation. Objects with lives, moving on their own, no vocal — Madelyn's inner world rendered without her in it. |
 | [`The Monster Mash (Finale)`](../../songs/The_Monster_Mash_Finale.md) | She starts the sing-us-out chant. Her one piece of narrative agency all season and she spends it on getting a friend to sing. |
 | [`Caffeinated Melon`](../../songs/Caffeinated_Melon.md) | Gallery fog as truth serum — ninety seconds of enforced honesty. **This is the one scene where she'd admit she knows the stories aren't true.** Use with care. |
 | [`Article Seven`](../../songs/Article_Seven.md) | Mandatory funk interval; a plastic steward with a laminated card. She would take the skeleton's break rights extremely seriously. |
@@ -193,7 +193,7 @@ sincere. Never spooky. She is the only character in Episode 3 the score is allow
 - Don't make the objects answer. One exception, once, ever.
 - Don't play her as ditzy, nervous, or a scatterbrain. She is fast, competent, and choosing her tone.
 - Don't let her say she doesn't have something. "Not in this one."
-- Don't confuse her with **Madelyn** — different character, different building, one letter, see [README](README.md#3-madelin-and-madelyn-are-two-different-people). In every slate, script, and caption she is **MADELIN**.
+- Older notes spell her *Madelin*; that is the same person. In every slate, script, and caption she is **MADELYN**. The building's HOA voice is **Phyllis**, a different character ([README](README.md#3-madelyn-and-phyllis-were-renamed)).
 - Don't explain the bag, open it to camera, or inventory it. Ever.
 
 ---

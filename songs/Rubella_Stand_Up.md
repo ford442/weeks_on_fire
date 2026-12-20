@@ -45,7 +45,7 @@ That's my roommate. I'll file that under lighting.
 [D — land]
 If the floor is on fire again, I'm charging it for emotional damages.
 I already have the form. The duplicate is dated next Thursday.
-Madelyn sent a memo. "Item Four remains tabled."
+Phyllis sent a memo. "Item Four remains tabled."
 The table is on fire.
 That's my time. The chairs can creak.
 I'm waiting for a dryer that does not summon anything.

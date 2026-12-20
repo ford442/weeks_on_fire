@@ -175,7 +175,7 @@ NOTES:
 - **23%:** on the phone at chest height for one beat. The number never changes.
 - **The full extinguisher:** Lillith set out to fix something, so it stands by the wall, full, never discharged, never mentioned.
 - **47:** forty-seven vacuums in the first chain. Not explained.
-- **Locks respected:** Rubella stays in the doorway, the calmest thing in frame; she does not speak, flinch or laugh, and her one gesture is the end reaction. Lillith's safety glasses stay in her hair, unused; her mascara is never remarked on. Roommates, never sisters. The elevator only opens its doors; it does not speak or sing. Madelyn is not seen. No ballroom props.
+- **Locks respected:** Rubella stays in the doorway, the calmest thing in frame; she does not speak, flinch or laugh, and her one gesture is the end reaction. Lillith's safety glasses stay in her hair, unused; her mascara is never remarked on. Roommates, never sisters. The elevator only opens its doors; it does not speak or sing. Phyllis is not seen. No ballroom props.
 - **Dedupe:** the other conundrum songs (*Which Came First*, *Halfway*, *Same Boat*, *Anybody There*, and the drawer's *Chicken or Egg*, *If a Tree Falls*, *Half Full*, *Same Table*) ask different questions. No vacuum regress exists anywhere in `songs/`, `ideas/` or `content/cartoons/`. *Indoor Voice* (drawer) is the other hyperpop sketch: a volume joke, not a conundrum.
 - Lyrics are original and MiniMax-safe: sung words and official section tags only. All direction lives here.
 

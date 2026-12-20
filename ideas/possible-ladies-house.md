@@ -34,7 +34,7 @@ Night Grove, not Glamora. Not a party. Not act two. Not a tour.
   her behalf. She does not adjudicate anything.
 - **Pizza Guy** may arrive and not ask. "Order for [almost-right name]." Extra napkins are
   in the bag. Bag at chest height. No question that is not a menu question.
-- **Madelyn** is voice and laminate only. No face, ever.
+- **Phyllis** is voice and laminate only. No face, ever.
 - **Kenji** does not amp the living room. He is not in the building.
 - **Riley** does not retrieve. She is not in the building.
 - **Christina** gets a fridge postcard at most.
@@ -75,7 +75,7 @@ knob down one notch, and keeps walking.
 
 The chime keeps going, quieter, still late. End on the grille.
 
-**Do-not:** No Madelyn voice on the intercom (this is the chime, not her). No song with
+**Do-not:** No Phyllis voice on the intercom (this is the chime, not her). No song with
 lyrics. No third body. Not the Laundromat Saints.
 
 ### 2. `elevator-form-at-chest-height` — elevator, 25s

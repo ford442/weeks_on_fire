@@ -5,6 +5,7 @@ import { ExternalLink, Search, UserCircle } from 'lucide-react';
 import { seriesCharacters, type SeriesCharacter } from '../data/characters';
 import { personaForCharacter } from '../data/personalities';
 import { firstCatalogItem } from '../lib/catalog';
+import { transitionFrom } from '../lib/viewTransition';
 import { useUrlParam } from '../hooks/useUrlState';
 import { viewPaths } from '../routes/paths';
 
@@ -186,7 +187,13 @@ export default function Characters() {
                     >
                       <button
                         type="button"
-                        onClick={() => setSelected(character)}
+                        onClick={(event) =>
+                          transitionFrom(
+                            event.currentTarget.querySelector('img'),
+                            'character-still',
+                            () => setSelected(character),
+                          )
+                        }
                         className="block w-full text-left focus:outline-none focus:ring-2 focus:ring-inset focus:ring-orange-300"
                       >
                         {character.imageUrl ? (
@@ -264,6 +271,7 @@ function CharacterDetail({ character }: { character: SeriesCharacter }) {
             picture={character.imagePicture}
             sizes="(min-width: 1024px) 480px, 100vw"
             alt={`${character.name} — ${character.role}`}
+            data-vt-target="character-still"
             className="h-full w-full object-cover object-top"
           />
         </div>

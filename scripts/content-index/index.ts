@@ -62,6 +62,7 @@ import { buildCutawayRecords, buildSongRecords } from './records';
 import { assertDistinctAudioNames } from './audio-names';
 import { syncSongPeaks } from './song-peaks';
 import { ARTWORK_QUERY, resolveSongArtwork } from './song-artwork';
+import { computeStillPlaceholders } from './still-placeholders';
 import { timedLyricsPastEnd } from './parsers/timed-lyrics';
 
 const repoRoot = join(import.meta.dirname, '../..');
@@ -69,7 +70,8 @@ const generatedDir = join(repoRoot, 'src/data/generated');
 const catalogDir = join(repoRoot, 'public/catalog');
 const checkMode = process.argv.includes('--check');
 
-function main() {
+async function main() {
+  await computeStillPlaceholders(repoRoot);
   const songs = loadSongs(repoRoot);
   const cutaways = loadCutaways(repoRoot);
   const gallery = loadGallery(repoRoot);
@@ -233,4 +235,4 @@ function lyricWarnings(
   });
 }
 
-main();
+await main();

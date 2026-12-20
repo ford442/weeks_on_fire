@@ -106,12 +106,12 @@ function viewPath(id: string): string {
 
 const detail = (view: string) => (id: string) => `${viewPath(view)}/${encodeURIComponent(id)}`;
 
-/** Where each node type opens. Stills have no page of their own: the archive, searched by title. */
+/** Where each node type opens. Stills have no page of their own: the archive's lightbox (`?still=`). */
 export const catalogPaths: Record<CatalogNodeType, (id: string, title: string) => string> = {
   song: detail('songs'),
   cutaway: detail('suggestions'),
   scene: detail('scenes'),
-  still: (_id, title) => `${viewPath('gallery')}?${new URLSearchParams({ q: title }).toString()}`,
+  still: (id) => `${viewPath('gallery')}?${new URLSearchParams({ still: id }).toString()}`,
   episode: detail('episodes'),
   character: detail('characters'),
   cartoon: detail('cartoons'),

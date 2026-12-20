@@ -7,7 +7,9 @@
         "http://localhost:4173/weeks_on_fire/",
         "http://localhost:4173/weeks_on_fire/show/songs",
         "http://localhost:4173/weeks_on_fire/show/sequences",
-        "http://localhost:4173/weeks_on_fire/show/cartoons"
+        "http://localhost:4173/weeks_on_fire/show/cartoons",
+        "http://localhost:4173/weeks_on_fire/show/archive",
+        "http://localhost:4173/weeks_on_fire/show/finalized"
       ],
       "numberOfRuns": 3,
       "settings": {
@@ -18,36 +20,74 @@
       }
     },
     "assert": {
-      "assertions": {
-        "largest-contentful-paint": [
-          "error",
-          {
-            "maxNumericValue": 3000,
-            "aggregationMethod": "median-run"
+      "assertMatrix": [
+        {
+          "matchingUrlPattern": "^(?!.*/show/finalized).*$",
+          "assertions": {
+            "largest-contentful-paint": [
+              "error",
+              {
+                "maxNumericValue": 3000,
+                "aggregationMethod": "median-run"
+              }
+            ],
+            "cumulative-layout-shift": [
+              "error",
+              {
+                "maxNumericValue": 0.05,
+                "aggregationMethod": "median-run"
+              }
+            ],
+            "resource-summary:script:size": [
+              "error",
+              {
+                "maxNumericValue": 256000,
+                "aggregationMethod": "median-run"
+              }
+            ],
+            "resource-summary:total:size": [
+              "warn",
+              {
+                "maxNumericValue": 1536000,
+                "aggregationMethod": "median-run"
+              }
+            ]
           }
-        ],
-        "cumulative-layout-shift": [
-          "error",
-          {
-            "maxNumericValue": 0.05,
-            "aggregationMethod": "median-run"
+        },
+        {
+          "matchingUrlPattern": ".*/show/finalized.*",
+          "assertions": {
+            "largest-contentful-paint": [
+              "warn",
+              {
+                "maxNumericValue": 3000,
+                "aggregationMethod": "median-run"
+              }
+            ],
+            "cumulative-layout-shift": [
+              "error",
+              {
+                "maxNumericValue": 0.05,
+                "aggregationMethod": "median-run"
+              }
+            ],
+            "resource-summary:script:size": [
+              "warn",
+              {
+                "maxNumericValue": 256000,
+                "aggregationMethod": "median-run"
+              }
+            ],
+            "resource-summary:total:size": [
+              "warn",
+              {
+                "maxNumericValue": 1536000,
+                "aggregationMethod": "median-run"
+              }
+            ]
           }
-        ],
-        "resource-summary:script:size": [
-          "error",
-          {
-            "maxNumericValue": 256000,
-            "aggregationMethod": "median-run"
-          }
-        ],
-        "resource-summary:total:size": [
-          "warn",
-          {
-            "maxNumericValue": 1536000,
-            "aggregationMethod": "median-run"
-          }
-        ]
-      }
+        }
+      ]
     },
     "upload": {
       "target": "filesystem",

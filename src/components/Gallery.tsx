@@ -14,8 +14,10 @@ import { cutawaySuggestions } from '../data/suggestions';
 import { episodeWithSlot, toolLabel } from '../data/taxonomy';
 import { firstCatalogItem } from '../lib/catalog';
 import { pluralize } from '../lib/plural';
+import { stillTransitionName } from '../lib/viewTransition';
 import { episodeOptions, optionValues, themeOptions, toolOptions } from '../lib/filterOptions';
 import { useCopyToClipboard } from '../hooks/useCopyToClipboard';
+import { useStillParam } from '../hooks/useStillParam';
 import { useUrlParam } from '../hooks/useUrlState';
 import { useWindowedList } from '../hooks/useWindowedList';
 import { crewPath } from '../routes/paths';
@@ -59,7 +61,6 @@ const sceneSearchText = new Map(
 
 export default function Gallery() {
   const [selected, setSelected] = useState<FilmScene>(firstCatalogItem(filmScenes, 'gallery'));
-  const [lightboxScene, setLightboxScene] = useState<FilmScene | null>(null);
   const [query, setQuery] = useUrlParam('q', '');
   const filters = useMemo(
     () => ({
@@ -124,6 +125,7 @@ export default function Gallery() {
       );
     });
   }, [deferredEpisode, deferredKind, deferredQuery, deferredStatus, deferredTheme, deferredTool]);
+  const lightbox = useStillParam(filtered, filmScenes);
 
   const { setListElement, ...pageWindow } = useWindowedList(
     filtered.length,
@@ -141,7 +143,7 @@ export default function Gallery() {
   const openItem = (scene: FilmScene) => {
     setSelected(scene);
     if (scene.imageUrl) {
-      setLightboxScene(scene);
+      lightbox.open(scene.id);
     } else {
       setShowWorkspace(true);
     }
@@ -261,6 +263,9 @@ export default function Gallery() {
                 key={scene.id}
                 scene={scene}
                 selected={selected.id === scene.id}
+                transitionName={
+                  lightbox.lastOpenedId === scene.id ? stillTransitionName(scene.id) : undefined
+                }
                 copiedKey={copiedKey}
                 onOpen={() => openItem(scene)}
                 onSelect={() => setSelected(scene)}
@@ -284,11 +289,13 @@ export default function Gallery() {
         )}
       </section>
 
-      {lightboxScene && (
+      {lightbox.index >= 0 && (
         <Lightbox
-          scene={lightboxScene}
+          scenes={lightbox.stills}
+          index={lightbox.index}
+          onIndexChange={lightbox.show}
           copiedKey={copiedKey}
-          onClose={() => setLightboxScene(null)}
+          onClose={lightbox.close}
           onCopy={copyToClipboard}
         />
       )}
@@ -299,13 +306,23 @@ export default function Gallery() {
 interface GalleryCardProps {
   scene: FilmScene;
   selected: boolean;
+  /** Set on the card the lightbox opened from, so the view transition morphs between them. */
+  transitionName?: string;
   copiedKey: string | null;
   onOpen: () => void;
   onSelect: () => void;
   onCopy: (text: string, label: string, key: string) => void;
 }
 
-function GalleryCard({ scene, selected, copiedKey, onOpen, onSelect, onCopy }: GalleryCardProps) {
+function GalleryCard({
+  scene,
+  selected,
+  transitionName,
+  copiedKey,
+  onOpen,
+  onSelect,
+  onCopy,
+}: GalleryCardProps) {
   const kind = imageKindMeta[scene.imageKind];
 
   return (
@@ -334,6 +351,7 @@ function GalleryCard({ scene, selected, copiedKey, onOpen, onSelect, onCopy }: G
               alt={scene.title}
               className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
               loading="lazy"
+              style={transitionName ? { viewTransitionName: transitionName } : undefined}
             />
             <span
               className={`absolute left-2 top-2 rounded border px-1.5 py-0.5 text-xs font-semibold ${kind.accent}`}

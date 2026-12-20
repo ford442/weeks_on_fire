@@ -1,5 +1,7 @@
 ## Christina house — picture notes (harden pass)
 
+> **Status (checked 2026-12-20):** Posted on #22, 2026-09-28.
+
 Picture only. Farm notes stay here on #22. **Not #42.** No song STYLE files changed in this
 pass, so there is nothing for #18 / #33. Glam stays on #32.
 

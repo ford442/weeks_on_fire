@@ -2,15 +2,17 @@
 
 *Rapid-fire space for anything that comes up while working on weeks_of_fire. No pressure to structure perfectly — just capture the spark.*
 
+*Lines marked **→ graduated** have landed; edit the named file, not the line here. Open generate tasks live in one list in [`ideas/backlog.md`](../ideas/backlog.md).*
+
 ## Scene Fragments & Partial Beats
 
-- The pizza guy from Ep3 keeps showing up in other episodes as a running gag — always in different uniforms (UPS, cable guy, "spiritual advisor"), always completely calm. Never explains why he's everywhere.
+- **→ graduated:** `characters/bible/the-pizza-guy.md`. The pizza guy from Ep3 keeps showing up in other episodes as a running gag — always in different uniforms (UPS, cable guy, "spiritual advisor"), always completely calm. Never explains why he's everywhere.
 
 - Two characters trying to have a serious breakup conversation while a marching band of glowing skeletons parades past the window. They keep having to pause for the tuba section.
 
 - A character in a house of mirrors trying to find "the real version" of themselves by smashing the wrong ones with a ping-pong paddle. (Direct callback to Ep1 motifs.)
 
-- **The 911 HOA call:** Karen reports a purple driveway light as an emergency. Operator transfers her. She gets transferred back. Loop until pizza guy delivers to the call center.
+- **→ graduated:** `notes/scene-suggestions.md` (911 HOA call). **The 911 HOA call:** Karen reports a purple driveway light as an emergency. Operator transfers her. She gets transferred back. Loop until pizza guy delivers to the call center.
 
 - **Gallery opening for the caffeinated melon:** Fog machine honesty hour. Everyone says what they mean for 90 seconds. Someone proposes and files for divorce in the same breath.
 
@@ -18,7 +20,7 @@
 
 - **Biscuit's receipt:** After stealing the plot MacGuffin, Biscuit returns it with a receipt from a store that won't exist until next Thursday.
 
-- **Skeleton union break:** Laser battle pauses because the plastic skeleton's "contract specifies a fifteen-minute groove reset."
+- **→ graduated:** `notes/scene-suggestions.md` (Skeleton Union Break). **Skeleton union break:** Laser battle pauses because the plastic skeleton's "contract specifies a fifteen-minute groove reset."
 
 - **Wrong reflection carpool:** Two strangers leave a house of mirrors arm in arm with each other's reflections. Neither notices. The car radio plays a song from a station that closed in 1998.
 
@@ -26,15 +28,15 @@
 
 - "The wheel is still on fire, darling / but at least the radio works tonight"
 
-- "We said we'd leave before the roof came down / Turns out the roof knows how to wait"
+- **→ graduated:** `songs/The_Roof_Knows_How_to_Wait.md`. "We said we'd leave before the roof came down / Turns out the roof knows how to wait"
 
-- Quick song seed: "The Laundromat Saints" — people who only meet in the 2am laundromat and somehow know everything important about each other without ever asking names.
+- **→ graduated:** `songs/The_Laundromat_Saints.md`. Quick song seed: "The Laundromat Saints" — people who only meet in the 2am laundromat and somehow know everything important about each other without ever asking names.
 
 - "It's the wrong shade of democratic blue / and I'm willing to die about it (metaphorically) (Karen has a form)"
 
 - "Extra napkins in the bag / the world's on fire but the crust is fine"
 
-- "Quarter to seventy-five and low / the DJ's gone but the static knows"
+- **→ graduated:** `songs/Quarter_to_Seventy-Five.md`. "Quarter to seventy-five and low / the DJ's gone but the static knows"
 
 - "We don't call it a haunting / we call it seasonal ambience with liability"
 
@@ -46,15 +48,15 @@
 
 - Slow push-in on an old cathode-ray TV in a dark room. On the screen: the same suburban backyard from Ep3, but the laser battle is happening in miniature on the TV, and the "real" backyard outside the window is quiet and empty.
 
-- **Well Fall:** POV down a well, instrumental heavy metal, no vocal. Lip locked. Room for what we see as we fall: `ideas/well-fall.md`.
+- **→ graduated:** `songs/Well_Fall.md` + `ideas/well-fall-locked.md` (sights locked). **Well Fall:** POV down a well, instrumental heavy metal, no vocal. Lip locked. Room for what we see as we fall: `ideas/well-fall.md`.
 
-- **Big City hair-dos:** downtown Daisy Bell act. Giant 1890s Gibson Girls as traffic islands / awnings / cafe walls. Awkward, not slapstick. Dump: `ideas/big-city-hairdos.md`.
+- **→ graduated:** `ideas/big-city-hairdos.md` + `ideas/big-city-cutaway.md`. **Big City hair-dos:** downtown Daisy Bell act. Giant 1890s Gibson Girls as traffic islands / awnings / cafe walls. Awkward, not slapstick. Dump: `ideas/big-city-hairdos.md`.
 
 ## "What If" Ideas & Random Sparks
 
 - What if every episode ends with the same 3-second shot of the pizza guy in a different context, but we never acknowledge it as a "thing"?
 
-- What if one of the musical cutaways is entirely from the POV of the black cat from Episode 3? No dialog, just Grok Imagine shots synced to a very cat-like, curious, slightly paranoid track.
+- **→ graduated:** `ideas/cat-pov.md`. What if one of the musical cutaways is entirely from the POV of the black cat from Episode 3? No dialog, just Grok Imagine shots synced to a very cat-like, curious, slightly paranoid track.
 
 - What if Episode 5 is just 4 minutes of a character trying (and failing) to write the perfect apology text while increasingly surreal things happen in the background of their apartment?
 
@@ -82,7 +84,7 @@
   **PONG-BOT:** I don't want to be turned off.  
   **JUSTINE:** Nobody does, buddy.
 
-- **STRANGER 1 (laundromat):** You come here every Tuesday?  
+- **→ graduated:** `notes/dialog-jokes-incidents.md`. **STRANGER 1 (laundromat):** You come here every Tuesday?  
   **STRANGER 2:** I come here every time I don't know who I am.
 
 - **VIVIENNE:** The empire's falling. Try to look bored about it.  

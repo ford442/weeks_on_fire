@@ -4,18 +4,18 @@ This folder is for raw brainstorming and high-level creative thinking.
 
 ## How to use
 - Create new `.md` files for big ideas (e.g. `episode-03-concept.md`)
-- Use `backlog.md` for quick notes and "maybe later" items
+- Use `backlog.md` for quick notes and "maybe later" items. Its top section is the one open list of generate tasks; checked lines have landed and name their file — edit that file, and do not rewrite a song or scene that shipped
 - Once an idea is ready, move the relevant parts into `episodes/`, `characters/`, or `songs/`
 
 ## Suggested files
 - `episode-concepts.md` – overall series arcs and episode pitches
 - `song-ideas.md` – track shortlist + emotional fit
 - `visual-themes.md` – recurring motifs, color palettes, style references
-- `short-packet-farm.md` – farm sheet for the joke / strange-3D / spoken shelf: **29** short cutaway packets — 9 loop tiles, 11 joke interrupts, 6 gag sketches (~30s), one spoken gag (`rubella-stand-up`, 60–75s + tags), one bridge and one musical-optional. Three marked generate-first (`bag-at-chest-height`, `we-will-stand`, `the-approval-desk`) plus spoken stills A+D first. Boards: [`prompts/short-packet-farm-segments.md`](../prompts/short-packet-farm-segments.md) and [`prompts/rubella-stand-up-segments.md`](../prompts/rubella-stand-up-segments.md). Live on Suggestions as `short-packet-farm` / `short-packet-jokes` / `short-packet-strange-3d` / `rubella-stand-up`.
+- `short-packet-farm.md` – farm sheet for the joke / strange-3D / spoken shelf (the live count is its Status section: **29** as of 2026-09-11) — 9 loop tiles, 11 joke interrupts, 6 gag sketches (~30s), one spoken gag (`rubella-stand-up`, 60–75s + tags), one bridge and one musical-optional. Three marked generate-first (`bag-at-chest-height`, `we-will-stand`, `the-approval-desk`) plus spoken stills A+D first. Boards: [`prompts/short-packet-farm-segments.md`](../prompts/short-packet-farm-segments.md) and [`prompts/rubella-stand-up-segments.md`](../prompts/rubella-stand-up-segments.md). Live on Suggestions as `short-packet-farm` / `short-packet-jokes` / `short-packet-strange-3d` / `rubella-stand-up`.
 - `loop-grammar.md` – shared rules for seamless loop tiles: last frame = first frame, one moving system only, hold a rest pose, silent picture but for one diegetic click. Job vocabulary and cycle lengths. Not a cutaway.
 - `night-side.md` – Nova Chen's instrumental work-session record (10 tracks, 120–132 BPM techno / progressive grid). Catalog, not a cutaway bed.
 - `cue-sheets.md` – Nova Chen's second record: 10 short **sung** tracks, 68–100 BPM, lyrics written in music-supervisor mix language (hold for eight, under dialogue, out on the cut). One uncredited session contralto, one structural flaw per track, MiniMax 3.0 STYLE blocks written to the 2000-character ceiling. Generate first: Hold for Eight, Under Dialogue, Cue Sheets.
-- `backlog.md` – quick capture of fleeting ideas
+- `backlog.md` – open generate tasks (one list) + capture log of what landed where
 
 ## Current files
 - `much-ado-gulling-of-beatrice-shooting-script.md` – (2026-12-11) the locked shooting script for Much Ado 3.1: merges the owner script, the production bible and the costumes/set/timing companion, resolves their conflicts (pole not reel, Margaret a gentlewoman, Madelin in sage velvet with the skull tote, sun camera-left), adds real lines including the end of Beatrice's soliloquy (new seg 16), and times everything to a 2:51 master timeline (2:36 short version). Every segment has paste blocks, a start still, a one-move motion prompt and a sync syllable. Zero lip-sync. Imagine image and video prompts: [`prompts/much-ado-gulling-motion.md`](../prompts/much-ado-gulling-motion.md) (gown over the black lace). `stream: video`.
@@ -87,6 +87,6 @@ This folder is for raw brainstorming and high-level creative thinking.
 - `fold-nested-solids.md` – (2026-12-09) folding set 4/5, 7:00, eight movements, 28 clips: a marquetry-and-pearl solid moves through truncation, duality, nets, Fuller's jitterbug, stellation, a floor that folds into a room-sized icosahedron, and five solids nesting into alignment. 120 BPM alternating 3/4 and 5/4. Not Lattice Hymn. `stream: video`, standalone bed.
 - `fold-unfurl.md` – (2026-12-09) folding set 5/5, 6:00, eight movements, 32 clips: nature's folding in macro, timed to a 60 BPM 5/4 pulse: pleated leaves from buds, fiddleheads, a ladybird's hind wings, sea-slug ruffles, jellyfish bells, phyllotaxis spirals, exploding seed pods, then everything folds back into the first bud. `stream: video`, standalone bed.
 - `songs/_drawer/` (2026-12-09) – four draft song sketches, `status: draft`, none promoted, no `added:` date, so not codegen'd: *Chicken or Egg* (Jersey club × bluegrass, a Droste zoom of hatch-and-lay that never resolves), *Same Table* (1980s Detroit electro × rebetiko, a ping-pong table swapped piece by piece into two tables), *If a Tree Falls* (deep minimal techno × Nordic folk, three silent bars where trees fall, the fourth falls beside Rubella), *Half Full* (liquid DnB × 1960s girl-group pop, the glass grows to the size of the town and stays half). Rubella on vocals, Lillith on two of them. `promote?: no`.
-- `backlog.md` – quick capture of fleeting ideas
+- `backlog.md` – open generate tasks (one list) + capture log of what landed where
 
 Season tone map (promoted out of this folder): [`docs/season-arc.md`](../docs/season-arc.md).

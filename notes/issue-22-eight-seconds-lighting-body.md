@@ -1,5 +1,7 @@
 # Lighting note for issue #22: Eight Seconds, Cage Stage
 
+> **Status (checked 2026-12-20):** Unposted (drafted 2026-12-18).
+
 For [#22](https://github.com/ford442/weeks_on_fire/issues/22) (general idea farm). **Not
 [#42](https://github.com/ford442/weeks_on_fire/issues/42)**. Song notes go to
 [#18](https://github.com/ford442/weeks_on_fire/issues/18) /

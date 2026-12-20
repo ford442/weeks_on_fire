@@ -1,6 +1,6 @@
 # Callback Bank
 
-Last refreshed: 2026-11-11 (continuity pass on `notes/scenes/`; base commit 0384204). Scene-level locks for Item Three, Master Control and the building set: `notes/scenes/continuity.md`.
+Last refreshed: 2026-12-20 (index pass: added **Since 2026-10-05** below; previous refresh 2026-11-11, continuity pass on `notes/scenes/`, base commit 0384204). Scene-level locks for Item Three, Master Control and the building set: `notes/scenes/continuity.md`.
 
 A reusable index of running bits, props, places, cameo rules, name-droppable songs, and recurring
 numbers across *Weeks on Fire*. **Index, not retelling.** Each block says what the bit is, where it
@@ -21,6 +21,38 @@ Series-wide rules that govern everything below (cite `characters/bible/README.md
 - No copyrighted lyrics. Original Minimax tracks or `[Section]` tags only.
 
 ---
+
+## Since 2026-10-05 (index only)
+
+Files that landed after the October bank and are not yet folded into the blocks below. Read the
+source before spending; each line names who owns the bit.
+
+**Allowed to spend (reference, do not remake):**
+- **Laser locks** (`ideas/laser-routines.md`): straight beams only, never into a face, no laser
+  weapons, the cast is the calmest thing in frame, name the haze. Portable as a rule a new scene
+  obeys, not as a joke. Laser *snakes* stay Episode 3.
+- **The Black Cat knocks one object per appearance and leaves at a walk** (`ideas/snow-globe-field-report.md`).
+  Same rule, new object each time.
+- **"Indoor weather"** as Rubella's way of filing the impossible (snow globe). Reference, never adjudicate.
+- **Lillith's one-glorious-night repair** (vacuum tube taped to each heel, `ideas/good-king-wenceslas.md`):
+  the *shape* is portable (her fixes work exactly once); the heated boots are not.
+- **Rubella's full extinguisher, never used** and the **World's Okayest Tenant mug** (Wenceslas): props that
+  can ride along in any building-cast scene.
+- **Pizza Guy already delivered before the peak**, off-camera "Extra napkins are in the bag." (Wenceslas
+  follows his bible; still his only exit line.)
+- **Silly-drawer card ids** (`ideas/ten-joke-scenes.md`, `ideas/halloween-drop-drawer.md`,
+  `ideas/literal-idioms-drawer.md`, `ideas/short-packet-farm-2.md`): all `promote?: no`. A new scene may nod
+  to one (balloon animals, the ducklings that never stop, the bear trick-or-treater) but must not re-stage it.
+
+**Do not spend:**
+- **Cold Mouth's kiss beat** (`notes/scenes/cold-mouth.md` → Lore note): the first on-screen kiss between the
+  building pair and Rubella's "someone did something for her without asking, and it worked" beat. Spent once.
+- **Owned lanes listed in the drawer briefs** — `notes/forms-wordplay.md` → *Already owned* (palindromes,
+  Peggy Babcock, the `songs/_drawer/wordplay/` tactics) and `notes/joke-metal-accordion-pop.md` → *Already
+  owned* (Ultra Screech, Well Fall, Halloween Snake Battle, Article Seven's fourteen minutes, Ground Rent's
+  floor line, Recycling Bin Rebellion). Those lists are the do-not-spend list for their lanes.
+- **The Elevator's floor-number descent and "Stop. Go back."** — already ruled above; repeated here because
+  the 2026-10-07 mic set spent it.
 
 ## Running bits
 

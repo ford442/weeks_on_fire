@@ -1,5 +1,7 @@
 ## Purpose
 
+> **Status (checked 2026-12-20):** Posted as the body of #18, 2026-07-31.
+
 Open pipeline for **new Minimax Music tracks** for *Weeks on Fire* — whether you are finishing a backlog seed, pairing a one-panel gag, scoring a drafted scene, or pitching something **totally new**.
 
 The original four-pack (Neon Exit Sign, Quarter to Seventy-Five, Pepperoni or Margherita, Rinse Cycle) is **graduated** → `songs/*.md` + `src/data/songs.ts` + the site **Songs** view. This issue is no longer a fixed checklist. It is a **standing intake** for whatever song the show needs next.

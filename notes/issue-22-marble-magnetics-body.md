@@ -1,5 +1,7 @@
 # Draft comment for issue #22 — Marble Tick Tack magnetics pass
 
+> **Status (checked 2026-12-20):** Unposted.
+
 Paste on [#22](https://github.com/ford442/weeks_on_fire/issues/22) (general idea farm).
 Not #42 — that stays the Ep4 production hub.
 

@@ -1,5 +1,7 @@
 # Draft comment for issue #22 — Daisy Bell per-shot nuance
 
+> **Status (checked 2026-12-20):** Posted on #22, 2026-09-07.
+
 Paste on [#22](https://github.com/ford442/weeks_on_fire/issues/22). Not #42.
 
 ---

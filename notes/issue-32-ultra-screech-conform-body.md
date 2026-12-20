@@ -1,5 +1,7 @@
 # Draft comment for issue #32
 
+> **Status (checked 2026-12-20):** Posted on #32, 2026-09-05.
+
 Paste as a comment on [#32](https://github.com/ford442/weeks_on_fire/issues/32) (Glam-Sham-Poo farm).
 Farm thoughts go on #32, general ideas on #22, songs on #18/#33. Not #42.
 

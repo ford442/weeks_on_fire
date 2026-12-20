@@ -25,7 +25,7 @@ season: Decorative Accent Removal is 20s and has no meeting in it.
 
 ## Locks
 
-- One presenter per spot. Madelyn is voice and laminate only.
+- One presenter per spot. Phyllis is voice and laminate only.
 - One visual claim, one spoken claim. The claim is demonstrated, not argued.
 - No gang vocal, no scream, no guitar. No Kenji.
 - No real actor names. Ladies stay Grok Imagine building-cast.
@@ -38,7 +38,7 @@ season: Decorative Accent Removal is 20s and has no meeting in it.
 | id | product | presenter | length | promote? |
 |----|---------|-----------|--------|----------|
 | `chest-height-delivery-academy` | Chest-Height Delivery Academy | the Pizza Guy | 20s | **no** |
-| `neutral-zone-laundry-minutes` | Neutral-Zone Laundry Minutes | Madelyn (intercom + laminate) | 18s | **no** |
+| `neutral-zone-laundry-minutes` | Neutral-Zone Laundry Minutes | Phyllis (intercom + laminate) | 18s | **no** |
 | `elevator-inspection-notice` | Elevator Inspection Notice | building announcement voice | 15s | **no** |
 | `decorative-accent-removal` | Decorative Accent Removal | Lillith | 20s | **no** |
 
@@ -73,7 +73,7 @@ presenter on the far side. `promote?: no`
 
 **Product:** Neutral-Zone Laundry Minutes. Sold by the minute. The minute is the dryer
 timer.
-**Presenter:** Madelyn. Intercom voice over a laminate card taped to the dryer. No face.
+**Presenter:** Phyllis. Intercom voice over a laminate card taped to the dryer. No face.
 Crisp, slightly nasal, bureaucratic cabaret.
 **Visual claim:** the dryer timer dial, locked shot. It turns from 40 to 39. The laminate
 reads *NEUTRAL UNTIL THE MUSIC STARTS.*
@@ -108,7 +108,7 @@ continuous pull. The strip comes away clean. The hallway is beige again.
 **Start JOB:** thumb under the corner. **Last JOB:** the strip is a coil in her hand.
 
 Not Ultra Screech: no product hero, no glam, no song. Not Big City: no hair. Not the
-telethon. Not the HOA season: no slip, no meeting, no Karen, no gavel, no Madelyn — the
+telethon. Not the HOA season: no slip, no meeting, no Karen, no gavel, no Phyllis — the
 strip comes off because Lillith decided it does. Not the purple-light permit (that song
 stays where it is).
 
@@ -124,7 +124,7 @@ The building stops. Beige. She is holding a coil the size of a tire.
 **Drop:** transforms (purple building → beige building, one spin).
 **End reaction:** none. *"Accent removed. Ambition retained."*
 **Start JOB:** thumb under the corner. **Last JOB:** the coil in her arms, the building still.
-**Do-not:** Nothing breaks, nobody inside is shown, no Madelyn, no permit. One presenter.
+**Do-not:** Nothing breaks, nobody inside is shown, no Phyllis, no permit. One presenter.
 `promote?: no`
 
 ---
@@ -134,7 +134,7 @@ The building stops. Beige. She is holding a coil the size of a tire.
 - **Crystal Skull Continuity Polish.** On the menu, off the drawer. Qing never gets a sting
   and the skull stays in Episode 3. A polish ad would mysticize an object she has already
   identified.
-- **Intercom Courtesy Course.** Too close to Madelyn narrating the building. She gets one
+- **Intercom Courtesy Course.** Too close to Phyllis narrating the building. She gets one
   laminate spot (above), not a course.
 
 *Weeks on Fire. Mara Vell. Harden first.*

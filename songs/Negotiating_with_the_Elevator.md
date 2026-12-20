@@ -78,7 +78,7 @@ LILLITH: Okay. Okay. Look at that.
 [Final Chorus — 2/4, Lillith consistently a beat behind]
 LILLITH:
 Take me down, take me down, I'll say it was your idea
-I'll tell Madelyn you were compliant, I'll tell the board you're new
+I'll tell Phyllis you were compliant, I'll tell the board you're new
 I'll sign your inspection sticker with a name that isn't mine
 Take me down
 ELEVATOR: Two.

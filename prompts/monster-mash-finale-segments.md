@@ -20,7 +20,7 @@ bedroom → hologram reveal → Rubella in white spy gear → Spy vs. Spy noir o
 
 - **Rubella** — lead singer; hologram on stage, then real Rubella in white trench + white circular hat
 - **Lillith** — black trench + black circular hat; bedroom heist during Verse 2
-- **Madelin** — giant skull tote; manic encouragement in cold open
+- **Madelyn** — giant skull tote; manic encouragement in cold open
 - **Qing Rao** — crystal-skull keeper; elegant, minimal dialogue
 - **Justine** — younger, dark-haired; on vintage couch with lace trio
 - **Tabby cat** — orange trick-or-treat bucket at mic base

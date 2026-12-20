@@ -55,8 +55,8 @@ something you have already filed.
 - She knows precisely what it is — acrylic, injection-moulded, 2019, two-part mould with the seam polished out, air bubbles in the left parietal visible under a raking light. She has said so exactly once and will not say it again.
 - **It glows anyway.** She has no theory about that. The absence of a theory is not a burden to her; it is an open item. *(The series never adjudicates this. Same rule as haunted-vs-unscheduled and the Kestrel Ridge antenna — see `notes/scenes/README.md`.)*
 - Why she keeps it: because it is the only object she has ever fully identified that did not subsequently behave. It is her one open file, and she carries it the way another character would carry a grudge.
-- **The skull's own grudge** — it resents having been called a replica out loud, and Madelin has been improvising it a better backstory ever since. *(`notes/dialog-jokes-incidents.md`, "Skull Replica Truth.")* Qing Rao does not participate in this and does not stop it. She has said, once, that Madelin's version "is not supported," and she has never said it twice.
-- **Custody rule:** she may hand it to Justine while she mingles. She hands it over with both hands and receives it with both hands, every time, without comment. She has never handed it to Madelin and the show will not explain why. *(Established: `episodes/episode-03/monster-mash-finale.md`.)*
+- **The skull's own grudge** — it resents having been called a replica out loud, and Madelyn has been improvising it a better backstory ever since. *(`notes/dialog-jokes-incidents.md`, "Skull Replica Truth.")* Qing Rao does not participate in this and does not stop it. She has said, once, that Madelyn's version "is not supported," and she has never said it twice.
+- **Custody rule:** she may hand it to Justine while she mingles. She hands it over with both hands and receives it with both hands, every time, without comment. She has never handed it to Madelyn and the show will not explain why. *(Established: `episodes/episode-03/monster-mash-finale.md`.)*
 
 ---
 
@@ -108,15 +108,15 @@ She is in front of a class. The class is not shown. It may not exist.
 > (beat)
 > Next week: adhesives. Bring the sample you were told not to bring.
 
-### Sample exchange — with Madelin (the register: a fact and a friendly refusal to hear it)
+### Sample exchange — with Madelyn (the register: a fact and a friendly refusal to hear it)
 
-> **MADELIN:** The skull's been through *so much.*
+> **MADELYN:** The skull's been through *so much.*
 > **QING RAO:** It's four years old.
-> **MADELIN:** Emotionally!
+> **MADELYN:** Emotionally!
 > **QING RAO:** That's not supported.
-> **MADELIN:** It was in a shipwreck.
+> **MADELYN:** It was in a shipwreck.
 > **QING RAO:** It was in a box.
-> **MADELIN:** (delighted) A box *on a boat.*
+> **MADELYN:** (delighted) A box *on a boat.*
 > **QING RAO:** (a pause; she genuinely considers it) …Most of them were.
 
 ### Sample exchange — with Jackalyn (the register: a metric that finds no purchase)
@@ -157,7 +157,7 @@ She is in front of a class. The class is not shown. It may not exist.
 ## Arc hooks
 
 1. **"Raking Light"** *(cutaway, ~70s, near-silent)* — Qing Rao in an empty lab at night, turning the skull under a raking light, photographing the seam. She finds something she did not expect. We never see what. She writes one line in a notebook and turns the light off. Sibling hour to *Master Control, 4 AM* and *The Overnight Conservator*, and deliberately the least glamorous of the three.
-2. **"Four Hypotheses"** — She lets Madelin's invented skull backstory stand, once, in front of witnesses, without correcting it. Madelin notices. Nobody else does. It is the warmest thing Qing Rao does all season and it consists of saying nothing.
+2. **"Four Hypotheses"** — She lets Madelyn's invented skull backstory stand, once, in front of witnesses, without correcting it. Madelyn notices. Nobody else does. It is the warmest thing Qing Rao does all season and it consists of saying nothing.
 3. **"Office Hours"** — Somebody from the lawn ensemble turns up at the university with a genuine technical question about something cosmic. She answers it completely and usefully, in eleven words, in a fluorescent corridor. The cosmic thing is not solved; it is just *specified*.
 4. **"The Sample"** *(late season)* — See break beat. She sends the jar. Use once.
 5. **"Lobby, Noodles, No Line"** *(already canon — `notes/scenes/README.md`, Car Twelve)* — Expand into a 40-second insert: she eats noodles in the lobby while the elevator negotiates two floors away. She does not look up. She knows what the elevator is made of.

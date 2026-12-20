@@ -21,7 +21,7 @@ Folder: [`README.md`](README.md). Farm: [#18](https://github.com/ford442/weeks_o
 | genre / bpm / key / length | 1930s Paris manouche swing cabaret / 200 / D minor → D major on the last chorus / ~2:10 |
 | who sings | Lillith lead in French; Rubella answers each refrain line and has the last word |
 | world | one railway station platform. One world. |
-| neighbor it must not replace | Madelin's bag (the bag with extra gravity is Ep3, and it's plausible objects, never musicians) · *Yacht Guitar Orchestra* (a living orchestra on a yacht rail) |
+| neighbor it must not replace | Madelyn's bag (the bag with extra gravity is Ep3, and it's plausible objects, never musicians) · *Yacht Guitar Orchestra* (a living orchestra on a yacht rail) |
 | laugh | **She has a tiny orchestra in her pocket, and a giant one in her suitcase, and Rubella has one triangle.** |
 | drop | **Appears.** Verse 3: eighty full-size musicians climb out of one leather suitcase on the platform, and the train dances on the rails. |
 | end reaction | Rubella opens her handbag. One tiny triangle player inside plays one *ting*. |

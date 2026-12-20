@@ -3,7 +3,7 @@
 *Drawer. Text only. 2026-11-09. `promote?: no` on every song. Not codegen'd.*
 
 The owner asked for entries for **Sleigh Ride**, **Silver Bells**, **Silent Night** and
-**The First Noell**, using Rubella, Lillith, Riley and Madelin in the show's own places (the
+**The First Noell**, using Rubella, Lillith, Riley and Madelyn in the show's own places (the
 house, the cliff, the coffee house). Each file follows the owner lock in
 [`../../../docs/song-method.md`](../../../docs/song-method.md): the **video comes first**, then
 the video use map, the picture's own sound, and only then `STYLE:` / `LYRICS:` / `NOTES:`.
@@ -21,9 +21,9 @@ different video.
 | Song | Video | Place and cast | Sound | Drop | Mouths | Held flaw |
 |---|---|---|---|---|---|---|
 | [`Sleigh_Ride.md`](Sleigh_Ride.md) | *The Team*, 30 s | Pulpit Overlook (the cliff), the sedan; Riley, Rubella, Lillith | fast bluegrass hoedown, 144 BPM, G major, flat off-picture baritone | **multiplies**, 15.0 s: one marmot becomes eight | off | every rising run stops one step short of its top note |
-| [`Silver_Bells.md`](Silver_Bells.md) | *Tap the Mug*, 38.4 s | a plain Earth coffee house, Christmas Eve, snow; Rubella, Lillith, Madelin | girl-group Christmas soul-pop, 100 BPM, G major, handbells only at the drop | **appears**, 19.2 s: a street of twenty-six bell-ringers | on for two chorus bars | sustain pedal stuck down, handbells never damped |
+| [`Silver_Bells.md`](Silver_Bells.md) | *Tap the Mug*, 38.4 s | a plain Earth coffee house, Christmas Eve, snow; Rubella, Lillith, Madelyn | girl-group Christmas soul-pop, 100 BPM, G major, handbells only at the drop | **appears**, 19.2 s: a street of twenty-six bell-ringers | on for two chorus bars | sustain pedal stuck down, handbells never damped |
 | [`Silent_Night.md`](Silent_Night.md) | *Hung with Care*, 48 s | Rubella and Lillith's building unit, Christmas Eve; Rubella, Lillith | parlor-hymn lilt, 60 BPM in 6/8, B♭ major, reed organ and one low voice | **falls**, 40.0 s: a stocking as tall as the building | closed | the organ's blower hums about 51 cents off the key |
-| [`The_First_Noell.md`](The_First_Noell.md) | *Keeping Their Sheep*, 44 s | a plain coffee house, weekday morning, no snow; Rubella, Madelin, a border collie in an apron | porch-stomp carol, 12/8 lilt, 120 BPM, D major, concertina | **transforms**, 20.0 s: seven customers trot into a pen of tables and sit down at once | on in windows (Madelin the verses, Rubella the choruses, in profile) | the chorus is sung by one voice, never joined |
+| [`The_First_Noell.md`](The_First_Noell.md) | *Keeping Their Sheep*, 44 s | a plain coffee house, weekday morning, no snow; Rubella, Madelyn, a border collie in an apron | porch-stomp carol, 12/8 lilt, 120 BPM, D major, concertina | **transforms**, 20.0 s: seven customers trot into a pen of tables and sit down at once | on in windows (Madelyn the verses, Rubella the choruses, in profile) | the chorus is sung by one voice, never joined |
 
 ## Laugh lines (a 9-year-old can say them back)
 
@@ -36,12 +36,12 @@ different video.
 
 | Song | Pitch | Place and cast | `laugh:` |
 |---|---|---|---|
-| Sleigh Ride | *Cocoa Hill* | coffee house; Madelin, Jackalyn | A marshmallow goes sledding down the whipped cream and splashes in the cocoa. |
+| Sleigh Ride | *Cocoa Hill* | coffee house; Madelyn, Jackalyn | A marshmallow goes sledding down the whipped cream and splashes in the cocoa. |
 | Sleigh Ride | *Bells on the Hall Table* | ladies' corridor; Biscuit, Lillith | The poodle stole the bells, and she can't sneak. |
 | Silver Bells | *Forty Bells* | building curb; Rubella, Lillith | Every chair got a bell, and they all scooted back at once and nobody clapped. |
 | Silver Bells | *The Bear Has the Bell* | Riley's saddle; Riley, one black bear | The bear wears a bell so he won't scare her. |
 | Silent Night | *The Ledge Choir* | an unnamed granite shelf above five thousand feet, snow dusk; Riley, nineteen goats | A whole choir of goats stands on a cliff and none of them says baa, except the little one. |
-| Silent Night | *Night Shift* | late coffee house; Madelin, owl baristas | She moved her bag and the floor creaked, and the whole ceiling was owls. |
+| Silent Night | *Night Shift* | late coffee house; Madelyn, owl baristas | She moved her bag and the floor creaked, and the whole ceiling was owls. |
 | The First Noell | *Nobody Takes It Down* | an unnamed ledge, August night; Riley | Her flashlight found a Christmas star, then a whole mountain of them nobody ever took down. |
 | The First Noell | *Follow the Window* | a night highway; Lillith, Rubella | A lit window in a field followed their car like the moon does, then went in front and parked. |
 

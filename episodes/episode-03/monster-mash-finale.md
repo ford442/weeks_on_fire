@@ -22,7 +22,7 @@ After the laser-snake battle, the core cast gathers on the lawn and demands Rube
 |-----------|-------------------|-------|
 | **Rubella** | Lead singer (hologram on stage; real Rubella climbs down for spy reveal) | Center mic, theatrical spooky energy; brown-and-white tabby cat at her feet with orange trick-or-treat bucket |
 | **Lillith** | Instigator; parallel spy subplot | Pulls black trenchcoat + circular hat from desk; ends in black spy gear |
-| **Madelin** | Manic bag-lady energy | Giant beige tote with 3D skull; encourages the sing-out |
+| **Madelyn** | Manic bag-lady energy | Giant beige tote with 3D skull; encourages the sing-out |
 | **Qing Rao** | Crystal-skull keeper *(suggested name — see Characters)* | Chinese lady, deadpan; holds glowing transparent crystal skull; minimal dialogue |
 | **Justine** | Fourth core cast member — younger, dark-haired | Appears on vintage couch with the lace trio; dry observer until needed |
 | **Amy** *(cameo)* | Returning from "The Rescue" hiking sketch, still in costume | Loud REI shell, teal zip-off pants, headlamp still on, far too many carabiners; dances frantically and keeps looking for Gary |
@@ -97,7 +97,7 @@ it completely. He is still moonwalking in silhouette during the Spy vs. Spy outr
 **LILLITH** *(to Rubella)*  
 After all of that we have to go out on a high note.
 
-**MADELIN**  
+**MADELYN**  
 That's right. If the show's ending and we're going home then you'll have to sing us out.
 
 **LILLITH**  
@@ -244,7 +244,7 @@ SNL-style title card, pure black background, silver glitter portraits of two gla
 - Large **silver vintage microphone** on lawn stand
 - **Defeated giant snake coils** on grass (battle aftermath)
 - **Vintage couch** dragged onto lawn — three women in black lace + Justine (Scarlet is the one beside Justine)
-- **Giant beige tote** with massive 3D skull (Madelin)
+- **Giant beige tote** with massive 3D skull (Madelyn)
 - **Glowing transparent crystal skull** (Qing Rao / Justine)
 - **Fluffy white dog** (Biscuit) beside couch
 - **Brown-and-white tabby** with orange plastic trick-or-treat bucket at Rubella's feet
@@ -341,7 +341,7 @@ SNL-style title card, pure black background, silver glitter portraits of two gla
 - Song / Minimax brief: `songs/The_Monster_Mash_Finale.md`
 - Hiking sketch (cameo source): `episodes/episode-03/snl_sketch.md`
 - Expansion pitches: `ideas/monster-mash-expansion.md`
-- Characters: `characters/suggested-characters.md` (Qing Rao, Justine, Madelin)
+- Characters: `characters/suggested-characters.md` (Qing Rao, Justine, Madelyn)
 - Site Suggestions view: `src/data/suggestions.ts` → `monster-mash-finale`
 
 ---

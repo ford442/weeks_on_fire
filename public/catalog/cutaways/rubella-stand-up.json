@@ -8,7 +8,7 @@
   "episode": "Short packet farm / spoken cutaway",
   "songId": "rubella-stand-up",
   "songTitle": "Rubella Stand-Up (Voice Bed)",
-  "summary": "Item Seven: Resident Comments. The podium is a laundry-room intercom. Madelyn put her on the list. Folding chairs creak; they do not clap. Spoken Voice bed, not a musical.",
+  "summary": "Item Seven: Resident Comments. The podium is a laundry-room intercom. Phyllis put her on the list. Folding chairs creak; they do not clap. Spoken Voice bed, not a musical.",
   "visualArc": "Podium lock → detergent relic → heckle wide (she does not turn) → land with duplicate forms.",
   "tags": [
     "gag",
@@ -81,7 +81,7 @@
       "end": "1:12",
       "durationSec": 20,
       "onScreen": "Two identical forms in her hand. Mug empty. Mic still unused in spirit. Chairs have crept one inch back.",
-      "lyrics": "If the floor is on fire again, I'm charging it for emotional damages.\nI already have the form. The duplicate is dated next Thursday.\nMadelyn sent a memo. \"Item Four remains tabled.\"\nThe table is on fire.\nThat's my time. The chairs can creak.\nI'm waiting for a dryer that does not summon anything.",
+      "lyrics": "If the floor is on fire again, I'm charging it for emotional damages.\nI already have the form. The duplicate is dated next Thursday.\nPhyllis sent a memo. \"Item Four remains tabled.\"\nThe table is on fire.\nThat's my time. The chairs can creak.\nI'm waiting for a dryer that does not summon anything.",
       "musicCue": "Chair creak in unison on the land. Fluorescent tick. End. No sitcom whoops.",
       "grokImaginePrompt": "Photoreal cinematic still, 2.39:1, Grok Imagine building-cast, no real actor names, Rubella a glamorous exhausted woman with long dark hair and blood-red lipstick in a modern black lace evening dress behind a honey-oak folding table used as a stage, mouths on at the end of the complaint, two identical carbon forms already in her hand, World's Okayest Tenant mug empty, unused brass-stem microphone on a short stand still unused in spirit even if it is on, beige steel folding chairs that have crept one inch back from the first row, three supporting figures: wet enamel only in the floor grout lines, a flickering fluorescent troffer, a clipboard silhouette in the last chair, institutional cream plaster, wet grey tile, fluorescent hallway bleed, locked camera at seated eye height matching the podium lock, 35mm anamorphic, T2.8, fine grain, dry paper against honey-oak against black lace, no Glam magenta, no night-lot cabinet, no Daisy field, no space lounge, no cowboy-chimp, no bird flock, no Ultra Screech, Grok Imagine style",
       "geminiOmniPrompt": "20-second silent picture on a Voice bed. Forms are already two identical sheets. Mug is empty. Chairs creep one inch back once and stop. Fluorescent tick on the out. Photoreal, camera locked to the podium angle, 2.39:1. Grok Imagine building-cast, no real actor names. Shoot this with still A first.",

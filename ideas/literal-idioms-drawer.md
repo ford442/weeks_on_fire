@@ -86,7 +86,7 @@ evening dress. Lillith = black lace, flawless mascara, bright half-smile. Faces 
   floor, Lillith holding the bag's handles, Rubella with her arms folded.
 - **End reaction:** the cow moos once. Nobody else moves.
 - **Music feel:** a jaunty clarinet ditty; the cow lands on a single tuba blat.
-- **Do-not:** not Madelin's tote — this is a plain grocery bag. Not the Black Cat.
+- **Do-not:** not Madelyn's tote — this is a plain grocery bag. Not the Black Cat.
 
 ### 4. `head-in-the-clouds` — Her Head Is in the Clouds
 

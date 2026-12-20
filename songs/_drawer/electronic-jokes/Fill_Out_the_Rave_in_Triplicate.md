@@ -153,7 +153,7 @@ NOTES:
 
 **Callbacks spent, as references (picture only, lyrics unchanged):**
 - **Contraband detergent** stands in Rubella's basket like a trophy the whole song. Never used.
-- **Madelyn as an intercom voice** says every "Attention please" line. Never a face.
+- **Phyllis as an intercom voice** says every "Attention please" line. Never a face.
 - **INDOOR WEATHER:** a complaint form with that box ticked is taped to the lobby door when the
   fog rolls in (verse 2). Background only.
 

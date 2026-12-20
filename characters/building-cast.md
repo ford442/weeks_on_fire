@@ -9,9 +9,9 @@ They live in the same decaying, rule-obsessed structure where the HOA memos arri
 >
 > - **Qing Rao** — superseded. She is **she/her**, the Episode 3 crystal-skull keeper, and the
 >   lobby-with-noodles cameo is the same woman. Committed sheet: [`bible/qing-rao.md`](bible/qing-rao.md).
-> - **Madelyn** — **not** Episode 3's **Madelin**. Two different characters, one letter apart.
->   See [`bible/madelin.md`](bible/madelin.md) and the
->   [rename proposal](bible/README.md#3-madelin-and-madelyn-are-two-different-people).
+> - **Phyllis** — renamed 2026-12-18 (was *Madelyn*). Episode 3's lawn character took the name
+>   **Madelyn** (was *Madelin*). See [`bible/madelyn.md`](bible/madelyn.md) and the
+>   [rename note](bible/README.md#3-madelyn-and-phyllis-were-renamed).
 >
 > **Rubella and Lillith Vale are not Vivienne and Liliane Vale** ([`the-two.md`](the-two.md)).
 > Four Vales, no stated relation, never remarked on.
@@ -120,16 +120,16 @@ Key dynamic force alongside Rubella. Already present in dialogue cuts, scene dra
 
 ---
 
-## Madelyn
+## Phyllis
 
-> ⚠️ **Name collision — do not merge with [Madelin](bible/madelin.md)** (Episode 3, the skull
-> tote, the lawn). Different character, different location, one letter apart. Madelyn is
+> ⚠️ **Renamed 2026-12-18 (was Madelyn).** Not [Madelyn](bible/madelyn.md) (Episode 3, the skull
+> tote, the lawn), who took that name. Different character, different location. Phyllis is
 > **never seen** — an intercom voice and a piece of laminate
-> (`notes/scenes/README.md`: "Madelyn is never seen in this set. Do not cast a face.").
+> (`notes/scenes/README.md`: "Phyllis is never seen in this set. Do not cast a face.").
 > Note also that her three sample lines below are **Karen's**
 > ([`bible/hoa-cast.md#karen`](bible/hoa-cast.md#karen)); if a line appears in both files it
-> belongs to Karen and this copy is the bug. A rename for this character is proposed in the
-> [bible README](bible/README.md#open-questions-do-not-resolve-casually).
+> belongs to Karen and this copy is the bug. The rename is recorded in the
+> [bible README](bible/README.md#3-madelyn-and-phyllis-were-renamed).
 
 **Role / Vibe**  
 The passive-aggressive HOA / Building Committee Enforcer. She is the human embodiment of laminated rules and the quiet terror of a well-organized clipboard. Authority figure energy with the soul of someone who peaked in middle management and never recovered.
@@ -149,17 +149,17 @@ Crisp, slightly nasal, perfect for spoken-word interludes and bureaucratic cabar
 - "I don't make the rules. I *am* the rules. Dale just holds the gavel."
 
 **Grok Imagine Seeds**  
-- Madelyn standing in a fluorescent-lit hallway, clipboard raised like a shield, perfectly pressed blouse, the world ending softly behind her.  
+- Phyllis standing in a fluorescent-lit hallway, clipboard raised like a shield, perfectly pressed blouse, the world ending softly behind her.  
 - Extreme close-up on her laminated memo while something eldritch drips onto the edge of the paper and she carefully blots it without breaking eye contact.
 
 **Episode / Cutaway Fit**  
 HOA meeting episodes, any scene requiring an authority figure who is both ridiculous and terrifying, musical numbers about compliance and the slow death of the human spirit under fluorescent lights.
 
 **At Christina's door**  
-Madelyn is never seen, so she cannot knock. If she could, she would leave a laminated card on the carved wood about unapproved snow load, and the card would sit in the gilt throat all night with no one to enforce it. There is no HOA on Christina hill. **Not on the hill this week, or any week.** Do not cast a face to find out.
+Phyllis is never seen, so she cannot knock. If she could, she would leave a laminated card on the carved wood about unapproved snow load, and the card would sit in the gilt throat all night with no one to enforce it. There is no HOA on Christina hill. **Not on the hill this week, or any week.** Do not cast a face to find out.
 
 **Status**  
-Strong antagonist / authority energy, never seen. **Not** Episode 3's Madelin (a different character). The rename question is still open with the series owner; until it is decided, spell her *Madelyn* and keep her off screen. See the [bible open questions](bible/README.md#open-questions-do-not-resolve-casually).
+Strong antagonist / authority energy, never seen. **Not** Episode 3's Madelyn (a different character). Renamed from Madelyn on 2026-12-18; keep her off screen. See the [bible README](bible/README.md#3-madelyn-and-phyllis-were-renamed).
 
 ---
 
@@ -199,7 +199,7 @@ Calm, measured, almost soothing — the perfect counterpoint to everyone else's 
 She would not fail it. She would identify it — the gilt, the marble, the glass, the two hundred years between them — and nearly ask about the seam, and not ask. She gets **her own night** at the sea glass: Christina plus Qing, nobody else, and the skull stays home. See [`ideas/christina-house-company.md`](../ideas/christina-house-company.md).
 
 **Episode / Cutaway Fit**  
-Any scene that needs a character who already understands the rules of the current absurdity and is simply waiting for everyone else to catch up. Natural foil to Madelyn's rule-obsession and perfect deadpan partner for Rubella.
+Any scene that needs a character who already understands the rules of the current absurdity and is simply waiting for everyone else to catch up. Natural foil to Phyllis's rule-obsession and perfect deadpan partner for Rubella.
 
 **Status**  
 Enigmatic wild card. Already listed in suggested-characters as crystal-skull keeper / elegant observer. Expanded here into full building resident with systems knowledge — **now unified into one character in [`bible/qing-rao.md`](bible/qing-rao.md)**, which is the committed sheet.
@@ -209,11 +209,11 @@ Enigmatic wild card. Already listed in suggested-characters as crystal-skull kee
 ## Group Dynamics Notes
 
 - **Rubella + Lillith**: The core duo. Exhausted cynicism meets chaotic creativity. Their musical cutaways are the emotional and comedic heart of many sequences.  
-- **Madelyn vs. Everyone**: She is the external pressure that forces the others into alliance (or temporary truce).  
+- **Phyllis vs. Everyone**: She is the external pressure that forces the others into alliance (or temporary truce).  
 - **Qing Rao**: The quiet stabilizer. She rarely starts the trouble, but she is almost always the one who understands how to survive it. (Pronouns corrected per [`bible/qing-rao.md`](bible/qing-rao.md).)  
 - **Shared Setting**: The building itself is a character — elevators with mood disorders, laundry rooms that double as temporary neutral zones, hallways that rearrange themselves when no one is looking.
 - **The door rule**: Rubella and Lillith are the only building residents who visit Christina hill, and only for thirty seconds at the door. Rubella holds the clock; Lillith holds the curiosity; they leave together. They never stay the night. See [`bible/christina.md`](bible/christina.md).
-- **Who does not go up the hill this week**: Madelyn (never seen, no HOA there), the Pizza Guy (his bag would be a second leak), Kenji (Ultra Screech stays the interrupt), Riley (above five thousand feet, not this hill). Qing goes on a separate night, alone. Full table: [`bible/relationship-map.md`](bible/relationship-map.md#christina-hill--who-does-not-visit-this-week).
+- **Who does not go up the hill this week**: Phyllis (never seen, no HOA there), the Pizza Guy (his bag would be a second leak), Kenji (Ultra Screech stays the interrupt), Riley (above five thousand feet, not this hill). Qing goes on a separate night, alone. Full table: [`bible/relationship-map.md`](bible/relationship-map.md#christina-hill--who-does-not-visit-this-week).
 - **Four Vales, still unexplained**: Rubella and Lillith are not Vivienne and Liliane, nobody says so, and the Christina door does not change that. Do not mint another Vale to bridge them.
 - **Outside the building**: Rubella and Lillith moonlight as the dual frontwomen of the Glam-Sham-Poo *Ultra Screech* commercial alongside Kenji "Shred" Sato — the same laundry room, rented by a shampoo company. Kenji is not a resident; his card lives in `suggested-characters.md`. Cutaway: [`ideas/glam-sham-poo-commercial.md`](../ideas/glam-sham-poo-commercial.md).
 

@@ -58,7 +58,7 @@ Every sheet's header carries one:
 | [Justine](justine.md) | active | Ep3 (Monster Mash, ping-pong) |
 | [Qing Rao](qing-rao.md) | active | Ep3 (Monster Mash) · building lobby cameo |
 | [Jackalyn](jackalyn.md) | active | Ep3 (ping-pong, wellness) |
-| [Madelin](madelin.md) | active | Ep3 (Monster Mash, ping-pong) |
+| [Madelyn](madelyn.md) | active | Ep3 (Monster Mash, ping-pong) |
 | [HOA Cast](hoa-cast.md) — Karen · Brad · Dale · [Peggy Babcock](hoa-cast.md#peggy-babcock) | recurring (Peggy: concept) | Ep4 |
 | [EyeWash Staff](eyewash-staff.md) — Oz · Continuity Voice · Marguerite Flood · S&P Skeleton | concept → active | Master Control, 4 AM · idents |
 | [Animals & Bots](animals-and-bots.md) — Black Cat · Biscuit · Pong-Bot 3000 | active | Ep3 · Ep4 · Cat POV |
@@ -70,7 +70,7 @@ Every sheet's header carries one:
 
 Also cast, documented elsewhere and **not duplicated here**:
 
-- **Madelyn** (building, never seen) — [`../building-cast.md`](../building-cast.md#madelyn). Long-form bios
+- **Phyllis** (building, never seen) — [`../building-cast.md`](../building-cast.md#phyllis). Long-form bios
   for Rubella and Lillith also live there; their **sheets above win** wherever the two disagree.
 - **Riley Smith** — [`../riley-smith.md`](../riley-smith.md). That file is already bible-grade; treat it as one of these.
 - **The Radio Voice (Episode 2)** — documented at the bottom of
@@ -134,13 +134,15 @@ cameo in *Car Twelve, This Is Twelve* is the same woman on a different night; th
 knowledge is real and is now hers. The male reading is filed under *Rejected / alternate* in
 [her sheet](qing-rao.md#rejected--alternate).
 
-### 3. Madelin and Madelyn are two different people
+### 3. Madelyn and Phyllis were renamed
 
-- **Madelin** — Episode 3 lawn and ping-pong. Tote bag, gravity, cheerful disaster. [Sheet here](madelin.md).
-- **Madelyn** — the building's laminated HOA enforcer in [`../building-cast.md`](../building-cast.md). Never seen; a voice on an intercom and a piece of laminate.
+- **Madelyn** — Episode 3 lawn and ping-pong. Tote bag, gravity, cheerful disaster. [Sheet here](madelyn.md).
+- **Phyllis** — the building's laminated HOA enforcer in [`../building-cast.md`](../building-cast.md). Never seen; a voice on an intercom and a piece of laminate.
 
-They are one letter apart and they are not the same character. This is a **production
-hazard, not a mystery** — see [Open questions](#open-questions-do-not-resolve-casually) for the rename proposal.
+Until 2026-12-18 the lawn character was spelled *Madelin* and the building enforcer was *Madelyn*,
+one letter apart. The owner settled it: the Episode 3 character is **Madelyn**, and the building
+enforcer is now **Phyllis** (voice credit Harriet Pell, unchanged). Older notes, commits and chat
+logs may still use the old spellings.
 
 ### 4. Backstory for The Two is committed
 
@@ -180,7 +182,7 @@ writes her one without a series-owner decision in the table below.
 
 | Question | Status | Who decides |
 |---|---|---|
-| Rename building-cast **Madelyn** (proposal: **Marilyn Ocasek**, or fold her into Karen, whom she already shares three lines with) | **Still open (reviewed 2026-11-15).** A rename touches every building scene and song, so it waits for the owner. **Writer rule until then:** spell it *Madelyn* (with a y) for the building enforcer and *Madelin* (with an i) for the Ep3 lawn character; Madelyn is never seen (intercom, laminated memo, or the Stand-Up clipboard silhouette); any Madelyn line that also appears in [`hoa-cast.md`](hoa-cast.md#karen) is Karen's. | Series owner |
+| Rename building-cast **Madelyn** (proposals were **Marilyn Ocasek**, or fold her into Karen) | **Done (2026-12-18).** The owner chose **Madelyn** for the Episode 3 lawn character (was *Madelin*); the building enforcer is now **Phyllis** (voice credit Harriet Pell, unchanged). **Writer rule:** Phyllis is never seen (intercom, laminated memo, or the Stand-Up clipboard silhouette); any Phyllis line that also appears in [`hoa-cast.md`](hoa-cast.md#karen) is Karen's. See [section 3](#3-madelyn-and-phyllis-were-renamed). | — |
 | Add Vivienne and Liliane to `content/characters.json` so the hub's Characters view carries all four Vales | **Done** — both entries exist with `bibleStatus` + `bibleSheet` | — |
 | Whether the Continuity Voice and the Radio Voice are the same person | **Locked as unresolved.** `docs/season-arc.md`. Never confirm on screen. | Nobody. It stays open. |
 | Whether the Pizza Guy knows | **Locked as unresolved on screen.** The sheet commits an answer for the writers' room only; it is never spoken. | Nobody. |

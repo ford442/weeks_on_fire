@@ -70,8 +70,8 @@ video-first OPEN: no picture is named yet.
 | Song | Genre | Joke | Voices | Laugh |
 |---|---|---|---|---|
 | [`Laundry_Is_a_Building.md`](Laundry_Is_a_Building.md) | hardstyle-leaning rave × UK garage, 150 | literal phrase | one deadpan lead | (not written on the card) |
-| [`Fill_Out_the_Rave_in_Triplicate.md`](Fill_Out_the_Rave_in_Triplicate.md) | hardstyle-leaning rave × UK offbeat bass, 150 | whole subject + wrong scale | Rubella, Lillith, Madelyn on the intercom | she does her laundry at a rave, and on the drop all the washing machines spin at once |
+| [`Fill_Out_the_Rave_in_Triplicate.md`](Fill_Out_the_Rave_in_Triplicate.md) | hardstyle-leaning rave × UK offbeat bass, 150 | whole subject + wrong scale | Rubella, Lillith, Phyllis on the intercom | she does her laundry at a rave, and on the drop all the washing machines spin at once |
 
 Callbacks spent this pass, as references, in *Fill Out the Rave in Triplicate*: the contraband
-detergent in the basket, Madelyn as the intercom voice, and an INDOOR WEATHER complaint form on
+detergent in the basket, Phyllis as the intercom voice, and an INDOOR WEATHER complaint form on
 the lobby door. *Laundry Is a Building* lists none.

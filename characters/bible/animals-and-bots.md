@@ -107,7 +107,7 @@ Biscuit is a **rule**, not a randomizer. She steals the thing the scene is *abou
 1. **One object per scene**, and it is the one carrying the scene's meaning: the USB core, the crystal skull, the laser core, the gavel. Never a sandwich. **If you can't name why the object matters, Biscuit doesn't want it.**
 2. **She never contests.** If someone is holding it, she waits. She takes it from a table, a lap, a lawn, a podium — never from a hand.
 3. **No explanation, no apology, no acknowledgment.** Nobody chases her successfully; usually nobody chases her at all.
-4. **She returns it.** Later, off-screen, intact, **with a receipt from a store that doesn't exist**, dated next Thursday, barcode one digit short. *([`Receipt Dated Thursday`](../../songs/Receipt_Dated_Thursday.md); shared property with [Madelin's bag](madelin.md#the-bag--rules-of-holding), rule 7. The two of them are quietly shopping at the same place and the series will never find out.)*
+4. **She returns it.** Later, off-screen, intact, **with a receipt from a store that doesn't exist**, dated next Thursday, barcode one digit short. *([`Receipt Dated Thursday`](../../songs/Receipt_Dated_Thursday.md); shared property with [Madelyn's bag](madelyn.md#the-bag--rules-of-holding), rule 7. The two of them are quietly shopping at the same place and the series will never find out.)*
 5. **The theft is never the solution and never the disaster.** It is a *reassignment*. Dale loses the gavel and the meeting persists anyway — which is the joke, because the gavel was his entire authority and the meeting did not need it.
 6. **Smart or assigned: never ruled.** Same category as haunted-vs-unscheduled. Do not write a scene that answers it.
 
@@ -192,11 +192,11 @@ registers, one machine, no transition between them — the glitch is a cut, not 
 ### Sample exchange — the glitch, played correctly
 
 > **PONG-BOT:** Match point. Would you like to review the rules?
-> **MADELIN:** Nope!
+> **MADELYN:** Nope!
 > **PONG-BOT:** Would you like to review the rules?
 > **JACKALYN:** It asked twice.
 > **PONG-BOT:** I do not want to be turned off.
-> **MADELIN:** *(instantly, warmly)* Nobody's turning anybody off, sweetheart.
+> **MADELYN:** *(instantly, warmly)* Nobody's turning anybody off, sweetheart.
 > **PONG-BOT:** Acknowledged. Match point.
 > *(Nobody looks at anybody. The rally resumes.)*
 

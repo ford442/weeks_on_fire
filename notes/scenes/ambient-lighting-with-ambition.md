@@ -8,7 +8,7 @@
 **Status:** draft
 **Dialog versions (alts):** [`versions/ambient-lighting-with-ambition-versions.md`](versions/ambient-lighting-with-ambition-versions.md)
 
-**Cast:** LILLITH (lead; ladder) · RUBELLA (lead; ladder foot, extinguisher) · PIZZA GUY (cameo; one beat; order name almost right) · MADELYN (memo only — a piece of paper, no voice, no body)
+**Cast:** LILLITH (lead; ladder) · RUBELLA (lead; ladder foot, extinguisher) · PIZZA GUY (cameo; one beat; order name almost right) · PHYLLIS (memo only — a piece of paper, no voice, no body)
 
 **Spine:** The corridor EXIT sign has read **EXI** for three weeks. Lillith fixes it with components that do not belong together. It works for one glorious minute and then it does not, and the corridor goes back to fluorescent, and neither of them calls that a failure.
 
@@ -19,7 +19,7 @@
 **Hard rules for this scene:**
 - **The extinguisher is never used.** It is carried, set down, picked up, and carried away full. If a draft discharges it, the draft is wrong.
 - **The chorus never arrives.** The tube fails on the last line of Verse 1. *Neon Exit Sign* owns mascara and the burning-town walk; this corridor is allowed the hum and one verse, and nothing else.
-- **Madelyn does not appear and does not speak.** She is a memo, taped to the ladder at a height that required intent.
+- **Phyllis does not appear and does not speak.** She is a memo, taped to the ladder at a height that required intent.
 - **The Pizza Guy's order name is almost right and is never corrected.** Series rule. He does not comment on the sign.
 - **No explanation of why it works.** Lillith has a theory. The theory is not adjudicated, same as haunted vs. unscheduled.
 
@@ -425,7 +425,7 @@ At 6-C, Lillith stops.)
 5. Empty corridor after, folded ladder, EXI
 
 **Cast rules:**
-- **Madelyn — Appears:** No. One laminated memo, taped at a height that required intent. No voice, no silhouette.
+- **Phyllis — Appears:** No. One laminated memo, taped at a height that required intent. No voice, no silhouette.
 - **Pizza Guy — Appears:** Beat D, one pass. Says "Lilith" — a spelling-only miss: read it exactly as *Lillith*; the slate and subtitle carry the miss. **Never corrected.** Lines four to nine words; exits on the napkin line. Does not look at the sign.
 - **The extinguisher never discharges.** Carried in full, carried out full.
 - **No dancing in the red.** They stand still. The reveal is for the audience, not for them.

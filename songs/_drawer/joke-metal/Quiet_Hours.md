@@ -89,7 +89,7 @@ Why it is not the neighbors:
 - **Not the Lace pack.** Those stay sincere (and bright). This is heavy and slow and deadpan about a flyer.
 - **Not Stamp the Riff / Policy Anvil / Car Twelve.** Bank-mates with their own objects: stamp, anvil, car. This one is a piece of paper.
 
-Callbacks pulled (`notes/callback-bank.md`): *Madelyn's laminated memo* (a notice taped at a height that required intent; kept unsigned here, no Madelyn line) · *The laundry room is a neutral zone until the music starts* · *Shared structural flaw* (one cue, one wrongness, never corrected).
+Callbacks pulled (`notes/callback-bank.md`): *Phyllis's laminated memo* (a notice taped at a height that required intent; kept unsigned here, no Phyllis line) · *The laundry room is a neutral zone until the music starts* · *Shared structural flaw* (one cue, one wrongness, never corrected).
 
 Bed for: a corkboard or a laundry-room insert in the building. Promote only after a Nova pass. She sets the fade; she does not set a mashup.
 

@@ -100,7 +100,7 @@ the audience has watched Lillith fix two other things.
 | Rubella | ● lead (documents) | ● lead (ladder foot) | ● lead | ● lead (throws) |
 | Lillith | ● lead (negotiates) | ● lead (ladder) | ● lead | ● lead (throws) |
 | The Elevator | ● V.O. — **floor numbers only** | — | — | — |
-| Madelyn | ○ V.O. intercom, never seen | ○ one laminated memo, no voice | — | — |
+| Phyllis | ○ V.O. intercom, never seen | ○ one laminated memo, no voice | — | — |
 | Pizza Guy | — | ○ (order name almost right) | — | — |
 | Qing | ○ (lobby, noodles, no line) | — | — | — |
 
@@ -112,7 +112,7 @@ Continuity Voice. If a draft adds one, the draft is wrong.
 rule. It is action-led: roughly two pages of dialog under seven beats of choreography.
 Do not schedule it inside the three-scene building block; it is an Episode 2 candidate insert.
 
-**Madelyn is never seen in this set.** She is a good speaker in Car Twelve and a
+**Phyllis is never seen in this set.** She is a good speaker in Car Twelve and a
 piece of laminate in Ambient Lighting. Do not cast a face.
 
 **Note on the Voices:** the Continuity Voice (EyeWash Station) and the Radio

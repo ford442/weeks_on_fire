@@ -132,11 +132,11 @@ export const personalities: NeuroPersona[] = [
   },
   {
     schema: "neuro-persona/1",
-    id: "madelin",
-    name: "Madelin",
+    id: "madelyn",
+    name: "Madelyn",
     source: {
       project: "weeks_on_fire",
-      characterId: "madelin",
+      characterId: "madelyn",
     },
     summary: "Manic bag lady: cheerful disaster energy, everything in the tote is relevant, grins during catastrophes. Manic means abundant, not anxious.",
     promptFragments: {

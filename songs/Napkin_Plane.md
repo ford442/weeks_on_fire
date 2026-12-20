@@ -123,7 +123,7 @@ Chain the clips: the last frame of each is the start still of the next. Mute all
 - **Lillith fixes things with the wrong part, and the technique works:** a napkin is the wrong paper for a plane. It flies perfectly, for one night.
 - **Rubella brushes an impact once, downward, two fingers:** a landing plane on her shoulder, row 5. She never flinches above the waist.
 - **Rubella's mug as the scene's clock:** three-quarters full at the top, sipped through the flock, nearly empty at the end.
-- **Locks respected:** no repair is set out to do, so no extinguisher (the bible puts it only at repairs she *sets out* to do). Safety glasses stay in her hair, unused. Nobody rules the building safe or unsafe. Madelyn is not seen or heard. The throwers across the street are never shown.
+- **Locks respected:** no repair is set out to do, so no extinguisher (the bible puts it only at repairs she *sets out* to do). Safety glasses stay in her hair, unused. Nobody rules the building safe or unsafe. Phyllis is not seen or heard. The throwers across the street are never shown.
 - Dedupe: no paper planes or origami anywhere in `songs/`, `ideas/`, `content/cartoons/` or `notes/`. *Catch and Release* is the other dream-trance building song in the sky (Lillith fishes stars off the roof; things are caught and thrown back). Here nothing is caught and nothing leaves: one thing goes out and the city sends it back, a thousand times over. *Top of the Tree* and *Twenty-Four Doors* also live in 6-C; this one is not Christmas and uses the window, not the room.
 - Lyrics are original and MiniMax-safe: sung words and official section tags only.
 

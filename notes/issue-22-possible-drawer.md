@@ -32,7 +32,7 @@ Sources: [`../ideas/possible-content-drawer.md`](../ideas/possible-content-drawe
 - Ladies' building unit gets its own tag set. It is not Christina hill (nothing that
   white), not Glamora (no magenta), not night-lot (Roley's).
 - Ladies are Grok Imagine building-cast. No real actor names in any prompt, ever.
-- Madelyn has no face. Qing has one finger on one object. The Pizza Guy's tag is
+- Phyllis has no face. Qing has one finger on one object. The Pizza Guy's tag is
   illegible and his bag is at chest height.
 
 ## What each shelf would look like (if promoted — not now)
@@ -48,7 +48,7 @@ up; a quarter held at chest height at a coin return; a brass intercom grille rec
 yawn.
 
 **Joke commercials.** Bad chroma key, one presenter. The Pizza Guy walking a bag through
-three doorways at one height; a dryer dial and a laminate under Madelyn's voice; an
+three doorways at one height; a dryer dial and a laminate under Phyllis's voice; an
 inspection certificate dated next year; Lillith peeling a purple LED strip off a doorframe
 in one pull. Any bottle is furniture-scale.
 

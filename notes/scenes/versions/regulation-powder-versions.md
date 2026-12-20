@@ -305,7 +305,7 @@ They walk out together.)
 - "You're bleeding." / "I'm scoring." — *too clever; it breaks the no-apology rule from the wrong side.*
 - "There's a piano in the woods." / "There's always a piano in the woods." — *good, but it explains the furniture. Parked.*
 - "Do you want my coat." / "I want the point." — shelved; the coat is a comfort gesture and this scene has none.
-- "Is this a sport or a grievance?" / "Yes." — too quippy for Rubella, too eager for Lillith. Possible Madelyn line elsewhere.
+- "Is this a sport or a grievance?" / "Yes." — too quippy for Rubella, too eager for Lillith. Possible Phyllis line elsewhere.
 - "Nine balls in a bathtub in a forest." — *Rubella, to nobody, in G. Cut from the parent for pace; still the best summary of the scene.*
 - A version where the bough drops on **Rubella** instead: ten-nine the other way, and it makes Lillith the one who has to concede. Worth one read-through before the parent locks.
 

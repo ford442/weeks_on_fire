@@ -19,7 +19,7 @@ commitment. She did not sign up.
 2. Draft competing bits **here**. Do not lengthen the A-roll by default.
 3. When a version wins a beat, promote it into the parent and leave a one-line
    note under **Promotion log**.
-4. Do not add a fourth canon tag, a second heckle, Madelyn dialogue, Qing
+4. Do not add a fourth canon tag, a second heckle, Phyllis dialogue, Qing
    dialogue, or elevator-interior picture.
 
 **Version status tags:** `active` · `preferred` · `alt` · `shelved` · `fragments`
@@ -29,7 +29,7 @@ commitment. She did not sign up.
 ## Juxtaposition (why the wrong register exists)
 
 Item Seven is Resident Comments. The designated podium is a laundry-room
-intercom. Madelyn put her on the list. The audience is folding chairs; they
+intercom. Phyllis put her on the list. The audience is folding chairs; they
 creak, they do not clap. Building bureaucracy is the comic engine — not dating
 material, not airline food, not "what's the deal with," not mystical register.
 
@@ -96,7 +96,7 @@ material, not airline food, not "what's the deal with," not mystical register.
 
 **Length:** ~200 words. If a read runs past 75s, cut "Mostly the file name." first, then "They tabled that too."
 
-**Callbacks:** Item Five tabled (the ping-pong table) and Item Four tabled (the fire), paid by Madelyn's memo, which Rubella reads. Number forty-seven hums. The duplicate form is dated next Thursday. No store. No explanation.
+**Callbacks:** Item Five tabled (the ping-pong table) and Item Four tabled (the fire), paid by Phyllis's memo, which Rubella reads. Number forty-seven hums. The duplicate form is dated next Thursday. No store. No explanation.
 
 ```
 RUBELLA
@@ -129,7 +129,7 @@ That's my roommate. I'll file that under lighting.
 
 If the floor is on fire again, I'm charging it for emotional damages.
 I already have the form. The duplicate is dated next Thursday.
-Madelyn sent a memo. "Item Four remains tabled."
+Phyllis sent a memo. "Item Four remains tabled."
 The table is on fire.
 
 That's my time. The chairs can creak.
@@ -224,14 +224,14 @@ Take C (2026-10-07). Do not paste this over it.
 
 **Room (picture lock 2026-09-12):** small dark stage, one warm spotlight, brass
 stand mic. Audience at tables and chairs, low light, sparse. They sit. They do
-not clap. Lillith at one back table. Madelyn at a dark table with the
+not clap. Lillith at one back table. Phyllis at a dark table with the
 clipboard, no gavel. Not Lace Waterfall warehouse. Not Big City / Glamora club.
 Laundry intercom is v1 picture, not the only room. Mouths on; silent picture on
 a Voice bed.
 
-**Delivery:** Rubella plays both sides of a talk (ticket, elevator, Madelyn
+**Delivery:** Rubella plays both sides of a talk (ticket, elevator, Phyllis
 memo) until the other voice overstays, then yanks it. Descending lists do the
-escalation. Names are texture, not premises: Madelyn, Item Four, Agent 47,
+escalation. Names are texture, not premises: Phyllis, Item Four, Agent 47,
 `final_final_2`. Dry, not rapid-fire. No sitcom laugh-from-tape.
 
 **Length:** ~240 words, est. **85–90s** at parent pace (V0 is ~190 words for
@@ -247,7 +247,7 @@ INT. SMALL DARK ROOM — RESIDENT COMMENTS — NIGHT
 
 One warm spotlight. Brass stand mic. Low tables in the falloff, sparse,
 low light. They sit. They do not clap. A pink tube over the back door.
-Lillith at the one back table under it. Madelyn at a dark table,
+Lillith at the one back table under it. Phyllis at a dark table,
 clipboard, no gavel.
 
 Rubella steps into the cone like it was assigned.
@@ -259,7 +259,7 @@ Rubella steps into the cone like it was assigned.
 RUBELLA
 Good evening. I'm Rubella. Item Seven. Resident comments.          // KEEP
 I didn't put my name on the list. The list put my name on me.      // KEEP
-Item Four was the fire. They tabled it. Item Six was Madelyn,
+Item Four was the fire. They tabled it. Item Six was Phyllis,
 telling me I'm Item Seven.                                         // NEW  (descending list)
 
 I filed a ticket. The ticket hummed back.                          // KEEP
@@ -300,14 +300,14 @@ That's my roommate. She fixed the ping-pong table. Tonight: sparks.  // KEEP
 If the floor is on fire again, I'm charging it for emotional
 damages.                                                           // KEEP
 I already have the form. They duplicated it. Nobody filed anything.  // KEEP
-Madelyn sent a memo. "Item Four remains tabled."
+Phyllis sent a memo. "Item Four remains tabled."
 The table is on fire.                                              // NEW  (memo, read by Rubella; pays off Item Four + sparks)
 
 That's my time.                                                    // KEEP
 Stay seated. You were doing well.                                  // NEW  (yank callback on a room that already sits)
 Home to a dryer that does not summon anything.                     // KEEP (adapted: no dryer in this room)
 
-                      (Madelyn's clipboard ticks a box. No line.)
+                      (Phyllis's clipboard ticks a box. No line.)
 ```
 
 **Picture (stage twins of stills A–D — do not replace the laundry order):**
@@ -316,7 +316,7 @@ Home to a dryer that does not summon anything.                     // KEEP (adap
    tables empty in the falloff, resignation face. Mouths on.
 2. **B** — detergent relic in the cone, bottle unlabeled, tables soft behind.
 3. **C** — heckle wide from behind the back table: Lillith under the pink tube,
-   mouth open one frame; Rubella small in the spotlight, not turning; Madelyn's
+   mouth open one frame; Rubella small in the spotlight, not turning; Phyllis's
    clipboard on a dark table.
 4. **D** — two identical forms, mug empty. Nobody has stood. One chair has been
    pushed back from one table, one inch.
@@ -357,7 +357,7 @@ No fourth tag.
 | "My last date also tried to negotiate. At least the elevator dinged." | Dating material. The engine is building bureaucracy, and the delivery lock bans dating. |
 | "What's the deal with elevator music? It's airline food for your ears." | Airline food and "what's the deal with" in one line. Wrong register. |
 | LILLITH: "The table's fine. It just has a personality." | A second Lillith heckle. She gets one line, off-mic, and Rubella does not look. |
-| MADELYN: "Item Seven, you have thirty seconds." | Madelyn dialogue. She is a clipboard with no line. Rubella may read a Madelyn memo; Madelyn does not speak. |
+| PHYLLIS: "Item Seven, you have thirty seconds." | Phyllis dialogue. She is a clipboard with no line. Rubella may read a Phyllis memo; Phyllis does not speak. |
 | `INT. FREIGHT ELEVATOR` insert, the car saying "Counteroffer accepted." | Elevator interior plus an elevator with words. We do not cut inside the car, and the car says floor numbers only (Car Twelve rule). |
 
 Also refused on sight, not drafted: a lint-inventory night bit (different
@@ -375,7 +375,7 @@ disagree, the parent wins.
 
 **Picture:** Take B's room. Small dark stage, one warm spotlight, brass stand
 mic. Sparse tables and chairs, low light. They sit. They do not clap. Lillith
-at one back table, under the pink tube. Madelyn is a clipboard on a dark table.
+at one back table, under the pink tube. Phyllis is a clipboard on a dark table.
 No gavel. No line. Laundry intercom stays the v1 picture. Stills A–D only
 (spotlight lock, bottle in the cone, heckle wide from the back table, two forms
 and the empty mug). No fifth plate.
@@ -404,7 +404,7 @@ INT. SMALL DARK ROOM — RESIDENT COMMENTS — NIGHT
 
 One warm spotlight. Brass stand mic. Sparse tables and chairs in the
 falloff. They sit. They do not clap. A pink tube over the back door.
-Lillith at the one back table under it. Madelyn at a dark table,
+Lillith at the one back table under it. Phyllis at a dark table,
 clipboard, no gavel.
 
 Rubella steps into the cone like it was assigned.
@@ -450,13 +450,13 @@ That's my roommate. I'll file that under lighting.                 // C
 If the floor is on fire again, I'm charging it for emotional
 damages.                                                           // C
 I already have the form. The duplicate is dated next Thursday.     // C
-Madelyn sent a memo. "Item Four remains tabled."                   // C
+Phyllis sent a memo. "Item Four remains tabled."                   // C
 The table is on fire.                                              // C
 
 That's my time. The chairs can creak.                              // C
 I'm waiting for a dryer that does not summon anything.             // C
 
-                      (Madelyn's clipboard ticks a box. No line.)
+                      (Phyllis's clipboard ticks a box. No line.)
 ```
 
 The dryer is offstage. This room has no machine. The line does not tour it.
@@ -519,17 +519,17 @@ disagree, the parent wins. Take D stays as written.
    Nobody looks down.
 
 **Picture:** Take B's room. Stills A–D as stage twins; no fifth plate. Lillith
-at one back table under the pink tube. Madelyn is a clipboard on a dark table.
-No gavel. No line. On "Item Six" we do not cut to Madelyn. On "The table is on
+at one back table under the pink tube. Phyllis is a clipboard on a dark table.
+No gavel. No line. On "Item Six" we do not cut to Phyllis. On "The table is on
 fire" nobody looks at their table. Still D: one chair pushed back from one
 table, one inch. SFX: spotlight hum, one chair scrape. No laugh-from-tape.
 
 **One yank,** on the elevator. The stage room does not earn a second: they
 already sit, and the yank does not go on the audience.
 
-**Two stolen turns, marked `// FROM B`:** "Item Six was Madelyn, telling me I'm
-Item Seven." (finishes the spine — Madelyn put her on the list — without a
-Madelyn line) and "You were at four." on the yank. Everything else is `// C`.
+**Two stolen turns, marked `// FROM B`:** "Item Six was Phyllis, telling me I'm
+Item Seven." (finishes the spine — Phyllis put her on the list — without a
+Phyllis line) and "You were at four." on the yank. Everything else is `// C`.
 
 **Forty-seven** is the approved detergent. Agent 47 is not said. The ticket
 hums once and does not overstay.
@@ -539,7 +539,7 @@ name." first, then "They tabled that too." Keep the yank, Item Six, and the
 memo.
 
 **Callbacks:** Item [N] grammar (Item Six), the car says floor numbers only,
-chairs creak and creep one inch, Madelyn as clipboard and memo, the ping-pong
+chairs creak and creep one inch, Phyllis as clipboard and memo, the ping-pong
 table as Item Five, next Thursday spent on the duplicate form (no store).
 
 ```
@@ -547,7 +547,7 @@ INT. SMALL DARK ROOM — RESIDENT COMMENTS — NIGHT
 
 One warm spotlight. Brass stand mic. Sparse tables and chairs in the
 falloff. They sit. They do not clap. A pink tube over the back door.
-Lillith at the one back table under it. Madelyn at a dark table,
+Lillith at the one back table under it. Phyllis at a dark table,
 clipboard, no gavel.
 
 Rubella steps into the cone like it was assigned.
@@ -560,7 +560,7 @@ I didn't put my name on the list. The list put my name on me.      // C
 
 Item Five was the ping-pong table. They tabled it.                 // C
 Item Four was the fire. They tabled that too.                      // C
-Item Six was Madelyn, telling me I'm Item Seven.                   // FROM B
+Item Six was Phyllis, telling me I'm Item Seven.                   // FROM B
 
                       (does not look toward the dark table)
 
@@ -593,7 +593,7 @@ That's my roommate. I'll file that under lighting.                 // C
 If the floor is on fire again, I'm charging it for emotional
 damages.                                                           // C
 I already have the form. The duplicate is dated next Thursday.     // C
-Madelyn sent a memo. "Item Four remains tabled."                   // C
+Phyllis sent a memo. "Item Four remains tabled."                   // C
 The table is on fire.                                              // C
 
                       (nobody looks at their table)
@@ -601,7 +601,7 @@ The table is on fire.                                              // C
 That's my time. The chairs can creak.                              // C
 I'm waiting for a dryer that does not summon anything.             // C
 
-                      (Madelyn's clipboard ticks a box. No line.)
+                      (Phyllis's clipboard ticks a box. No line.)
 ```
 
 "Over the door" adapts the line to the room. It is not a B turn. The dryer is
@@ -629,7 +629,7 @@ Forty-seven came with a pamphlet. The pamphlet hums.
 ```
 RUBELLA
 I'm charging the floor for emotional damages.
-The floor appealed. Madelyn tabled it.
+The floor appealed. Phyllis tabled it.
 ```
 
 No fourth tag.
@@ -682,7 +682,7 @@ We don't mention it at the eulogy.
 **One light** (`alt` · beat A · stage room)
 ```
 RUBELLA
-They gave me one light. Madelyn says the second light is Item Nine.
+They gave me one light. Phyllis says the second light is Item Nine.
 ```
 
 **Mediation** (`alt` · beat B · she reports it, we stay on the stage)
@@ -713,10 +713,10 @@ I logged the pink tube on Tuesday. Wednesday it was pinker.
 Thursday it had a sign-up sheet.
 ```
 
-**Per the minutes** (`alt` · beat D · memo read by Rubella, no Madelyn line)
+**Per the minutes** (`alt` · beat D · memo read by Rubella, no Phyllis line)
 ```
 RUBELLA
-Madelyn's memo says "per the minutes." I asked for the minutes.
+Phyllis's memo says "per the minutes." I asked for the minutes.
 The minutes say "per the memo."
 ```
 

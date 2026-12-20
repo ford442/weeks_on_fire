@@ -4,7 +4,7 @@
 **Primary episodes:** Episode 3 — *Ping-Pong vs. AI Robot Showdown* · Episode 3 — *Monster Mash Finale* (lawn) · EyeWash Station Telethon (reads her heart rate on-air as the total)
 **Role in one sentence:** The wellness-obsessed improviser whose smartwatch has been quietly annexing her decision-making, and who is — under the mindfulness vocabulary — the most competitive person in the ensemble.
 
-> Paired for life with [Madelin](madelin.md). Their linked origin is documented on both sheets and should not be re-invented.
+> Paired for life with [Madelyn](madelyn.md). Their linked origin is documented on both sheets and should not be re-invented.
 
 ---
 
@@ -87,7 +87,7 @@ show does not explain how.
 > Seventy-eight. Which is optimal. Which — genuinely — is wild, given.
 > Can we reframe the laser as a **constraint** rather than a threat?
 > Because constraints are where the good work happens.
-> Madelin, do you have anything in the bag for constraints?
+> Madelyn, do you have anything in the bag for constraints?
 > (beat) I knew you would. I *knew* you would.
 
 ### Sample monologue — "The Benchmark" (the competitive one; she does not hear herself)
@@ -101,16 +101,16 @@ show does not explain how.
 > and a trend line is just a story your body is telling about itself.
 > (beat) It's fourteen to eleven.
 
-### Sample exchange — with Madelin (the register: the whole relationship in eight lines)
+### Sample exchange — with Madelyn (the register: the whole relationship in eight lines)
 
 > **JACKALYN:** How long do we think we've been out here?
-> **MADELIN:** Since the thing with the cat!
+> **MADELYN:** Since the thing with the cat!
 > **JACKALYN:** That's not a unit.
-> **MADELIN:** It's *my* unit. (digging) I've got a clock in here.
+> **MADELYN:** It's *my* unit. (digging) I've got a clock in here.
 > **JACKALYN:** You do not have a clock in there.
-> **MADELIN:** I have a clock in here that's very sorry about how it's been treated.
+> **MADELYN:** I have a clock in here that's very sorry about how it's been treated.
 > **JACKALYN:** (checking her wrist) It's been one hour and six minutes.
-> **MADELIN:** *(producing a clock)* It's been since the cat.
+> **MADELYN:** *(producing a clock)* It's been since the cat.
 > **JACKALYN:** (a beat; genuinely torn) …Both of those are true.
 
 ### Sample exchange — with Justine (the register: fourteen words meets two)
@@ -140,11 +140,11 @@ show does not explain how.
 
 ## Backstory (committed)
 
-- **Origin — shared with Madelin, and this is the load-bearing fact about both of them.** Seventeen years ago the two of them were on the same temp assignment: eleven weeks of data entry in a windowless room on the fourth floor of a building neither could find again. They survived it by splitting the job in two. **Madelin invented lives for the objects on the desks** — the stapler's marriage, the ficus's legal trouble — and **Jackalyn kept the count**: hours remaining, keystrokes logged, days until it ended. They have been doing exactly those two things ever since, at every event they have attended, for seventeen years, including this one.
+- **Origin — shared with Madelyn, and this is the load-bearing fact about both of them.** Seventeen years ago the two of them were on the same temp assignment: eleven weeks of data entry in a windowless room on the fourth floor of a building neither could find again. They survived it by splitting the job in two. **Madelyn invented lives for the objects on the desks** — the stapler's marriage, the ficus's legal trouble — and **Jackalyn kept the count**: hours remaining, keystrokes logged, days until it ended. They have been doing exactly those two things ever since, at every event they have attended, for seventeen years, including this one.
 - **Formative incident (series-relevant).** Week nine, the contract was extended without notice and the count Jackalyn had been keeping — the one thing holding the room together — **became wrong.** She had four hundred and twelve hours left and then she had eight hundred. She has never trusted a number she didn't generate herself since, which is precisely why she now wears one that generates itself, continuously, on her wrist, forever. *(She has never made this connection. Do not let her make it on camera.)*
 - **What she actually does now.** Something in operations at a company the series never names, which she describes exclusively in terms of "the wellness vertical." Whether the wellness vertical is her department or her entire employer is not established and does not need to be.
-- **Secret she protects.** **She is keeping score of the friendship.** Seventeen years of who called, who drove, who showed up, in a note on her phone titled "gratitude log." It is not a gratitude log. Madelin has never asked to see it and would be thrilled by it, which is somehow worse.
-- **What would break her on screen.** **A number she cannot verify.** Not a monster — a metric that disagrees with itself. Two readings, two devices, no tiebreak. She would go completely still, which is the one thing she never does, and the ensemble would not know what to do with her. Give the recovery to Madelin, wordlessly, from the bag.
+- **Secret she protects.** **She is keeping score of the friendship.** Seventeen years of who called, who drove, who showed up, in a note on her phone titled "gratitude log." It is not a gratitude log. Madelyn has never asked to see it and would be thrilled by it, which is somehow worse.
+- **What would break her on screen.** **A number she cannot verify.** Not a monster — a metric that disagrees with itself. Two readings, two devices, no tiebreak. She would go completely still, which is the one thing she never does, and the ensemble would not know what to do with her. Give the recovery to Madelyn, wordlessly, from the bag.
 
 ---
 
@@ -152,9 +152,9 @@ show does not explain how.
 
 1. **"The Wellness Vertical"** *(EyeWash Telethon — already seeded, `ideas/eyewash-station.md`)* — She reads her heart rate on-air as the running total. The tote board goes down; her heart rate does not change. She treats this as a triumph, and in the only sense she cares about, it is one.
 2. **"Not a Yes Yet"** — Jackalyn negotiates with something cosmic using pure workshop technique and it **works**, completely, and nobody in the scene can process this. Same mechanism as Lillith's by-the-book elevator negotiation in *Car Twelve* — the technique is correct and it works. Do not undercut it.
-3. **"The Gratitude Log"** *(late season, quiet)* — Madelin finds the note. She is delighted. She asks to be read her own entries. Jackalyn reads them aloud and they are almost all about Madelin being there, and this is the closest the Episode 3 ensemble ever gets to a sincere scene. **No music.**
+3. **"The Gratitude Log"** *(late season, quiet)* — Madelyn finds the note. She is delighted. She asks to be read her own entries. Jackalyn reads them aloud and they are almost all about Madelyn being there, and this is the closest the Episode 3 ensemble ever gets to a sincere scene. **No music.**
 4. **"March Me"** — The benchmark monologue, but at an actual class, at an actual gym, with actual strangers, none of whom have seen a laser. It is the most frightening thing she has ever done.
-5. **"Both of Those Are True"** — Jackalyn accepts one of Madelin's units of measurement, out loud, as a unit. The watch disagrees. She goes with Madelin. Watch arc stage 7 lives near here.
+5. **"Both of Those Are True"** — Jackalyn accepts one of Madelyn's units of measurement, out loud, as a unit. The watch disagrees. She goes with Madelyn. Watch arc stage 7 lives near here.
 
 ---
 
@@ -182,7 +182,7 @@ chime.
 - Let the technique occasionally *work*. She is not a fool; she is a person applying an adequate method to an inadequate situation.
 - Keep the watch lighting her face from below. It is her second light source and her antagonist.
 - Let her competitiveness leak through the gentlest possible sentence. It should be the audience who notices, never her.
-- Give her Madelin. They are a single comedic instrument and neither is as good alone.
+- Give her Madelyn. They are a single comedic instrument and neither is as good alone.
 
 **Don't**
 

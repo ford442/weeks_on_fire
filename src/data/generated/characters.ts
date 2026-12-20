@@ -78,7 +78,7 @@ export const seriesCharacters: SeriesCharacter[] = [
     role: "Crystal-skull keeper — elegant lawn observer",
     episodes: ["Episode 03 — Monster Mash Finale"],
     traits: ["Chinese", "Speaks rarely", "Unfazed by Nixon, Furbies, or Cthulhu tentacles", "Treats a glowing skull like a wine glass"],
-    bio: "The Chinese lady on the Halloween lawn ensemble is named Qing Rao. Dark hair, understated elegance — visually distinct from the near-identical black-lace trio. She cradles a glowing transparent crystal skull with lecturer calm and delivers minimal, precise dialogue that lands slightly wrong for the moment. Natural counterpoint to Madelin’s manic skull-tote energy.",
+    bio: "The Chinese lady on the Halloween lawn ensemble is named Qing Rao. Dark hair, understated elegance — visually distinct from the near-identical black-lace trio. She cradles a glowing transparent crystal skull with lecturer calm and delivers minimal, precise dialogue that lands slightly wrong for the moment. Natural counterpoint to Madelyn’s manic skull-tote energy.",
     props: ["Glowing transparent crystal skull"],
     tags: ["ep3", "monster-mash", "lawn-ensemble", "crystal-skull"],
     imageUrl: characterImg3,
@@ -101,8 +101,8 @@ export const seriesCharacters: SeriesCharacter[] = [
     bibleSheet: "characters/bible/justine.md",
   },
   {
-    id: "madelin",
-    name: "Madelin",
+    id: "madelyn",
+    name: "Madelyn",
     role: "Manic bag lady — skull-tote chaos agent",
     episodes: ["Episode 03 — Monster Mash Finale", "Ping-pong scene concept"],
     traits: ["Cheerful disaster energy", "Everything in the bag is relevant", "Grins during catastrophes"],
@@ -111,7 +111,7 @@ export const seriesCharacters: SeriesCharacter[] = [
     tags: ["ep3", "monster-mash", "skull"],
     cluster: "The Ep3 ensemble",
     bibleStatus: "active",
-    bibleSheet: "characters/bible/madelin.md",
+    bibleSheet: "characters/bible/madelyn.md",
   },
   {
     id: "scarlet",

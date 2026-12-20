@@ -115,6 +115,14 @@ export const siteViews: SiteViewMeta[] = [
       'Search every catalog at once — songs, cutaways, scenes, stills, episodes, characters, cartoons, 3D sequences and crew — by title, tag, summary or character name. Deep-linkable: /show/search?q=<terms>.',
   },
   {
+    id: 'map',
+    label: 'Map',
+    path: '/show/map',
+    eyebrow: 'Catalog map',
+    description:
+      'The whole catalog graph as one picture — songs, cutaways, scenes, stills, episodes, characters, cartoons and 3D sequences as discs (colour = kind, ring = production status, size = links), joined by their links. Filter by kind, status or episode, search, scrub the timeline of added dates, or read it as a list (/show/map?view=list).',
+  },
+  {
     id: 'crew',
     label: 'Crew',
     path: '/show/crew',

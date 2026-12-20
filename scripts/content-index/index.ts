@@ -47,11 +47,13 @@ import {
   emitTaxonomyModule,
   emitWhatsNewModule,
   emitCatalogGraphModule,
+  emitCatalogMapModule,
   emitSearchIndexModule,
   emitRecordFiles,
   emitSongArtworkModule,
 } from './emit';
 import { buildCatalogGraph } from './catalog-graph';
+import { buildCatalogMap, catalogMapMeta } from './catalog-map';
 import { emitPersonaFiles, emitPersonaSchema, emitPersonalitiesModule } from './personalities';
 import { buildSearchDocuments } from './search-docs';
 import { buildWhatsNew } from './whats-new';
@@ -129,6 +131,11 @@ function main() {
     productions,
   });
 
+  const catalogMap = buildCatalogMap({
+    graph,
+    meta: catalogMapMeta({ songs, cutaways, sceneBoards, gallery, cartoons, sequences }),
+  });
+
   const peaks = syncSongPeaks(repoRoot, audioFilenames, { check: checkMode });
   for (const warning of [...peaks.warnings, ...lyricWarnings(songs, peaks.waveforms)]) {
     console.warn(`warning: ${warning}`);
@@ -156,6 +163,7 @@ function main() {
     ),
     'catalog-refs.ts': emitCatalogRefsModule({ songs, cutaways, sequences, cartoons, characters }),
     'catalog-graph.ts': emitCatalogGraphModule(graph),
+    'catalog-map.ts': emitCatalogMapModule(catalogMap),
     'search-index.ts': emitSearchIndexModule(
       buildSearchDocuments({
         songs,

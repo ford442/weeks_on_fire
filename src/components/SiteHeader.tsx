@@ -11,6 +11,7 @@ import {
   HeartPulse,
   Info,
   Music2,
+  Network,
   PenLine,
   UserCircle,
   Search,
@@ -40,6 +41,7 @@ export type SiteView =
   | 'characters'
   | 'episodes'
   | 'crew'
+  | 'map'
   | 'health'
   | 'search';
 
@@ -122,6 +124,12 @@ const viewMeta: Record<SiteView, { title: string; description: string; icon: typ
       'Meet the fictional writer, producer, director, and crew behind Weeks on Fire — bios, quotes, and series credits.',
     icon: Users,
   },
+  map: {
+    title: 'Catalog map',
+    description:
+      'Every record and every link at once: who carries the show, which episodes are thin, what a promoted cartoon spawned. Scrub the timeline to watch it grow; List has the same map as text.',
+    icon: Network,
+  },
   health: {
     title: 'Catalog health',
     description:
@@ -150,6 +158,7 @@ const tabs: Array<{ view: SiteView; label: string }> = [
   { view: 'characters', label: 'Characters' },
   { view: 'episodes', label: 'Episodes' },
   { view: 'crew', label: 'Crew' },
+  { view: 'map', label: 'Map' },
   { view: 'health', label: 'Catalog health' },
 ];
 
@@ -296,6 +305,7 @@ const tabIcons: Record<SiteView, typeof Film> = {
   characters: UserCircle,
   episodes: BookOpen,
   crew: Users,
+  map: Network,
   health: HeartPulse,
   search: Search,
 };

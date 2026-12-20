@@ -62,7 +62,10 @@ export const DEFAULT_OG_IMAGE = `${SITE_BASE}/og-image.webp`;
 export const DEFAULT_OG_IMAGE_ALT = 'Weeks on Fire character reference still';
 
 /** One-breath format descriptions for index routes. Deadpan, no toolchain. */
-const viewCopy: Record<string, { title: string; description: string }> = {
+const viewCopy: Record<
+  string,
+  { title: string; description: string; ogImage?: string; ogImageAlt?: string }
+> = {
   overview: {
     title: `${BRAND} — nearly silent comedy`,
     description:
@@ -122,6 +125,15 @@ const viewCopy: Record<string, { title: string; description: string }> = {
     title: `Search — ${BRAND}`,
     description:
       'Search the whole show at once: songs, cutaways, stills, cartoons, characters. Type a word. Something will turn up.',
+  },
+  map: {
+    title: `Catalog Map — ${BRAND}`,
+    description:
+      'Every song, cutaway, cartoon and character, and how they link. Some records are very popular. Some sit alone on the bench.',
+    // A still of the map (public/og-catalog-map.webp); see docs/catalog-map.md to redraw it.
+    ogImage: `${SITE_BASE}/og-catalog-map.webp`,
+    ogImageAlt:
+      'The Weeks on Fire catalog map: coloured discs joined by lines, ringed by the bench',
   },
   crew: {
     title: `Crew — ${BRAND}`,

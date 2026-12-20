@@ -1,0 +1,21 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`buildCatalogMap > is reproducible: same input, same positions (snapshot) 1`] = `
+[
+  "song:torch 40.1 -40",
+  "song:unused-b 234 0",
+  "song:unused-a 0 -234",
+  "song:island -4.7 -164.9",
+  "cutaway:well-fall -25.4 -4.6",
+  "cutaway:island -39.6 -123.6",
+  "cutaway:lonely 0 234",
+  "episode:03 70.3 12.1",
+  "character:rubella -109.9 1",
+  "character:lillith 147.5 37.2",
+  "cartoon:hold-music -66.9 -78.6",
+  "cartoon:seed -234 0",
+  "sequence:lattice -55.7 72.9",
+]
+`;
+
+exports[`buildCatalogMap > is reproducible: same input, same positions (snapshot) 2`] = `250`;

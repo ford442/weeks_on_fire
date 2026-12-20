@@ -1,5 +1,7 @@
 ## Purpose
 
+> **Status (checked 2026-12-20):** Posted as the body of #33, 2026-08-16.
+
 **Reusable template** for pitching Minimax songs to *Weeks on Fire*. Copy this issue's structure when you want a fresh intake thread, or comment here with a new pitch.
 
 **Standing intake for finished tracks:** issue **#18** (Minimax song pack — now open to totally new ideas).

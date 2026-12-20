@@ -1,5 +1,7 @@
 # Draft comment for issue #22 — Mountain Lion ocean act
 
+> **Status (checked 2026-12-20):** Unposted (the 2026-09-05 #22 comment is the original Mountain Lion pitch, not this ocean act).
+
 Paste on [#22](https://github.com/ford442/weeks_on_fire/issues/22) (general idea farm).
 Song intake is [#18](https://github.com/ford442/weeks_on_fire/issues/18). Not #42.
 

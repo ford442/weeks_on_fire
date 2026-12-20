@@ -1,5 +1,7 @@
 # Picture note for issue #22 — possible content drawer (promote?: no)
 
+> **Status (checked 2026-12-20):** Posted on #22, 2026-09-28 (Drawer pass, Session F).
+
 For [#22](https://github.com/ford442/weeks_on_fire/issues/22) (general idea farm; closed,
 so this file is the note and the issue gets a one-line pointer). **Not #42** — that stays the
 Ep4 hub. Song sketches go to #18 / #33.

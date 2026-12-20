@@ -1,5 +1,7 @@
 # Picture note for issue #22 — Strawberry Ocean: Basement Light (draft)
 
+> **Status (checked 2026-12-20):** Unposted.
+
 For [#22](https://github.com/ford442/weeks_on_fire/issues/22) (general idea farm). **Not
 [#42](https://github.com/ford442/weeks_on_fire/issues/42)** (the production hub). Song pairing
 goes to [#18](https://github.com/ford442/weeks_on_fire/issues/18) /

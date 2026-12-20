@@ -1,5 +1,7 @@
 # Draft comment for issue #22 — Home Sweet Void table
 
+> **Status (checked 2026-12-20):** Unposted.
+
 Paste on [#22](https://github.com/ford442/weeks_on_fire/issues/22) (general idea farm).
 Not [#42](https://github.com/ford442/weeks_on_fire/issues/42). Glam / Sweden stays on
 [#32](https://github.com/ford442/weeks_on_fire/issues/32). Picard is already boarded.

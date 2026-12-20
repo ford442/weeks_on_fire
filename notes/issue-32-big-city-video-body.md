@@ -1,5 +1,7 @@
 # Issue #32 note — Big City video (not a second ad)
 
+> **Status (checked 2026-12-20):** Posted on #32, 2026-09-11.
+
 2026-09-11. Catalog single video board. Ultra Screech stays the interrupt.
 
 - Idea: `ideas/big-city-cutaway.md`

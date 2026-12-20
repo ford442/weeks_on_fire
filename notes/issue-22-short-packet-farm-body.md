@@ -1,5 +1,7 @@
 # Draft comments for issue #22 — short packet farm (jokes + strange 3D)
 
+> **Status (checked 2026-12-20):** Unposted (none of the four comments is on #22).
+
 Paste on [#22](https://github.com/ford442/weeks_on_fire/issues/22) (general idea farm).
 Not #42 — that stays the Ep4 production hub. Song beds go to #18 / #33.
 

@@ -87,7 +87,7 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "Family Guy cutaway energy: the recursion is the joke, the shrug is the button. Do not put readable cereal branding on the box — picture only, or it will garble. Do not make the wolf horrified; he is fine with this.",
     agent: "grok",
     stillUrl: cartoonImg0,
-    stillPicture: cartoonImg0Pic,
+    stillPicture: { ...cartoonImg0Pic, placeholder: "3AgGHYSAp0h9eHhZaFeIhyOfSfJL" },
   },
   {
     id: "consensus",
@@ -152,7 +152,7 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "Completely weird, completely pleased. If the TV ever shows something else the joke dies. No channel logos, no readable guide text.",
     agent: "grok",
     stillUrl: cartoonImg1,
-    stillPicture: cartoonImg1Pic,
+    stillPicture: { ...cartoonImg1Pic, placeholder: "T/gFDYJGaGl3imefd2iId0+bpgkr" },
   },
   {
     id: "egg-xylophone",
@@ -218,7 +218,7 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "Weird, not cute. The frogs are a real chorus — posture and tuxedos, not gag hats. The repeating-background props are a wink, not the punchline. If the cat smiles, kill the take.",
     agent: "grok",
     stillUrl: cartoonImg2,
-    stillPicture: cartoonImg2Pic,
+    stillPicture: { ...cartoonImg2Pic, placeholder: "ywcCFYCS/DmuqninV2NicW+QxaLg" },
   },
   {
     id: "fig-four",
@@ -444,7 +444,7 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "This lane is allowed to be slapstick — do not dry it out into a valet gag. Keep photoreal lens language out of the prompt. The cat is a cameo, not the joke. No readable street names.",
     agent: "grok",
     stillUrl: cartoonImg3,
-    stillPicture: cartoonImg3Pic,
+    stillPicture: { ...cartoonImg3Pic, placeholder: "2RcGLYaEeaavdnaHd6eVhoeUoKUI" },
   },
   {
     id: "moose-hygienist",
@@ -574,7 +574,7 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "Broad is correct here. The flag has to read at thumbnail size. Do not give the tabby a last-second dive out of the triangle; the joke is that this is his job now.",
     agent: "grok",
     stillUrl: cartoonImg4,
-    stillPicture: cartoonImg4Pic,
+    stillPicture: { ...cartoonImg4Pic, placeholder: "lBgGHYbDDqeEc7ulSomlWqWAawp4" },
   },
   {
     id: "poodle-puff",
@@ -608,7 +608,7 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "The cards staying up is the newspaper-comic test. If they drop the cards it becomes a scare gag. Not a heist, not talking animals with jobs — they just live in the bag.",
     agent: "grok",
     stillUrl: cartoonImg5,
-    stillPicture: cartoonImg5Pic,
+    stillPicture: { ...cartoonImg5Pic, placeholder: "zkgGFYIHh0h4h3mCiLpndwiKdNCY" },
   },
   {
     id: "previously-on",
@@ -626,7 +626,7 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "Humor first: the recap nobody asked for. Do not make the fish sad. The chalkboard is the still — if it needs a caption the arrows aren't frantic enough. Color bars, not a technical-difficulties card.",
     agent: "grok",
     stillUrl: cartoonImg6,
-    stillPicture: cartoonImg6Pic,
+    stillPicture: { ...cartoonImg6Pic, placeholder: "UvgFFYI2Z1ePeHebeDeIiZxf+Sq0" },
   },
   {
     id: "rooster-snooze",
@@ -692,7 +692,7 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "The loop is the Delivery Loop seen from the other side of the fence. Keep the jumpers on-model with Episode 4 toon sheets if they exist; if they drift, the sheep still reads. Do not let the sheep fall asleep — the gag is that counting people makes it worse.",
     agent: "grok",
     stillUrl: cartoonImg7,
-    stillPicture: cartoonImg7Pic,
+    stillPicture: { ...cartoonImg7Pic, placeholder: "EfgJFYJ9cnd7eHdAuYmYdpdpUHcE" },
   },
   {
     id: "snail-passing-lane",
@@ -909,7 +909,7 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "The eye-holes being in the wrong place is the still. Keep the mustache attached to the beak, not floating. Do not add cops or a punchline caption. The pigeons already know.",
     agent: "grok",
     stillUrl: cartoonImg8,
-    stillPicture: cartoonImg8Pic,
+    stillPicture: { ...cartoonImg8Pic, placeholder: "mPgFFYQJg5uFZXd7p0loaZtgnAeH" },
   },
   {
     id: "worm-forecast",
@@ -927,6 +927,6 @@ export const cartoonRecords: CartoonRecord[] = [
     notes: "Completely weird, completely professional. If he acknowledges the rain it becomes a workplace joke, which is the dry lane we are leaving. No readable station logo.",
     agent: "grok",
     stillUrl: cartoonImg9,
-    stillPicture: cartoonImg9Pic,
+    stillPicture: { ...cartoonImg9Pic, placeholder: "kwcKFYZzaId8iHeAiFmJdh+g/VW6" },
   },
 ];

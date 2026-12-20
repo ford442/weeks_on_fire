@@ -9,6 +9,7 @@ import {
   type CartoonStatus,
 } from '../data/cartoons';
 import { publicPath } from '../lib/basePath';
+import { transitionFrom } from '../lib/viewTransition';
 import { crewPath } from '../routes/paths';
 import { useCopyToClipboard } from '../hooks/useCopyToClipboard';
 import { useUrlParam } from '../hooks/useUrlState';
@@ -161,7 +162,13 @@ export default function Cartoons() {
                 >
                   <button
                     type="button"
-                    onClick={() => selectCartoon(cartoon)}
+                    onClick={(event) =>
+                      transitionFrom(
+                        event.currentTarget.querySelector('img'),
+                        'cartoon-still',
+                        () => selectCartoon(cartoon),
+                      )
+                    }
                     className="block w-full text-left focus:outline-none focus:ring-2 focus:ring-inset focus:ring-orange-300"
                   >
                     {cartoon.stillUrl ? (
@@ -314,6 +321,7 @@ function CartoonMedia({ cartoon }: { cartoon: CartoonRecord }) {
         picture={cartoon.stillPicture}
         sizes="(min-width: 1024px) 480px, 100vw"
         alt=""
+        data-vt-target="cartoon-still"
         className="mt-3 w-full rounded-md border border-zinc-800 bg-black object-cover"
       />
     );

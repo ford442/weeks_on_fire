@@ -64,6 +64,8 @@ export type { TaxonomyEpisode, TaxonomyRecord as Taxonomy, TaxonomyTool } from '
 export interface Picture {
   sources: Record<string, string>;
   img: { src: string; w: number; h: number };
+  /** ThumbHash (base64) from codegen for the blur-up placeholder; see `./still-placeholders.ts`. */
+  placeholder?: string;
 }
 
 type PictureKeyOf<UrlKey extends string> = UrlKey extends `${infer Stem}Url`

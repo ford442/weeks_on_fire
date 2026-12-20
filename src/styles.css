@@ -558,3 +558,17 @@ button:disabled {
     opacity: 1;
   }
 }
+
+/* View transitions (grid → lightbox, list → detail): short, and none under reduced motion
+   (`withViewTransition` / `transitionFrom` skip the API there too). */
+::view-transition-group(*) {
+  animation-duration: 220ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

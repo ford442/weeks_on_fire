@@ -38,3 +38,24 @@ describe('Still', () => {
     expect(container.querySelector('img')?.getAttribute('src')).toBe('/a.gif');
   });
 });
+
+describe('Still placeholder', () => {
+  it('paints the codegen ThumbHash under the image and loads lazily', () => {
+    const { container } = render(
+      <Still
+        picture={{ ...picture, placeholder: 'ZCgGDIC/ZHiKaIh6lYZhYJX7lA==' }}
+        sizes="50vw"
+        alt="A still"
+      />,
+    );
+    const img = container.querySelector('img')!;
+    expect(img.style.backgroundImage).toMatch(/^url\("data:image\/png;base64,/);
+    expect(img.getAttribute('loading')).toBe('lazy');
+    expect(img.getAttribute('decoding')).toBe('async');
+  });
+
+  it('leaves the background alone without a placeholder', () => {
+    const { container } = render(<Still picture={picture} sizes="50vw" alt="" />);
+    expect(container.querySelector('img')!.style.backgroundImage).toBe('');
+  });
+});

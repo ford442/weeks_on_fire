@@ -1,16 +1,18 @@
-import { useMemo, useState, type ReactNode } from 'react';
+import { useMemo, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, Clapperboard, ImageIcon, Music2 } from 'lucide-react';
 
-import { filmScenes, type FilmScene } from '../data/films';
+import { filmScenes } from '../data/films';
 import { songs } from '../data/songs';
 import { episodeWithSlot } from '../data/taxonomy';
 import { useCopyToClipboard } from '../hooks/useCopyToClipboard';
+import { useStillParam } from '../hooks/useStillParam';
 import { useUrlParam } from '../hooks/useUrlState';
 import { useVideoItems } from '../hooks/useVideoItems';
 import { pluralize } from '../lib/plural';
 import { FINALIZED_STATUSES, isFinalized, productionStatusMeta } from '../lib/status';
 import { finalizedVideoItems } from '../lib/videos';
+import { stillTransitionName } from '../lib/viewTransition';
 import { crewPath } from '../routes/paths';
 
 import FilterChip from './FilterChip';
@@ -34,7 +36,7 @@ export default function Finalized() {
     'image',
     'video',
   ]);
-  const [lightboxScene, setLightboxScene] = useState<FilmScene | null>(null);
+  const lightbox = useStillParam(finalizedImages);
   const { copiedKey, copy } = useCopyToClipboard();
   const allVideos = useVideoItems();
   // The same list as the Video view, narrowed to Approved and Final.
@@ -120,7 +122,7 @@ export default function Finalized() {
               <li key={scene.id}>
                 <button
                   type="button"
-                  onClick={() => scene.imageUrl && setLightboxScene(scene)}
+                  onClick={() => scene.imageUrl && lightbox.open(scene.id)}
                   className="group block w-full overflow-hidden rounded-lg border border-zinc-800 bg-zinc-950 text-left transition hover:border-zinc-600 focus:outline-none focus:ring-2 focus:ring-orange-300"
                 >
                   <div className="aspect-[4/5] overflow-hidden bg-black">
@@ -132,6 +134,11 @@ export default function Finalized() {
                         alt={scene.title}
                         loading="lazy"
                         className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+                        style={
+                          lightbox.lastOpenedId === scene.id
+                            ? { viewTransitionName: stillTransitionName(scene.id) }
+                            : undefined
+                        }
                       />
                     ) : (
                       <div className="flex h-full items-center justify-center text-zinc-600">
@@ -172,11 +179,13 @@ export default function Finalized() {
         </FinalizedSection>
       )}
 
-      {lightboxScene && (
+      {lightbox.index >= 0 && (
         <Lightbox
-          scene={lightboxScene}
+          scenes={lightbox.stills}
+          index={lightbox.index}
+          onIndexChange={lightbox.show}
           copiedKey={copiedKey}
-          onClose={() => setLightboxScene(null)}
+          onClose={lightbox.close}
           onCopy={copy}
         />
       )}

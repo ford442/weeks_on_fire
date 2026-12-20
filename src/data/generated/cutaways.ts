@@ -26,12 +26,12 @@ export const cutawayStillUrls: Readonly<Record<string, string>> = {
 
 /** Same paths → responsive variants. */
 export const cutawayStillPictures: Readonly<Record<string, Picture>> = {
-  "ideas/soft-gyre/shot-a-hover.jpg": cutawayImg0Pic,
-  "ideas/soft-gyre/shot-b-weather.jpg": cutawayImg1Pic,
-  "ideas/soft-gyre/shot-c-interior.jpg": cutawayImg2Pic,
-  "ideas/soft-gyre/shot-d-answer.jpg": cutawayImg3Pic,
-  "ideas/soft-gyre/shot-e-soft-set.jpg": cutawayImg4Pic,
-  "images/well-fall/wf-a-lip.jpg": cutawayImg5Pic,
+  "ideas/soft-gyre/shot-a-hover.jpg": { ...cutawayImg0Pic, placeholder: "lycKFIJbeYiMeHdgd4hrgbDBCA==" },
+  "ideas/soft-gyre/shot-b-weather.jpg": { ...cutawayImg1Pic, placeholder: "VygKFIJLeXeKd3dgeIdqk9DlCA==" },
+  "ideas/soft-gyre/shot-c-interior.jpg": { ...cutawayImg2Pic, placeholder: "mSgGHIJMt0hwe3ezhncHbMOEBw==" },
+  "ideas/soft-gyre/shot-d-answer.jpg": { ...cutawayImg3Pic, placeholder: "2RcKHII8iHmKiXZgd4dLcMX0Fw==" },
+  "ideas/soft-gyre/shot-e-soft-set.jpg": { ...cutawayImg4Pic, placeholder: "UAcKFIIrl3eKh3dweHVXcJfwWQ==" },
+  "images/well-fall/wf-a-lip.jpg": { ...cutawayImg5Pic, placeholder: "TxgKDIJnRmZvhIhtg3hsj6n3mA==" },
 };
 
 export const cutawaySuggestions: CutawaySummary[] = [

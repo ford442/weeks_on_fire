@@ -62,7 +62,7 @@ describe('buildCatalogGraph', () => {
     expect(path('cutaway:well-fall')).toBe('/show/suggestions/well-fall');
     expect(path('character:rubella')).toBe('/show/characters/rubella');
     expect(path('cartoon:hold-music')).toBe('/show/cartoons/hold-music');
-    expect(path('still:still-1')).toBe('/show/archive?q=A+Still');
+    expect(path('still:still-1')).toBe('/show/archive?still=still-1');
   });
 
   it('turns every link field into one typed edge', () => {

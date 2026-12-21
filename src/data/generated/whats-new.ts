@@ -20,17 +20,19 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "cant-stop-wont-move",
-    title: "Can't Stop, Won't Move",
-    blurb: "What happens when a thing that can't stop meets a thing that won't move?",
-    added: "2026-12-10",
+    id: "everythings-made-for-love",
+    title: "Everything's Made for Love",
+    blurb: "Full take of the 1926 standard, sung as a Weeks on Fire cover.",
+    added: "2026-12-21",
+    audio: true,
   },
   {
     kind: "song",
-    id: "hands-up",
-    title: "Hands Up",
-    blurb: "Lace Waterfall headline a beach festival at sunset.",
-    added: "2026-12-10",
+    id: "everythings-made-for-love-a-cappella",
+    title: "Everything's Made for Love (A Cappella)",
+    blurb: "Voices-only take of the 1926 standard.",
+    added: "2026-12-21",
+    audio: true,
   },
   {
     kind: "sequence",

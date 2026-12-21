@@ -1,0 +1,27 @@
+{
+  "id": "everythings-made-for-love-a-cappella",
+  "title": "Everything's Made for Love (A Cappella)",
+  "added": "2026-12-21",
+  "genre": "Cabaret & chamber",
+  "subgenre": "A cappella cover",
+  "description": "Voices-only take of the 1926 standard.",
+  "episode": "cutaway",
+  "tags": [
+    "cover",
+    "standard",
+    "1920s",
+    "a-cappella"
+  ],
+  "instrumental": false,
+  "status": "final",
+  "audioFile": "Everything's+Made+for+Love_+a'capella.mp3",
+  "sourceFile": "Everythings_Made_for_Love_A_Cappella.md",
+  "durationSec": 95.13,
+  "stylePrompt": "The original MiniMax style prompt was not kept with this take.",
+  "lyrics": null,
+  "notes": "Cover of \"(You Know, I Know) Ev'rything's Made for Love\" (1926): music by Al Sherman, words by Howard Johnson and Charles Tobias, published by Shapiro, Bernstein & Co. Gene Austin's Victor recording (20478) is from December 1926. Published in 1926, so public domain in the US. Alternate take of Everything's Made for Love.",
+  "waveform": {
+    "duration": 95.13,
+    "peaks": [1, 11, 5, 12, 13, 14, 15, 10, 10, 9, 24, 33, 21, 28, 27, 24, 28, 36, 17, 23, 43, 31, 52, 39, 24, 54, 68, 71, 67, 19, 59, 55, 48, 47, 43, 33, 50, 29, 54, 41, 41, 45, 46, 46, 40, 68, 59, 48, 62, 51, 66, 29, 46, 83, 64, 70, 99, 94, 52, 59, 92, 59, 61, 17, 2, 18, 38, 25, 21, 33, 24, 24, 29, 49, 59, 55, 63, 75, 79, 43, 85, 49, 45, 73, 69, 48, 43, 39, 55, 44, 50, 68, 57, 35, 66, 68, 58, 37, 71, 70, 76, 66, 76, 74, 74, 85, 58, 72, 80, 76, 70, 65, 86, 78, 60, 37, 63, 61, 33, 63, 54, 55, 46, 61, 54, 45, 57, 66, 65, 47, 63, 68, 61, 62, 73, 62, 41, 76, 55, 38, 37, 46, 38, 34, 43, 81, 44, 37, 60, 47, 48, 33, 75, 33, 38, 57, 39, 13, 4, 72, 61, 37, 70, 51, 53, 38, 74, 58, 44, 60, 56, 56, 41, 71, 63, 36, 49, 58, 57, 66, 68, 44, 53, 63, 44, 64, 50, 43, 34, 38, 79, 75, 76, 79, 67, 30, 20, 1, 1, 1]
+  }
+}

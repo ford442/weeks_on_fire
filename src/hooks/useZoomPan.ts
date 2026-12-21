@@ -84,8 +84,13 @@ export function useZoomPan({ onSwipe }: Options) {
   const onPointerDown = (event: ReactPointerEvent<HTMLElement>) => {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
     pointers.current.set(event.pointerId, { x: event.clientX, y: event.clientY });
-    event.currentTarget.setPointerCapture?.(event.pointerId);
     startGesture();
+    try {
+      event.currentTarget.setPointerCapture?.(event.pointerId);
+    } catch {
+      // NotFoundError when the pointer is no longer active (and for synthetic test pointers).
+      // Capture only keeps a drag that leaves the stage; the gesture works without it.
+    }
   };
 
   const onPointerMove = (event: ReactPointerEvent<HTMLElement>) => {

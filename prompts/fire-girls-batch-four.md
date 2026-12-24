@@ -143,6 +143,8 @@ nobody slips, dangles or looks down.
 
 ## #11 · The Fire That Wants In (torch street, night)
 
+**Song:** `songs/_drawer/Old_Flame.md` (15s soul ballad, the clip used whole; reviewed 2026-12-24).
+
 - **Laugh:** a cauldron flame keeps hopping into the band like it wants to march too.
 - **Clip:** 15s, used whole. **Drop:** **appears**. A small candle-sized flame hops out of a cauldron
   and lands on a trumpet bell, then on a helmet, then on the tip of Lillith's flag, burning nothing.

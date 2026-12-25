@@ -112,6 +112,7 @@ export const songRefs: CatalogRef[] = [
   { id: "say-cheese", title: "Say Cheese" },
   { id: "second-sun", title: "Second Sun" },
   { id: "seoul-at-night", title: "서울의 밤" },
+  { id: "seventh-stair", title: "Seventh Stair" },
   { id: "slide-between-stations", title: "Slide Between Stations" },
   { id: "snow-angel", title: "Snow Angel" },
   { id: "snow-on-glass", title: "Snow on Glass" },

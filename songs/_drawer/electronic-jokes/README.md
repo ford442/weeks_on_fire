@@ -75,3 +75,27 @@ video-first OPEN: no picture is named yet.
 Callbacks spent this pass, as references, in *Fill Out the Rave in Triplicate*: the contraband
 detergent in the basket, Phyllis as the intercom voice, and an INDOOR WEATHER complaint form on
 the lobby door. *Laundry Is a Building* lists none.
+
+## Fourth pass, 2026-12-25: pitch-exact, second set
+
+Three more for MiniMax's pitch-exact mode, with full note-by-note notation as in the second
+pass. New in this set: each line also has a `Rhythm:` row, the section map says which riffs play
+where, and the lyrics use only the tags MiniMax's music endpoint lists (`[Inst]`, `[Build Up]`,
+no speaker labels), so they paste as they are.
+
+| Song | Genre | Joke | Voices | Pitch-exact use | Laugh |
+|---|---|---|---|---|---|
+| [`I_Swallowed_a_Synthesizer.md`](I_Swallowed_a_Synthesizer.md) | glitch / electro-house | whole subject + escalation | Lillith, Rubella | heavy: every instrument is her mouth; one word turns into an arpeggio; six exact octaves at the end | she swallows a whole piano-keyboard, and by the end the entire concert is in there having a party |
+| [`Skip_Intro.md`](Skip_Intro.md) | UK garage | literal phrase + structure (the song skips its own intro) | Lillith, Rubella | targeted: eight skipped lines fly past as chirps in exact pitch, 1/32 to 1/64, then slow enough to hear | she skips so much that she gets to the end of the world and has to go back for the dog |
+| [`Nobody_Move.md`](Nobody_Move.md) | trance anthem | whole subject + wrong scale | Rubella, Lillith | light: a voice that never wavers, held up to 16 seconds, until it's allowed to move | she makes the whole world stand still to find her contact lens, and it was in her eye |
+
+Wordiness: *Skip Intro* about 500 words, *I Swallowed a Synthesizer* about 180, *Nobody Move*
+under 100.
+
+Guide-track limits (MiniMax API docs, read 2026-12-25): text-to-music takes 3,500 characters of
+lyrics and 2,000 of style. `music-cover`, which follows a reference recording, takes 1,000 of
+lyrics and 300 of style. So for a cover run *Skip Intro* and *I Swallowed a Synthesizer* go in
+sections, and every STYLE needs cutting down.
+
+Callbacks spent this pass, as references: the World's Okayest Tenant mug (*I Swallowed a
+Synthesizer*), *Thursday / Tuesday* (*Skip Intro*), 3:44 on a clock (*Nobody Move*).

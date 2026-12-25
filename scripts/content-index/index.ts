@@ -1,7 +1,6 @@
 import { join } from 'node:path';
 
 import { syncFrontPage } from './front-page';
-
 import {
   loadSongs,
   loadCutaways,

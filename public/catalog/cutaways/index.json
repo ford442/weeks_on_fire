@@ -498,6 +498,36 @@
     "sightCount": 0
   },
   {
+    "id": "leave-the-wedge",
+    "kind": "musical",
+    "title": "Leave the Wedge",
+    "added": "2026-12-24",
+    "status": "ready-to-generate",
+    "runtime": "~2:05",
+    "episode": "Musical Cutaway / Building cast",
+    "songId": "leave-the-wedge",
+    "songTitle": "Leave the Wedge",
+    "summary": "A small rubber doorstop holds the laundry-corridor door open. Lillith borrows it to level a wobbly table, and the whole corridor politely shuts, door by door, around Rubella until she is standing in a cupboard.",
+    "visualArc": "Long corridor, wedge at work → wedge borrowed → six doors shut and the end wall arrives → a level table and a cupboard → wedge back, corridor back, one door too many.",
+    "tags": [
+      "musical",
+      "building",
+      "rubella",
+      "lillith",
+      "cabaret",
+      "laundry",
+      "doorstop",
+      "wrong-scale",
+      "farm-22"
+    ],
+    "characterIds": [
+      "rubella",
+      "lillith"
+    ],
+    "segmentCount": 6,
+    "sightCount": 0
+  },
+  {
     "id": "marble-tick-tack-worlds",
     "kind": "musical",
     "title": "Marble Tick Tack: Wrong Sets",

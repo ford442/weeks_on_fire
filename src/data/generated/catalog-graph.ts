@@ -133,6 +133,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:say-cheese", type: "song", id: "say-cheese", title: "Say Cheese", path: "/show/songs/say-cheese" },
     { key: "song:second-sun", type: "song", id: "second-sun", title: "Second Sun", path: "/show/songs/second-sun" },
     { key: "song:seoul-at-night", type: "song", id: "seoul-at-night", title: "서울의 밤", path: "/show/songs/seoul-at-night" },
+    { key: "song:seventh-stair", type: "song", id: "seventh-stair", title: "Seventh Stair", path: "/show/songs/seventh-stair" },
     { key: "song:slide-between-stations", type: "song", id: "slide-between-stations", title: "Slide Between Stations", path: "/show/songs/slide-between-stations" },
     { key: "song:snow-angel", type: "song", id: "snow-angel", title: "Snow Angel", path: "/show/songs/snow-angel" },
     { key: "song:snow-on-glass", type: "song", id: "snow-on-glass", title: "Snow on Glass", path: "/show/songs/snow-on-glass" },

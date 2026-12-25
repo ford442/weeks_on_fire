@@ -581,6 +581,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/seventh-stair/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/slide-between-stations/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1427,6 +1432,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/seoul-at-night/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/seventh-stair/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -42,7 +42,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 ## Search and catalog graph
 
 - **Search**: https://ford442.github.io/weeks_on_fire/show/search/?q=<terms> (also the header search, `/` or Ctrl/⌘-K). Indexes titles, tags, summaries and linked character names across every catalog; lyrics and Grok prompts are not indexed.
-- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 334 records and 147 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
+- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 339 records and 147 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
 - Links are authored as ids in `content/` (`characterIds`, `episodeId`, `promotedFromCartoonId` / `promotedToCutawayId`, `sequenceInsertIds`, `relatedCutawayIds`) and Timeline `scenes.json` refs; codegen fails on an unknown id.
 
 ## Episode index
@@ -157,6 +157,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | heavy-water | Heavy Water | Metal | Lace Waterfall |
 | heels-or-no-entry | Heels or No Entry | Dance & disco | Episode 5 candidate |
 | helium | Helium | Techno & house | Building cast |
+| hello-back | Hello Back | Techno & house | Musical cutaway |
 | here-they-are | Here They Are | Ambient & downtempo | Musical cutaway |
 | hold-for-eight | Hold for Eight | Ambient & downtempo | Cue Sheets |
 | hold-the-note | Hold the Note | Rock | Lace Waterfall |
@@ -167,6 +168,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | just-a-sunday | Just a Sunday | Cabaret & chamber | Musical cutaway |
 | lace-waterfall | Lace Waterfall | Rock | Lace Waterfall |
 | les-ondes-courtes | Les Ondes Courtes | Pop & synth-pop | Episode 3 |
+| look-both-ways | Look Both Ways | Techno & house | Musical cutaway |
 | marble-tick-tack | Marble Tick Tack | Ambient & downtempo | Visual experiment |
 | moth-hour | Moth Hour | Metal | Lace Waterfall |
 | motif-refuses-the-peak | Motif Refuses the Peak | Techno & house | Night Side |
@@ -180,6 +182,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | nine-percent-battery | Nine Percent Battery | Folk, country & world | Building cast |
 | no-music-here | No Music Here | Soul, funk & hip-hop | Cue Sheets |
 | nofo-i-te-vai | Nofo i te Vai | Folk, country & world | Musical cutaway |
+| one-big-jumper | One Big Jumper | Dance & disco | Musical cutaway |
 | one-hamsterpower | One Hamsterpower | Techno & house | Building cast |
 | one-noodle | One Noodle | Techno & house | Building cast |
 | open-gate | Open Gate | Metal | Lace Waterfall |
@@ -206,11 +209,13 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | second-sun | Second Sun | Rock | Lace Waterfall |
 | seoul-at-night | 서울의 밤 | Pop & synth-pop | Musical cutaway |
 | slide-between-stations | Slide Between Stations | Ambient & downtempo | EyeWash Station |
+| snow-angel | Snow Angel | Techno & house | Musical cutaway |
 | snow-on-glass | Snow on Glass | Techno & house | Night Side |
 | soft-pull-forward | Soft Pull-Forward | Techno & house | Night Side |
 | spooky-telephone-poles-dialog | Spooky Telephone Poles (Dialog) | Spoken & dialog | Episode 3 |
 | standing-room | Standing Room | Rock | Lace Waterfall |
 | static-between-stations | Static Between Stations | Pop & synth-pop | Episode 2 |
+| still-on | Still On | Dance & disco | Musical cutaway |
 | sting-four-frames-late | Sting, Four Frames Late | Soul, funk & hip-hop | Cue Sheets |
 | strange-light | Strange Light | Ambient & downtempo | Episode 3 |
 | studio-huddle-dialog | Studio Huddle (Dialog) | Spoken & dialog | Episode 2 |

@@ -27,11 +27,10 @@ export const whatsNew: WhatsNewEntry[] = [
   },
   {
     kind: "song",
-    id: "everythings-made-for-love",
-    title: "Everything's Made for Love",
-    blurb: "Full take of the 1926 standard, sung as a Weeks on Fire cover.",
-    added: "2026-12-21",
-    audio: true,
+    id: "hello-back",
+    title: "Hello Back",
+    blurb: "Riley says hello across a mountain valley, quietly.",
+    added: "2026-12-25",
   },
   {
     kind: "sequence",

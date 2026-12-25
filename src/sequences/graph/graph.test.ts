@@ -11,7 +11,6 @@ import { HoseTube } from './hose';
 import { formatGraphProblems, graphProblems } from './issues';
 import { SequenceGraphSchema } from './schema';
 
-import type { z } from 'zod';
 import type { GraphEmitter, GraphGeometry, GraphNode, SequenceGraph } from './types';
 
 describe('sampleKeys', () => {
@@ -592,9 +591,7 @@ describe('SequenceGraphSchema', () => {
     const raw = { ...minimal, ...patch };
     const parsed = SequenceGraphSchema.safeParse(raw);
     if (parsed.success) return [];
-    return graphProblems(raw, parsed.error as z.ZodError).map(
-      (problem) => `${problem.where} ${problem.message}`,
-    );
+    return graphProblems(raw, parsed.error).map((problem) => `${problem.where} ${problem.message}`);
   };
 
   it('accepts every v2 feature together', () => {
@@ -701,7 +698,7 @@ describe('SequenceGraphSchema', () => {
     };
     const parsed = SequenceGraphSchema.safeParse(raw);
     if (parsed.success) throw new Error('expected a failure');
-    expect(formatGraphProblems('hose-chase', graphProblems(raw, parsed.error as z.ZodError))).toBe(
+    expect(formatGraphProblems('hose-chase', graphProblems(raw, parsed.error))).toBe(
       'sequence hose-chase node leg-l: geometry.radius must be positive',
     );
   });

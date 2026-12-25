@@ -30,6 +30,7 @@ export const songRefs: CatalogRef[] = [
   { id: "deep-space-drift", title: "Deep Space Drift" },
   { id: "desert-rose-horizon", title: "Desert Rose Horizon" },
   { id: "downward-dog", title: "Downward Dog" },
+  { id: "dry-by-morning", title: "Dry by Morning" },
   { id: "e-x-i", title: "E X I" },
   { id: "early-not-broken", title: "Early, Not Broken" },
   { id: "eight-seconds", title: "Eight Seconds" },

@@ -51,6 +51,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:deep-space-drift", type: "song", id: "deep-space-drift", title: "Deep Space Drift", path: "/show/songs/deep-space-drift" },
     { key: "song:desert-rose-horizon", type: "song", id: "desert-rose-horizon", title: "Desert Rose Horizon", path: "/show/songs/desert-rose-horizon" },
     { key: "song:downward-dog", type: "song", id: "downward-dog", title: "Downward Dog", path: "/show/songs/downward-dog" },
+    { key: "song:dry-by-morning", type: "song", id: "dry-by-morning", title: "Dry by Morning", path: "/show/songs/dry-by-morning" },
     { key: "song:e-x-i", type: "song", id: "e-x-i", title: "E X I", path: "/show/songs/e-x-i" },
     { key: "song:early-not-broken", type: "song", id: "early-not-broken", title: "Early, Not Broken", path: "/show/songs/early-not-broken" },
     { key: "song:eight-seconds", type: "song", id: "eight-seconds", title: "Eight Seconds", path: "/show/songs/eight-seconds" },

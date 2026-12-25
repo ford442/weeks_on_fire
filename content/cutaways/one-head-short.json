@@ -1,0 +1,37 @@
+{
+  "id": "one-head-short",
+  "added": "2026-12-25",
+  "kind": "gag",
+  "title": "One Head Short",
+  "status": "ready-to-generate",
+  "runtime": "30s, ships silent",
+  "episode": "Short packet farm",
+  "songId": "rinse-cycle",
+  "songTitle": "None yet: ships silent. Placeholder id; the bed is the drawer sketch One Head Short",
+  "summary": "A border collie herds tumbleweeds into a small round corral, perfectly, and leaves the one real sheep outside the rail. Nobody corrects it. So the sheep tucks its legs and rolls in like a tumbleweed. The dog lets it in, latches the gate and sits. No wind, no people, no faces to camera, nothing to read.",
+  "visualArc": "Loose herd and open gate, sheep already in view → single file, one straggler stared back in, bar down → cut in: one sheep outside, full pen behind it → the sheep becomes a ball and rolls in, stands up, takes one bite of its neighbour.",
+  "tags": [
+    "short-packet-farm",
+    "gag",
+    "silent",
+    "animals",
+    "corral",
+    "photoreal",
+    "generate-first"
+  ],
+  "generationDefaults": {
+    "image": {
+      "model": "grok-imagine-image-2.0",
+      "aspectRatio": "16:9",
+      "resolution": "2k",
+      "quality": "medium",
+      "n": 1,
+      "responseFormat": "url"
+    },
+    "video": { "aspectRatio": "16:9", "resolution": "720p" }
+  },
+  "segmentGeneration": {
+    "one-head-c-one-sheep": { "video": { "durationSec": 6 } }
+  },
+  "segmentsSource": "prompts/one-head-short-segments.md"
+}

@@ -42,7 +42,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 ## Search and catalog graph
 
 - **Search**: https://ford442.github.io/weeks_on_fire/show/search/?q=<terms> (also the header search, `/` or Ctrl/⌘-K). Indexes titles, tags, summaries and linked character names across every catalog; lyrics and Grok prompts are not indexed.
-- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 339 records and 147 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
+- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 340 records and 148 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
 - Links are authored as ids in `content/` (`characterIds`, `episodeId`, `promotedFromCartoonId` / `promotedToCutawayId`, `sequenceInsertIds`, `relatedCutawayIds`) and Timeline `scenes.json` refs; codegen fails on an unknown id.
 
 ## Episode index
@@ -333,6 +333,7 @@ Markdown sources live under https://github.com/ford442/weeks_on_fire/tree/main/s
 - **Ultra Screech (Glam-Sham-Poo)** (mv-ultra-screech) — Joke TV commercial for Ultra Screech Formula, conformed to the 2:51 Ultra Screech 2 bed with the take-1 scream spliced on. Cold-open scream, Kenji hype, laundry-room dual frontwomen, salaryman panic, product bottle, HOA/handbook trade, club glam, bridge solo, vending-machine logo. Original 5-still package is the spine; office stills only on shouting samples.
 - **Neon Nightfall** (neon-nightfall) — A neon‑lit alley chase with a hovering drone, rain‑slick walls, and a flashing billboard. The video drives a synth‑wave Minimax bed with drops for drone swoop and billboard flash.
 - **No Other Human Sounds** (no-other-human-sounds) — Rubella and Riley walk the unmaintained cut-through and fall into a short-line rally. They rejoin Lillith and drive to Pulpit Overlook. Rosencrantz dialog alts: silence wager, Smith as coin flip, waiting for the repeater. The last name is Smith. The tower stays offscreen. The car does not go up.
+- **One Head Short** (one-head-short) — A border collie herds tumbleweeds into a small round corral, perfectly, and leaves the one real sheep outside the rail. Nobody corrects it. So the sheep tucks its legs and rolls in like a tumbleweed. The dog lets it in, latches the gate and sits. No wind, no people, no faces to camera, nothing to read.
 - **Ping-Pong vs. AI Robot Showdown** (ping-pong-ai) — Pong-Bot 3000 vs the ladies. Biscuit steals the ball. The robot does not want to be turned off. Justine: “If we lose, I'm buying the robot a latte.”
 - **Please Stand By** (please-stand-by) — Full-frame TECHNICAL DIFFICULTIES card. Everything happens in the audio. Never cut away.
 - **Riley Was a Space Cop** (riley-space-cop) — HSV table is the door: Alright, you caught me. I used to be a space cop, okay? Cut to nineteen at Transportation Patrol Annex. Years of two lines and one cube, nights, a yard over a canyon, Appendix C, then a bestowal — hollow-chevron wings, an odd short sword, a hymn that also files. She inhales for the first posting. Rubella cuts: we are expected back down to Earth, right away. Not a fight movie. Scenery beds hold the black hole; rooms stay short.
@@ -463,6 +464,7 @@ The card. Just the card. Something is behind the card.
 - **The Roof Knows How to Wait** (mv-the-roof-knows-how-to-wait) — https://ford442.github.io/weeks_on_fire/show/suggestions/mv-the-roof-knows-how-to-wait/
 - **Neon Nightfall** (neon-nightfall) — https://ford442.github.io/weeks_on_fire/show/suggestions/neon-nightfall/
 - **No Other Human Sounds** (no-other-human-sounds) — https://ford442.github.io/weeks_on_fire/show/suggestions/no-other-human-sounds/
+- **One Head Short** (one-head-short) — https://ford442.github.io/weeks_on_fire/show/suggestions/one-head-short/
 - **Ping-Pong vs. AI Robot Showdown** (ping-pong-ai) — https://ford442.github.io/weeks_on_fire/show/suggestions/ping-pong-ai/
 - **Riley Was a Space Cop** (riley-space-cop) — https://ford442.github.io/weeks_on_fire/show/suggestions/riley-space-cop/
 - **The Seed Casts Twice** (seed-casts-twice) — https://ford442.github.io/weeks_on_fire/show/suggestions/seed-casts-twice/

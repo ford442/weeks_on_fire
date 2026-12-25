@@ -214,6 +214,7 @@ export const cutawayRefs: CatalogRef[] = [
   { id: "mv-ultra-screech", title: "Ultra Screech (Glam-Sham-Poo)" },
   { id: "neon-nightfall", title: "Neon Nightfall" },
   { id: "no-other-human-sounds", title: "No Other Human Sounds" },
+  { id: "one-head-short", title: "One Head Short" },
   { id: "ping-pong-ai", title: "Ping-Pong vs. AI Robot Showdown" },
   { id: "please-stand-by", title: "Please Stand By" },
   { id: "riley-space-cop", title: "Riley Was a Space Cop" },

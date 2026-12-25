@@ -34,6 +34,13 @@ export const whatsNew: WhatsNewEntry[] = [
   },
   {
     kind: "suggestion",
+    id: "one-head-short",
+    title: "One Head Short",
+    blurb: "A border collie herds tumbleweeds into a small round corral, perfectly, and leaves the one real sheep outside the rail.",
+    added: "2026-12-25",
+  },
+  {
+    kind: "suggestion",
     id: "leave-the-wedge",
     title: "Leave the Wedge",
     blurb: "A small rubber doorstop holds the laundry-corridor door open.",
@@ -52,13 +59,6 @@ export const whatsNew: WhatsNewEntry[] = [
     title: "Crozier",
     blurb: "Fourteen fern croziers come up out of the ground at night and spend one day being fronds: they unroll from the base to…",
     added: "2026-12-10",
-  },
-  {
-    kind: "suggestion",
-    id: "neon-nightfall",
-    title: "Neon Nightfall",
-    blurb: "A neon‑lit alley chase with a hovering drone, rain‑slick walls, and a flashing billboard.",
-    added: "2026-11-06",
   },
   {
     kind: "cartoon",

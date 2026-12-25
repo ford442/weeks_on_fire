@@ -2,29 +2,27 @@
 
 ## Today's focus
 
-**2026-12-16 · Fix First mode.** The live site has not deployed since 2026-12-06 (`83fc1d1`), so 10 days of merges are invisible, including the public player and every song added since. #288 merged on 12-09 but did not turn main green; four separate blockers remain:
+**2026-12-23 · Fix First mode.** Pages still has not deployed since 2026-12-06 (`83fc1d1`): 17 days, three weeks of merges invisible. Last week's four blockers are cleared (allowlist, route-table, zinc-400 contrast #342, chunk budgets), but main went red again on two new ones, both arriving with the 12-20 merges (dependabot #340 bumped typescript-eslint and jsdom; #339 Lightbox v2):
 
-1. `codegen:check`: `prompts/short-packet-farm-2-segments.md` is not in `content/standalone-prompts.json` (#325).
-2. `test`: `route-table.test.ts` expects a page for `/show/health/`, which `routeCoverage.test.ts` exempts on purpose (#321).
-3. Bundle check: the `sequences-*.js` chunk is 240.1 KB against a 200 KB limit. This step failed on every completed main run from #301 (12-10) through #322 (12-15); #325 has since added five more films.
-4. Not yet reached in CI: axe colour contrast on the Listen pages, `text-zinc-500` at `src/public/TrackPlayer.tsx:269` (137 of the first 146 routes fail; `text-zinc-400` passed 86 of 86 sampled routes).
+1. `lint` (CI fails here): 3 errors. `scripts/content-index/index.ts:3` import-x/order (empty line in import group); `src/sequences/graph/graph.test.ts:595` and `:704` no-unnecessary-type-assertion. All `--fix`-able.
+2. `test`: `src/components/Lightbox.test.tsx:141` "zooms with a double tap, pinch and keys" expects `scale(2)`, gets `scale(1)`, plus an unhandled `NotFoundError: No active pointer with the given id (2)` (jsdom pointer-capture on the second pinch pointer).
 
-Nobody was told because the `report-failure` job fails too: it runs `gh` with no checkout and no `GH_REPO`. Fix that in the same PR.
+`npm run build:check` and `codegen:check` pass locally. `report-failure` still fails ("Open or update Pages failure issue"), so again nobody was paged. Fix all three in one PR, then make `build` a required check so red PRs stop merging.
 
 ## Show desk
 
-**Lens (2026-12-16): production pipeline & tooling** (previous: directing & editing craft).
+**Lens (2026-12-23): promotion & audience** (previous: production pipeline & tooling).
 
-1. **Generate three, not twenty-four.** The ledger has 24 songs `queued` and 0 `generated` after five packets. This week's list is *Fitted*, *Secret Santa* and *Three Hundred and Sixty-Four*, in that order. *Fitted* comes first because it is a whole short in three 10s clips used uncut; the other two expire on 12-25. Everything else in packet 2026-12-15 waits.
-2. **Cut Secret Santa as a 28.5s short, not a 3:19 video.** It has three shot seeds and nine days. Use drop-map rows 4, 5 and 10: pre-chorus 0:40.7–0:48.8 (the queue from above), first half of chorus 1, 0:48.8–1:05.1 (unwrap, a mug; unwrap, a mug), then jump on the downbeat to the breakdown, 2:18.3–2:22.4 ("I have a mug."). Clips: 10s trimmed to 8.1, two 10s trimmed to 8.1 each, 6s trimmed to 4.1. End on her line; no bauble, since that is the long version's end reaction.
-3. **Check the cut with stills before paying for clips.** Write an assembly manifest (`docs/cutaway-assembly.md`, "An assembly manifest") for *Fitted* with three stills at 0:00, 0:10 and 0:20 and run `scripts/assemble-cutaway.py`. If the 0:20.00 silence and the 0:22.00 drop do not read against stills, fix the plan. The drop falls 2.0s inside clip C: those two seconds are the handover only, so reject any take where the sheet starts folding early.
+1. **Nothing to promote until Pages deploys, so promote from the one generated song.** The ledger has exactly one `generated` item: *The Magical Mystery of Girl Kissin' Girls*, with `prompts/magical-mystery-social-broll.md` already written for social cuts. Cut one 15s vertical from it, clip-first, ending on the 'It was medical' breakdown. Hold posting until Noah rules which cure kiss is canon (Cold Mouth vs. this song); the clip must not settle it by accident.
+2. **Lace Waterfall needs a front door before a cadence.** `notes/lace-waterfall-lore.md` has never existed (6 weeks empty), so there is no bio, album or track list to point a SoundCloud page at. Fire Lore create this week (text below) and use its SoundCloud bio as the first post's caption.
+3. **One clip a week, every week, from what exists.** Cadence target: one 10–15s clip each Saturday, picked from the Finalized view (`/show/finalized`) once it is live. Each post links the matching `/listen/<id>` page (per-route HTML exists, so links unfurl with OG tags). No clip without a live listen page behind it that plays: the song needs a linked take (`audioFile` set), not "Audio coming soon". *Magical Mystery* has `audioFile: null` today, so it waits on its take being linked too.
 
 **Pipeline steering**
-- Thu 12-17 review: promote at most one song. Two are already `reviewed` (*There's a Cloud in the Dryer*, *Pancake Hat*) and 17 drafts are waiting; cut or hold hard. Do not promote more Christmas material. Digest: report `queued` age, not only counts.
-- Mon 12-21 songs: one sketch only, non-kid, non-Christmas, and it must sit on a video that already has prompts in `prompts/` or `content/cutaways/`.
-- Tue 12-22 packet: three songs at most.
-- Fire **WoF · Picture ideas create** today, appending: "One job only: the Secret Santa short, 28.5s, from drop-map rows 4, 5 and 10 of `ideas/songs/2026-12-10-secret-santa.md`: one 10s queue clip, two 10s unwrap clips, one 6s clip for 'I have a mug'. Start still plus motion for each; same mug in every box; locked tripod. No new ideas, no other songs (Fitted already has its clips in `songs/_drawer/Fitted.md`)."
-- Fire **WoF · Lore create** on Friday 12-18 (the lore stream has never had an item), appending: "Three items only: one past Lace Waterfall Christmas album whose track list uses Secret Santa and Three Hundred and Sixty-Four, one SoundCloud bio under 60 words, one kid-friendly running-gag candidate. Propose only."
+- Thu 12-24 review: promote zero songs. 26 queued, 1 generated. Only job: record which queued songs Noah actually generated (ask in the digest), and cut anything queued 4+ weeks that has no clip plan.
+- Mon 12-28 songs: one sketch, non-kid, built on a video with prompts already in `prompts/`. Skip the week entirely if queued is still above 20.
+- Tue 12-29 packet: two songs maximum, both from `reviewed`.
+- Fire **WoF · Lore create** now, appending: "Three items only, all proposals: (1) Lace Waterfall SoundCloud bio under 60 words; (2) one past Lace Waterfall album with a track list drawn only from songs already in `songs/`; (3) a one-paragraph ruling request to Noah on which cure kiss is canon (Cold Mouth or Magical Mystery), stating both options. Create notes/lace-waterfall-lore.md."
+- Do not fire Picture ideas create this week.
 
 ## Ideas
 
@@ -34,27 +32,28 @@ Nobody was told because the `report-failure` job fails too: it runs `gh` with no
 
 ## Backlog
 
-- **Deploy blockers** listed in Today's focus. After they clear, Lighthouse and `test:perf` also have to pass; neither has run on main since 12-06.
-- `hose-chase` frame fixture fails locally (max 15, limit 8, at 0s) on an older Chromium than CI uses. Watch it in CI before touching the fixture.
-- Open PR #326 (Sidewalks hop counts) is red only because main is; update it after the fix lands.
-- Main has no working red-build alert and PRs merge while red (#321, #324, #325). Consider making the `build` check required.
-- Move sequence graphs out of the JS bundle into `public/catalog/sequences/<id>.json` (part of #260). `siteSearch` is next in line at 173 of 200 KB.
-- Song return path: 24 queued, 0 generated, and no one-step way to record a take. Issue B for 2026-12-16.
-- `routeCoverage.test.ts` "emits HTML for every route-table path" after a relative-base build (plain `npm run build` emits 1 route page). Drafted as issue B on 12-02 and 12-09, never filed.
-- Packets 2026-11-24 to 2026-12-15: no record of which songs Noah generated.
-- `notes/lace-waterfall-lore.md` still absent.
-- Feature issues #277 and #282 are unscheduled. #316 (brain tensors) needs an owner call on scope.
+- **Deploy blockers** in Today's focus (lint, Lightbox test, report-failure). After deploy: Lighthouse and `test:perf` have not run green on main since 12-06.
+- Make `build` a required check (PRs #339/#340 merged on red or into red).
+- Dependabot groups land with no lint/test gate; check its PRs pass before merging.
+- `index-*.js` is at 344 of 360 KB (96%); next entry-chunk addition breaks it.
+- Song return path: 26 queued, 1 generated. Issue "Land a generated song in one command" drafted 12-16, never filed. Re-issued as B on 12-23.
+- `hose-chase` frame fixture local mismatch on older Chromium; watch in CI.
+- `routeCoverage.test.ts` relative-base build issue (drafted 12-02, 12-09; never filed).
+- `notes/lace-waterfall-lore.md` absent, 6th week.
+- Open: #350 (song pages, clean, mergeable), #351 rolling pipeline (unstable because main is red). Features #277 (now landed as #339: close it), #282, #316 unscheduled.
 
 ## Done
 
+- 2026-12-23: last week's four blockers cleared: standalone-prompt allowlist, route-table, zinc-400 contrast (#342), chunk budgets (`build:check` green). Lightbox v2 + blur-up + view transitions (#339, issue #277), notes index pass (#338), Much Ado 3.1 gulling run and bible matches (#341/#344/#345), six idea-songs (#346/#347), songs create 12-21 (#348), Best Dog I Ever Had sketch (#349), packet 2026-12-22. Still not live.
 - 2026-12-16: #288 brand-test fix merged (12-09). #278 axe sweep (#314), #279 public player (#317), #280 catalog health (#321), #281 runtime performance (#307) merged; #223, #224 and #266 closed. Merged does not mean live: nothing since 12-06 has deployed. Much Ado 3.1 shooting script (#305), Sidewalks segment pack (#318), five new sequences (#325), packet 2026-12-15 (nine songs).
 - 2026-12-09: Rubella/Lillith adult songs exist (*Works Till Morning* reviewed and packeted 12-08; *Fitted* drafted 12-07). Log Drum cut 12-03. Public site rebranded to Weeks on Fire (#272); Blueberry Crush, Triple Rainbow, happy-hardcore songs, kiosk manifests (#267/#268) merged. Packet 2026-12-08 written (Sidewalks, Works Till Morning, Count the People).
 - 2026-11-25: per-route HTML for deep links (cdd5c4a), standalone prompt allowlist (4cd1e0a, last week's Fix First), Overview + Finalized views (#191/#192), sequence graph v2 + editor (#210), capture/Record (#209), Errands (#215, undeployed). Packet 2026-11-24 shipped one song (Hic, Up He Goes). The wof-pipeline branch was recreated (#213).
 - 2026-11-18: #176 WoF pipeline (rolling) merged; #178 music projects page, #179 Well Fall/Mountain Lion long-form prompts, #180 French cabaret ideas, #181 fire girls idea bank merged.
 
+
 ## Last run
 
-- 2026-12-16 · mode: Fix First · focus: Pages has not deployed since 12-06; four blockers plus a broken alert job.
-- Issue B: "Land a generated song in one command: take file to songs/ to ledger row".
-- Lens: production pipeline & tooling. Next: promotion & audience.
-- Next run, check first: a green main run and a deploy newer than 12-06; whether Fitted, Secret Santa and 364 were generated; whether issue B was filed; #262.
+- 2026-12-23 · mode: Fix First · focus: still no Pages deploy since 12-06; new blockers are 3 lint errors and one Lightbox test (from #339/#340), plus the broken report-failure job.
+- Issue B: "Land a generated song in one command: take file to songs/ to ledger row" (re-issued; never filed last week).
+- Lens: promotion & audience. Next: cast & characters.
+- Next run, check first: a deploy newer than 12-06; whether `build` is a required check; whether B was filed; whether lace-waterfall-lore.md exists; the cure-kiss ruling.

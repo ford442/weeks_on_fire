@@ -331,8 +331,10 @@ export const characterRefs: CatalogRef[] = [
   { id: "qing-rao", title: "Qing Rao" },
   { id: "justine", title: "Justine" },
   { id: "madelyn", title: "Madelyn" },
+  { id: "jackalyn", title: "Jackalyn" },
   { id: "scarlet", title: "Scarlet" },
   { id: "pizza-guy", title: "The Pizza Guy" },
   { id: "riley-smith", title: "Riley Smith" },
   { id: "kenji-shred-sato", title: "Kenji “Shred” Sato" },
+  { id: "strand", title: "Strand" },
 ];

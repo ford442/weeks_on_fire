@@ -10,7 +10,9 @@ notes: "Costume, set and timing pass on ideas/much-ado-gulling-of-beatrice.md (o
 
 # Much Ado 3.1: Costumes, Set, Timing
 
-Companion to [`ideas/much-ado-gulling-of-beatrice.md`](../much-ado-gulling-of-beatrice.md). Paste the blocks below into the script's segments when turning it into Grok Imagine packets.
+Companion to [`ideas/much-ado-gulling-of-beatrice.md`](much-ado-gulling-of-beatrice.md). This is where the lace rule and the bush ladder come from.
+
+> **Generate from the [shooting script](much-ado-gulling-of-beatrice-shooting-script.md) and the [motion prompts](../prompts/much-ado-gulling-motion.md), not from the blocks here.** Where they differ (sun from camera-left, Margaret with no apron, black heels, no creel, card faces, the sync syllables and seconds), they win.
 
 ---
 
@@ -35,7 +37,7 @@ Companion to [`ideas/much-ado-gulling-of-beatrice.md`](../much-ado-gulling-of-be
 - **Heels:** chopines (Renaissance platform shoes) keep the bible's "heels on every surface", and she never slips on the gravel.
 
 ### Cameo: [MARGARET — YOUNG RUBELLA] (seg 1, optional)
-`young Rubella as the maid Margaret, long dark hair in a simple low plait, a plain undyed linen kirtle with a black lace collar, a white apron, the same flat bored face as adult Rubella, mouth closed`
+`young Rubella as Margaret, a waiting-gentlewoman, long dark hair in a simple low plait, a plain undyed linen kirtle with a black lace collar and cuffs, no apron, the same flat bored face as adult Rubella, mouth closed`
 The plainer version of Hero's gown, with the same black lace at the collar. She walks off at exactly Hero's pace.
 
 ### Beatrice (Madelyn), for consistency only
@@ -52,7 +54,7 @@ Her look comes from `characters/bible/madelyn.md`: layered mismatched warm colou
 The play gives the set directly. Hero calls it *"the pleached bower, / Where honeysuckles, ripen'd by the sun, / Forbid the sun to enter"*, and *"this alley"* that they *"trace up and down."* So the set needs a shady honeysuckle tunnel for hiding and a sunny walk for overacting in.
 
 ### [SET — LEONATO'S GARDEN]
-`Leonato's walled villa garden in Messina, Sicily, a warm summer afternoon: a long straight gravel walk running from the right foreground diagonally to the left background, low clipped box hedges along both sides, on the left a pleached arbor, a shady tunnel of trained branches thick with honeysuckle, dark inside; on the right lemon trees in large terracotta pots, a weathered stone fountain halfway down the walk, an ochre villa wall with an arched loggia at the far end, tall dark cypresses against a pale blue sky, sunlight from frame right, photoreal period drama, soft Italian afternoon light, shallow depth of field, 16:9`
+`Leonato's walled villa garden in Messina, Sicily, a warm summer afternoon: a long straight gravel walk running from the right foreground diagonally to the left background, low clipped box hedges along both sides, on the left a pleached arbor, a shady tunnel of trained branches thick with honeysuckle, dark inside; on the right lemon trees in large terracotta pots, a weathered stone fountain halfway down the walk, an ochre villa wall with an arched loggia at the far end, tall dark cypresses against a pale blue sky, sunlight from camera-left, photoreal period drama, soft Italian afternoon light, shallow depth of field, 16:9`
 
 ### [BUSH]
 `a small round clipped box topiary about waist-high, sitting in a plain terracotta pot with two handles, obviously portable, slightly too neat`
@@ -68,7 +70,7 @@ It's the same object in every shot, and it's the only thing in the garden that's
                                   ╲
                        foreground right: where Hero & Ursula start
 ```
-- The sun is always from frame right, at the same afternoon height in all 15 segments.
+- The sun is always from camera-left, at the same afternoon height in all 15 segments.
 - Hero and Ursula use the walk. Beatrice uses the arbor and the bush. **The bush always approaches along the hedge line, never across the open gravel.**
 
 ### The bush ladder (distance from the pair)
@@ -105,9 +107,9 @@ The cauldron steam clears into the garden from the **arbor side**. The first rea
 ### What that means for *this* video
 - **Deadpan is flat pitch, not flat rhythm.** Rubella and Lillith should drop all the colour and keep the metre exactly. A perfectly metronomic, emotionless pentameter is funnier than a slow, dead one, because it sounds like a machine reading a love poem. Record the bed to a click if possible: one stressed syllable per beat.
 - **Land each sight gag on a stressed syllable or a full stop, never mid-word:**
-  - seg 3: Madelyn starts her crouch-sprint on "**RUNS**" and dives on "con-**FER**-ence".
+  - seg 3: Madelyn starts her crouch-sprint on "**RUNS**" and dives on "**CON**-ference".
   - seg 7 (the drop): the hard zoom hits on "**PROUD**-er", the stressed first syllable. That's the line's emotional peak and the music hit.
-  - seg 9: Lillith's demonstration sigh goes in the comma gap after "cover'd fire," which is the only natural breath in the line.
+  - seg 9: Lillith's demonstration sigh goes after "**SIGHS**," in the comma, once the word has been said.
   - seg 11: the reel-in finishes on "**MA**-dam".
   - seg 12: the card flips to THE END on "**TRAPS**", the rhyme word, which Shakespeare already uses to end the scene.
   - seg 14 (the drop): petals burst on "a-**DIEU**", the end of the antithesis and the rhyme.
@@ -127,13 +129,13 @@ The script ends on "And, Benedick, love on; I will requite thee", but in the pla
 |---|---|---|---|---|
 | 1 | 2 | 7s | 3s | Margaret's first step on "**RUN** thee" |
 | 2 | 2 (cut from 3) | 7s | 3s | card turned on "**BEN**-edick" |
-| 3 | 2 | 7s | 3s | sprint on "**RUNS**", dive on "con-**FER**-ence" |
+| 3 | 2 | 7s | 3s | sprint on "**RUNS**", dive on "**CON**-ference" |
 | 4 | 2 | 7s | 3s | cast on "**SIL**-ver stream" |
 | 5 | 1½ (shared line) | 5s | 5s | bush has moved: visible on the cut-in |
 | 6 | 1 | 3.5s | 6.5s | card check after "**LORD**" (hold) |
 | 7 | 2 | 7s | 3s | **DROP:** zoom on "**PROUD**-er" |
 | 8 | 1 | 3.5s | 6.5s | sparkles on "**SPARK**-ling" |
-| 9 | 1½ | 5s | 5s | the sigh in the comma |
+| 9 | 1½ | 5s | 5s | the sigh in the comma after "**SIGHS**" |
 | 10 | — | — | 10s | the bush glides, music only |
 | 11 | 1 | 3.5s | 6.5s | reel finishes on "**MA**-dam" |
 | 12 | 1 (the couplet's 2nd line) | 3.5s | 6.5s | THE END on "**TRAPS**" |

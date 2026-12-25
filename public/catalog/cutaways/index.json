@@ -1194,6 +1194,30 @@
     "sightCount": 0
   },
   {
+    "id": "one-head-short",
+    "kind": "gag",
+    "title": "One Head Short",
+    "added": "2026-12-25",
+    "status": "ready-to-generate",
+    "runtime": "30s, ships silent",
+    "episode": "Short packet farm",
+    "songId": "rinse-cycle",
+    "songTitle": "None yet: ships silent. Placeholder id; the bed is the drawer sketch One Head Short",
+    "summary": "A border collie herds tumbleweeds into a small round corral, perfectly, and leaves the one real sheep outside the rail. Nobody corrects it. So the sheep tucks its legs and rolls in like a tumbleweed. The dog lets it in, latches the gate and sits. No wind, no people, no faces to camera, nothing to read.",
+    "visualArc": "Loose herd and open gate, sheep already in view → single file, one straggler stared back in, bar down → cut in: one sheep outside, full pen behind it → the sheep becomes a ball and rolls in, stands up, takes one bite of its neighbour.",
+    "tags": [
+      "short-packet-farm",
+      "gag",
+      "silent",
+      "animals",
+      "corral",
+      "photoreal",
+      "generate-first"
+    ],
+    "segmentCount": 4,
+    "sightCount": 0
+  },
+  {
     "id": "ping-pong-ai",
     "kind": "scene",
     "title": "Ping-Pong vs. AI Robot Showdown",

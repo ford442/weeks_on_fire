@@ -33,6 +33,13 @@ export const whatsNew: WhatsNewEntry[] = [
     added: "2026-12-25",
   },
   {
+    kind: "suggestion",
+    id: "leave-the-wedge",
+    title: "Leave the Wedge",
+    blurb: "A small rubber doorstop holds the laundry-corridor door open.",
+    added: "2026-12-24",
+  },
+  {
     kind: "sequence",
     id: "bellows-knots",
     title: "Bellows Knots",
@@ -52,13 +59,6 @@ export const whatsNew: WhatsNewEntry[] = [
     title: "Neon Nightfall",
     blurb: "A neon‑lit alley chase with a hovering drone, rain‑slick walls, and a flashing billboard.",
     added: "2026-11-06",
-  },
-  {
-    kind: "suggestion",
-    id: "yacht-guitar-orchestra",
-    title: "Yacht Guitar Orchestra",
-    blurb: "Rubella and Lillith sunbathing on a yacht while a guitar line plays the rail.",
-    added: "2026-11-01",
   },
   {
     kind: "cartoon",

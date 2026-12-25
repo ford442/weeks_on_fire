@@ -371,6 +371,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/leave-the-wedge/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/les-ondes-courtes/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1212,6 +1217,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/lace-waterfall/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/leave-the-wedge/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2212,6 +2222,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/suggestions/laundromat-slow-dance/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/suggestions/leave-the-wedge/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

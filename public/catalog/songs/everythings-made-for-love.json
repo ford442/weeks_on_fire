@@ -1,0 +1,26 @@
+{
+  "id": "everythings-made-for-love",
+  "title": "Everything's Made for Love",
+  "added": "2026-12-21",
+  "genre": "Jazz, lounge & torch",
+  "subgenre": "1920s standard",
+  "description": "Full take of the 1926 standard, sung as a Weeks on Fire cover.",
+  "episode": "cutaway",
+  "tags": [
+    "cover",
+    "standard",
+    "1920s"
+  ],
+  "instrumental": false,
+  "status": "final",
+  "audioFile": "Everything's+Made+for+Love_.mp3",
+  "sourceFile": "Everythings_Made_for_Love.md",
+  "durationSec": 146.93,
+  "stylePrompt": "The original MiniMax style prompt was not kept with this take.",
+  "lyrics": null,
+  "notes": "Cover of \"(You Know, I Know) Ev'rything's Made for Love\" (1926): music by Al Sherman, words by Howard Johnson and Charles Tobias, published by Shapiro, Bernstein & Co. Gene Austin's Victor recording (20478) is from December 1926. Published in 1926, so public domain in the US. Plays in the Episode 04 upload (Oct 31, 2026) at about 29:08, with an instrumental tail to about 32:20. Two more takes: a cappella and synth.",
+  "waveform": {
+    "duration": 146.93,
+    "peaks": [15, 15, 18, 20, 24, 25, 20, 27, 27, 32, 32, 28, 51, 23, 30, 27, 39, 29, 26, 37, 49, 45, 50, 40, 36, 41, 33, 54, 49, 47, 50, 44, 48, 45, 44, 48, 52, 49, 50, 48, 51, 48, 57, 53, 51, 55, 42, 47, 55, 47, 54, 43, 52, 48, 47, 75, 37, 54, 40, 56, 39, 41, 78, 86, 80, 63, 57, 74, 62, 65, 65, 80, 54, 67, 78, 72, 97, 99, 89, 78, 75, 65, 81, 77, 96, 98, 65, 63, 63, 56, 58, 51, 47, 63, 65, 55, 52, 79, 70, 56, 54, 80, 64, 61, 70, 95, 89, 76, 78, 92, 74, 67, 58, 67, 67, 67, 89, 91, 73, 64, 66, 69, 67, 56, 50, 55, 70, 59, 61, 70, 82, 43, 35, 38, 47, 42, 33, 31, 38, 52, 61, 53, 55, 57, 33, 21, 37, 20, 16, 21, 41, 26, 9, 6, 52, 64, 77, 61, 43, 24, 17, 18, 40, 48, 53, 48, 57, 59, 61, 64, 67, 61, 52, 72, 82, 64, 74, 60, 83, 52, 26, 35, 13, 5, 4, 39, 24, 22, 27, 8, 18, 16, 9, 6, 7, 6, 4, 2, 7, 1]
+  }
+}

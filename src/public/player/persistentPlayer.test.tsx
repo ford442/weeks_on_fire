@@ -24,6 +24,9 @@ vi.mock('../albums', async () => {
   };
 });
 
+/** Titles such as "Mysterium (A Cappella)" carry regex characters. */
+const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
 /**
  * jsdom has no media pipeline: `play()` throws "not implemented". Give every audio element just
  * enough state (paused, play/pause events) for the engine, and remember which ones played.
@@ -112,7 +115,9 @@ describe('persistent public player', () => {
     expect(within(bar).getByRole('link', { name: album.title })).toBeTruthy();
     const queue = within(bar).getByRole('region', { name: 'Queue' });
     for (const song of albumTracks.slice(1)) {
-      expect(within(queue).getByRole('button', { name: new RegExp(song.title) })).toBeTruthy();
+      expect(
+        within(queue).getByRole('button', { name: new RegExp(escapeRegExp(song.title)) }),
+      ).toBeTruthy();
     }
   });
 

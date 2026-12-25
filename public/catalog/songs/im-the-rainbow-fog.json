@@ -1,0 +1,25 @@
+{
+  "id": "im-the-rainbow-fog",
+  "title": "I'm the Rainbow Fog",
+  "added": "2026-12-21",
+  "genre": "Jazz, lounge & torch",
+  "description": "The fog introduces itself as the new weather and promises to melt your heart like acid.",
+  "episode": "cutaway",
+  "tags": [
+    "rainbow-fog",
+    "campfire",
+    "night-drive"
+  ],
+  "instrumental": false,
+  "status": "final",
+  "audioFile": "I’m+the+Rainbow+Fog.mp3",
+  "sourceFile": "Im_the_Rainbow_Fog.md",
+  "durationSec": 160.75,
+  "stylePrompt": "The original MiniMax style prompt was not kept with this take.",
+  "lyrics": "[Verse]\nThere used to be Mel Tormé, but he's old\nVelvet used to mean grey smoke in late-night rooms\nI'm the new weather, I'm the rainbow fog\n\n[Chorus]\nThere used to be Mel Tormé, but he's old\nI'll melt your heart like acid, the rainbow fog\n\n[Verse]\nSun hits the leaves and I fracture into color\nGold in my hair, purple on my throat\nYou thought fog was soft, I come in prism and heat\nOne look and the edges start to dissolve\nI'm the rainbow fog\n\n[Chorus]\nThere used to be Mel Tormé, but he's old\nI'll melt your heart like acid, the rainbow fog\n\n[Verse]\nBlack choker tight, crystal swinging low\nI don't sing the standards, I rewrite the glow\nCome closer, let the spectrum take you under\nI'll leave you smiling while the old songs burn\n\n[Bridge]\nVelvet was yesterday's smoke\nI'm the afterimage that stays rainbow and sharp\nSoft only until you touch\n\n[Chorus]\nI'm the rainbow fog\nThere used to be Mel Tormé, but he's old\nI'll melt your heart like acid, the rainbow fog\n\n[Outro]\nYeah, the rainbow fog",
+  "notes": "Plays in the Episode 04 upload (Oct 31, 2026) at about 4:59–7:37, after the spoken lead-in \"Play the song.\" / \"All the world is a stage, deary.\" at the cliff-top stop. Hook: \"I'll melt your heart like acid.\" Likely the song behind the **The Rainbow Fog Patrol** title still.",
+  "waveform": {
+    "duration": 160.75,
+    "peaks": [14, 26, 12, 24, 11, 3, 5, 28, 23, 10, 15, 48, 35, 25, 38, 56, 64, 50, 16, 68, 78, 43, 21, 49, 82, 87, 89, 77, 66, 81, 75, 59, 31, 16, 80, 72, 59, 63, 88, 85, 76, 77, 57, 22, 10, 5, 38, 47, 59, 59, 46, 45, 40, 59, 60, 54, 71, 59, 53, 52, 46, 53, 78, 63, 33, 33, 36, 74, 68, 56, 75, 49, 54, 59, 44, 47, 50, 69, 46, 51, 20, 55, 55, 59, 81, 78, 75, 63, 60, 57, 61, 60, 38, 45, 53, 40, 31, 13, 34, 27, 45, 58, 39, 24, 28, 81, 73, 77, 89, 74, 64, 99, 91, 72, 86, 66, 65, 49, 40, 55, 54, 75, 60, 43, 64, 70, 96, 81, 79, 88, 95, 75, 61, 59, 71, 70, 52, 47, 44, 65, 55, 48, 22, 12, 9, 37, 52, 53, 50, 70, 50, 80, 74, 91, 44, 65, 81, 44, 56, 86, 69, 56, 68, 79, 67, 73, 86, 72, 69, 56, 60, 72, 64, 67, 52, 45, 43, 46, 53, 59, 39, 56, 8, 1, 5, 3, 7, 6, 5, 18, 12, 9, 16, 13, 12, 22, 20, 18, 1, 1]
+  }
+}

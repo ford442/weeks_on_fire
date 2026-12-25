@@ -352,6 +352,8 @@ never-smudged mascara and a bright, conspiratorial half-smile.
 
 ### 10. `pet-rock` — Her Pet Rock Hatches
 
+**Song:** `songs/_drawer/Best_Dog_I_Ever_Had.md` (30s country dog tribute; three 10s clips, clip C lengthened from 6s).
+
 - **Laugh:** *Rubella takes her pet rock to the dog park, and it was an egg the whole time.*
 - **Medium / world / length:** photoreal · a city dog park · ~26s (10 + 10 + 6)
 - **Engine:** the very-end reaction, plus a transform.

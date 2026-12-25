@@ -704,6 +704,65 @@
     "sourceFile": "End_Card_Holds.md"
   },
   {
+    "id": "everythings-made-for-love",
+    "title": "Everything's Made for Love",
+    "added": "2026-12-21",
+    "genre": "Jazz, lounge & torch",
+    "subgenre": "1920s standard",
+    "description": "Full take of the 1926 standard, sung as a Weeks on Fire cover.",
+    "episode": "cutaway",
+    "tags": [
+      "cover",
+      "standard",
+      "1920s"
+    ],
+    "instrumental": false,
+    "status": "final",
+    "audioFile": "Everything's+Made+for+Love_.mp3",
+    "sourceFile": "Everythings_Made_for_Love.md",
+    "durationSec": 146.93
+  },
+  {
+    "id": "everythings-made-for-love-a-cappella",
+    "title": "Everything's Made for Love (A Cappella)",
+    "added": "2026-12-21",
+    "genre": "Cabaret & chamber",
+    "subgenre": "A cappella cover",
+    "description": "Voices-only take of the 1926 standard.",
+    "episode": "cutaway",
+    "tags": [
+      "cover",
+      "standard",
+      "1920s",
+      "a-cappella"
+    ],
+    "instrumental": false,
+    "status": "final",
+    "audioFile": "Everything's+Made+for+Love_+a'capella.mp3",
+    "sourceFile": "Everythings_Made_for_Love_A_Cappella.md",
+    "durationSec": 95.13
+  },
+  {
+    "id": "everythings-made-for-love-synth",
+    "title": "Everything's Made for Love (Synth)",
+    "added": "2026-12-21",
+    "genre": "Pop & synth-pop",
+    "subgenre": "Synth cover",
+    "description": "Synth take of the 1926 standard.",
+    "episode": "cutaway",
+    "tags": [
+      "cover",
+      "standard",
+      "1920s",
+      "synth"
+    ],
+    "instrumental": false,
+    "status": "final",
+    "audioFile": "Everything's+Made+for+Love_+synth.mp3",
+    "sourceFile": "Everythings_Made_for_Love_Synth.md",
+    "durationSec": 102.75
+  },
+  {
     "id": "exhibit-a",
     "title": "Exhibit A",
     "added": "2026-09-15",
@@ -1236,6 +1295,24 @@
     "instrumental": false,
     "status": "generated",
     "sourceFile": "I_Second_Peggy_Babcock.md"
+  },
+  {
+    "id": "im-the-rainbow-fog",
+    "title": "I'm the Rainbow Fog",
+    "added": "2026-12-21",
+    "genre": "Jazz, lounge & torch",
+    "description": "The fog introduces itself as the new weather and promises to melt your heart like acid.",
+    "episode": "cutaway",
+    "tags": [
+      "rainbow-fog",
+      "campfire",
+      "night-drive"
+    ],
+    "instrumental": false,
+    "status": "final",
+    "audioFile": "I’m+the+Rainbow+Fog.mp3",
+    "sourceFile": "Im_the_Rainbow_Fog.md",
+    "durationSec": 160.75
   },
   {
     "id": "is-it-christmas-yet",

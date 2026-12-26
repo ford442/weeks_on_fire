@@ -217,6 +217,38 @@
     "bibleSheet": "characters/bible/madelyn.md"
   },
   {
+    "id": "jackalyn",
+    "name": "Jackalyn",
+    "role": "The wellness improviser \u2014 reframes the impossible as a growth opportunity while her smartwatch keeps the count",
+    "episodes": [
+      "Episode 03 \u2014 Monster Mash Finale",
+      "Ping-pong scene concept",
+      "EyeWash Station Telethon"
+    ],
+    "traits": [
+      "Completely sincere wellness vocabulary",
+      "Never says a thing in fewer than fourteen words",
+      "Denies being competitive while winning"
+    ],
+    "bio": "Jackalyn reframes eldritch events as growth opportunities, tracks her heart rate through them, and panics only when the stakes exceed brunch. The mindfulness vocabulary is not a bit: it is the only tool she has ever been given for a feeling, and she uses it exactly as instructed, on a laser battle. Seventeen years ago she and Madelyn survived a temp contract by splitting it in two \u2014 Madelyn invented lives for the objects on the desks, Jackalyn kept the count \u2014 and they have done exactly that at every event since. Her smartwatch is never wrong about a number and is never removed.",
+    "props": [
+      "Smartwatch, left wrist, screen live (never removed)",
+      "Green smoothie in a reusable cup",
+      "Ping-pong paddle tilted three degrees",
+      "Rolled mat nobody has seen her unroll"
+    ],
+    "tags": [
+      "ep3",
+      "monster-mash",
+      "lawn-ensemble",
+      "ping-pong",
+      "smartwatch"
+    ],
+    "cluster": "The Ep3 ensemble",
+    "bibleStatus": "active",
+    "bibleSheet": "characters/bible/jackalyn.md"
+  },
+  {
     "id": "scarlet",
     "name": "Scarlet",
     "role": "Silent third \u2014 sidewalk lecture flank",
@@ -329,5 +361,31 @@
     "cluster": "Free radicals",
     "bibleStatus": "active",
     "bibleSheet": "characters/bible/kenji-sato.md"
+  },
+  {
+    "id": "strand",
+    "name": "Strand",
+    "role": "The coffee-house snake \u2014 takes the scene when his eyes come on",
+    "episodes": [
+      "Home Sweet Void table packet"
+    ],
+    "traits": [
+      "Pleased, industry calm",
+      "Talks less than the packet threatens",
+      "Never says his own name"
+    ],
+    "bio": "Strand is already in the chair when the camera finds the floor: a pale snake seated upright in a lounge chair, a cup going cold beside him, pleased in the way of someone who has been in the industry longer than the room. The white building cat starts one sentence. Strand's eyes come on, warm amber. The cat stops. There is no beam, no roar, and no second sentence from the cat. He stays in the space lounge: he does not visit Annex 7, and he is not the Halloween lawn's laser snakes.",
+    "props": [
+      "Coffee cup, never a cocktail",
+      "Leather lounge chair",
+      "Jumbo Earth bag on the glass table (untouched)"
+    ],
+    "tags": [
+      "home-sweet-void",
+      "snake",
+      "space-lounge"
+    ],
+    "bibleStatus": "active",
+    "bibleSheet": "characters/bible/strand.md"
   }
 ]

@@ -2511,6 +2511,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/characters/jackalyn/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/characters/scarlet/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2527,6 +2532,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/characters/kenji-shred-sato/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/characters/strand/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

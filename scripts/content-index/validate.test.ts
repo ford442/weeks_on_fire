@@ -269,15 +269,13 @@ describe('characterBibleWarnings', () => {
     ]);
   });
 
-  it('allows only the seven intentionally unlinked sheets, not similarly named files', () => {
+  it('allows only the five intentionally unlinked sheets, not similarly named files', () => {
     for (const file of [
       'animals-and-bots.md',
       'christina.md',
       'eyewash-staff.md',
       'hoa-cast.md',
-      'jackalyn.md',
       'liminal-cutaways.md',
-      'strand.md',
       'hoa-cast-extra.md',
     ]) {
       writeFileSync(join(root, 'characters/bible', file), '# x');

@@ -902,7 +902,7 @@ export const cutawaySuggestions: CutawaySummary[] = [
     summary: "Pong-Bot 3000 vs the ladies. Biscuit steals the ball. The robot does not want to be turned off. Justine: “If we lose, I'm buying the robot a latte.”",
     visualArc: "Neon café → glowing ball trail → Biscuit on the table → USB heart toss.",
     tags: ["ep3", "justine", "jackalyn", "madelyn", "biscuit", "comedy"],
-    characterIds: ["justine", "madelyn"],
+    characterIds: ["jackalyn", "justine", "madelyn"],
     episodeId: "03",
     segmentCount: 1,
     sightCount: 0,

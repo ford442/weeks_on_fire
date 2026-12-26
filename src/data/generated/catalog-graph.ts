@@ -27,6 +27,7 @@ export interface CatalogGraph {
 export const catalogGraph: CatalogGraph = {
   nodes: [
     { key: "song:after-is-a-floor", type: "song", id: "after-is-a-floor", title: "After Is a Floor", path: "/show/songs/after-is-a-floor" },
+    { key: "song:after-you", type: "song", id: "after-you", title: "After You", path: "/show/songs/after-you" },
     { key: "song:anybody-there", type: "song", id: "anybody-there", title: "Anybody There", path: "/show/songs/anybody-there" },
     { key: "song:aria-thirty-night", type: "song", id: "aria-thirty-night", title: "Aria Thirty (Night)", path: "/show/songs/aria-thirty-night" },
     { key: "song:article-seven", type: "song", id: "article-seven", title: "Article Seven", path: "/show/songs/article-seven" },
@@ -97,6 +98,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:marble-tick-tack", type: "song", id: "marble-tick-tack", title: "Marble Tick Tack", path: "/show/songs/marble-tick-tack" },
     { key: "song:moth-hour", type: "song", id: "moth-hour", title: "Moth Hour", path: "/show/songs/moth-hour" },
     { key: "song:motif-refuses-the-peak", type: "song", id: "motif-refuses-the-peak", title: "Motif Refuses the Peak", path: "/show/songs/motif-refuses-the-peak" },
+    { key: "song:my-nose-will-grow-now", type: "song", id: "my-nose-will-grow-now", title: "My Nose Will Grow Now", path: "/show/songs/my-nose-will-grow-now" },
     { key: "song:mysterium", type: "song", id: "mysterium", title: "Mysterium", path: "/show/songs/mysterium" },
     { key: "song:mysterium-a-cappella", type: "song", id: "mysterium-a-cappella", title: "Mysterium (A Cappella)", path: "/show/songs/mysterium-a-cappella" },
     { key: "song:napkin-plane", type: "song", id: "napkin-plane", title: "Napkin Plane", path: "/show/songs/napkin-plane" },
@@ -107,8 +109,10 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:nine-percent-battery", type: "song", id: "nine-percent-battery", title: "Nine Percent Battery", path: "/show/songs/nine-percent-battery" },
     { key: "song:no-music-here", type: "song", id: "no-music-here", title: "No Music Here", path: "/show/songs/no-music-here" },
     { key: "song:nofo-i-te-vai", type: "song", id: "nofo-i-te-vai", title: "Nofo i te Vai", path: "/show/songs/nofo-i-te-vai" },
+    { key: "song:not-a-pile", type: "song", id: "not-a-pile", title: "Not a Pile", path: "/show/songs/not-a-pile" },
     { key: "song:one-big-jumper", type: "song", id: "one-big-jumper", title: "One Big Jumper", path: "/show/songs/one-big-jumper" },
     { key: "song:one-hamsterpower", type: "song", id: "one-hamsterpower", title: "One Hamsterpower", path: "/show/songs/one-hamsterpower" },
+    { key: "song:one-more-floor", type: "song", id: "one-more-floor", title: "One More Floor", path: "/show/songs/one-more-floor" },
     { key: "song:one-noodle", type: "song", id: "one-noodle", title: "One Noodle", path: "/show/songs/one-noodle" },
     { key: "song:open-gate", type: "song", id: "open-gate", title: "Open Gate", path: "/show/songs/open-gate" },
     { key: "song:out-on-the-cut", type: "song", id: "out-on-the-cut", title: "Out on the Cut", path: "/show/songs/out-on-the-cut" },

@@ -6,6 +6,7 @@ export interface CatalogRef {
 
 export const songRefs: CatalogRef[] = [
   { id: "after-is-a-floor", title: "After Is a Floor" },
+  { id: "after-you", title: "After You" },
   { id: "anybody-there", title: "Anybody There" },
   { id: "aria-thirty-night", title: "Aria Thirty (Night)" },
   { id: "article-seven", title: "Article Seven" },
@@ -76,6 +77,7 @@ export const songRefs: CatalogRef[] = [
   { id: "marble-tick-tack", title: "Marble Tick Tack" },
   { id: "moth-hour", title: "Moth Hour" },
   { id: "motif-refuses-the-peak", title: "Motif Refuses the Peak" },
+  { id: "my-nose-will-grow-now", title: "My Nose Will Grow Now" },
   { id: "mysterium", title: "Mysterium" },
   { id: "mysterium-a-cappella", title: "Mysterium (A Cappella)" },
   { id: "napkin-plane", title: "Napkin Plane" },
@@ -86,8 +88,10 @@ export const songRefs: CatalogRef[] = [
   { id: "nine-percent-battery", title: "Nine Percent Battery" },
   { id: "no-music-here", title: "No Music Here" },
   { id: "nofo-i-te-vai", title: "Nofo i te Vai" },
+  { id: "not-a-pile", title: "Not a Pile" },
   { id: "one-big-jumper", title: "One Big Jumper" },
   { id: "one-hamsterpower", title: "One Hamsterpower" },
+  { id: "one-more-floor", title: "One More Floor" },
   { id: "one-noodle", title: "One Noodle" },
   { id: "open-gate", title: "Open Gate" },
   { id: "out-on-the-cut", title: "Out on the Cut" },

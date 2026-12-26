@@ -28,7 +28,7 @@ have a portrait or an episode.
 
 Codegen warns about catalog cards without a sheet and unlinked bible sheets. The intentional
 exceptions for unlinked sheets are `animals-and-bots.md`, `christina.md`, `eyewash-staff.md`,
-`hoa-cast.md`, `jackalyn.md`, `liminal-cutaways.md`, and `strand.md`; maintain this list in
+`hoa-cast.md`, and `liminal-cutaways.md`; maintain this list in
 `scripts/content-index/validate.ts` when that decision changes. Other unlinked sheets still warn.
 
 ---

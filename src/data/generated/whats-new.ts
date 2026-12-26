@@ -20,17 +20,17 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "dry-by-morning",
-    title: "Dry by Morning",
-    blurb: "The good lace is washed, hung over the kitchen sink, and left alone.",
-    added: "2026-12-25",
+    id: "after-you",
+    title: "After You",
+    blurb: "Two strangers reach the same door, and each is too polite to go in first.",
+    added: "2026-12-26",
   },
   {
     kind: "song",
-    id: "hello-back",
-    title: "Hello Back",
-    blurb: "Riley says hello across a mountain valley, quietly.",
-    added: "2026-12-25",
+    id: "my-nose-will-grow-now",
+    title: "My Nose Will Grow Now",
+    blurb: "Lillith builds a puppet whose nose goes out when he fibs and in when he tells the truth.",
+    added: "2026-12-26",
   },
   {
     kind: "suggestion",

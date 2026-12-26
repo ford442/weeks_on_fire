@@ -1,0 +1,156 @@
+{
+  "id": "one-head-short",
+  "kind": "gag",
+  "title": "One Head Short",
+  "added": "2026-12-25",
+  "status": "ready-to-generate",
+  "runtime": "30s, ships silent",
+  "episode": "Short packet farm",
+  "songId": "rinse-cycle",
+  "songTitle": "None yet: ships silent. Placeholder id; the bed is the drawer sketch One Head Short",
+  "summary": "A border collie herds tumbleweeds into a small round corral, perfectly, and leaves the one real sheep outside the rail. Nobody corrects it. So the sheep tucks its legs and rolls in like a tumbleweed. The dog lets it in, latches the gate and sits. No wind, no people, no faces to camera, nothing to read.",
+  "visualArc": "Loose herd and open gate, sheep already in view → single file, one straggler stared back in, bar down → cut in: one sheep outside, full pen behind it → the sheep becomes a ball and rolls in, stands up, takes one bite of its neighbour.",
+  "tags": [
+    "short-packet-farm",
+    "gag",
+    "silent",
+    "animals",
+    "corral",
+    "photoreal",
+    "generate-first"
+  ],
+  "segmentCount": 4,
+  "sightCount": 0,
+  "segments": [
+    {
+      "id": "one-head-a-the-gather",
+      "label": "A — The Gather",
+      "start": "0:00",
+      "end": "0:06",
+      "durationSec": 6,
+      "onScreen": "The dog gathers a loose herd of tumbleweeds toward the open pen. One real sheep stands outside the rail at left, ignored.",
+      "lyrics": "",
+      "musicCue": "0:00–0:06 nothing. No music, no wind, no ambience, no bark.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 wide shot, a medium black-and-white border collie, no collar, no tag, no bandana, crouched low at far frame right in the first step of a wide herding arc, one front paw lifted, eyes fixed on the nearest tumbleweed. In front of it, across the right third, a loose herd of round dry tan tumbleweeds, each about as big as a sheep, starting to roll left. The job of this frame: a textbook gather, on tumbleweeds. At frame left, outside the rail and in plain view, one real sheep in full round cream fleece, pale face, thin pale legs, side-on, facing out of frame left, calm, two metres from the fence, ignored by the dog. Room: a small round livestock corral of grey split rails on flat pale ground, centre frame, completely empty. At its front, facing camera, one plank gate hinged on its right post, a wooden drop bar, a knotted rope at dog height, the gate swung right back against the rail, the rope looped over a peg. Beyond it flat ground and empty warm sky. Light: low sun from beyond frame right, long shadows falling left. Dead still air, dust lying flat, one dry grass tuft upright. Lens and grade: locked camera one metre high, 35mm lens, deep focus, natural colour, real fur, real wool, ordinary calm animal faces, no people, no buildings, no other animals, no text, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. The border collie runs one low smooth arc behind the loose herd from far frame right, stops, creeps two steps, stops again. The tumbleweeds roll left ahead of it at walking pace, drawing together, and bunch at the open gate at centre frame by second 6. They roll only because the dog moves them: when the dog stops, they slow. No wind, dust stays flat, the grass tuft does not move. The sheep at frame left stands still and faces out of frame left the whole time. The dog never looks at it. Nothing enters the corral yet except the first tumbleweed reaching the threshold. No cartoon motion, no bouncing, no camera move.",
+      "promptVariations": [
+        "Tumbleweeds look windblown → `dead still air, dust lying flat, they stop when the dog stops`",
+        "Sheep missing or small → `in plain view at frame left, about two metres from the fence, larger than the dog`",
+        "Sheep watches the herd → `facing out of frame left, its back end toward the corral`",
+        "A rider or farmer appears → `no people, no hats, empty flat ground to the horizon`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p"
+        }
+      }
+    },
+    {
+      "id": "one-head-b-the-pen",
+      "label": "B — The Pen",
+      "start": "0:06",
+      "end": "0:16",
+      "durationSec": 10,
+      "onScreen": "Single file through the gate. One straggler breaks away and is stared back in. Gate shut, bar down, dog sits. The sheep is still outside.",
+      "lyrics": "",
+      "musicCue": "0:06–0:14 nothing.\n0:14 one flat wooden knock as the drop bar lands. Dry, close, no ring.\n0:14–0:16 nothing.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 wide shot, a medium black-and-white border collie, no collar, no tag, no bandana, standing low at right of centre, head down, eyes on the last tumbleweed. A loose herd of round dry tan tumbleweeds, each about as big as a sheep, bunched at the open gate at centre frame, the first one on the threshold, the rest closing up into single file. The job of this frame: the pen, the hard part, one at a time, no pushing. At frame left, outside the rail and in plain view, one real sheep in full round cream fleece, pale face, thin pale legs, side-on, facing out of frame left, calm, two metres from the fence, ignored by the dog. Room: a small round livestock corral of grey split rails on flat pale ground, centre frame, still empty. At its front, facing camera, one plank gate hinged on its right post, a wooden drop bar, a knotted rope at dog height, the gate swung right back against the rail, the rope looped over a peg. Beyond it flat ground and empty warm sky. Light: low sun from beyond frame right, long shadows falling left. Dead still air, dust lying flat, one dry grass tuft upright. Lens and grade: locked camera one metre high, 35mm lens, deep focus, natural colour, real fur, real wool, ordinary calm animal faces, no people, no buildings, no other animals, no text, Grok Imagine style",
+      "geminiOmniPrompt": "10 seconds, locked camera, silent, photoreal. Seconds 0 to 4: the tumbleweeds roll through the open gate in single file, evenly spaced, the collie walking low behind them. Second 4: the last tumbleweed breaks away and rolls back toward frame right. The collie drops flat on its belly and looks at it. Seconds 4 to 6: the tumbleweed slows and stops; neither moves. Seconds 6 to 7: the tumbleweed rolls back, past the dog and through the gate. Second 7: the collie lifts the rope off its peg with its nose; the gate swings shut under its own weight. Second 8: the wooden bar drops into its notch. Seconds 8 to 10: the collie turns its back to the corral and sits, facing frame right, still. The sheep at frame left never moves and the dog never looks at it. No wind, dust stays flat. No camera move.",
+      "promptVariations": [
+        "Straggler rolls toward the sheep → `breaks away toward frame right, away from the sheep`",
+        "Dog chases it → `flat on its belly, not moving, only looking`",
+        "Gate shuts with no cause → `the collie lifts the rope off the peg with its nose, then the gate swings shut`",
+        "Dog ends facing the pen → `sits with its back to the corral, facing out of frame right`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p"
+        }
+      }
+    },
+    {
+      "id": "one-head-c-one-sheep",
+      "label": "C — One Sheep",
+      "start": "0:16",
+      "end": "0:20",
+      "durationSec": 4,
+      "onScreen": "Cut in. The one sheep outside the rail, the full pen behind it, the dog's back. At 0:18 the sheep looks at the pen.",
+      "lyrics": "",
+      "musicCue": "0:16–0:20 nothing.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 medium shot, one real sheep in full round cream fleece, pale face, thin pale legs, standing at the left third of the frame outside the rail, side-on, facing out of frame left, calm, wool lit warm along its back. The job of this frame: the only sheep here is the one outside the fence. Behind it and across the middle, a small round livestock corral of grey split rails on flat pale ground, packed rail to rail with round dry tan tumbleweeds, each about as big as a sheep, all perfectly still. Right of centre, facing camera, one plank gate hinged on its right post, a wooden drop bar, a knotted rope at dog height, the gate shut, the bar down, the rope hanging straight. At the right edge a medium black-and-white border collie, no collar, no tag, no bandana, sits with its back to the corral, facing out of frame right. Clear open ground runs from the sheep to the gate. Beyond it flat ground and empty warm sky. Light: low sun from beyond frame right, long shadows falling left. Dead still air, dust lying flat, one dry grass tuft upright. Lens and grade: locked camera one metre high, same axis, 70mm lens, deep focus, natural colour, real fur, real wool, ordinary calm animal faces, no people, no buildings, no other animals, no text, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 2: nothing moves. The sheep stands outside the rail facing frame left, the full corral behind it, the collie seated at the right edge with its back turned. Second 2: the sheep turns its head once, slowly, back over its shoulder, and looks at the corral full of tumbleweeds. By second 3 the head has stopped. Seconds 3 to 6: it keeps looking, feet planted, face calm. The tumbleweeds stay still. The dog does not turn. No wind, dust stays flat. No camera move, no look at the lens.",
+      "promptVariations": [
+        "Sheep looks at the lens → `head turned back over its shoulder toward the corral, eyes on the tumbleweeds`",
+        "Sheep looks sad or worried → `ordinary sheep face, mouth closed, ears level`",
+        "Dog cropped out → `the collie seated at the right edge, whole body in frame`",
+        "Second sheep appears in the pen → `the corral holds only tumbleweeds, one sheep in the whole frame`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "one-head-d-let-in",
+      "label": "D — Let In",
+      "start": "0:20",
+      "end": "0:30",
+      "durationSec": 10,
+      "onScreen": "The sheep tucks its legs and rolls to the gate like a tumbleweed. The dog lets it in, latches the gate and sits. Inside, the sheep stands up and takes one bite of its neighbour.",
+      "lyrics": "",
+      "musicCue": "0:20–0:26 nothing.\n0:26 the same flat wooden knock as 0:14, same level.\n0:28 one dry crunch, close.\n0:30 hard cut. Nothing after it.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 medium shot, one real sheep in full round cream fleece, pale face, thin pale legs, standing at the left third of the frame outside the rail, side-on, feet together, head turned back over its shoulder toward frame right, looking at the full corral, knees just beginning to soften. The job of this frame: the last second it is a sheep. Behind it and across the middle, a small round livestock corral of grey split rails on flat pale ground, packed rail to rail with round dry tan tumbleweeds, each about as big as a sheep, all perfectly still. Right of centre, facing camera, one plank gate hinged on its right post, a wooden drop bar, a knotted rope at dog height, the gate shut, the bar down, the rope hanging straight. At the right edge a medium black-and-white border collie, no collar, no tag, no bandana, sits with its back to the corral, facing out of frame right. Clear open ground runs from the sheep to the gate. Light: low sun from beyond frame right, long shadows falling left. Dead still air, dust lying flat, one dry grass tuft upright. Lens and grade: locked camera one metre high, same axis, 70mm lens, deep focus, natural colour, real fur, real wool, ordinary calm animal faces, no people, no buildings, no other animals, no text, Grok Imagine style",
+      "geminiOmniPrompt": "10 seconds, locked camera, silent, photoreal. Seconds 0 to 2: the sheep folds its legs, lowers itself gently and curls into a round ball of wool. Seconds 2 to 4: the wool ball rolls slowly along the ground toward frame right and stops just left of the shut gate, clear of its swing. Second 4: the collie turns its head, gets up, takes the knotted rope in its teeth and steps back to the right; the bar lifts and the gate opens outward to the right. Second 5: the wool ball rolls in among the tumbleweeds. The collie lets go and the gate swings shut. Second 6: the wooden bar drops into its notch. The collie turns its back and sits. Seconds 6 to 8: inside the rail the ball unfolds into a standing sheep. Second 8: it takes one bite of the tumbleweed beside it; the tumbleweed shakes once. Seconds 8 to 10: it chews. The dog does not turn. No wind. No bouncing, no cartoon motion, no camera move.",
+      "promptVariations": [
+        "The ball becomes a cartoon or a cotton ball → `real dense wool with dust on it, one pale ear tip showing`",
+        "The sheep falls or tumbles hard → `folds its legs, lowers itself gently, rolls slowly`",
+        "The ball bounces → `stays on the ground, slow even roll`",
+        "The dog checks the sheep at the bite → `sits with its back to the corral, does not turn`",
+        "The bite is unreadable → `one stalk sticking out of its mouth, the tumbleweed beside it shakes once`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p"
+        }
+      }
+    }
+  ]
+}

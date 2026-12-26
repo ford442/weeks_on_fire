@@ -13,7 +13,7 @@ notes: "Owner script: Much Ado About Nothing 3.1 'The Gulling of Beatrice', the 
 **Follows:** the "Double, Double" song (58s cold open) → transition → this scene. `links: double-double`
 **Shooting script (merged, timed, locked):** [`much-ado-gulling-of-beatrice-shooting-script.md`](much-ado-gulling-of-beatrice-shooting-script.md).
 **Imagine prompts:** [`prompts/much-ado-gulling-motion.md`](../prompts/much-ado-gulling-motion.md). Paste those. The gown goes over the black lace.
-**Production bible:** [`much-ado-production-bible.md`](much-ado-production-bible.md) (history, setting, wardrobe, prop calibration, per-segment visual detail, open decisions on the reel choice).
+**Production bible:** [`much-ado-production-bible.md`](much-ado-production-bible.md) (history, setting, wardrobe, prop calibration, per-segment visual detail). The rod is a plain wooden pole with no reel; "reels in" in segment 11 means hand over hand.
 **Source text:** Much Ado About Nothing, public domain. The real lines, trimmed.
 **Premise:** Hero and Ursula stage a fake conversation so that Beatrice, hiding in the arbor, overhears that Benedick loves her. In the play they're meant to overact for their eavesdropper. Here they deliver the "passionate" speeches completely flat, while Madelyn's hiding bush creeps closer on every line.
 **Length:** about 2:30 (15 segments × 10s).

@@ -291,9 +291,7 @@ const BIBLE_UNLINKED_SHEETS = new Set([
   'christina.md',
   'eyewash-staff.md',
   'hoa-cast.md',
-  'jackalyn.md',
   'liminal-cutaways.md',
-  'strand.md',
 ]);
 
 /**

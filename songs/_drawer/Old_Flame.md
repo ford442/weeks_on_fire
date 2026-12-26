@@ -95,8 +95,9 @@ silence needs the flame still on the flag at 0:11.25.
 1. **The full extinguisher** (bank: *World's Okayest Tenant mug / … / the full extinguisher*): in
    the source picture, back row, in full and out full, never used. The lyric does not mention it,
    and it says "showed you out", not "put you out", so nobody can think it was used.
-2. **Bag at chest height** (portable form: any object held level at chest height, uncommented): how
-   the extinguisher is carried.
+2. **Nothing happening, extremely well** (bank: *the written silences*; portable form: a hold in a
+   new scene, labelled with its length): the 0.75s written silence 0:11.25–0:12.00, timed, never
+   scored, boots on cobbles only, nobody fills it. It lives in the edit, not the picture.
 3. **March** (bank: *Ninety-eight / … / March*, the default month for when a thing quietly went
    wrong): "I showed you out in March." It also sets up "marched" in the next line.
 
@@ -127,9 +128,11 @@ NOTES:
   0:11.25; the chorus is two held syllables (1.5s), then three short ones. There is a breath in every bar.
 - Voice split lives in STYLE and the drop map, not in LYRICS. If MiniMax gives one voice
   throughout, keep the take.
-- **Length risk:** MiniMax may run past fifteen seconds. Use the first pass from the first guitar
-  note and cut after "paint". If the one-beat silence is missing, mute the bed 0:11.25–0:12.00 in
-  the edit.
+- **Timing check (replaces cutting after "paint"):** lay the take from its first guitar note and
+  check two marks: the full-band chord (the drop) lands at 0:12.00 and "paint" ends by 0:14.60. If
+  the take is clearly slow (either mark off by more than 0.25s, a third of a beat), regenerate it.
+  Time-stretch only for small drift, 0.25s or less over the 15s (under 2%). Keep the 0.75s silence
+  0:11.25–0:12.00; if the take fills it, mute the bed there in the edit.
 - STYLE is one comma line, 804 characters.
 - Different from *Ring Once* (fast brass pop, building corridor, the band is the surprise) and from
   *Fitted* (waltz, laundry room, transforms). Do not cut this back to back with fire-girls #3 (the

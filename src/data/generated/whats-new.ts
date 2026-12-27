@@ -20,16 +20,16 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "after-you",
-    title: "After You",
-    blurb: "Two strangers reach the same door, and each is too polite to go in first.",
-    added: "2026-12-26",
+    id: "googly-eyes",
+    title: "Googly Eyes",
+    blurb: "Lillith sticks one pair of googly eyes on the toaster without looking up from her accordion.",
+    added: "2026-12-27",
   },
   {
     kind: "song",
-    id: "my-nose-will-grow-now",
-    title: "My Nose Will Grow Now",
-    blurb: "Lillith builds a puppet whose nose goes out when he fibs and in when he tells the truth.",
+    id: "after-you",
+    title: "After You",
+    blurb: "Two strangers reach the same door, and each is too polite to go in first.",
     added: "2026-12-26",
   },
   {

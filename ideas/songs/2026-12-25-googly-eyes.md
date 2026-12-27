@@ -1,14 +1,16 @@
 ---
 stream: songs
-status: draft
+status: promoted
 created: 2026-12-25
-reviewed:
+reviewed: 2026-12-27
 generated:
-links: [characters/bible/rubella-vale.md, characters/bible/lillith-vale.md, notes/callback-bank.md, ideas/funny-rules.md]
+links: [songs/Googly_Eyes.md, characters/bible/rubella-vale.md, characters/bible/lillith-vale.md, notes/callback-bank.md, ideas/funny-rules.md]
 notes: "Draft 1 of the 2026-12-25 set. Register: kid-silly, the most singable of the three. Engine: things that keep happening (one pair of googly eyes becomes a whole street of them), then wrong scale (the building gets a pair). Quotable: 'The sofa blinked first.' Script Editor: Rubella reports it all flat and never minds it. She calls Lillith 'my roommate' and nothing else. She doesn't flinch, turn round for a noise or complain. The staring contest is set up in the Pre-Chorus and paid off in the Breakdown, so leave a gap before the spoken line. Lillith has no vocal: she plays the accordion in every shot she is in and never stops or looks up. The one end reaction belongs to the mug. Lore Keeper: the accordion is a one-off instrument for this cutaway, not a new skill to track, and the eyes are cheap craft-shop plastic. The building wearing a pair is a picture gag, not a ruling on whether it is haunted. NO NEW CANON. Callbacks: (1) the World's Okayest Tenant mug, three-quarters full, which gets the last pair of eyes; (2) the pigeon that stayed from Lillith's busking hat, riding on the accordion, still not looked at; (3) the unlabelled detergent bottle standing in the basket like a trophy, which gets eyes and still never gets used. Dedupe: no googly-eyes premise in songs/, songs/_drawer/, ideas/ or content/cartoons/. Klezmer and Miami bass are both new to the repo as genres; accordion itself is not (Piggyback and Hide and Seek are zydeco). Nearest neighbours: Copy and Paste (Rubella multiplies; here nobody is copied, objects get faces), Blow Them Out (candles multiply in the same kitchen), The Magical Mystery of Girl Kissin Girls (hiccups travel the town), Blueberry Crush (everything turns blue), Turn the Rope (a pigeon, then a bus, join in one after another)."
 ---
 
 # Googly Eyes
+
+**Promoted 2026-12-27** to [`songs/Googly_Eyes.md`](../../songs/Googly_Eyes.md). Paste from there; the STYLE and lyric tags below are the draft version.
 
 **Genre collision:** Klezmer (a racing accordion lead, a clarinet that bends and slides, an upright bass going oom-pah) × Miami bass (a booming 808, crisp electro hats, claps you could hear from the next street). A wedding band inside a car with the biggest speakers in town, sung by someone reading out the news.
 

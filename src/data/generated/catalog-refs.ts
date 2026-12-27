@@ -49,6 +49,7 @@ export const songRefs: CatalogRef[] = [
   { id: "ghost-in-the-reverb", title: "Ghost in the Reverb" },
   { id: "gingerbread-rave", title: "Gingerbread Rave" },
   { id: "ultra-screech", title: "Ultra Screech (Glam-Sham-Poo)" },
+  { id: "googly-eyes", title: "Googly Eyes" },
   { id: "groove-break-earned", title: "Groove Break (Earned)" },
   { id: "ground-rent", title: "Ground Rent" },
   { id: "halfway", title: "Halfway" },

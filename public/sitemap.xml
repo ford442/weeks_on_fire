@@ -266,6 +266,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/googly-eyes/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/groove-break-earned/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1137,6 +1142,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/ultra-screech/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/googly-eyes/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

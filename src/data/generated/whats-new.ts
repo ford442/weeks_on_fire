@@ -27,10 +27,10 @@ export const whatsNew: WhatsNewEntry[] = [
   },
   {
     kind: "song",
-    id: "after-you",
-    title: "After You",
-    blurb: "Two strangers reach the same door, and each is too polite to go in first.",
-    added: "2026-12-26",
+    id: "im-not-hungry",
+    title: "I'm Not Hungry",
+    blurb: "Lillith orders fries.",
+    added: "2026-12-27",
   },
   {
     kind: "suggestion",

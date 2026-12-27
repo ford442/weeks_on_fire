@@ -70,6 +70,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:ghost-in-the-reverb", type: "song", id: "ghost-in-the-reverb", title: "Ghost in the Reverb", path: "/show/songs/ghost-in-the-reverb" },
     { key: "song:gingerbread-rave", type: "song", id: "gingerbread-rave", title: "Gingerbread Rave", path: "/show/songs/gingerbread-rave" },
     { key: "song:ultra-screech", type: "song", id: "ultra-screech", title: "Ultra Screech (Glam-Sham-Poo)", path: "/show/songs/ultra-screech" },
+    { key: "song:googly-eyes", type: "song", id: "googly-eyes", title: "Googly Eyes", path: "/show/songs/googly-eyes" },
     { key: "song:groove-break-earned", type: "song", id: "groove-break-earned", title: "Groove Break (Earned)", path: "/show/songs/groove-break-earned" },
     { key: "song:ground-rent", type: "song", id: "ground-rent", title: "Ground Rent", path: "/show/songs/ground-rent" },
     { key: "song:halfway", type: "song", id: "halfway", title: "Halfway", path: "/show/songs/halfway" },

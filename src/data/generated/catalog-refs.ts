@@ -68,9 +68,11 @@ export const songRefs: CatalogRef[] = [
   { id: "hold-the-note", title: "Hold the Note" },
   { id: "home-sweet-void-dialog", title: "Home Sweet Void (Dialog)" },
   { id: "i-second-peggy-babcock", title: "I Second Peggy Babcock" },
+  { id: "im-not-hungry", title: "I'm Not Hungry" },
   { id: "im-the-rainbow-fog", title: "I'm the Rainbow Fog" },
   { id: "is-it-christmas-yet", title: "Is It Christmas Yet" },
   { id: "just-a-sunday", title: "Just a Sunday" },
+  { id: "knock-knock", title: "Knock Knock" },
   { id: "lace-waterfall", title: "Lace Waterfall" },
   { id: "leave-the-wedge", title: "Leave the Wedge" },
   { id: "les-ondes-courtes", title: "Les Ondes Courtes" },
@@ -145,6 +147,7 @@ export const songRefs: CatalogRef[] = [
   { id: "the-most-refreshing-drink", title: "The Most Refreshing Drink" },
   { id: "the-pour", title: "The Pour" },
   { id: "the-roof-knows-how-to-wait", title: "The Roof Knows How to Wait" },
+  { id: "there-is-no-surprise-party", title: "There Is No Surprise Party" },
   { id: "third-shift-porcelain", title: "Third Shift Porcelain" },
   { id: "this-program-contains-dialogue", title: "This Program Contains Dialogue" },
   { id: "through-the-lace", title: "Through the Lace" },
@@ -165,6 +168,7 @@ export const songRefs: CatalogRef[] = [
   { id: "which-came-first", title: "Which Came First" },
   { id: "who-cleans-the-vacuum", title: "Who Cleans the Vacuum" },
   { id: "yacht-guitar-orchestra", title: "Yacht Guitar Orchestra" },
+  { id: "you-are-here", title: "You Are Here" },
   { id: "zero-g-click", title: "Zero-G Click" },
 ];
 

@@ -42,7 +42,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 ## Search and catalog graph
 
 - **Search**: https://ford442.github.io/weeks_on_fire/show/search/?q=<terms> (also the header search, `/` or Ctrl/⌘-K). Indexes titles, tags, summaries and linked character names across every catalog; lyrics and Grok prompts are not indexed.
-- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 350 records and 152 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
+- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 354 records and 152 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
 - Links are authored as ids in `content/` (`characterIds`, `episodeId`, `promotedFromCartoonId` / `promotedToCutawayId`, `sequenceInsertIds`, `relatedCutawayIds`) and Timeline `scenes.json` refs; codegen fails on an unknown id.
 
 ## Episode index
@@ -165,9 +165,11 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | hold-the-note | Hold the Note | Rock | Lace Waterfall |
 | home-sweet-void-dialog | Home Sweet Void (Dialog) | Spoken & dialog | Visual experiment |
 | i-second-peggy-babcock | I Second Peggy Babcock | Cabaret & chamber | Episode 4 |
+| im-not-hungry | I'm Not Hungry | Dance & disco | Musical cutaway |
 | im-the-rainbow-fog | I'm the Rainbow Fog | Jazz, lounge & torch | Musical cutaway |
 | is-it-christmas-yet | Is It Christmas Yet | Dance & disco | Building cast |
 | just-a-sunday | Just a Sunday | Cabaret & chamber | Musical cutaway |
+| knock-knock | Knock Knock | Techno & house | Building cast |
 | lace-waterfall | Lace Waterfall | Rock | Lace Waterfall |
 | leave-the-wedge | Leave the Wedge | Cabaret & chamber | Building cast |
 | les-ondes-courtes | Les Ondes Courtes | Pop & synth-pop | Episode 3 |
@@ -242,6 +244,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | the-most-refreshing-drink | The Most Refreshing Drink | Ambient & downtempo | EyeWash Station |
 | the-pour | The Pour | Cabaret & chamber | One-panel gag |
 | the-roof-knows-how-to-wait | The Roof Knows How to Wait | Cabaret & chamber | Musical cutaway |
+| there-is-no-surprise-party | There Is No Surprise Party | Dance & disco | Building cast |
 | third-shift-porcelain | Third Shift Porcelain | Dance & disco | One-panel gag |
 | this-program-contains-dialogue | This Program Contains Dialogue | Jazz, lounge & torch | EyeWash Station |
 | through-the-lace | Through the Lace | Rock | Lace Waterfall |
@@ -262,6 +265,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | which-came-first | Which Came First | Soul, funk & hip-hop | Musical cutaway |
 | who-cleans-the-vacuum | Who Cleans the Vacuum | Pop & synth-pop | Building cast |
 | yacht-guitar-orchestra | Yacht Guitar Orchestra | Folk, country & world | Musical cutaway |
+| you-are-here | You Are Here | Techno & house | Musical cutaway |
 | zero-g-click | Zero-G Click | Techno & house | Night Side |
 
 Markdown sources live under https://github.com/ford442/weeks_on_fire/tree/main/songs with STYLE / LYRICS / NOTES sections suitable for regenerating tracks in Minimax.

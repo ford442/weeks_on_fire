@@ -1434,6 +1434,35 @@
     "sourceFile": "I_Second_Peggy_Babcock.md"
   },
   {
+    "id": "im-not-hungry",
+    "title": "I'm Not Hungry",
+    "added": "2026-12-27",
+    "genre": "Dance & disco",
+    "subgenre": "Moombahton patter duet (bites taken out of the beat)",
+    "description": "Lillith orders fries. Rubella isn't hungry, she'll just have one of yours. Then it's the burger, the basket, a bike, the chair Lillith is sitting on, a bus, a bridge and most of a mountain. Then the moon comes up, and it really is lovely, and are you going to finish that?",
+    "episode": "cutaway",
+    "slot": "Joke anthem duet (modern electronic) · one diner, then everything outside it",
+    "tags": [
+      "cutaway",
+      "rubella",
+      "lillith",
+      "moombahton",
+      "duet",
+      "food",
+      "fries",
+      "moon",
+      "wrong-scale",
+      "escalation",
+      "wordy",
+      "kid-silly",
+      "joke-anthem",
+      "108bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "Im_Not_Hungry.md"
+  },
+  {
     "id": "im-the-rainbow-fog",
     "title": "I'm the Rainbow Fog",
     "added": "2026-12-21",
@@ -1502,6 +1531,35 @@
     "instrumental": false,
     "status": "generated",
     "sourceFile": "Just_a_Sunday.md"
+  },
+  {
+    "id": "knock-knock",
+    "title": "Knock Knock",
+    "added": "2026-12-27",
+    "genre": "Techno & house",
+    "subgenre": "Gqom (the kick drum is somebody at the door)",
+    "description": "The first knock hardly moves the tea. It's an elephant. The next one rattles the hinges. It's a bear. The goose takes the pictures off the wall and the mouse brings the ceiling down. Rubella lets everyone in. Then something really knocks.",
+    "episode": "building",
+    "slot": "One front door · joke anthem (modern electronic)",
+    "tags": [
+      "building",
+      "rubella",
+      "lillith",
+      "gqom",
+      "door",
+      "knocking",
+      "animals",
+      "elephant",
+      "ant",
+      "non-wordy",
+      "wrong-scale",
+      "kid-silly",
+      "joke-anthem",
+      "126bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "Knock_Knock.md"
   },
   {
     "id": "lace-waterfall",
@@ -3158,6 +3216,34 @@
     "sourceFile": "The_Roof_Knows_How_to_Wait.md"
   },
   {
+    "id": "there-is-no-surprise-party",
+    "title": "There Is No Surprise Party",
+    "added": "2026-12-27",
+    "genre": "Dance & disco",
+    "subgenre": "Electro swing patter (the drop arrives one bar early)",
+    "description": "Lillith says there'll be a surprise party one day this week. Rubella works out that it can't be Friday, so it can't be Thursday, so it can't be any day at all. The curtains have shoes on and there's a swan behind the toaster, but she's checked. On Thursday she sits down with a cup of tea.",
+    "episode": "building",
+    "slot": "Rubella's flat · joke anthem (modern electronic)",
+    "tags": [
+      "building",
+      "rubella",
+      "lillith",
+      "electro-swing",
+      "surprise-party",
+      "paradox",
+      "logic",
+      "swan",
+      "conundrum",
+      "wordy",
+      "kid-silly",
+      "joke-anthem",
+      "128bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "There_Is_No_Surprise_Party.md"
+  },
+  {
     "id": "third-shift-porcelain",
     "title": "Third Shift Porcelain",
     "added": "2026-08-13",
@@ -3631,6 +3717,34 @@
     "instrumental": true,
     "status": "generated",
     "sourceFile": "Yacht_Guitar_Orchestra.md"
+  },
+  {
+    "id": "you-are-here",
+    "title": "You Are Here",
+    "added": "2026-12-27",
+    "genre": "Techno & house",
+    "subgenre": "Tech trance (one riff at three sizes)",
+    "description": "A map in a town square has a red dot, and next to the dot there's a tiny Rubella looking at a map. She puts a finger on it. An enormous finger comes down out of the sky. Then she puts down her mug, and then a pigeon lands on the map, and then somebody leaves a napkin.",
+    "episode": "cutaway",
+    "slot": "Joke anthem (modern electronic) · one town square, at every size",
+    "tags": [
+      "cutaway",
+      "rubella",
+      "lillith",
+      "pizza-guy",
+      "tech-trance",
+      "map",
+      "recursion",
+      "conundrum",
+      "non-wordy",
+      "wrong-scale",
+      "kid-silly",
+      "joke-anthem",
+      "140bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "You_Are_Here.md"
   },
   {
     "id": "zero-g-click",

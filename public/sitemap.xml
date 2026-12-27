@@ -371,6 +371,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/im-not-hungry/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/im-the-rainbow-fog/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -382,6 +387,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/just-a-sunday/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/knock-knock/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -761,6 +771,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/there-is-no-surprise-party/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/third-shift-porcelain/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -862,6 +877,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/yacht-guitar-orchestra/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/you-are-here/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1271,6 +1291,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/im-not-hungry/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/im-the-rainbow-fog/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1282,6 +1307,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/just-a-sunday/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/knock-knock/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1661,6 +1691,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/there-is-no-surprise-party/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/third-shift-porcelain/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1762,6 +1797,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/yacht-guitar-orchestra/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/you-are-here/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

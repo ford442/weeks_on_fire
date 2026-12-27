@@ -26,6 +26,7 @@ export interface CatalogGraph {
 
 export const catalogGraph: CatalogGraph = {
   nodes: [
+    { key: "song:a-watched-pot", type: "song", id: "a-watched-pot", title: "A Watched Pot", path: "/show/songs/a-watched-pot" },
     { key: "song:after-is-a-floor", type: "song", id: "after-is-a-floor", title: "After Is a Floor", path: "/show/songs/after-is-a-floor" },
     { key: "song:after-you", type: "song", id: "after-you", title: "After You", path: "/show/songs/after-you" },
     { key: "song:anybody-there", type: "song", id: "anybody-there", title: "Anybody There", path: "/show/songs/anybody-there" },
@@ -36,6 +37,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:both-coats", type: "song", id: "both-coats", title: "Both Coats", path: "/show/songs/both-coats" },
     { key: "song:box-box-hat", type: "song", id: "box-box-hat", title: "Box, Box, Hat", path: "/show/songs/box-box-hat" },
     { key: "song:build-it-back", type: "song", id: "build-it-back", title: "Build It Back", path: "/show/songs/build-it-back" },
+    { key: "song:butter-side-down", type: "song", id: "butter-side-down", title: "Butter Side Down", path: "/show/songs/butter-side-down" },
     { key: "song:caffeinated-melon", type: "song", id: "caffeinated-melon", title: "Caffeinated Melon", path: "/show/songs/caffeinated-melon" },
     { key: "song:call-forty-seven", type: "song", id: "call-forty-seven", title: "Call Forty-Seven", path: "/show/songs/call-forty-seven" },
     { key: "song:cant-stop-wont-move", type: "song", id: "cant-stop-wont-move", title: "Can't Stop, Won't Move", path: "/show/songs/cant-stop-wont-move" },
@@ -157,6 +159,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:thank-you-for-the-lava", type: "song", id: "thank-you-for-the-lava", title: "Thank You for the Lava", path: "/show/songs/thank-you-for-the-lava" },
     { key: "song:the-clause", type: "song", id: "the-clause", title: "The Clause", path: "/show/songs/the-clause" },
     { key: "song:the-cold-side", type: "song", id: "the-cold-side", title: "The Cold Side", path: "/show/songs/the-cold-side" },
+    { key: "song:the-elephant-in-the-room", type: "song", id: "the-elephant-in-the-room", title: "The Elephant in the Room", path: "/show/songs/the-elephant-in-the-room" },
     { key: "song:the-laundromat-saints", type: "song", id: "the-laundromat-saints", title: "The Laundromat Saints", path: "/show/songs/the-laundromat-saints" },
     { key: "song:the-light-in-the-stair", type: "song", id: "the-light-in-the-stair", title: "The Light in the Stair", path: "/show/songs/the-light-in-the-stair" },
     { key: "song:the-long-goodbye", type: "song", id: "the-long-goodbye", title: "The Long Goodbye", path: "/show/songs/the-long-goodbye" },
@@ -183,6 +186,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:unspent", type: "song", id: "unspent", title: "Unspent", path: "/show/songs/unspent" },
     { key: "song:well-fall", type: "song", id: "well-fall", title: "Well Fall", path: "/show/songs/well-fall" },
     { key: "song:whatever-lets-us-be", type: "song", id: "whatever-lets-us-be", title: "Whatever Lets Us Be", path: "/show/songs/whatever-lets-us-be" },
+    { key: "song:where-does-the-hole-go", type: "song", id: "where-does-the-hole-go", title: "Where Does the Hole Go", path: "/show/songs/where-does-the-hole-go" },
     { key: "song:which-came-first", type: "song", id: "which-came-first", title: "Which Came First", path: "/show/songs/which-came-first" },
     { key: "song:who-cleans-the-vacuum", type: "song", id: "who-cleans-the-vacuum", title: "Who Cleans the Vacuum", path: "/show/songs/who-cleans-the-vacuum" },
     { key: "song:yacht-guitar-orchestra", type: "song", id: "yacht-guitar-orchestra", title: "Yacht Guitar Orchestra", path: "/show/songs/yacht-guitar-orchestra" },

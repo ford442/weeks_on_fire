@@ -5,6 +5,7 @@ export interface CatalogRef {
 }
 
 export const songRefs: CatalogRef[] = [
+  { id: "a-watched-pot", title: "A Watched Pot" },
   { id: "after-is-a-floor", title: "After Is a Floor" },
   { id: "after-you", title: "After You" },
   { id: "anybody-there", title: "Anybody There" },
@@ -15,6 +16,7 @@ export const songRefs: CatalogRef[] = [
   { id: "both-coats", title: "Both Coats" },
   { id: "box-box-hat", title: "Box, Box, Hat" },
   { id: "build-it-back", title: "Build It Back" },
+  { id: "butter-side-down", title: "Butter Side Down" },
   { id: "caffeinated-melon", title: "Caffeinated Melon" },
   { id: "call-forty-seven", title: "Call Forty-Seven" },
   { id: "cant-stop-wont-move", title: "Can't Stop, Won't Move" },
@@ -136,6 +138,7 @@ export const songRefs: CatalogRef[] = [
   { id: "thank-you-for-the-lava", title: "Thank You for the Lava" },
   { id: "the-clause", title: "The Clause" },
   { id: "the-cold-side", title: "The Cold Side" },
+  { id: "the-elephant-in-the-room", title: "The Elephant in the Room" },
   { id: "the-laundromat-saints", title: "The Laundromat Saints" },
   { id: "the-light-in-the-stair", title: "The Light in the Stair" },
   { id: "the-long-goodbye", title: "The Long Goodbye" },
@@ -162,6 +165,7 @@ export const songRefs: CatalogRef[] = [
   { id: "unspent", title: "Unspent" },
   { id: "well-fall", title: "Well Fall" },
   { id: "whatever-lets-us-be", title: "Whatever Lets Us Be" },
+  { id: "where-does-the-hole-go", title: "Where Does the Hole Go" },
   { id: "which-came-first", title: "Which Came First" },
   { id: "who-cleans-the-vacuum", title: "Who Cleans the Vacuum" },
   { id: "yacht-guitar-orchestra", title: "Yacht Guitar Orchestra" },

@@ -46,6 +46,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/a-watched-pot/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/after-is-a-floor/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -92,6 +97,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/build-it-back/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/butter-side-down/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -711,6 +721,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/the-elephant-in-the-room/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/the-laundromat-saints/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -846,6 +861,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/where-does-the-hole-go/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/which-came-first/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -946,6 +966,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/a-watched-pot/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/after-is-a-floor/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -992,6 +1017,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/build-it-back/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/butter-side-down/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1611,6 +1641,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/the-elephant-in-the-room/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/the-laundromat-saints/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1742,6 +1777,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/whatever-lets-us-be/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/where-does-the-hole-go/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

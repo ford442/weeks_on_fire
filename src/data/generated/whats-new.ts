@@ -20,16 +20,16 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "googly-eyes",
-    title: "Googly Eyes",
-    blurb: "Lillith sticks one pair of googly eyes on the toaster without looking up from her accordion.",
+    id: "a-watched-pot",
+    title: "A Watched Pot",
+    blurb: "Rubella wants a cup of tea and will not take her eyes off the pot.",
     added: "2026-12-27",
   },
   {
     kind: "song",
-    id: "im-not-hungry",
-    title: "I'm Not Hungry",
-    blurb: "Lillith orders fries.",
+    id: "butter-side-down",
+    title: "Butter Side Down",
+    blurb: "Toast always lands butter side down.",
     added: "2026-12-27",
   },
   {

@@ -42,7 +42,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 ## Search and catalog graph
 
 - **Search**: https://ford442.github.io/weeks_on_fire/show/search/?q=<terms> (also the header search, `/` or Ctrl/⌘-K). Indexes titles, tags, summaries and linked character names across every catalog; lyrics and Grok prompts are not indexed.
-- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 354 records and 152 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
+- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 358 records and 152 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
 - Links are authored as ids in `content/` (`characterIds`, `episodeId`, `promotedFromCartoonId` / `promotedToCutawayId`, `sequenceInsertIds`, `relatedCutawayIds`) and Timeline `scenes.json` refs; codegen fails on an unknown id.
 
 ## Episode index
@@ -102,6 +102,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 
 | ID | Title | Genre | Episode tie |
 |----|-------|-------|-------------|
+| a-watched-pot | A Watched Pot | Techno & house | Building cast |
 | after-is-a-floor | After Is a Floor | Jazz, lounge & torch | EyeWash Station |
 | after-you | After You | Dance & disco | Musical cutaway |
 | anybody-there | Anybody There | Techno & house | Musical cutaway |
@@ -112,6 +113,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | both-coats | Both Coats | Rock | Lace Waterfall |
 | box-box-hat | Box, Box, Hat | Jazz, lounge & torch | Musical cutaway |
 | build-it-back | Build It Back | Techno & house | Musical cutaway |
+| butter-side-down | Butter Side Down | Dance & disco | Building cast |
 | caffeinated-melon | Caffeinated Melon | Cabaret & chamber | Musical cutaway |
 | call-forty-seven | Call Forty-Seven | Spoken & dialog | Episode 4 |
 | cant-stop-wont-move | Can't Stop, Won't Move | Dance & disco | Building cast |
@@ -235,6 +237,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | thank-you-for-the-lava | Thank You for the Lava | Metal | Musical cutaway |
 | the-clause | The Clause | Classical & chant | Voice credit |
 | the-cold-side | The Cold Side | Techno & house | Building cast |
+| the-elephant-in-the-room | The Elephant in the Room | Dance & disco | Building cast |
 | the-laundromat-saints | The Laundromat Saints | Cabaret & chamber | EyeWash Station |
 | the-light-in-the-stair | The Light in the Stair | Classical & chant | Voice credit |
 | the-long-goodbye | The Long Goodbye | Ambient & downtempo | Musical cutaway |
@@ -262,6 +265,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | unspent | Unspent | Classical & chant | Voice credit |
 | well-fall | Well Fall | Metal | Visual experiment |
 | whatever-lets-us-be | Whatever Lets Us Be | Cabaret & chamber | Episode 1 |
+| where-does-the-hole-go | Where Does the Hole Go | Techno & house | Building cast |
 | which-came-first | Which Came First | Soul, funk & hip-hop | Musical cutaway |
 | who-cleans-the-vacuum | Who Cleans the Vacuum | Pop & synth-pop | Building cast |
 | yacht-guitar-orchestra | Yacht Guitar Orchestra | Folk, country & world | Musical cutaway |

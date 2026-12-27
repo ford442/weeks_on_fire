@@ -1,5 +1,34 @@
 [
   {
+    "id": "a-watched-pot",
+    "title": "A Watched Pot",
+    "added": "2026-12-27",
+    "genre": "Techno & house",
+    "subgenre": "Future rave (two builds that never drop)",
+    "description": "Rubella wants a cup of tea and will not take her eyes off the pot. Lillith puts a blowtorch under it, then a jet engine, then a volcano. Nothing. Then somebody knocks on the roof door, she turns round, and the pot boils over the whole sky.",
+    "episode": "building",
+    "slot": "The roof at night · joke anthem (modern electronic)",
+    "tags": [
+      "building",
+      "rubella",
+      "lillith",
+      "future-rave",
+      "kettle",
+      "tea",
+      "literal-phrase",
+      "wrong-scale",
+      "non-wordy",
+      "anti-drop",
+      "transforms",
+      "kid-silly",
+      "joke-anthem",
+      "128bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "A_Watched_Pot.md"
+  },
+  {
     "id": "after-is-a-floor",
     "title": "After Is a Floor",
     "added": "2026-08-13",
@@ -231,6 +260,34 @@
     "instrumental": false,
     "status": "ready-to-generate",
     "sourceFile": "Build_It_Back.md"
+  },
+  {
+    "id": "butter-side-down",
+    "title": "Butter Side Down",
+    "added": "2026-12-27",
+    "genre": "Dance & disco",
+    "subgenre": "Melodic dubstep (the drop that will not land)",
+    "description": "Toast always lands butter side down. Cats always land on their feet. Then the cat next door lies down on Lillith's buttered toast and walks off the counter with it stuck to her back, and she stops a foot above the floor and spins. Since Tuesday.",
+    "episode": "building",
+    "slot": "Six-C kitchen · joke anthem (modern electronic)",
+    "tags": [
+      "building",
+      "lillith",
+      "rubella",
+      "melodic-dubstep",
+      "toast",
+      "cat",
+      "conundrum",
+      "paradox",
+      "wordy",
+      "transforms",
+      "kid-silly",
+      "joke-anthem",
+      "150bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "Butter_Side_Down.md"
   },
   {
     "id": "caffeinated-melon",
@@ -2943,6 +3000,35 @@
     "sourceFile": "The_Cold_Side.md"
   },
   {
+    "id": "the-elephant-in-the-room",
+    "title": "The Elephant in the Room",
+    "added": "2026-12-27",
+    "genre": "Dance & disco",
+    "subgenre": "Moombahton (lumbering dembow party)",
+    "description": "Lillith's party in Six-C has a real elephant in it. Everybody squeezes past, passes the flat cake and talks about the weather. Then Rubella says it out loud, and Lillith asks which one.",
+    "episode": "building",
+    "slot": "Six-C living room · joke anthem (modern electronic)",
+    "tags": [
+      "building",
+      "lillith",
+      "rubella",
+      "moombahton",
+      "dembow",
+      "party",
+      "elephant",
+      "literal-phrase",
+      "wrong-scale",
+      "wordy",
+      "multiplies",
+      "kid-silly",
+      "joke-anthem",
+      "108bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "The_Elephant_in_the_Room.md"
+  },
+  {
     "id": "the-laundromat-saints",
     "title": "The Laundromat Saints",
     "added": "2026-08-16",
@@ -3526,6 +3612,34 @@
     "audioFile": "Whatever+Lets+Us+Be.mp3",
     "sourceFile": "Whatever_Lets_Us_Be.md",
     "durationSec": 161.48
+  },
+  {
+    "id": "where-does-the-hole-go",
+    "title": "Where Does the Hole Go",
+    "added": "2026-12-27",
+    "genre": "Techno & house",
+    "subgenre": "Gqom (a beat with holes in it)",
+    "description": "Rubella eats a doughnut in the lobby in four bites. The hole stays where it was, floating, and follows her about. It swallows her keys, the post, the bench and forty folding chairs. Then she finds the second doughnut in the bag.",
+    "episode": "building",
+    "slot": "Building lobby · joke anthem (modern electronic)",
+    "tags": [
+      "building",
+      "rubella",
+      "lillith",
+      "gqom",
+      "doughnut",
+      "hole",
+      "conundrum",
+      "non-wordy",
+      "appears",
+      "reverses",
+      "kid-silly",
+      "joke-anthem",
+      "120bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "Where_Does_the_Hole_Go.md"
   },
   {
     "id": "which-came-first",

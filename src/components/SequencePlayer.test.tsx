@@ -765,7 +765,8 @@ describe('SequencePlayer recording a take', () => {
     act(() => coordinator?.activate('song:daisy-bell', song, { title: 'Daisy Bell' }));
 
     await startTake();
-    expect(song.pause).toHaveBeenCalled();
+    // The Stop button renders before the coordinator hears about the take; wait for the pause.
+    await waitFor(() => expect(song.pause).toHaveBeenCalled());
     expect(coordinator!.getActiveId()).toBe('sequence:clock-test');
   });
 

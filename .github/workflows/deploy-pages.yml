@@ -119,9 +119,6 @@ jobs:
       - name: Real-GL frame harness
         run: npm run test:e2e
 
-      - name: Catalog performance budgets
-        run: npm run test:perf
-
       - name: Upload e2e report
         if: failure()
         uses: actions/upload-artifact@v7
@@ -159,6 +156,61 @@ jobs:
         env:
           REQUIRE_FFMPEG: '1'
         run: python3 -m unittest discover -s scripts/tests -p 'test_assemble_cutaway.py' -v
+
+  # Wall-clock frame cadence of the catalog map (e2e/*.perf.ts) on a shared runner with software
+  # GL. It measures the runner as much as the code, so it reports and never gates: `deploy` does
+  # not need this job, and a slow sample is a warning with the frame intervals attached.
+  perf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Restore image variant cache
+        uses: actions/cache/restore@v6
+        with:
+          path: .cache/imagetools
+          key: imagetools-${{ hashFiles('images/**', 'characters/**', 'ideas/**', 'episodes/**', 'scripts/content-index/image-variants.ts') }}
+          restore-keys: imagetools-
+
+      - name: Build
+        run: npm run build
+        env:
+          VITE_BASE: /weeks_on_fire/
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Catalog performance budgets
+        id: perf
+        continue-on-error: true
+        run: npm run test:perf
+
+      - name: Report a slow sample
+        if: steps.perf.outcome == 'failure'
+        run: |
+          echo "::warning title=Catalog performance budgets::test:perf missed its frame budget on this runner (after one retry). Not a deploy gate; see the perf-report artifact."
+          echo "## Catalog performance budgets: missed (not a deploy gate)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload perf report
+        if: steps.perf.outcome == 'failure'
+        uses: actions/upload-artifact@v7
+        with:
+          name: perf-report
+          path: |
+            playwright-report
+            test-results
+          retention-days: 7
+          if-no-files-found: ignore
 
   deploy:
     needs: build
@@ -211,6 +263,8 @@ jobs:
       - name: Open or update Pages failure issue
         env:
           GH_TOKEN: ${{ github.token }}
+          # No checkout in this job, so gh cannot read the repository from a git remote.
+          GH_REPO: ${{ github.repository }}
         run: |
           title="Pages deploy failure"
           body=$(printf 'The Pages workflow failed on `%s`.\n\nRun: %s/%s/actions/runs/%s' "$GITHUB_SHA" "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID")

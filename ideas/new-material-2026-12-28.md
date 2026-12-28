@@ -10,10 +10,10 @@ Twelve new pieces and four short packets. Seven are talk scenes for Rubella and 
 
 | # | id | Shelf | Cast | Runtime | Mouths | Collision flag |
 |---|---|---|---|---|---|---|
-| 1 | `fixed-point` | Building scene, comedy | Rubella, Lillith, the Surveyor | 3:30 | on | low |
+| 1 | `fixed-point` | Building scene, comedy | Rubella, Lillith, the Surveyor | 3:30 | on | low: *Walk-Through* |
 | 2 | `table-nine` | Building scene, wrong channel | Rubella, Lillith | 3:00 | on | low |
-| 3 | `original-features` | Building scene, comedy | Rubella, Lillith, the Agent, Tilda, Imre | 3:10 | on | none |
-| 4 | `one-teaspoon` | Building ensemble | Rubella, Lillith, four neighbors, Qing, Phyllis (voice) | 4:20 | on | medium: *Leave the Wedge* |
+| 3 | `original-features` | Building scene, comedy | Rubella, Lillith, the Agent, Tilda, Imre | 3:10 | on | medium: *Showing at Six* |
+| 4 | `one-teaspoon` | Building ensemble | Rubella, Lillith, four neighbors, Qing, Phyllis (voice) | 4:20 | on | **high:** *Everything Walks Home*, *Returns Night* |
 | 5 | `ten-cents` | Car chase, talk scene | Rubella, Lillith, the Attendant | 2:45 | on | low |
 | 6 | `small-bag` | Quiet two-hander | Rubella, Lillith | 2:10 | on | low: *Spare Key* |
 | 7 | `three-hundred-meters` | Undersea, soft sci-fi | Rubella, Lillith, the Pizza Guy | 2:30 | on | medium: *Low Key* |
@@ -216,7 +216,7 @@ Every height in the city is measured from a brass disc in the floor of Six-C's k
 
 `laugh:` *The whole city goes down like an elevator, and the kitchen doesn't even spill its tea.*
 
-`collision:` Low. [`2026-12-12-low-key.md`](songs/2026-12-12-low-key.md) sinks a square of Six-C's floor while the city stays put; this is the reverse, and nobody in the room moves. [`2026-12-10-immovable-object.md`](songs/2026-12-10-immovable-object.md) has Rubella standing still while things part round her. Keep a gap between all three. Grepped benchmark, surveyor, skyline.
+`collision:` Low. [`2026-12-12-low-key.md`](songs/2026-12-12-low-key.md) sinks a square of Six-C's floor while the city stays put; this is the reverse, and nobody in the room moves. [`2026-12-10-immovable-object.md`](songs/2026-12-10-immovable-object.md) has Rubella standing still while things part round her. Keep a gap between all three. *Walk-Through* in [batch A](../notes/scenes/versions/building-pair-new-material-batch-a.md) also has a specialist measuring Six-C and losing their footing: there the couch moves, here the city does. Don't run the two visits back to back. Grepped benchmark, surveyor, skyline.
 
 `callbacks:` "since March" · Lillith's parts pocket (a brass wing nut) and the head-tilt · Rubella and the ticket.
 
@@ -610,7 +610,7 @@ A rental agent shows Six-C to a nice young couple while Rubella and Lillith are 
 
 `laugh:` *He puts "sold" stickers on everything until he finds one on himself, and they carry him home.*
 
-`collision:` None found. Grepped letting agent, rental agent, estate agent, realtor, viewing, tenant, red dot, sticker. The pigeon is a nod to an arc hook on [Lillith's sheet](../characters/bible/lillith-vale.md) and doesn't use it up.
+`collision:` Medium. *Showing at Six* in [batch A](../notes/scenes/versions/building-pair-new-material-batch-a.md) also walks a couple round an apartment: there Lillith gives the tour of a vacant unit and nobody else speaks, here the pair are what's being shown. Pick one per episode. Grepped letting agent, rental agent, estate agent, realtor, viewing, tenant, red dot, sticker. The pigeon is a nod to an arc hook on [Lillith's sheet](../characters/bible/lillith-vale.md) and doesn't use it up.
 
 `callbacks:` "since March" · Lillith's pigeon · Thursday · World's Okayest Tenant mug.
 
@@ -876,7 +876,7 @@ Five landings, five borrowed things, and nobody can give theirs back until someb
 
 `laugh:` *Everybody swaps everything back in six seconds, and the spoon flies up four floors and lands in her tea.*
 
-`collision:` Medium. [`leave-the-wedge.md`](leave-the-wedge.md) also turns on a small borrowed thing that was holding something up; there the corridor closes on Rubella, here a whole stairwell deadlocks and it's solved by logistics. Don't put them in the same block. *Table Nine* also loses a spoon: that one is the egg spoon, this is the teaspoon. Grepped stairwell, borrow, oar, ironing board, and all four names.
+`collision:` **High within this week's drawers; choose before promoting.** *Everything Walks Home* in [batch B](variety-packets-batch-b.md) has every borrowed thing going home at once as a street parade, and *Returns Night* in [batch A](../notes/scenes/versions/building-pair-new-material-batch-a.md) is Phyllis running a lending shelf. This one is the logic puzzle: nobody can go first. The three can't share a season without a plan. [`leave-the-wedge.md`](leave-the-wedge.md) also turns on a small borrowed thing that was holding something up; there the corridor closes on Rubella, here a whole stairwell deadlocks and it's solved by logistics. Don't put them in the same block. *Table Nine* also loses a spoon: that one is the egg spoon, this is the teaspoon. Grepped stairwell, borrow, oar, ironing board, and all four names.
 
 `callbacks:` Phyllis's "Residents are reminded" · Qing names the material · Thursday and Tuesday · World's Okayest Tenant mug.
 
@@ -1138,7 +1138,7 @@ The power's out, so they check the emergency bag.
 
 *(Lillith tips it into her palm. It takes her a second to say it.)*
 
-**LILLITH:** That's a 12AX7. Fifty-nine. Where did you get this?
+**LILLITH:** That's a 6SN7. Forty-six. Where did you get this?
 
 **RUBELLA:** Is the glass all right?
 
@@ -1226,7 +1226,7 @@ The power's out, so they check the emergency bag.
 
 `feeling:` *She packed the bag for if there's ever an emergency, and she only packed her friend's things.*
 
-`collision:` Low. [`2026-12-20-spare-key.md`](songs/2026-12-20-spare-key.md) has the same Rubella (she plans ahead for Lillith and doesn't say so); it's a loud song across a town, this is a whisper in a hallway. Keep an episode between them. [`One_Hamsterpower.md`](../songs/One_Hamsterpower.md) also starts with a power cut; no hamster, no fuse box here. *Cold Mouth*'s spent beat is somebody doing something for Rubella, and nobody does here. Grepped emergency bag, torch, blackout.
+`collision:` Low. [`2026-12-20-spare-key.md`](songs/2026-12-20-spare-key.md) has the same Rubella (she plans ahead for Lillith and doesn't say so); it's a loud song across a town, this is a whisper in a hallway. Keep an episode between them. [`One_Hamsterpower.md`](../songs/One_Hamsterpower.md) also starts with a power cut; no hamster, no fuse box here. *Cold Mouth*'s spent beat is somebody doing something for Rubella, and nobody does here. *Provenance* in [batch A](../notes/scenes/versions/building-pair-new-material-batch-a.md) also lays out Lillith's parts one by one; there she explains them, here Rubella kept them. Grepped emergency bag, torch, blackout.
 
 `callbacks:` the busking-hat button (Lillith's backstory) · safety glasses, never used, now two pairs · contraband detergent, absent · "since March" as "In March."
 
@@ -1929,7 +1929,7 @@ One lit birthday candle has to cross a city on foot, hand to hand, before it bur
 - **Last still:** `The same boat in blinding white light at the foot of an enormous white lighthouse one yard from its bow, both men with their arms in the air, faces patient`
 - **Motion:** Light on, hold, light off, hold, light on. Mouths on for two lines.
 
-`laugh:` *The lighthouse only comes on when you're right next to it, like a porch light.* `collision:` low; lighthouses appear in [`2026-12-20-spotlight.md`](songs/2026-12-20-spotlight.md) and [`2026-11-26-ten-pins.md`](songs/2026-11-26-ten-pins.md), neither with this joke. `do-not:` no crash, no keeper.
+`laugh:` *The lighthouse only comes on when you're right next to it, like a porch light.* `collision:` low; *Two Lights* in [batch B](variety-packets-batch-b.md) is a lighthouse duel, so don't cut them together; lighthouses also appear in [`2026-12-20-spotlight.md`](songs/2026-12-20-spotlight.md) and [`2026-11-26-ten-pins.md`](songs/2026-11-26-ten-pins.md), neither with this joke. `do-not:` no crash, no keeper.
 
 ### S3. `dust-sheet` (strange material, 10s trim to 8)
 
@@ -1981,6 +1981,7 @@ One lit birthday candle has to cross a city on foot, hand to hand, before it bur
 
 **Your call before promoting**
 
+- **Two other drawers landed the same day:** [batch A](../notes/scenes/versions/building-pair-new-material-batch-a.md) and [batch B](variety-packets-batch-b.md). They mostly fill different gaps, but `one-teaspoon` shares its big idea (everything borrowed goes home at once) with *Everything Walks Home*. Choose one of those two first.
 - **`fixed-point`** implies the Six-C kitchen floor was the building's front doorstep in 1891, and that the city has been sinking past it ever since. Nobody says so out loud, but it is new building history.
 - **`table-nine`** says the building once had a thirty-four-seat dining room. Also new.
 - **One wordy episode a season** ([`season-arc.md`](../docs/season-arc.md)): the seven Rubella and Lillith scenes are a menu. They should not all land in one episode.

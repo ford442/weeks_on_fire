@@ -154,3 +154,9 @@ The Items table is the live status source; digests are dated snapshots, so later
 - **Best three:** *Old Flame* paired with fire-girls #11 (song and picture are the same 15 seconds); *Best Dog I Ever Had* with joke scene #10 pet-rock (the hatching on "fetch"); *Piggyback* (the pig gets carried up the last flight), if re-homed on an existing video.
 - **Kid-silly quota:** songs met in the queue (14+ queued kid-silly); this week's kid-silly keeper is Best Dog, held only by the one-promotion limit. Video: not met (no kid-silly video item exists). Images and lore: no items.
 - **Create-pass cleanup:** the 12-20 runs wrote six genre-first songs, each inventing a new 14–15 segment packet, against the 12-16 Show desk (and three wrote STYLE as prose again). One cut, five held. Two items reached main unlogged (Best Dog, via PR #349; the Much Ado gulling run). The Much Ado run could not find `scripts/much-ado-3-1.md` or the agent briefs: those live in the claude.ai Project, not the repo; either commit copies or tell create passes to read the Project.
+
+### 2026-12-28 (songs create: skipped, no new sketches)
+
+- **Why:** the Show desk in `weekly_plan.md` (2026-12-23) says to skip the Monday 12-28 songs run entirely if queued is still above 20. The Items table has 43 queued songs today (26 on 12-24). None of the 43 has a linked take (`audioFile` is null or absent); that does not show whether any was generated elsewhere.
+- **Not written:** no sketch, no kid-silly sketch, no callbacks spent. No row was added or changed in the Items table.
+- **To restart:** mark generated songs in the Items table, or cut old ones, until queued is 20 or lower; or run the songs task with "ignore the queue limit" added to the prompt.

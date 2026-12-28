@@ -42,7 +42,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 ## Search and catalog graph
 
 - **Search**: https://ford442.github.io/weeks_on_fire/show/search/?q=<terms> (also the header search, `/` or Ctrl/⌘-K). Indexes titles, tags, summaries and linked character names across every catalog; lyrics and Grok prompts are not indexed.
-- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 358 records and 152 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
+- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 362 records and 152 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
 - Links are authored as ids in `content/` (`characterIds`, `episodeId`, `promotedFromCartoonId` / `promotedToCutawayId`, `sequenceInsertIds`, `relatedCutawayIds`) and Timeline `scenes.json` refs; codegen fails on an unknown id.
 
 ## Episode index
@@ -106,6 +106,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | after-is-a-floor | After Is a Floor | Jazz, lounge & torch | EyeWash Station |
 | after-you | After You | Dance & disco | Musical cutaway |
 | anybody-there | Anybody There | Techno & house | Musical cutaway |
+| anything-but-a-flamingo | Anything but a Flamingo | Techno & house | Building cast |
 | aria-thirty-night | Aria Thirty (Night) | Techno & house | Night Side |
 | article-seven | Article Seven | Soul, funk & hip-hop | Episode 3 |
 | big-city | Big City | Metal | Musical cutaway |
@@ -129,6 +130,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | daisy-bell | Daisy Bell | Cabaret & chamber | Musical cutaway |
 | deep-space-drift | Deep Space Drift | Ambient & downtempo | Musical cutaway |
 | desert-rose-horizon | Desert Rose Horizon | Ambient & downtempo | Musical cutaway |
+| dont-look-down | Don't Look Down | Techno & house | Building cast |
 | downward-dog | Downward Dog | Techno & house | Lace Waterfall |
 | dry-by-morning | Dry by Morning | Rock | Lace Waterfall |
 | e-x-i | E X I | Metal | Lace Waterfall |
@@ -174,6 +176,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | knock-knock | Knock Knock | Techno & house | Building cast |
 | lace-waterfall | Lace Waterfall | Rock | Lace Waterfall |
 | leave-the-wedge | Leave the Wedge | Cabaret & chamber | Building cast |
+| left-right | Left, Right? | Dance & disco | Musical cutaway |
 | les-ondes-courtes | Les Ondes Courtes | Pop & synth-pop | Episode 3 |
 | look-both-ways | Look Both Ways | Techno & house | Musical cutaway |
 | marble-tick-tack | Marble Tick Tack | Ambient & downtempo | Visual experiment |
@@ -244,6 +247,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | magical-mystery-of-girl-kissin-girls | The Magical Mystery of Girl Kissin' Girls | Pop & synth-pop | Building cast |
 | monster-mash-finale | The Monster Mash (Finale) | Rock | Episode 3 |
 | the-moon-is-collect | The Moon Is Collect | Jazz, lounge & torch | One-panel gag |
+| the-most-boring-man-in-the-world | The Most Boring Man in the World | Techno & house | Musical cutaway |
 | the-most-refreshing-drink | The Most Refreshing Drink | Ambient & downtempo | EyeWash Station |
 | the-pour | The Pour | Cabaret & chamber | One-panel gag |
 | the-roof-knows-how-to-wait | The Roof Knows How to Wait | Cabaret & chamber | Musical cutaway |

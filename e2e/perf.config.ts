@@ -8,6 +8,8 @@ export default defineConfig({
   ...base,
   testDir: '.',
   testMatch: '**/*.perf.ts',
+  // Wall-clock frame timing on a shared runner: one noisy sample gets a second try.
+  retries: 1,
   outputDir: fileURLToPath(new URL('../test-results', import.meta.url)),
   use: {
     ...base.use,

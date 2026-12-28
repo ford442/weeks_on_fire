@@ -113,6 +113,7 @@ npm run test:e2e:update  # rewrite e2e/fixtures/*.frames.json after an intention
 npm run build            # codegen + agent-docs + tsc -b + vite + encoding check
 npm run build:check      # build + raw chunk budgets
 npm run budgets          # Lighthouse CI (lighthouserc.json); CI blocks the deploy on failure
+npm run test:perf        # wall-clock interaction and frame budgets (e2e/*.perf.ts); CI's `perf` job reports, never gates the deploy
 ```
 
 Use Node 22 (`.nvmrc`).

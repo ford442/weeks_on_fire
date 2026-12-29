@@ -96,21 +96,6 @@ jobs:
       - name: Bundle size check
         run: npx tsx scripts/check-bundle-size.ts
 
-      # Simulated mobile (slow 4G, 4x CPU) on /, /show/songs, /show/sequences, /show/cartoons:
-      # LCP, CLS and script transfer budgets in lighthouserc.json. A failure fails the build job,
-      # so the deploy job never runs.
-      - name: Lighthouse CI budgets
-        run: npx lhci autorun
-
-      - name: Upload Lighthouse reports
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: lighthouse-reports
-          path: .lighthouseci/reports
-          retention-days: 14
-          if-no-files-found: ignore
-
       # Vitest runs under jsdom, which has no WebGL. This opens the build just made (same
       # VITE_BASE) in Chromium with software GL and checks the 3D player draws real frames.
       - name: Install Playwright Chromium
@@ -157,9 +142,10 @@ jobs:
           REQUIRE_FFMPEG: '1'
         run: python3 -m unittest discover -s scripts/tests -p 'test_assemble_cutaway.py' -v
 
-  # Wall-clock frame cadence of the catalog map (e2e/*.perf.ts) on a shared runner with software
-  # GL. It measures the runner as much as the code, so it reports and never gates: `deploy` does
-  # not need this job, and a slow sample is a warning with the frame intervals attached.
+  # Performance budgets: Lighthouse load budgets (lighthouserc.json) and the wall-clock interaction
+  # and frame tests (e2e/*.perf.ts). Both measure the shared runner as well as the code, so this job
+  # reports and never gates: `deploy` does not need it, and a missed budget is a warning annotation
+  # and a job summary with the reports attached.
   perf:
     runs-on: ubuntu-latest
     steps:
@@ -186,6 +172,40 @@ jobs:
         run: npm run build
         env:
           VITE_BASE: /weeks_on_fire/
+
+      # Simulated mobile (slow 4G, 4x CPU): LCP, CLS and script transfer budgets for the URLs in
+      # lighthouserc.json. Runs before Playwright's install, on the runner's own Chrome.
+      - name: Lighthouse CI budgets
+        id: lighthouse
+        continue-on-error: true
+        run: npx lhci autorun
+
+      - name: Report a missed Lighthouse budget
+        if: steps.lighthouse.outcome == 'failure'
+        run: |
+          echo "::warning title=Lighthouse CI budgets::lhci autorun failed on this runner. Not a deploy gate; see the job summary and the lighthouse-reports artifact."
+          node -e '
+            const fs = require("node:fs");
+            const file = ".lighthouseci/assertion-results.json";
+            const failed = fs.existsSync(file)
+              ? JSON.parse(fs.readFileSync(file, "utf8")).filter((r) => !r.passed && r.level === "error")
+              : [];
+            const rows = failed.map((r) => {
+              const what = [r.auditId, r.auditProperty].filter(Boolean).join(":");
+              return `- ${new URL(r.url).pathname} ${what}: ${Math.round(r.actual * 1000) / 1000} (budget ${r.expected})`;
+            });
+            if (!rows.length) rows.push("- No failed assertion was recorded; see the step log.");
+            console.log(["## Lighthouse CI budgets: failed (not a deploy gate)", "", ...rows].join("\n"));
+          ' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: lighthouse-reports
+          path: .lighthouseci/reports
+          retention-days: 14
+          if-no-files-found: ignore
 
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium

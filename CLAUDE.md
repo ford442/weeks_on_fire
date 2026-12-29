@@ -112,9 +112,14 @@ npm run test:e2e         # real-GL frame harness (Playwright + Chromium, softwar
 npm run test:e2e:update  # rewrite e2e/fixtures/*.frames.json after an intentional visual change
 npm run build            # codegen + agent-docs + tsc -b + vite + encoding check
 npm run build:check      # build + raw chunk budgets
-npm run budgets          # Lighthouse CI (lighthouserc.json); CI blocks the deploy on failure
+npm run budgets          # Lighthouse CI (lighthouserc.json); CI's `perf` job reports, never gates the deploy
 npm run test:perf        # wall-clock interaction and frame budgets (e2e/*.perf.ts); CI's `perf` job reports, never gates the deploy
 ```
+
+**What gates the deploy.** `deploy` needs only the `build` job: catalog health, lint, format,
+codegen and agent-docs checks, unit and Python tests, the build (with `tsc -b`), bundle budgets and
+the real-GL frame harness. `perf` (Lighthouse budgets and `test:perf`) only reports: a miss is a
+warning annotation and a job summary. `assemble-smoke` can fail but does not gate either.
 
 Use Node 22 (`.nvmrc`).
 

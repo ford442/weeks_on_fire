@@ -34,6 +34,7 @@ ESLint configs (generated files under `src/data/generated/` stay ignored).
 | `xai-api-spec.json`           | The request values xAI accepts; read by `xai_api.py` and the codegen schema                                                |
 | `assemble-daisy-slideshow.py` | ffmpeg slideshow over `songs/Daisy+Bell.mp3`                                                                               |
 | `assemble-cutaway.py`         | Any cutaway's stills + song → timed MP4 preview in `videos/` (needs ffmpeg)                                                |
+| `land-song.py`                | Generated song take → `songs/`, frontmatter, ledger row, codegen (`--dry-run`)                                             |
 | `create_episode.py`           | Scaffold `episodes/episode-NN/` from `templates/`                                                                          |
 | `eyewash_idents_generator.py` | Markdown table for EyeWash idents                                                                                          |
 | `cat_pov_generator.py`        | Markdown outline for a cat-POV cutaway                                                                                     |
@@ -43,10 +44,18 @@ python3 scripts/generate-prompts.py "night desert, laser serpent"
 python3 scripts/generate-prompts.py --max-density "night laundromat" --lock house-negative/still
 python3 scripts/check-hero-prompts.py                 # prompts/hero/ against prompts/locks/
 python3 scripts/create_episode.py 05 "Title"
+python3 scripts/land-song.py ten-pins ~/Downloads/take.mp3 --dry-run
 python3 scripts/xai-batch.py prompts/glam-sham-poo-segments.md --dry-run
 python3 scripts/assemble-cutaway.py --manifest content/cutaways/mv-ultra-screech.json --dry-run
 python3 -m unittest discover -s scripts/tests        # or: npm run test:py
 ```
+
+`land-song.py` takes a song (id, file name, exact title or `songs/*.md` path) and an mp3. It copies
+the take to the file the song's `audioFile` names, or `songs/<Name>.mp3`; sets `audioFile`; moves
+`status` up to `generated`, never past it; turns the song's `queued` ledger row in
+`notes/weekly-pipeline.md` to `generated`; and runs codegen. A different take needs `--replace`, one
+over 8 MiB needs `--allow-large`. It runs no git command. There is no `--external`: `audioFile` is an
+mp3 name in `songs/`, and the player cannot play a URL. Flags and exit codes: the script header.
 
 `assemble-cutaway.py` takes a cutaway record (segments, times, song and stills come from the
 catalog) or an assembly manifest (explicit images, times and optional Ken Burns pans), and makes one

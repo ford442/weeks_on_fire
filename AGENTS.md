@@ -135,7 +135,7 @@ npm run test:e2e         # real-GL frame harness: worker + in-thread players vs 
 npm run test:e2e:update  # regenerate e2e/fixtures/*.frames.json after an intentional visual change
 npm run build            # codegen + agent-docs + tsc -b + vite + encoding check + dist/1ink.1ink
 npm run build:check      # build + raw chunk budgets (scripts/check-bundle-size.ts)
-npm run budgets          # Lighthouse CI on a Pages-base build (lighthouserc.json); CI blocks deploy on failure
+npm run budgets          # Lighthouse CI on a Pages-base build (lighthouserc.json); CI's perf job reports, never gates deploy
 npm run preview
 npm run perf:trace -- --target branch=<preview url>   # sequence engine profile (docs/perf/); needs an unminified build
 npx tsx scripts/emit-kernel-fixtures.ts               # rewrite src/lib/webgl/kernel.fixtures.json after a kernel change

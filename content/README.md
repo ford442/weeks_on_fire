@@ -94,7 +94,17 @@ Production notes.
 2. Run `npm run codegen` (or `npm run build`).
 3. Commit the markdown file **and** the regenerated `src/data/generated/*.ts` and `public/catalog/songs/*.json` files.
 
-Audio: put the mp3 in `songs/` and set `audioFile` to its filename. It is served at
+**Landing a generated take.** For a song already in `songs/`, one command copies the mp3 in, sets
+`audioFile` and `status: generated`, updates the `notes/weekly-pipeline.md` row and runs codegen:
+
+```bash
+python3 scripts/land-song.py your-track-id ~/Downloads/take.mp3 --dry-run
+```
+
+Drop `--dry-run` once the plan reads right, then commit the mp3, the markdown, the ledger,
+`songs/peaks.json` and the generated files. Details: [scripts/README.md](../scripts/README.md).
+
+Audio by hand: put the mp3 in `songs/` and set `audioFile` to its filename. It is served at
 `audio/<slug>.mp3` (punctuation becomes `_`, e.g. `Everything's+Made+for+Love_.mp3` →
 `audio/Everything_s_Made_for_Love.mp3`); codegen fails if two files would share a slug.
 

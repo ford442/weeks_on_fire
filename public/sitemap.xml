@@ -86,6 +86,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/big-shiny/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/blow-them-out/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -182,6 +187,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/desert-rose-horizon/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/domino/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -427,6 +437,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/look-both-ways/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/loud-shirt/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -811,6 +826,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/tiny-horse/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/top-of-the-tree/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1026,6 +1046,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/big-shiny/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/blow-them-out/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1122,6 +1147,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/desert-rose-horizon/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/domino/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1367,6 +1397,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/look-both-ways/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/loud-shirt/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1747,6 +1782,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/through-the-lace/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/tiny-horse/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

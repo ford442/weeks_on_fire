@@ -20,17 +20,17 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "anything-but-a-flamingo",
-    title: "Anything but a Flamingo",
-    blurb: "Lillith tells Rubella to shut her eyes and think of anything she likes, just not a flamingo.",
-    added: "2026-12-28",
+    id: "big-shiny",
+    title: "Big Shiny",
+    blurb: "Nobody comes to the disco, so the disco ball falls off its chain and rolls away.",
+    added: "2026-12-30",
   },
   {
     kind: "song",
-    id: "dont-look-down",
-    title: "Don't Look Down",
-    blurb: "Rubella is hanging out the washing and walks straight off the edge of the roof.",
-    added: "2026-12-28",
+    id: "domino",
+    title: "Domino",
+    blurb: "A cat pushes over one tiny domino.",
+    added: "2026-12-30",
   },
   {
     kind: "suggestion",

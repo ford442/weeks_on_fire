@@ -20,16 +20,16 @@ export interface WhatsNewEntry {
 export const whatsNew: WhatsNewEntry[] = [
   {
     kind: "song",
-    id: "big-shiny",
-    title: "Big Shiny",
-    blurb: "Nobody comes to the disco, so the disco ball falls off its chain and rolls away.",
-    added: "2026-12-30",
+    id: "total-continuity",
+    title: "Total Continuity",
+    blurb: "This is our place, this is our time, in total continuity.",
+    added: "2026-12-31",
   },
   {
     kind: "song",
-    id: "domino",
-    title: "Domino",
-    blurb: "A cat pushes over one tiny domino.",
+    id: "big-shiny",
+    title: "Big Shiny",
+    blurb: "Nobody comes to the disco, so the disco ball falls off its chain and rolls away.",
     added: "2026-12-30",
   },
   {

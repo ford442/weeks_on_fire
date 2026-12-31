@@ -163,6 +163,7 @@ export const songRefs: CatalogRef[] = [
   { id: "through-the-lace", title: "Through the Lace" },
   { id: "tiny-horse", title: "Tiny Horse" },
   { id: "top-of-the-tree", title: "Top of the Tree" },
+  { id: "total-continuity", title: "Total Continuity" },
   { id: "triphthong-table", title: "Triphthong Table" },
   { id: "turn-the-rope", title: "Turn the Rope" },
   { id: "twenty-four-doors", title: "Twenty-Four Doors" },

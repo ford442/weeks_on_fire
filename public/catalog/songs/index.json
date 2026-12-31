@@ -3557,6 +3557,37 @@
     "sourceFile": "Top_of_the_Tree.md"
   },
   {
+    "id": "total-continuity",
+    "title": "Total Continuity",
+    "added": "2026-12-31",
+    "genre": "Rock",
+    "subgenre": "Warm motorik (one beat that never stops, two-voice mantra)",
+    "description": "This is our place, this is our time, in total continuity. Rubella and Lillith go to the shop, the gym and the laundry at one steady walking pace, and all the oranges in the shop follow them home.",
+    "episode": "cutaway",
+    "slot": "Everyday mantra · one ordinary day, one unbroken walk",
+    "tags": [
+      "cutaway",
+      "rubella",
+      "lillith",
+      "motorik",
+      "mantra",
+      "chant",
+      "duet",
+      "everyday",
+      "shopping",
+      "workout",
+      "laundry",
+      "oranges",
+      "match-cut",
+      "loop",
+      "sincere",
+      "120bpm"
+    ],
+    "instrumental": false,
+    "status": "ready-to-generate",
+    "sourceFile": "Total_Continuity.md"
+  },
+  {
     "id": "triphthong-table",
     "title": "Triphthong Table",
     "added": "2026-08-17",

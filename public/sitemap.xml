@@ -836,6 +836,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/listen/total-continuity/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/listen/triphthong-table/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1792,6 +1797,11 @@
   </url>
   <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/songs/top-of-the-tree/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/songs/total-continuity/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

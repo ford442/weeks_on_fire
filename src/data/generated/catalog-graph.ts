@@ -184,6 +184,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:through-the-lace", type: "song", id: "through-the-lace", title: "Through the Lace", path: "/show/songs/through-the-lace" },
     { key: "song:tiny-horse", type: "song", id: "tiny-horse", title: "Tiny Horse", path: "/show/songs/tiny-horse" },
     { key: "song:top-of-the-tree", type: "song", id: "top-of-the-tree", title: "Top of the Tree", path: "/show/songs/top-of-the-tree" },
+    { key: "song:total-continuity", type: "song", id: "total-continuity", title: "Total Continuity", path: "/show/songs/total-continuity" },
     { key: "song:triphthong-table", type: "song", id: "triphthong-table", title: "Triphthong Table", path: "/show/songs/triphthong-table" },
     { key: "song:turn-the-rope", type: "song", id: "turn-the-rope", title: "Turn the Rope", path: "/show/songs/turn-the-rope" },
     { key: "song:twenty-four-doors", type: "song", id: "twenty-four-doors", title: "Twenty-Four Doors", path: "/show/songs/twenty-four-doors" },

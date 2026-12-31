@@ -31,22 +31,7 @@ notes: "Draft 3 of the 2026-12-25 set. Register: deadpan building errand, buildi
 
 ## Styles
 
-```
-Global Metadata
-bpm is 96. key is E, and scale is minor. Cumbia / Minimal Synth. Slow, dry, danceable, deadpan and slightly cold, with a warm accordion inside it. 4/4, tempo locked, no drift, no key change. Two minutes thirty seconds. Sparse, close, analog mix with a round low end. Music only.
-
-Vocal Details
-Use the Lillith and Rubella voices. Lillith: bright, close, quick, conspiratorial, light. Rubella: low, dry, slightly raspy, flat, unhurried. They trade short lines like a quick conversation, one at a time, never in harmony. Lillith sings every "put it back", quick and cheerful. Rubella sings the answers. No vibrato, no belting, no ad-libs. No male voice, no choir, no backing singers. The breakdown is Rubella alone, spoken. The outro is Lillith alone, spoken.
-
-Arrangement
-Intro, 4 bars: slow guacharaca shuffle and a dry drum machine, then one mono synth line in E minor.
-Verses, 8 bars: round cumbia bass, scraper, tight drum machine, the synth line repeating without change, a short accordion fill after every second vocal line.
-Pre-chorus, 4 bars: bass drops out, synth and scraper only, one rising accordion chord.
-Choruses, 8 bars: bass returns, full cumbia groove, accordion plays the hook melody between the two voices, a second cold synth an octave up.
-Breakdown, 4 bars: only the drum machine and one low synth note, four short spoken lines, one per bar.
-Last chorus, 8 bars: the fullest version, accordion running freely, hand drums added, both synths, still at the same calm speed.
-Outro, 4 bars: scraper and bass alone, two spoken lines, a dead stop with space after it. No fade.
-```
+Styles: Cumbia colliding with cold early-1980s minimal synth, 96 BPM locked, E minor, 4/4, two minutes thirty, no tempo drift, no key change, slow, dry, danceable, deadpan and slightly cold with a warm accordion inside it, sparse, close analog mix with a round low end, a slow guacharaca scrape shuffle, a tight dry drum machine, a round cumbia bass, one mono synth line repeating without change, four-bar intro of scraper and drum machine then the synth line, verses with a short accordion fill after every second vocal line, four-bar pre-choruses with the bass out, synth and scraper only and one rising accordion chord, eight-bar choruses with the bass back, full cumbia groove, accordion playing the hook melody between the two voices and a second cold synth an octave up, a four-bar breakdown of only the drum machine and one low synth note under four short spoken lines, one per bar, a final chorus that is the fullest, accordion running freely, hand drums added, both synths, still at the same calm speed, a four-bar outro of scraper and bass alone under two spoken lines, a dead stop with space after it, no fade, two female voices trading short lines like a quick conversation, one at a time, never in harmony, the Lillith voice bright, close, quick, light and conspiratorial, singing every put it back quick and cheerful, the Rubella voice low, dry, slightly raspy, flat and unhurried, singing the answers, breakdown spoken by Rubella alone, outro spoken by Lillith alone, no vibrato, no belting, no ad-libs, no male voice, no choir, no backing singers, no sound effects
 
 ## Lyrics
 
@@ -160,21 +145,7 @@ I needed the part
 ## MiniMax paste
 
 ```
-Styles:
-Global Metadata
-bpm is 96. key is E, and scale is minor. Cumbia / Minimal Synth. Slow, dry, danceable, deadpan and slightly cold, with a warm accordion inside it. 4/4, tempo locked, no drift, no key change. Two minutes thirty seconds. Sparse, close, analog mix with a round low end. Music only.
-
-Vocal Details
-Use the Lillith and Rubella voices. Lillith: bright, close, quick, conspiratorial, light. Rubella: low, dry, slightly raspy, flat, unhurried. They trade short lines like a quick conversation, one at a time, never in harmony. Lillith sings every "put it back", quick and cheerful. Rubella sings the answers. No vibrato, no belting, no ad-libs. No male voice, no choir, no backing singers. The breakdown is Rubella alone, spoken. The outro is Lillith alone, spoken.
-
-Arrangement
-Intro, 4 bars: slow guacharaca shuffle and a dry drum machine, then one mono synth line in E minor.
-Verses, 8 bars: round cumbia bass, scraper, tight drum machine, the synth line repeating without change, a short accordion fill after every second vocal line.
-Pre-chorus, 4 bars: bass drops out, synth and scraper only, one rising accordion chord.
-Choruses, 8 bars: bass returns, full cumbia groove, accordion plays the hook melody between the two voices, a second cold synth an octave up.
-Breakdown, 4 bars: only the drum machine and one low synth note, four short spoken lines, one per bar.
-Last chorus, 8 bars: the fullest version, accordion running freely, hand drums added, both synths, still at the same calm speed.
-Outro, 4 bars: scraper and bass alone, two spoken lines, a dead stop with space after it. No fade.
+Styles: Cumbia colliding with cold early-1980s minimal synth, 96 BPM locked, E minor, 4/4, two minutes thirty, no tempo drift, no key change, slow, dry, danceable, deadpan and slightly cold with a warm accordion inside it, sparse, close analog mix with a round low end, a slow guacharaca scrape shuffle, a tight dry drum machine, a round cumbia bass, one mono synth line repeating without change, four-bar intro of scraper and drum machine then the synth line, verses with a short accordion fill after every second vocal line, four-bar pre-choruses with the bass out, synth and scraper only and one rising accordion chord, eight-bar choruses with the bass back, full cumbia groove, accordion playing the hook melody between the two voices and a second cold synth an octave up, a four-bar breakdown of only the drum machine and one low synth note under four short spoken lines, one per bar, a final chorus that is the fullest, accordion running freely, hand drums added, both synths, still at the same calm speed, a four-bar outro of scraper and bass alone under two spoken lines, a dead stop with space after it, no fade, two female voices trading short lines like a quick conversation, one at a time, never in harmony, the Lillith voice bright, close, quick, light and conspiratorial, singing every put it back quick and cheerful, the Rubella voice low, dry, slightly raspy, flat and unhurried, singing the answers, breakdown spoken by Rubella alone, outro spoken by Lillith alone, no vibrato, no belting, no ad-libs, no male voice, no choir, no backing singers, no sound effects
 
 Lyrics:
 [Intro]

@@ -50,25 +50,7 @@ Locked to the bar grid: 4/4 at 96 BPM, 1 bar = 2.5 s, 68 bars.
 
 ## Styles
 
-```
-Global Metadata
-bpm is 96. key is B flat, and scale is major. Early 1970s electric folk rock, warm and sincere. 4/4, tempo locked, no drift, no key change. About two minutes fifty seconds. Small dry room, close vocals, a real band. Music only.
-
-Vocal Details
-Use the Lillith and Rubella voices. Two female voices only. The Lillith voice starts alone: bright, clear, close to the mic. The Rubella voice joins later: drier, slightly raspy, a step lower, level and unhurried. No belting, no vibrato show, no ad-libs, no male voice, no choir. Plain and tender, never tearful, never joking.
-
-Arrangement
-Intro, 4 bars: one clean electric guitar, picked, warm tube amp, nothing else.
-First verse, 8 bars: Lillith alone with that guitar. Soft round bass enters halfway.
-First two choruses, 8 bars each: dry drum kit joins, half-time, one snare to a bar on beat three. Lillith sings the lines. On every title line that snare lands half a beat late, and the Rubella voice lands late with it, on the one word turn. The late hit is clear and happens the same way every time.
-Second verse, 8 bars: Rubella alone. Guitar thinner, bass, soft kick, no snare.
-Instrumental, 4 bars: guitar plays two long bent notes. Beat three is left empty.
-Bridge, 8 bars: nearly bare guitar. Lillith sings four lines, Rubella sings four lines. The band stops for the last one.
-Final chorus, 16 bars: full band, with tambourine and a low Hammond organ for the first time. Both voices sing every word together in close harmony, and the snare lands square on beat three with them, every time. Fuller, not faster.
-Outro, 4 bars: the guitar alone again, Rubella sings one last line, one chord rings and stops. No fade.
-
-Avoid synths, strings, gated snare, guitar shredding, rain sounds and door sounds.
-```
+Styles: Early 1970s electric folk rock, warm and sincere, 96 BPM locked, B flat major, 4/4, about two minutes fifty, no tempo drift, no key change, small dry room, close vocals, a real band, one clean picked electric guitar through a warm tube amp, dry half-time drum kit, soft round bass, four-bar intro of guitar alone, first verse Lillith alone with that guitar, bass entering halfway, first two choruses with drums in, one snare to a bar on beat three, but on every title line the snare lands half a beat late and the Rubella voice lands late with it on the one word turn, clear and the same way every time, second verse Rubella alone over thinner guitar, bass and soft kick, no snare, a four-bar instrumental of two long bent guitar notes with beat three left empty, an eight-bar bridge on nearly bare guitar, four lines Lillith then four lines Rubella, the band stopping for the last one, a sixteen-bar final chorus with full band, tambourine and low Hammond organ for the first time, both voices on every word in close harmony, the snare now landing square on beat three with them every time, fuller, not faster, a four-bar outro of guitar alone, one last Rubella line, one chord ringing then stopping, no fade, two female voices only, the Lillith voice bright, clear, close to the mic, the Rubella voice drier, slightly raspy, a step lower, level and unhurried, plain and tender, never tearful, never joking, no belting, no vibrato show, no ad-libs, no male voice, no choir, no synths, no strings, no gated snare, no guitar shredding, no rain sounds, no door sounds
 
 ## Lyrics
 
@@ -192,24 +174,7 @@ Both women are the bible's building looks. The mug, basket and soldering iron in
 ## MiniMax paste
 
 ```
-Styles:
-Global Metadata
-bpm is 96. key is B flat, and scale is major. Early 1970s electric folk rock, warm and sincere. 4/4, tempo locked, no drift, no key change. About two minutes fifty seconds. Small dry room, close vocals, a real band. Music only.
-
-Vocal Details
-Use the Lillith and Rubella voices. Two female voices only. The Lillith voice starts alone: bright, clear, close to the mic. The Rubella voice joins later: drier, slightly raspy, a step lower, level and unhurried. No belting, no vibrato show, no ad-libs, no male voice, no choir. Plain and tender, never tearful, never joking.
-
-Arrangement
-Intro, 4 bars: one clean electric guitar, picked, warm tube amp, nothing else.
-First verse, 8 bars: Lillith alone with that guitar. Soft round bass enters halfway.
-First two choruses, 8 bars each: dry drum kit joins, half-time, one snare to a bar on beat three. Lillith sings the lines. On every title line that snare lands half a beat late, and the Rubella voice lands late with it, on the one word turn. The late hit is clear and happens the same way every time.
-Second verse, 8 bars: Rubella alone. Guitar thinner, bass, soft kick, no snare.
-Instrumental, 4 bars: guitar plays two long bent notes. Beat three is left empty.
-Bridge, 8 bars: nearly bare guitar. Lillith sings four lines, Rubella sings four lines. The band stops for the last one.
-Final chorus, 16 bars: full band, with tambourine and a low Hammond organ for the first time. Both voices sing every word together in close harmony, and the snare lands square on beat three with them, every time. Fuller, not faster.
-Outro, 4 bars: the guitar alone again, Rubella sings one last line, one chord rings and stops. No fade.
-
-Avoid synths, strings, gated snare, guitar shredding, rain sounds and door sounds.
+Styles: Early 1970s electric folk rock, warm and sincere, 96 BPM locked, B flat major, 4/4, about two minutes fifty, no tempo drift, no key change, small dry room, close vocals, a real band, one clean picked electric guitar through a warm tube amp, dry half-time drum kit, soft round bass, four-bar intro of guitar alone, first verse Lillith alone with that guitar, bass entering halfway, first two choruses with drums in, one snare to a bar on beat three, but on every title line the snare lands half a beat late and the Rubella voice lands late with it on the one word turn, clear and the same way every time, second verse Rubella alone over thinner guitar, bass and soft kick, no snare, a four-bar instrumental of two long bent guitar notes with beat three left empty, an eight-bar bridge on nearly bare guitar, four lines Lillith then four lines Rubella, the band stopping for the last one, a sixteen-bar final chorus with full band, tambourine and low Hammond organ for the first time, both voices on every word in close harmony, the snare now landing square on beat three with them every time, fuller, not faster, a four-bar outro of guitar alone, one last Rubella line, one chord ringing then stopping, no fade, two female voices only, the Lillith voice bright, clear, close to the mic, the Rubella voice drier, slightly raspy, a step lower, level and unhurried, plain and tender, never tearful, never joking, no belting, no vibrato show, no ad-libs, no male voice, no choir, no synths, no strings, no gated snare, no guitar shredding, no rain sounds, no door sounds
 
 Lyrics:
 [Intro]

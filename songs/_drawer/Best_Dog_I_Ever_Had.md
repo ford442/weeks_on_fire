@@ -25,7 +25,7 @@ a kazoo fanfare on the drop. No song exists for it: grepped `songs/`, `songs/_dr
 Only the card itself turns up.
 
 **What the song adds:** the reading. Rubella sings the old sincere "best dog I ever had" song,
-and every brag is true because it is a rock. *Never chewed a shoe. Hasn't moved since March.* Then
+and every brag is true because it is a rock. *Never chewed a shoe. Hasn't moved since spring.* Then
 she gives it three commands. Sit: it sits. Stay: it stays. **Fetch** breaks it. The rule of three's
 wrong third is the egg hatching.
 
@@ -118,7 +118,7 @@ no open mouths, no lip-sync, no smiling, no laughing, no flinching, no looking a
 | 0:03.00–0:06.00 | 2 | Same. A spaniel sniffs the rock and leaves. | "Best dog I ever had" |
 | 0:06.00–0:09.00 | 3 | Same. | "Never chewed a shoe" |
 | 0:09.00–0:12.00 | 4 | Rubella tosses a stick (0:11.00). | "Never chased the mailman" |
-| 0:12.00–0:15.00 | 5 | The labrador fetches it and drops it in front of the rock (0:15.00). | "Hasn't moved since March" |
+| 0:12.00–0:15.00 | 5 | The labrador fetches it and drops it in front of the rock (0:15.00). | "Hasn't moved since spring" |
 | 0:15.00–0:18.00 | 6 | A poodle crosses with a frisbee. The rock sits. | "Sit." (beat 1), rest · "Stay." (beat 3), rest. The rock obeys perfectly in each rest. |
 | 0:18.00–0:19.50 | 7, beats 1–2 | **Hairline crack.** Rubella does not look down. | "Fetch." on beat 1. Tick on beat 2, the last one. |
 | 0:19.50–0:21.00 | 7, beats 3–4 | The cracked rock. | **Written silence, 1.5s.** Park only. |
@@ -128,20 +128,16 @@ no open mouths, no lip-sync, no smiling, no laughing, no flinching, no looking a
 
 ## Callbacks spent
 
-1. **March** (bank: *Ninety-eight / ninety-six / 1962 / 2011 / March*: "since March" is the
-   series' default month for when a thing quietly went wrong). Sung as the wrong third of the
-   verse: "Hasn't moved since March." Here it is also literally true, and it is the line where
-   the brag gives the rock away.
-2. **Nothing happening, extremely well** (bank: *the written silences*): the 1.5s before the drop
+1. **Nothing happening, extremely well** (bank: *the written silences*): the 1.5s before the drop
    is labelled, timed and **unscored**, and nothing fills it. The rock doing nothing for twenty
    seconds is that silence's portable form. Lock respected: no jay, no performer filling it.
-3. **World's Okayest Tenant mug** (bank: *World's Okayest Tenant mug / contraband detergent / the
+2. **World's Okayest Tenant mug** (bank: *World's Okayest Tenant mug / contraband detergent / the
    full extinguisher*): three-quarters full in her hand all the way through, never sipped. Here the
    mug is a prop that rides along, not the scene's clock. The lettering stays out of focus, so
    nobody has to read it. The extinguisher is **not** here (nothing is being repaired), per the
    bank rule.
-4. **The very-end reaction** (funny-rules engine, the card's own): one pat, spent once.
-5. Nod, not re-staged: the card is a silly-drawer id (bank *Since 2026-10-05*: allowed to
+3. **The very-end reaction** (funny-rules engine, the card's own): one pat, spent once.
+4. Nod, not re-staged: the card is a silly-drawer id (bank *Since 2026-10-05*: allowed to
    reference). This song sits on it and changes nothing in its story.
 
 STYLE:
@@ -156,7 +152,7 @@ LYRICS:
 Best dog I ever had
 Never chewed a shoe
 Never chased the mailman
-Hasn't moved since March
+Hasn't moved since spring
 
 [Pre-Chorus]
 Sit
@@ -174,10 +170,11 @@ NOTES:
 - **Title rule:** the title is the sung hook: first line of the song, and the first line after
   the drop, word for word. Before the drop it is a brag about a rock; after it, it is true.
 - **The joke's shape:** the verse is a rule of three with a wrong third ("never chewed a shoe /
-  never chased the mailman / hasn't moved since March"). Then the commands are a second rule of
+  never chased the mailman / hasn't moved since spring"). Then the commands are a second rule of
   three with a wrong third (sit works, stay works, fetch hatches). The button is "Took his time":
   three flat syllables, the egg timer's punchline, said like a review.
-- **No rhyme on "March":** on purpose. The ear wants "shoe / you" and gets a date. Do not fix it.
+- **No rhyme on "spring":** on purpose. The ear wants a rhyme for "shoe" and gets a season. Do
+  not fix it. It is the line where the brag gives the rock away.
 - **Word count:** 28 sung words. Every line fits inside its bar with a breath. "Sit" and "Stay"
   are one beat each, with a beat of rest after each so the rock can obey in the gap.
 - **The tick is the rock.** Woodblock on every beat from 0:00.00 to 0:18.75, then never again.

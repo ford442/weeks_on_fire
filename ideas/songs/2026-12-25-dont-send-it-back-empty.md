@@ -63,25 +63,7 @@ Locked to the bar grid: 4/4 at 120 BPM, 1 bar = 2.0 s, 92 bars.
 
 ## Styles
 
-```
-Global Metadata
-bpm is 120. key is D major. Early 1970s acoustic country-rock with an easy, loping feel. 4/4, tempo locked, no drift, no key change. 92 bars, three minutes four seconds. Small dry room, close microphones, a real band. Neighbourly, plain, warm. Music only.
-
-Vocal Details
-Use the Lillith and Rubella voices. Lillith: bright, clear, close to the mic. Rubella: drier, raspy, a step lower. Lillith sings verse 1 alone. Rubella joins in chorus 1. In choruses Lillith sings the title line, Rubella sings the line after it, and both sing "Leave it on the mat". Rubella sings verse 2 alone. Two voices only. No choir, no male voice, no belting, no ad-libs.
-
-Arrangement
-Harmony rule: the home chord, D major, is never played anywhere in the song. Verses move G, E minor, B minor, A. Every chorus ends on a hold: one plain A major chord, four bars, not moving. The hold never resolves. The next section starts on a different chord.
-In each hold, bass and drums stop. The guitar keeps picking the A chord and a low Hammond keeps the same chord under it. Rubella's last note is C sharp and stays there.
-Intro, 4 bars: strummed acoustic guitar alone, on A.
-Verse 1, 16 bars: guitar and Lillith, soft bass from halfway.
-Chorus 1, 8 bars, then hold, 4 bars: brushed kit, round bass, upright piano enter.
-Verse 2, 16 bars: Rubella, guitar, bass, light brushes.
-Chorus 2, 8 bars, then hold, 4 bars.
-Bridge, 8 bars: guitar and bass only. Lillith two lines, Rubella two lines.
-Final chorus, 16 bars: full band, both voices on every line, no louder.
-Outro, 8 bars: the same hold on A. One last Rubella line, alone. The A chord rings and stops. No D chord, no final cadence, no fade.
-```
+Styles: Early 1970s acoustic country-rock with an easy loping feel, 120 BPM locked, D major with the home chord D never played anywhere, 4/4, 92 bars, three minutes four, no tempo drift, no key change, small dry room, close mics, a real band, neighbourly, plain, warm, strummed acoustic guitar, brushed kit, round bass, upright piano, low Hammond only in the holds, verses moving G, E minor, B minor, A, every chorus ending on a four-bar hold of one plain A major chord that never moves and never resolves, bass and drums stopping in each hold, guitar still picking the A chord over low Hammond, Rubella's last note a C sharp that stays there, the next section starting on a different chord, four-bar intro of guitar alone on A, first verse guitar and Lillith with soft bass from halfway, chorus one brings in brushes, bass and piano, second verse Rubella with guitar, bass and light brushes, eight-bar bridge of guitar and bass only, two lines Lillith then two lines Rubella, sixteen-bar final chorus with full band and both voices on every line, no louder, eight-bar outro on the same A hold with one last Rubella line alone, the A chord ringing then stopping, no D chord, no final cadence, no fade, two female voices only, the Lillith voice bright, clear, close to the mic, singing the title line in choruses, the Rubella voice drier, raspy, a step lower, singing the line after it, both on leave it on the mat, no choir, no male voice, no belting, no ad-libs
 
 ## Lyrics
 
@@ -196,24 +178,7 @@ Both women are the bible's building looks. The basket, speaker wire and solderin
 ## MiniMax paste
 
 ```
-Styles:
-Global Metadata
-bpm is 120. key is D major. Early 1970s acoustic country-rock with an easy, loping feel. 4/4, tempo locked, no drift, no key change. 92 bars, three minutes four seconds. Small dry room, close microphones, a real band. Neighbourly, plain, warm. Music only.
-
-Vocal Details
-Use the Lillith and Rubella voices. Lillith: bright, clear, close to the mic. Rubella: drier, raspy, a step lower. Lillith sings verse 1 alone. Rubella joins in chorus 1. In choruses Lillith sings the title line, Rubella sings the line after it, and both sing "Leave it on the mat". Rubella sings verse 2 alone. Two voices only. No choir, no male voice, no belting, no ad-libs.
-
-Arrangement
-Harmony rule: the home chord, D major, is never played anywhere in the song. Verses move G, E minor, B minor, A. Every chorus ends on a hold: one plain A major chord, four bars, not moving. The hold never resolves. The next section starts on a different chord.
-In each hold, bass and drums stop. The guitar keeps picking the A chord and a low Hammond keeps the same chord under it. Rubella's last note is C sharp and stays there.
-Intro, 4 bars: strummed acoustic guitar alone, on A.
-Verse 1, 16 bars: guitar and Lillith, soft bass from halfway.
-Chorus 1, 8 bars, then hold, 4 bars: brushed kit, round bass, upright piano enter.
-Verse 2, 16 bars: Rubella, guitar, bass, light brushes.
-Chorus 2, 8 bars, then hold, 4 bars.
-Bridge, 8 bars: guitar and bass only. Lillith two lines, Rubella two lines.
-Final chorus, 16 bars: full band, both voices on every line, no louder.
-Outro, 8 bars: the same hold on A. One last Rubella line, alone. The A chord rings and stops. No D chord, no final cadence, no fade.
+Styles: Early 1970s acoustic country-rock with an easy loping feel, 120 BPM locked, D major with the home chord D never played anywhere, 4/4, 92 bars, three minutes four, no tempo drift, no key change, small dry room, close mics, a real band, neighbourly, plain, warm, strummed acoustic guitar, brushed kit, round bass, upright piano, low Hammond only in the holds, verses moving G, E minor, B minor, A, every chorus ending on a four-bar hold of one plain A major chord that never moves and never resolves, bass and drums stopping in each hold, guitar still picking the A chord over low Hammond, Rubella's last note a C sharp that stays there, the next section starting on a different chord, four-bar intro of guitar alone on A, first verse guitar and Lillith with soft bass from halfway, chorus one brings in brushes, bass and piano, second verse Rubella with guitar, bass and light brushes, eight-bar bridge of guitar and bass only, two lines Lillith then two lines Rubella, sixteen-bar final chorus with full band and both voices on every line, no louder, eight-bar outro on the same A hold with one last Rubella line alone, the A chord ringing then stopping, no D chord, no final cadence, no fade, two female voices only, the Lillith voice bright, clear, close to the mic, singing the title line in choruses, the Rubella voice drier, raspy, a step lower, singing the line after it, both on leave it on the mat, no choir, no male voice, no belting, no ad-libs
 
 Lyrics:
 [Intro]

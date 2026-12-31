@@ -55,7 +55,7 @@ Cut twice
 Cut corners
 The quick way round
 Cut corners
-Snip snip, it's round
+Snip snip, the town
 
 [Verse 2]
 I cut the corner off the street
@@ -79,7 +79,7 @@ Cut twice
 Cut corners
 The quick way round
 Cut corners
-Snip snip, it's round
+Snip snip, the town
 
 [Breakdown]
 The world doesn't have corners
@@ -90,7 +90,7 @@ The world doesn't have corners
 Cut corners
 The quick way round
 Cut corners
-Snip snip, it's round
+Snip snip, the town
 
 [Outro]
 ```
@@ -155,8 +155,8 @@ Rhythm: bar 31 beat 1 (0:55.4), 2 bars · 1/8 x2, 1/4, 1/2 | 1 rest
 Notes: G3 1/4 "Cut", Bb3 1/4 "cor", G3 1/2 "ners", R 1
 Rhythm: bar 33 beat 1 (0:59.1), 2 bars · 1/4 x2, 1/2 | 1 rest
 
-**[Chorus] Snip snip, it's round**
-Notes: D4 1/8 "Snip", D4 1/8 "snip", C4 1/4 "it's", G3 1/2 "round", R 1
+**[Chorus] Snip snip, the town**
+Notes: D4 1/8 "Snip", D4 1/8 "snip", C4 1/4 "the", G3 1/2 "town", R 1
 Rhythm: bar 35 beat 1 (1:02.8), 2 bars · 1/8 x2, 1/4, 1/2 | 1 rest
 
 **[Verse 2] I cut the corner off the street**
@@ -227,8 +227,8 @@ Rhythm: bar 67 beat 1 (2:01.8), 2 bars · 1/8 x2, 1/4, 1/2 | 1 rest
 Notes: G3 1/4 "Cut", Bb3 1/4 "cor", G3 1/2 "ners", R 1
 Rhythm: bar 69 beat 1 (2:05.5), 2 bars · 1/4 x2, 1/2 | 1 rest
 
-**[Chorus] Snip snip, it's round**
-Notes: D4 1/8 "Snip", D4 1/8 "snip", C4 1/4 "it's", G3 1/2 "round", R 1
+**[Chorus] Snip snip, the town**
+Notes: D4 1/8 "Snip", D4 1/8 "snip", C4 1/4 "the", G3 1/2 "town", R 1
 Rhythm: bar 71 beat 1 (2:09.2), 2 bars · 1/8 x2, 1/4, 1/2 | 1 rest
 
 **[Breakdown] The world doesn't have corners**
@@ -248,8 +248,8 @@ Rhythm: bar 87 beat 1 (2:38.8), 2 bars · 1/8 x2, 1/4, 1/2 | 1 rest
 Notes: G3 1/4 "Cut", Bb3 1/4 "cor", G3 1/2 "ners", R 1
 Rhythm: bar 89 beat 1 (2:42.5), 2 bars · 1/4 x2, 1/2 | 1 rest
 
-**[Final Chorus] Snip snip, it's round**
-Notes: D4 1/8 "Snip", D4 1/8 "snip", C4 1/4 "it's", G3 1/2 "round", R 1
+**[Final Chorus] Snip snip, the town**
+Notes: D4 1/8 "Snip", D4 1/8 "snip", C4 1/4 "the", G3 1/2 "town", R 1
 Rhythm: bar 91 beat 1 (2:46.2), 2 bars · 1/8 x2, 1/4, 1/2 | 1 rest
 
 ### Instrumental hooks and motifs
@@ -284,7 +284,7 @@ Solo grid (bars 77-84):
 
 ## 7. Notes
 
-**Why it should work.** "Cut corners" means doing a job the lazy way; the song makes it a job done with total, loving thoroughness. The engine is a list that grows: toast, table, pillow, house; street, shop, pitch, ring, map; the world. Each verse goes bigger and the last stanza goes the furthest, to the one object that never had corners. Kids get the laugh on mute: the corner shop rolling downhill like a wheel, boxers sitting on the floor, a round football pitch. The chorus is four tiny lines with the title as a definition ("Cut corners / The quick way round"), and "Snip snip, it's round" is pure sing-back. Lillith's "Measure once, cut twice" is the old saying backwards, which is exactly how she works. Her conspiracy theory at the end ("someone got there first, I'm sure") is in character, and Rubella's flat correction is the deadpan.
+**Why it should work.** "Cut corners" means doing a job the lazy way; the song makes it a job done with total, loving thoroughness. The engine is a list that grows: toast, table, pillow, house; street, shop, pitch, ring, map; the world. Each verse goes bigger and the last stanza goes the furthest, to the one object that never had corners. Kids get the laugh on mute: the corner shop rolling downhill like a wheel, boxers sitting on the floor, a round football pitch. The chorus is four tiny lines with the title as a definition ("Cut corners / The quick way round"), and "Snip snip, the town" is pure sing-back, and it rhymes "round" with "town". Lillith's "Measure once, cut twice" is the old saying backwards, which is exactly how she works. Her conspiracy theory at the end ("someone got there first, I'm sure") is in character, and Rubella's flat correction is the deadpan.
 
 **AI-signature vocal idea (none, on purpose).** This set's control song. *Low-Key* sends a voice below hearing and *Voice Crack* glitches one on schedule; this one keeps two plain human voices, because the joke is in the words and the picture, and the breakbeat already has all the chop it needs. Big beat traditionally leans on vocal samples and effects; leaving the voices completely dry is the sincere choice here. If MiniMax adds an MC, doubling or effects, regenerate.
 
@@ -348,7 +348,7 @@ Cut twice
 Cut corners
 The quick way round
 Cut corners
-Snip snip, it's round
+Snip snip, the town
 
 [Verse 2]
 I cut the corner off the street
@@ -372,7 +372,7 @@ Cut twice
 Cut corners
 The quick way round
 Cut corners
-Snip snip, it's round
+Snip snip, the town
 
 [Breakdown]
 The world doesn't have corners
@@ -383,7 +383,7 @@ The world doesn't have corners
 Cut corners
 The quick way round
 Cut corners
-Snip snip, it's round
+Snip snip, the town
 
 [Outro]
 ```

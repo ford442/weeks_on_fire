@@ -22,6 +22,41 @@
     "sightCount": 0
   },
   {
+    "id": "anything-but-a-flamingo",
+    "kind": "musical",
+    "title": "Anything but a Flamingo",
+    "added": "2027-01-01",
+    "status": "ready-to-generate",
+    "runtime": "2:37.5",
+    "episode": "Musical Cutaway / Building cast",
+    "songId": "anything-but-a-flamingo",
+    "songTitle": "Anything but a Flamingo",
+    "summary": "Lillith tells Rubella to shut her eyes and think of anything she likes, just not a flamingo. The beach has one on it. So do the bus, the soup and the moon. Then they start turning up in the kitchen, and they only move when nobody is talking. In the end Rubella thinks very hard about a potato, and it works, until she says so.",
+    "visualArc": "Kitchen in 6-C, eyes shut → one flamingo per thought → one creeps in during the gaps between the lines → the kick lands and the cupboards empty → just a horse → packed wall to wall → a commute across the moon, then bad disguises → one potato, bigger and bigger → it stands up and the wall falls → \"You can open your eyes.\" \"No.\"",
+    "tags": [
+      "musical",
+      "building",
+      "rubella",
+      "lillith",
+      "hardgroove",
+      "flamingo",
+      "potato",
+      "conundrum",
+      "kid-silly",
+      "wrong-scale",
+      "things-that-keep-happening",
+      "stills-to-video",
+      "generate-first",
+      "farm-22"
+    ],
+    "characterIds": [
+      "rubella",
+      "lillith"
+    ],
+    "segmentCount": 21,
+    "sightCount": 0
+  },
+  {
     "id": "big-city",
     "kind": "musical",
     "title": "Big City",

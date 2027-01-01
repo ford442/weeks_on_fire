@@ -1,0 +1,725 @@
+{
+  "id": "anything-but-a-flamingo",
+  "kind": "musical",
+  "title": "Anything but a Flamingo",
+  "added": "2027-01-01",
+  "status": "ready-to-generate",
+  "runtime": "2:37.5",
+  "episode": "Musical Cutaway / Building cast",
+  "songId": "anything-but-a-flamingo",
+  "songTitle": "Anything but a Flamingo",
+  "summary": "Lillith tells Rubella to shut her eyes and think of anything she likes, just not a flamingo. The beach has one on it. So do the bus, the soup and the moon. Then they start turning up in the kitchen, and they only move when nobody is talking. In the end Rubella thinks very hard about a potato, and it works, until she says so.",
+  "visualArc": "Kitchen in 6-C, eyes shut → one flamingo per thought → one creeps in during the gaps between the lines → the kick lands and the cupboards empty → just a horse → packed wall to wall → a commute across the moon, then bad disguises → one potato, bigger and bigger → it stands up and the wall falls → \"You can open your eyes.\" \"No.\"",
+  "tags": [
+    "musical",
+    "building",
+    "rubella",
+    "lillith",
+    "hardgroove",
+    "flamingo",
+    "potato",
+    "conundrum",
+    "kid-silly",
+    "wrong-scale",
+    "things-that-keep-happening",
+    "stills-to-video",
+    "generate-first",
+    "farm-22"
+  ],
+  "characterIds": [
+    "rubella",
+    "lillith"
+  ],
+  "segmentCount": 21,
+  "sightCount": 0,
+  "segments": [
+    {
+      "id": "anything-but-a-close-your",
+      "label": "A — Close Your Eyes",
+      "start": "0:00.00",
+      "end": "0:11.27",
+      "durationSec": 11.27,
+      "onScreen": "Two women at a kitchen table at night. Lillith tells Rubella to close her eyes, and she does. She does not open them again.",
+      "lyrics": "LILLITH: Close your eyes (0:00.43–0:02.80)\nRUBELLA: Closed (0:03.13)\nLILLITH: Think of anything you like (0:04.50)\nRUBELLA: Fine (0:06.65)\nLILLITH: Anything but a flamingo (0:08.53–0:11.40)",
+      "musicCue": "0:00.00–0:11.27 kick out. Soft pad and two voices.\nThe last word runs 0.13 s over the cut into B.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain wooden table across the centre. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug three-quarters full in one hand, printing turned away, eyes open with lids slightly low, lips together, expression of patient resignation, upright at the right end of the table, turned toward Lillith, mug resting on the table. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, turned toward Rubella, elbows on the table, chin on her folded hands. The job of this frame: an ordinary quiet kitchen, two women, one mug, the rest of the floor empty. Room: lino floor, back wall left to right: old white fridge, wooden cupboards, sink under a dark window, open doorway to an unlit hall at frame right behind Rubella. One empty wooden chair at the back of the table, one warm lamp over it. Light: only the warm lamp, soft dark corners. Lens: chest height, 35mm, deep focus, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "15 seconds, locked camera, silent, photoreal. Second 0.4 to 2.8: Lillith leans in a little over her folded hands and says three slow words. Second 2.8: Rubella shuts her eyes, one unhurried blink that stays down. Second 3.1: Rubella says \"Closed\", barely moving her lips. Second 4.5 to 6.1: Lillith says five easy words. Second 6.7: Rubella says \"Fine\". Second 8.5 to 11.4: Lillith says one last bright sentence, then closes her mouth and keeps the half-smile. Seconds 11.5 to 15: nobody speaks and nobody moves. Rubella's mug stays on the table in her hand, and from second 2.8 her eyes stay shut. The table, chair, lamp, fridge, cupboards, sink and doorway stay exactly where they are. No camera move.",
+      "promptVariations": [
+        "Rubella opens her eyes again to answer → `her lids stay down when she speaks, only her lips move`",
+        "Both mouths move at once → `one speaks at a time, the other's lips stay together`",
+        "Lillith puts the safety glasses on → `safety glasses stay pushed up in her hair, both hands under her chin`",
+        "The mug lettering turns to scribble → `plain side of the mug to camera, printing turned toward Rubella`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 15
+        }
+      }
+    },
+    {
+      "id": "anything-but-b-the-mug",
+      "label": "B — The Mug",
+      "start": "0:11.27",
+      "end": "0:16.69",
+      "durationSec": 5.420000000000002,
+      "onScreen": "Close on the mug. The kick arrives as one neat ring on the coffee, then another. Rubella's shut eyes are soft behind it.",
+      "lyrics": "[no voices]",
+      "musicCue": "0:11.27 kick in, one hit every 0.45 s.\nOne ring on the coffee for each hit.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 close shot, a World's Okayest Tenant mug standing on a plain wooden kitchen table at night, just right of centre, printing turned away from camera, three-quarters full of black coffee, the surface flat and dark with one small warm reflection of the lamp in it. A woman's hand rests round it at the right, black lace cuff under a plain dark work coat sleeve. Behind the mug, soft and out of focus, Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress and the same plain dark work coat, eyes shut, lips together, face calm and level, filling the upper right of frame. The job of this frame: a full mug and a still face. Room, all soft: wooden cupboards at left, a sink under a dark window at centre, an open doorway to an unlit hall at right behind her, no one else. Light: one warm lamp above, out of frame, soft dark corners. Lens: locked camera just above the rim of the mug, looking slightly down into it, 85mm, shallow focus on the coffee, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. About twice a second, perfectly even, one thin neat ring starts in the middle of the coffee, spreads to the edge of the mug and is gone before the next one. The first ring starts on frame one. The mug does not move. The hand does not move. Nothing spills. The coffee stays at three-quarters. Behind it, out of focus, Rubella breathes slowly, eyes shut, lips together, for the whole clip. Focus stays on the coffee. No steam, no drops, no camera move.",
+      "promptVariations": [
+        "The coffee sloshes or splashes → `flat surface, thin rings only, like a pin dropped in the middle`",
+        "Drips fall in from above → `nothing touches the coffee, each ring starts by itself`",
+        "Focus racks to her face → `focus locked on the coffee, her face soft for the whole clip`",
+        "The mug is too empty to show the surface → `coffee two fingers below the rim, whole surface visible`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-c-the-beach",
+      "label": "C — The Beach",
+      "start": "0:16.69",
+      "end": "0:20.27",
+      "durationSec": 3.5799999999999983,
+      "onScreen": "A perfect empty beach. One flamingo walks in from the edge and stops.",
+      "lyrics": "LILLITH: Think of a beach (0:17.48, voice-over)\nRUBELLA: Flamingo (0:18.86, voice-over)",
+      "musicCue": "Kick in. The answer lands 2.17 s into the cut.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 wide shot, a perfect empty beach. Smooth pale sand fills the lower half of the frame, clean and unmarked, darker and firm where it meets the water. One small clear wave is folding over at the left. Beyond it a flat blue-green sea and a dead level horizon a third of the way down. Clear sky with two small white clouds. The job of this frame: the beach on the postcard, nothing on it, open sand from edge to edge. Light: soft clear morning sun from behind the camera at left, short gentle shadows, warm sand, cool water. Lens and grade: locked camera at chest height, level, 35mm, deep focus, natural colour, no animals, no birds, no boats, no umbrellas, no footprints, no people, no text, no logos, no cartoon, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 2.1: the empty beach. One small wave folds over and slides back. Nothing else. Second 2.1: one real adult flamingo walks in from the right edge of frame, side-on, facing left, one slow even step about every half second, four steps, and stops in the right third of the frame. It lifts one leg and stands. It looks along the water toward frame left, never at the lens. Bill shut, wings folded. Seconds 4 to 6: it stands still. The wave folds over again. No other birds, no camera move.",
+      "promptVariations": [
+        "More than one bird arrives → `exactly one flamingo on the whole beach, empty sand behind it`",
+        "It flies in → `walks in from the right edge on foot, wings folded flat`",
+        "It is already there on frame one → `seconds 0 to 2 the sand is empty from edge to edge`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-d-the-bus",
+      "label": "D — The Bus",
+      "start": "0:20.27",
+      "end": "0:23.85",
+      "durationSec": 3.580000000000002,
+      "onScreen": "An empty night bus. A streetlight sweeps through, then dark. The next streetlight sweeps through and a flamingo is sitting in one of the seats with a ticket.",
+      "lyrics": "LILLITH: Think of a bus (0:21.04, voice-over)\nRUBELLA: Flamingo (0:22.38, voice-over)",
+      "musicCue": "Kick in. The answer lands 2.11 s into the cut, with the second streetlight.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 medium wide shot inside an old city bus at night, seen side-on from across the aisle. Four double seats in worn dark green vinyl stand in a row in profile, all facing frame left, every one of them empty. Behind them a long line of black windows with faint rain on the glass. A steel pole at each end of the row, one row of hanging straps above, a clean ribbed floor below. The job of this frame: the last bus home with nobody on it. Light: dim cream ceiling light, and one warm bar of streetlight lying across the seats at the right, just starting to slide left. Lens and grade: locked camera at seat height, straight on to the seats, 35mm, deep focus, natural colour, soft grain in the dark, no driver in view, no bags, no animals, no people, no text, no logos, no cartoon, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 1.3: one warm bar of streetlight slides from right to left across four empty seats. Seconds 1.3 to 2.1: it passes, and the seats go almost black. Second 2.1: the next bar of streetlight slides in from the right, and one real adult flamingo is sitting upright in the second seat from the right, a small blank paper ticket in its bill. It was not seen arriving. Seconds 2.1 to 6: it sits still and looks toward frame left, never at the lens, and sways very slightly with the bus. The other seats stay empty. The hanging straps swing together. No people, no camera move.",
+      "promptVariations": [
+        "The bird fades in like a ghost → `solid and fully lit the moment the light reaches it`",
+        "It stands on the seat → `sitting, body resting on the seat cushion, back against the seat back`",
+        "The ticket grows printing → `small plain blank paper ticket, no marks on it`",
+        "Other passengers appear → `three empty double seats, one flamingo, nobody else on the bus`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-e-the-soup",
+      "label": "E — The Soup",
+      "start": "0:23.85",
+      "end": "0:27.43",
+      "durationSec": 3.5799999999999983,
+      "onScreen": "A bowl of tomato soup. A pink head and neck comes up out of it like a periscope and looks left.",
+      "lyrics": "LILLITH: Think of some soup (0:24.63, voice-over)\nRUBELLA: Flamingo (0:25.98, voice-over)",
+      "musicCue": "Kick in. The answer lands 2.13 s into the cut.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 close shot, a plain white china bowl of smooth tomato soup standing on a dark wooden table, seen from a high three-quarter angle so the whole round red surface shows. The soup is thick, even and glossy, filled to a finger below the rim, with nothing floating in it. One plain steel spoon lies on the table to the right of the bowl. Thin steam rises from the middle. The job of this frame: a good bowl of soup, sitting still. The bowl is at the centre of the frame with clear dark space above it. Light: one soft warm light from upper left, a long clean highlight on the soup, the table falling away to black. Lens and grade: locked camera, 50mm, deep enough focus to hold the whole bowl, natural colour, no bread, no garnish, no hands, no animals, no people, no text, no logos, no cartoon, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 1.8: the soup sits still and steams. Second 1.8: the middle of the soup bulges up slightly. Second 2.1: one real flamingo head comes up through it, pink, clean and dry, and the neck follows straight up, smooth and steady like a periscope, until a forearm's length is showing. By second 3 it has stopped rising. Then the head turns once, slowly, to frame left, and stays there. It never looks at the lens. Bill shut. The soup closes smooth around the neck with one ring. No splash, no drips. The bowl and the spoon do not move. No camera move.",
+      "promptVariations": [
+        "The bird comes up covered in soup → `clean dry pink feathers, no soup on the head or the neck`",
+        "The whole bird climbs out → `only the head and neck above the soup, the bowl stays full`",
+        "The neck rises curved like a snake → `neck straight up, vertical, like a periscope`",
+        "It looks into the lens → `head in profile, bill pointing to frame left`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-f-nothing",
+      "label": "F — Nothing",
+      "start": "0:27.43",
+      "end": "0:32.45",
+      "durationSec": 5.020000000000003,
+      "onScreen": "Plain white nothing. Two flamingos walk in from each side, stand on one leg, and look just past us.",
+      "lyrics": "LILLITH: Think of nothing (0:28.23, voice-over)\nRUBELLA: Flamingos (0:29.52, voice-over)",
+      "musicCue": "Kick in. The answer lands 2.09 s into the cut.\n0:32.45 kick cuts out, on the cut to G.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 wide shot of plain white nothing. A completely empty, seamless, soft white space that fills the whole frame from edge to edge, with no walls, no corners, no floor line and no horizon. The white is clean and even, very slightly warmer toward the bottom and very slightly cooler toward the top, so it reads as a real lit space and not a blank page. The job of this frame: nothing, done properly. Light: soft, even and shadowless from everywhere at once. Lens and grade: locked camera at chest height, level, 35mm, deep focus, natural colour, fine film grain, no objects, no furniture, no animals, no vignette, no people, no text, no logos, no cartoon, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 2: plain white, completely empty, nothing moves. Second 2: two real adult flamingos walk in from the left edge and two from the right edge at the same time, slow even steps, one about every half second. By second 4 all four have stopped in one evenly spaced row, and each lifts one leg and tucks it up. They turn their heads the same way and look at a point just past the left edge of the lens, never into it. Seconds 4.5 to 6: all four stand perfectly still. Bills shut, wings folded. The white stays empty around them. No camera move.",
+      "promptVariations": [
+        "The white turns into a studio with a floor and corners → `seamless white with no floor line, no wall, no corner, no horizon`",
+        "A fifth bird, or three → `exactly four flamingos, two left of centre, two right of centre`",
+        "They look into the lens → `eyes on a point just past the left edge of the lens, all four the same way`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-g-not-while",
+      "label": "G — Not While You're Talking",
+      "start": "0:32.45",
+      "end": "0:44.43",
+      "durationSec": 11.979999999999997,
+      "onScreen": "The kitchen, empty. Each time the voices stop, one flamingo gets closer: in the doorway, behind her chair, an inch from her ear.",
+      "lyrics": "LILLITH: Anything but a flamingo (0:32.74–0:35.13, voice-over)\nLILLITH: Anything but a flamingo (0:36.32–0:38.71, voice-over)\nLILLITH: Anything (0:39.88–0:40.66, voice-over)\nLILLITH: Anything (0:42.14, voice-over)\nRUBELLA: Flamingo (to 0:44.43, voice-over)",
+      "musicCue": "Kick out, 0:32.45–0:44.43. Voices on their own.\nGap 1: 0:35.13–0:36.32 (1.19 s)\nGap 2: 0:38.71–0:39.88 (1.17 s)\nGap 3: 0:40.66–0:42.14 (1.48 s)",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain wooden table across the centre. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug three-quarters full in one hand, printing turned away, eyes shut, lips together, expression of patient resignation, upright at the right end of the table, turned toward Lillith, mug resting on the table. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, turned toward Rubella, elbows on the table, chin on her folded hands. The job of this frame: an ordinary quiet kitchen, nobody speaking, the floor empty, the doorway empty and dark. Room: lino floor, back wall left to right: old white fridge, wooden cupboards, sink under a dark window, open doorway to an unlit hall at frame right behind Rubella. One empty wooden chair at the back of the table, one warm lamp over it. Light: only the warm lamp, soft dark corners. Lens: chest height, 35mm, deep focus, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "15 seconds, locked camera, silent, photoreal. Seconds 0 to 2.7: two women sit still, nobody speaks, the doorway is empty. Seconds 2.7 to 3.9: one real adult flamingo steps in through the dark doorway at frame right and stops with one foot still in the air. Seconds 3.9 to 6.3: it does not move at all, foot in the air. Seconds 6.3 to 7.4: it takes two more steps and stops right behind Rubella's chair. Seconds 7.4 to 8.2: still. Seconds 8.2 to 9.7: its neck bends down and its head stops an inch from her ear. Seconds 9.7 to 15: still. Lillith can see it and keeps the same closed-lip half-smile, chin on her hands. Rubella's eyes stay shut the whole clip. The table, chair, lamp, fridge, cupboards, sink and doorway stay exactly where they are. No camera move.",
+      "promptVariations": [
+        "It walks straight through without stopping → `three separate moves with a dead stop after each one, like a photograph between them`",
+        "The raised foot goes down in the hold → `one foot stays in the air, not touching the floor, until it moves again`",
+        "It touches her or pecks her hair → `its head stops an inch from her ear and never touches her`",
+        "A second one follows it in → `one flamingo only, the doorway behind it empty and dark`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 15
+        }
+      }
+    },
+    {
+      "id": "anything-but-h-they-live",
+      "label": "H — They Live Here Now",
+      "start": "0:44.43",
+      "end": "0:58.47",
+      "durationSec": 14.04,
+      "onScreen": "The kick lands. The cupboards open, then the fridge, then the sink, and flamingos step out of all of them until the kitchen is full.",
+      "lyrics": "LILLITH: Anything but a flamingo (0:47.98, voice-over)\nLILLITH: Anything (0:51.57, voice-over)\nLILLITH: Anything but a flamingo (0:55.15, voice-over)",
+      "musicCue": "0:44.43 the groove lands. Kick in to 0:58.47, one hit every 0.45 s.\nThey may walk the whole time, one step a beat, voices or no voices.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain wooden table across the centre. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug three-quarters full in one hand, printing turned away, eyes shut, lips together, expression of patient resignation, upright at the right end of the table, turned toward Lillith, mug resting on the table. Right behind her chair stands one real adult flamingo, ordinary pink plumage, long thin pink legs, black-tipped bill shut, calm, neck bent down, its head an inch from her ear at the frame-right side of her face. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, turned toward Rubella, elbows on the table, chin on her folded hands. The job of this frame: one bird, and every door in the room still shut. Room: lino floor, back wall left to right: old white fridge, wooden cupboards, sink under a dark window, open doorway to an unlit hall at frame right behind Rubella. One empty wooden chair at the back of the table, one warm lamp over it. Light: only the warm lamp, soft dark corners. Lens: chest height, 35mm, deep focus, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "15 seconds, locked camera, silent, photoreal. Frame one: a cupboard door swings open. Seconds 0 to 3.6: more cupboard doors open and real flamingos step out one after another, the first sandy to the knees. Seconds 3.6 to 7.2: the fridge door swings open, lit inside, and more step out, one holding a small blank paper ticket. Seconds 7.2 to 10.8: one stands up out of the sink, dripping wet, and steps down to the floor. Second 9: one walks past the left end of the table; Lillith lifts one elbow to let it by and puts it back. Seconds 10.8 to 14: they keep coming until the room is full. All walk slowly, one step every half second, then stop on one leg and look at Rubella. At second 14 the last ones are mid-step. Lips closed on both women. Rubella's eyes stay shut the whole clip. The table, chair, lamp, fridge, cupboards, sink and doorway stay exactly where they are. No camera move.",
+      "promptVariations": [
+        "They pop into place or copy themselves → `each one steps out of a cupboard, the fridge or the sink on its own feet`",
+        "They flap, run or panic → `wings folded flat, slow even steps, one after another`",
+        "Rubella gets hidden by the crowd → `a clear line from camera to both women, birds behind and beside the table only`",
+        "All of them look identical → `one sandy to the knees, one dripping wet, one with a paper ticket, different heights`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 15
+        }
+      }
+    },
+    {
+      "id": "anything-but-i-one-step",
+      "label": "I — One Step",
+      "start": "0:58.47",
+      "end": "1:03.71",
+      "durationSec": 5.240000000000002,
+      "onScreen": "The kick stops and the whole room stops with it, feet in the air. In the gap, every flamingo takes one step closer, all together.",
+      "lyrics": "LILLITH: Anything (0:58.74–0:59.54, voice-over)\nLILLITH: Anything, anything (1:01.00, voice-over)\nRUBELLA: Flamingo (to 1:03.65, voice-over)",
+      "musicCue": "Kick out, 0:58.47–1:03.71.\nGap: 0:59.54–1:00.97 (1.43 s)",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain wooden table across the centre. The room is packed with real adult flamingos, ordinary pink plumage, long thin pink legs, black-tipped bills shut, calm, all looking at Rubella, most on one leg, several mid-step with a foot in the air, one sandy to the knees, one dripping wet, one holding a small blank paper ticket. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug three-quarters full in one hand, printing turned away, eyes shut, lips together, expression of patient resignation, upright at the right end of the table, turned toward Lillith, mug resting on the table. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, turned toward Rubella, elbows on the table, chin on her folded hands. Clear lino round the table. Room: lino floor, back wall left to right: old white fridge, door open, wooden cupboards, doors open, sink under a dark window, open doorway to an unlit hall at frame right behind Rubella. One empty wooden chair at the back of the table, one warm lamp over it. Light: only the warm lamp, soft dark corners. Lens: chest height, 35mm, deep focus, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 1.1: nothing in the room moves. Every flamingo is as still as a photograph, several with one foot in the air. Seconds 1.1 to 2.5: every flamingo in the room takes exactly one step toward Rubella, all at the same moment, and every foot comes down together. Seconds 2.5 to 6: nothing moves again. Bills shut, wings folded, every head pointing at Rubella. Lillith keeps her chin on her hands and the same closed-lip half-smile. Rubella's lips stay together. Rubella's eyes stay shut the whole clip. The table, chair, lamp, fridge, cupboards, sink and doorway stay exactly where they are. No camera move.",
+      "promptVariations": [
+        "They step one at a time → `one single step, every bird at the same instant, like one animal`",
+        "They keep walking → `one step only, then dead still for the rest of the clip`",
+        "The room shuffles and sways in the holds → `a photograph of a room, then one step, then a photograph again`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-j-the-sip",
+      "label": "J — The Sip",
+      "start": "1:03.71",
+      "end": "1:09.12",
+      "durationSec": 5.410000000000004,
+      "onScreen": "Rubella has a sip of coffee with her eyes shut. Every flamingo head follows the mug up, and back down.",
+      "lyrics": "[no voices]",
+      "musicCue": "1:03.71 kick back in, one hit every 0.45 s. No voices.\nMug up on one bar, down on the next.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 medium close shot across a plain wooden kitchen table at night, Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug three-quarters full in one hand, printing turned away, eyes shut, lips together, expression of patient resignation, at the centre of the frame, upright, facing just left of camera, the mug resting on the table in front of her. On both sides of her, close in, the heads and long necks of six real adult flamingos, ordinary pink plumage, black-tipped bills shut, calm, three at left and three at right, at the height of her face, every head pointing down at the mug. The job of this frame: one woman, one mug, six faces looking at it. Room, soft behind them: open wooden cupboards at far left, a sink under a dark window, more pink shapes, an open doorway to an unlit hall at right behind her. Light: only the warm lamp, soft dark corners. Lens: locked camera at chest height, straight on, 65mm, focus on her face and the nearest heads, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 0.9: Rubella sits still, eyes shut, and six flamingo heads look down at the mug on the table. Seconds 0.9 to 2.2: she lifts the mug to her lips, unhurried, and every head rises with it, all at the same speed. Seconds 2.2 to 3.2: she drinks. Every head holds level with the mug. Seconds 3.2 to 4.4: she puts it back on the table, and every head follows it down. It is now half full. Seconds 4.4 to 6: nobody moves; every head still points at the mug. Her eyes stay shut the whole time and her face does not change. No bill touches the mug. No camera move.",
+      "promptVariations": [
+        "The heads look at her face and not the mug → `every bill points at the mug, and moves when the mug moves`",
+        "They follow at different speeds → `all six heads rise and fall together, in step with the mug`",
+        "She opens her eyes to find the mug → `she lifts and lowers it by habit, lids fully down`",
+        "The mug is empty after one sip → `half full when it lands, dark coffee still showing`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-k-the-moon",
+      "label": "K — The Moon",
+      "start": "1:09.12",
+      "end": "1:13.61",
+      "durationSec": 4.489999999999995,
+      "onScreen": "The moon, grey and silent, one crater. One pink head comes up over the rim and stays there.",
+      "lyrics": "LILLITH: Think of the moon (1:09.87, voice-over)\nRUBELLA: Flamingo (1:11.21, voice-over)",
+      "musicCue": "Kick in. The answer lands 2.09 s into the cut.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 wide shot on the surface of the moon. Fine grey dust and a few small grey stones run from the bottom of the frame to one large round crater at centre, seen from outside at a low angle, so its raised rim makes one clean curved line across the middle of the picture and the inside is hidden. Beyond the rim, low smooth grey hills, then a completely black sky. The job of this frame: the quietest place there is, one crater, nothing in it. The sky just above the middle of the rim is empty and black. Light: one hard white sun from low at left, bright grey ground, sharp black shadows, the near side of the rim softly lit. Lens and grade: locked camera at knee height, level, 35mm, deep focus, fine dust detail, neutral grey, no astronaut, no flag, no footprints, no spacecraft, no animals, no people, no text, no logos, no cartoon, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 2: the moon. Nothing moves, not even dust. Second 2: one real flamingo head comes up slowly over the middle of the crater's rim, in profile, facing frame left, until the head and a hand's width of neck are showing. By second 3 it has stopped. Seconds 3 to 6: it stays exactly there, bill shut, looking toward frame left, never at the lens. It does not climb out. No dust falls, nothing else moves. No camera move.",
+      "promptVariations": [
+        "It wears a space helmet → `bare head, ordinary pink feathers, nothing on it`",
+        "The whole bird steps out → `only the head and a hand's width of neck above the rim`",
+        "Earth or a flag appears in the sky → `completely black empty sky, one pink head, grey dust`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-l-just-a",
+      "label": "L — Just a Horse",
+      "start": "1:13.61",
+      "end": "1:21.74",
+      "durationSec": 8.129999999999995,
+      "onScreen": "A brown horse, close. Just a horse. The camera pulls back: two thin pink legs in the stirrups, then the flamingo holding the reins. In total silence it turns and looks at us.",
+      "lyrics": "LILLITH: Think of a horse (1:14.39, voice-over)\nRUBELLA: Horse (1:15.94, voice-over)\nLILLITH: Just a horse (1:16.65, voice-over)\nRUBELLA: Just a horse (1:17.55, voice-over)\nLILLITH: Who's on the horse (1:18.45, voice-over)\nRUBELLA: Flamingo (1:19.46, voice-over)",
+      "musicCue": "Kick in to 1:19.23, then out. The voice ends at 1:19.99.\nGap: 1:19.99–1:21.74 (1.75 s). Total silence. No kick, no pulse, no voice, the only one in the song.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 close side view of a calm brown horse, head and neck filling the frame, facing frame left, dark mane lying flat, a plain brown leather bridle, the reins running back loose along the neck and out of the right edge of frame. Its ear is relaxed, its eye is soft and half interested, its mouth is shut. The job of this frame: a horse, and that is all. Nothing of its back, the saddle or the ground is in the picture. Room: a green field in soft focus behind it, a pale even sky in the top corner. Light: gentle overcast daylight, soft shadow under the jaw, real short hair with a low shine. Lens and grade: camera at the height of the horse's eye, square side-on, 50mm, focus on the eye and cheek, natural colour, no rider in view, no other animals, no people, no text, no logos, no cartoon, Grok Imagine style",
+      "geminiOmniPrompt": "10 seconds, silent, photoreal. Seconds 0 to 3.9: locked camera, close on a calm brown horse's head. It breathes, blinks once, flicks one ear. Second 3.9: the camera begins one smooth, level pull back, square side-on, no turn, no tilt. By second 4.9 two thin pink legs show against the saddle, feet in the stirrups. By second 5.9 the whole horse is in frame and a real adult flamingo sits upright in the saddle, reins under one folded wing, looking straight ahead to frame left. The camera stops. Seconds 5.9 to 6.5: nothing moves. Second 6.5: the flamingo turns only its head, slowly, and looks straight into the lens. Seconds 7.3 to 10: it keeps looking. Bill shut, wings folded. The horse does not turn.",
+      "promptVariations": [
+        "The pink legs show in the close shot → `seconds 0 to 3.9 show only the horse's head and neck`",
+        "A person is riding → `the only rider is a flamingo, no human anywhere in the field`",
+        "It perches on the saddle on two feet → `sitting in the saddle, one leg down each side, each foot in a stirrup`",
+        "The horse looks at the camera too → `the horse faces frame left the whole time, only the flamingo's head turns`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 10
+        }
+      }
+    },
+    {
+      "id": "anything-but-m-forty-seven",
+      "label": "M — Forty-Seven",
+      "start": "1:21.74",
+      "end": "1:33.97",
+      "durationSec": 12.230000000000004,
+      "onScreen": "The kitchen is packed wall to wall and the horse is in the doorway. Lillith passes the sugar between necks. In the gaps the horse comes in, and a flamingo puts its beak in Rubella's mug.",
+      "lyrics": "LILLITH: Anything but a flamingo (1:21.74–1:25.23, voice-over)\nLILLITH: Anything but a flamingo (1:26.08–1:28.92, voice-over)\nLILLITH: Anything (1:29.66–1:30.84, voice-over)\nLILLITH: Anything (1:31.91, voice-over)\nRUBELLA: Flamingo (to 1:33.97, voice-over)",
+      "musicCue": "Kick out, 1:21.74–1:33.97.\nGap 1: 1:25.23–1:26.08 (0.85 s)\nGap 2: 1:28.92–1:29.66 (0.74 s)\nGap 3: 1:30.84–1:31.91 (1.07 s)",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain wooden table across the centre. Packed wall to wall with several dozen real adult flamingos, ordinary pink plumage, long thin pink legs, black-tipped bills shut, calm, each on one leg, all looking at Rubella, the nearest at the back edge of the table just left of her. In the doorway behind her, a calm brown horse, head and shoulders in the room. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug half full in one hand, printing turned away, eyes shut, lips together, expression of patient resignation, upright at the right end of the table, turned toward Lillith, mug resting on the table. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, one arm reaching out between two necks with a small white sugar bowl and spoon. Room: lino floor, back wall left to right: old white fridge, door open, wooden cupboards, doors open, sink under a dark window, open doorway to an unlit hall at frame right behind Rubella. One empty wooden chair at the back of the table, one warm lamp over it. Light: only the warm lamp, soft dark corners. Lens: chest height, 35mm, deep focus, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "15 seconds, locked camera, silent, photoreal. Seconds 0 to 3.4: Lillith passes the sugar bowl across the table between two pink necks; Rubella takes it without looking. Seconds 3.5 to 4.3: the brown horse comes in one pace, its chin now over Rubella's shoulder, and stops. Seconds 4.4 to 7.1: Rubella puts one spoonful in her mug and sets the bowl down; Lillith puts her chin back on her hands. Seconds 7.2 to 7.9: the nearest flamingo lowers its beak into the mug. Seconds 7.9 to 9.1: nothing moves, beak in the mug. Seconds 9.1 to 10.1: it lifts its head, the mug is nearly empty, and every other neck leans in a little. Seconds 10.2 to 15: nothing moves. In every second not named for them, the flamingos and the horse are perfectly still. Lips closed on both women. Rubella's eyes stay shut the whole clip. The table, chair, lamp, fridge, cupboards, sink and doorway stay exactly where they are. No camera move.",
+      "promptVariations": [
+        "The birds duck away from the sugar → `the necks stay exactly where they are, Lillith's arm goes between them`",
+        "The beak goes beside the mug → `the tip of its bill down inside the mug, head bent low over the rim`",
+        "The horse disappears or fills the room → `only the horse's head, neck and shoulders, in the doorway at frame right`",
+        "The crowd thins out → `several dozen flamingos, no lino visible, pink from wall to wall`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 15
+        }
+      }
+    },
+    {
+      "id": "anything-but-n-the-commute",
+      "label": "N — The Commute",
+      "start": "1:33.97",
+      "end": "1:41.18",
+      "durationSec": 7.210000000000008,
+      "onScreen": "The moon, with a sea of tomato soup and a bus stop. The horse is waiting in line with the flamingos. The bus goes past, full of flamingos, and does not stop.",
+      "lyrics": "[no voices]",
+      "musicCue": "1:33.97 kick back in. Groove only, four bars, no voices.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 wide shot, a bus queue on the grey surface of the moon, beside a sea of smooth red tomato soup. In the front of the frame, in one straight evenly spaced line, side-on and facing frame left, wait two real adult flamingos, ordinary pink plumage, long thin pink legs, black-tipped bills shut, calm, each on one leg, then a calm brown horse with a dark mane and an empty saddle, standing square, then three more flamingos, each on one leg. At the left, at the head of the line, one plain bus stop pole with a blank round sign. The job of this frame: a perfectly ordinary queue. Room: flat grey dust, a smooth grey road just behind the queue, then the shore, thick glossy red soup with thin steam and one slow flat ripple, then a completely black sky. Light: one hard white sun from low at left, sharp black shadows, bright pink against black. Lens and grade: locked camera at chest height, level, side-on, 35mm, deep focus, natural colour, no people, no text, no logos, no cartoon, Grok Imagine style",
+      "geminiOmniPrompt": "10 seconds, locked camera, silent, photoreal. Seconds 0 to 1.8: the queue waits. The soup sea makes one slow flat ripple. Second 1.8: a plain cream night bus with a blank sign rolls in from the right edge, on the road just behind the queue, at an even speed, windows lit. In every window one flamingo sits upright, facing forward. Seconds 1.8 to 6.5: it rolls past behind the whole line and does not slow down. As it passes, every head in the queue, the horse's too, turns to follow it, all together. Second 6.5: it leaves at the left edge. Seconds 6.5 to 10: every head stays turned to frame left. Every bird stays on one leg. No head turns to the lens. No camera move.",
+      "promptVariations": [
+        "The bus stops for them → `same even speed from edge to edge, wheels never slow`",
+        "The soup looks like lava or blood → `smooth opaque orange-red tomato soup, thin steam, no glow`",
+        "The horse stands apart from the line → `the horse is third in the queue, same spacing as everyone else`",
+        "People in the bus → `a flamingo sitting upright in every window, no human on board`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 10
+        }
+      }
+    },
+    {
+      "id": "anything-but-o-good-disguises",
+      "label": "O — Good Disguises",
+      "start": "1:41.18",
+      "end": "1:48.93",
+      "durationSec": 7.75,
+      "onScreen": "The kitchen looks empty again. Then the fridge shifts its weight. It has pink legs. So does one corner of the chair, and the lamp is hanging from a neck.",
+      "lyrics": "LILLITH: Think of a potato (1:47.39, on screen)",
+      "musicCue": "Kick in. One reveal a bar: 1:41.18 fridge, 1:42.97 lamp, 1:44.77 chair.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain wooden table across the centre. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug empty in one hand, printing turned away, eyes shut, lips together, expression of patient resignation, upright at the right end of the table, turned toward Lillith, mug resting on the table. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, turned toward Rubella, elbows on the table, chin on her folded hands. The job of this frame: a tidy, empty kitchen at first glance. Room: lino floor, back wall left to right: old white fridge, door shut, standing a foot off the floor on two thin pink flamingo legs; wooden cupboards, doors shut; sink under a dark window; open doorway to an unlit hall at frame right behind Rubella. One warm lamp over the table, its cord a long pink flamingo neck coming down from the ceiling, the shade held in its black-tipped bill. One empty wooden chair at the back of the table between the women, three wooden legs and one thin pink one. Light: only the warm lamp, soft dark corners. Lens: chest height, 35mm, deep focus, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "10 seconds, locked camera, silent, photoreal. Seconds 0 to 1.8: the fridge shifts its weight from one thin pink leg to the other, and settles. Lillith turns her head, looks at the fridge, says nothing. Seconds 1.8 to 3.6: the pink neck holding the lamp bends a little, the lamp dips a hand's width, and it straightens again. Seconds 3.6 to 5.4: the chair's one pink leg lifts its foot off the floor and puts it back. Seconds 5.4 to 6.2: everything is still. Lillith turns back to Rubella. Seconds 6.2 to 7.2: Lillith says \"Think of a potato\", bright and easy, then closes her mouth. Seconds 7.2 to 10: still. Only one thing moves at a time. Rubella does not move, lips together, eyes shut the whole clip. Nothing in the kitchen changes place. No camera move.",
+      "promptVariations": [
+        "The fridge walks off → `it shifts its weight once and stays in the same place against the wall`",
+        "The pink legs look like metal furniture legs → `real flamingo legs, thin, pink, one knobbly joint halfway, webbed feet flat on the lino`",
+        "The lamp grows a whole bird → `only a pink neck and a head holding the lampshade, no body, the neck goes up into the ceiling`",
+        "All three move at once → `one at a time: first the fridge, then the lamp, then the chair`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 10
+        }
+      }
+    },
+    {
+      "id": "anything-but-p-big-potato",
+      "label": "P — Big Potato",
+      "start": "1:48.93",
+      "end": "1:53.74",
+      "durationSec": 4.810000000000002,
+      "onScreen": "On the word \"Potato\" everything pink is gone. There is one potato on the table. Each time they say it, it is bigger.",
+      "lyrics": "RUBELLA: Potato (1:48.93, on screen)\nLILLITH: Big potato (1:50.20, on screen)\nRUBELLA: Big potato (1:51.40, on screen)\nRUBELLA: There (1:52.82, on screen)",
+      "musicCue": "Kick in. Each size lands on its own word: 1:48.93, 1:50.20, 1:51.40.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain wooden table across the centre. In the middle of the table sits one ordinary brown potato, the size of a fist, dusty skin with shallow dimples. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug empty in one hand, printing turned away, eyes shut, lips just parted on one short word, expression of patient resignation, upright at the right end of the table, turned toward Lillith, mug resting on the table. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, turned toward Rubella, elbows on the table, chin on her folded hands. The job of this frame: a completely normal kitchen with a potato in it. The fridge stands flat on the floor, the lamp hangs on a plain black cord, the chair has four wooden legs. Room: lino floor, back wall left to right: old white fridge, wooden cupboards, sink under a dark window, open doorway to an unlit hall at frame right behind Rubella. One empty wooden chair at the back of the table, one warm lamp over it. Light: only the warm lamp, soft dark corners. Lens: chest height, 35mm, deep focus, natural colour, no birds, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 0.4: Rubella finishes saying \"Potato\". One ordinary potato sits on the table. Second 1.3: Lillith says \"Big potato\", and with one heavy jump it is the size of a pumpkin, then with another the size of an armchair. Second 2.5: Rubella says \"Big potato\", and with one last jump it reaches almost to the ceiling and fills the wall behind the table. Each size arrives at once, solid and heavy; the table dips a little and a pinch of dirt falls. Between jumps it is completely still. Second 3.9: Rubella says \"There\". Then her lips close. Neither woman leans back. Her eyes stay shut the whole clip. The lamp hangs in front of the potato. No camera move.",
+      "promptVariations": [
+        "It inflates like a balloon → `it changes size in one frame, solid and heavy, and stands still between sizes`",
+        "It pushes the women out of frame → `the potato grows up and back, both women stay in their seats in plain view`",
+        "It sprouts a face → `plain brown potato skin, dimples and dirt, no face`",
+        "Wrong mouth on the second line → `Lillith speaks first, then Rubella, never together`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-q-i-m",
+      "label": "Q — I'm Not",
+      "start": "1:53.74",
+      "end": "1:59.35",
+      "durationSec": 5.609999999999985,
+      "onScreen": "Close on Rubella with nothing but potato behind her. Three seconds of her very nearly pleased. Then she says so.",
+      "lyrics": "RUBELLA: I'm not thinking about a flamingo (1:56.84, on screen)",
+      "musicCue": "Kick in to 1:58.77. It drops out under her last word.\nThe word itself runs about a quarter of a second over the cut into R.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 medium close shot at night, Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, seated upright at a plain wooden table, just right of centre, facing just left of camera, eyes shut, lips together, the corner of her mouth very slightly up, the very start of a satisfied expression. An empty World's Okayest Tenant mug in one hand on the table at the bottom of frame, printing turned away. Behind her the whole background, edge to edge, is the skin of one gigantic ordinary brown potato, real, dusty, shallow dimples, a little dry dirt. The job of this frame: one woman and one potato, and nothing else in the world. Light: one warm lamp above, out of frame, soft on her face, the potato skin falling into brown shadow at the edges. Lens: locked camera at the height of her face, straight on, 65mm, focus on her, natural colour, no birds, no pink, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 3.1: Rubella sits still with her eyes shut, lips together, and breathes out once through her nose. The corner of her mouth goes up by almost nothing. Second 3.1 to 5.6: she says \"I'm not thinking about a flamingo\", dry and even, moving only her lips. Her eyes stay shut and her head does not move. Second 5.7: her lips close. The potato skin behind her does not move at all, in any second. The hand on the empty mug does not move. No smile with teeth, no nod, no camera move.",
+      "promptVariations": [
+        "She grins → `lips together, only one corner of her mouth up by a millimetre`",
+        "The background turns into a cave or a rock → `dusty brown potato skin, shallow dimples, thin papery flakes, dry dirt`",
+        "Her eyes open on the line → `lids fully down while she speaks, only her lips move`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    },
+    {
+      "id": "anything-but-r-it-s",
+      "label": "R — It's a Potato",
+      "start": "1:59.35",
+      "end": "2:14.10",
+      "durationSec": 14.75,
+      "onScreen": "Two women and one gigantic potato. Each time the voices stop, the potato does something small. The last thing is a pink foot.",
+      "lyrics": "LILLITH: Anything but a flamingo (2:01.70–2:05.00, voice-over)\nLILLITH: Anything but a flamingo (2:06.20–2:08.70, voice-over)\nLILLITH: Anything (2:09.80–2:11.00, voice-over)\nLILLITH: Anything (2:12.00, voice-over)\nRUBELLA: Flamingo (to 2:14.10, voice-over)",
+      "musicCue": "Kick out, 1:59.35–2:14.10.\nGap 1: 1:59.35–2:01.70 (2.35 s). Q's last word rings into the first 0.3 s, so the twitch waits a second.\nGap 2: 2:05.00–2:06.20 (1.20 s)\nGap 3: 2:08.70–2:09.80 (1.10 s)\nGap 4: 2:11.00–2:12.00 (1.00 s)",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain wooden table across the centre. Between the two women one gigantic ordinary brown potato, real dusty skin with shallow dimples, sitting on the back half of the table and reaching almost to the ceiling. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug empty in one hand, printing turned away, eyes shut, lips together, expression of patient resignation just turning into satisfaction, upright at the right end of the table, turned toward Lillith, mug resting on the table. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, turned toward Rubella, elbows on the table, chin on her folded hands, looking up at the potato. The job of this frame: two women in plain view and one potato. Room: lino floor, back wall left to right: old white fridge at far left, then the potato hiding the cupboards, sink, window and the empty chair, then the open doorway to an unlit hall at frame right behind Rubella. One warm lamp hangs just in front of its skin. Light: only the warm lamp, soft dark corners. Lens: chest height, 35mm, deep focus, natural colour, no birds, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "15 seconds, locked camera, silent, photoreal. Seconds 0 to 1: nothing moves. Second 1: the gigantic potato twitches once and a little dirt falls on the table. Seconds 2.3 to 5.7: nothing moves. Seconds 5.7 to 6.8: the potato leans a hand's width to the right, slowly, and the table top bows a little. Seconds 6.8 to 9.4: nothing moves. Seconds 9.4 to 10.4: it rises one inch and settles back. Seconds 10.4 to 11.7: nothing moves. Seconds 11.7 to 12.6: one large pink webbed foot comes out from under its front edge and lies flat on the table. Seconds 12.6 to 15: nothing moves; the foot stays. Lillith's eyes go down to the foot, her half-smile the same. Rubella's face does not change. Both women's lips stay closed. Rubella's eyes stay shut the whole clip. The table, chair, lamp, fridge, cupboards, sink and doorway stay exactly where they are. No camera move.",
+      "promptVariations": [
+        "It rocks the whole time → `one small move, then as still as furniture until the next one`",
+        "A whole leg comes out early → `one foot only, flat on the table, no ankle, no leg`",
+        "The potato cracks open like an egg → `the skin stays whole, nothing breaks, the foot comes out from underneath`",
+        "The foot looks like a hand or a glove → `real flamingo foot, three long front toes joined by pink webbing`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 15
+        }
+      }
+    },
+    {
+      "id": "anything-but-s-it-stands",
+      "label": "S — It Stands Up",
+      "start": "2:14.10",
+      "end": "2:20.86",
+      "durationSec": 6.760000000000019,
+      "onScreen": "The potato puts down two long pink legs, unfolds a neck and stands up past the lamp. The back wall falls away, and there is the beach, the bus, the moon and the horse, pink to the horizon.",
+      "lyrics": "[no voices]",
+      "musicCue": "2:14.10 the final groove lands. Kick in to 2:20.86.\n2:17.70 the wall goes, two bars in.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain wooden table across the centre. Between the two women one gigantic ordinary brown potato, real dusty skin with shallow dimples, sitting on the back half of the table and reaching almost to the ceiling, one large pink webbed flamingo foot sticking out from under its front edge, flat on the table top. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug empty in one hand, printing turned away, eyes shut, lips together, expression of patient resignation, upright at the right end of the table, turned toward Lillith, mug resting on the table. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, turned toward Rubella, elbows on the table, chin on her folded hands, looking at the foot. Room: lino floor, back wall left to right: old white fridge at far left, then the potato hiding the cupboards, sink, window and the empty chair, then the open doorway to an unlit hall at frame right behind Rubella. One warm lamp hangs just in front of its skin. Light: only the warm lamp, soft dark corners. Lens: chest height, 35mm, deep focus, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "10 seconds, locked camera, silent, photoreal. Seconds 0 to 2: two long pink legs drop out from under the potato and plant their webbed feet on the lino behind the table, one each side of the empty chair. Seconds 2 to 4: the legs straighten, the potato lifts off the table, and a long pink neck with a small calm head unfolds from the top of it. Seconds 4 to 5.3: it stands up past the lamp and out of the top of the frame until only the two legs show. The lamp is nudged a little crooked and stays lit. Second 5.3: the whole back wall, fridge, cupboards and all, falls away outward in one flat piece. Behind it, in daylight: a beach, the cream night bus, the huge grey moon, the brown horse, and flamingos standing from the back edge of the table to the horizon. Seconds 7 to 10: everything stands still. Neither woman flinches. Rubella's eyes stay shut, lips together. No camera move.",
+      "promptVariations": [
+        "The potato bursts → `the skin stays whole, the legs and neck unfold from it, no pieces fly`",
+        "The wall falls inward on the women → `the wall tips away from the table, outward, and lands flat outside`",
+        "The women look up, duck or lean back → `both women stay exactly as they are, hands and heads still`",
+        "The view behind is a painted backdrop → `a real beach with real distance, real sea, birds getting smaller to the horizon`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 10
+        }
+      }
+    },
+    {
+      "id": "anything-but-t-open-your",
+      "label": "T — Open Your Eyes",
+      "start": "2:20.86",
+      "end": "2:33.30",
+      "durationSec": 12.439999999999998,
+      "onScreen": "No back wall, flamingos to the horizon, all still. \"You can open your eyes.\" Then nobody says anything for eight seconds and every flamingo leans in to hear the answer.",
+      "lyrics": "LILLITH: You can open your eyes (2:23.20–2:24.70, on screen)",
+      "musicCue": "Kick out at 2:20.86. Soft pulse only.\nGap: 2:24.95–2:33.30 (8.35 s), the longest in the song.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen, a plain wooden table across the centre. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug empty in one hand, printing turned away, eyes shut, lips together, expression of patient resignation, upright at the right end of the table, turned toward Lillith, mug resting on the table. On the left Lillith, a glamorous woman with long dark hair in a modern black lace dress one stop lighter, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, lips closed, at the left end of the table, turned toward Rubella, elbows on the table, chin on her folded hands. The nearest flamingo, real, ordinary pink, bill shut, stands on one leg at the back edge of the table just left of Rubella. Room: lino floor, side walls and ceiling still up, the whole back wall gone. Two enormous pink flamingo legs stand behind the table, one each side of an empty wooden chair, and go up out of the top of frame. Beyond the floor, a pale beach in soft daylight: the plain cream night bus with a blank sign and lit windows parked at left, the grey cratered moon huge and low over a flat sea at centre, the calm brown horse with an empty saddle at right, flamingos packed to the horizon. One warm lamp over the table, a little crooked, lit. Lens: chest height, 35mm, deep focus, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "15 seconds, locked camera, silent, photoreal. Seconds 0 to 2.3: everything is still, all the way to the horizon. Seconds 2.3 to 3.8: Lillith says \"You can open your eyes\", bright and gentle, then closes her mouth. Nothing else moves. Second 4.1: every flamingo there is, near and far, begins to lean in toward Rubella, all at the same very slow speed, necks reaching, feet staying where they are. It takes eight seconds. By second 12.4 the nearest head has stopped a hand's width in front of her face. Seconds 12.4 to 15: still. The two enormous legs behind the table tilt slightly the same way. The horse, the bus and the moon do not move. Rubella does not move, lips together, eyes shut the whole clip. No camera move.",
+      "promptVariations": [
+        "They walk in and crowd the table → `feet stay planted, only the necks and bodies lean`",
+        "They lean and sway back → `one slow lean in one direction, never back`",
+        "Rubella opens her eyes at the line → `her lids stay fully down, she gives no sign of hearing it`",
+        "Only the front row moves → `every flamingo to the horizon leans the same way at the same time, like grass in a wind`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 15
+        }
+      }
+    },
+    {
+      "id": "anything-but-u-no",
+      "label": "U — No",
+      "start": "2:33.30",
+      "end": "2:37.52",
+      "durationSec": 4.219999999999999,
+      "onScreen": "\"No.\" The nearest flamingo watches her, then shuts its own eyes. A very small Rubella appears on the table, on one leg. The flamingo opens one eye.",
+      "lyrics": "RUBELLA: No (2:33.30–2:33.70, on screen)",
+      "musicCue": "2:33.30–2:33.70 one word. Every flamingo is still under it.\n2:33.73 cut the music. Silence to 2:37.52, then a hard cut to black.",
+      "grokImaginePrompt": "Photoreal cinematic 16:9 medium close shot at the right end of a plain wooden kitchen table. On the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug empty in one hand, printing turned away, eyes shut, lips just parted on one short word, expression of patient resignation, upright, in three-quarter profile facing frame left, the mug resting on the table in front of her. On the left, its head a hand's width in front of her face, one real adult flamingo, ordinary pink plumage, black-tipped bill shut, calm, neck reaching in over the table, head in profile facing her, its small pale eye open and looking at her. The job of this frame: one face waiting for the other. Bare table top in front of the mug. Room, soft behind them: no back wall, a pale beach in soft daylight, flamingos standing to the horizon, all leaning this way. Light: one warm lamp above, out of frame, soft daylight behind. Lens: locked camera just above table height, 65mm, focus on both faces and the mug, natural colour, no readable text, no logos, no cartoon, no corset, no century costume, Grok Imagine style",
+      "geminiOmniPrompt": "6 seconds, locked camera, silent, photoreal. Seconds 0 to 0.4: Rubella says \"No\", one short word, eyes shut, then her lips close. Seconds 0.4 to 1.2: the flamingo keeps looking at her. Nothing moves. Seconds 1.2 to 2.2: its eyelid comes down slowly until the eye is fully shut. Second 2.6: a very small Rubella, no taller than the mug, is standing on the table beside it, on one leg, eyes shut, same lace, same coat. She is simply there. Second 3.4: the flamingo's eye opens halfway and looks down at her. Seconds 3.4 to 6: nothing moves. The full-size Rubella's eyes stay shut the whole clip and her face does not change. Everything behind them stays still. No camera move.",
+      "promptVariations": [
+        "The small one looks like a doll or a toy → `a real living woman at a very small size, real hair, real fabric, breathing`",
+        "She grows, drops or fades in → `absent in one frame, standing there in the next`",
+        "The flamingo's shut eye reads as a wink → `eyelid fully down, head level, bill shut, asleep-looking and still`",
+        "The small one stands on two feet → `balanced on one leg, the other foot tucked up against her knee`"
+      ],
+      "generation": {
+        "image": {
+          "model": "grok-imagine-image-2.0",
+          "aspectRatio": "16:9",
+          "resolution": "2k",
+          "quality": "medium",
+          "n": 1,
+          "responseFormat": "url"
+        },
+        "video": {
+          "aspectRatio": "16:9",
+          "resolution": "720p",
+          "durationSec": 6
+        }
+      }
+    }
+  ]
+}

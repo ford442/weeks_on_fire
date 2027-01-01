@@ -19,6 +19,13 @@ export interface WhatsNewEntry {
 /** Newest first. */
 export const whatsNew: WhatsNewEntry[] = [
   {
+    kind: "suggestion",
+    id: "anything-but-a-flamingo",
+    title: "Anything but a Flamingo",
+    blurb: "Lillith tells Rubella to shut her eyes and think of anything she likes, just not a flamingo.",
+    added: "2027-01-01",
+  },
+  {
     kind: "song",
     id: "total-continuity",
     title: "Total Continuity",
@@ -38,13 +45,6 @@ export const whatsNew: WhatsNewEntry[] = [
     title: "One Head Short",
     blurb: "A border collie herds tumbleweeds into a small round corral, perfectly, and leaves the one real sheep outside the rail.",
     added: "2026-12-25",
-  },
-  {
-    kind: "suggestion",
-    id: "leave-the-wedge",
-    title: "Leave the Wedge",
-    blurb: "A small rubber doorstop holds the laundry-corridor door open.",
-    added: "2026-12-24",
   },
   {
     kind: "sequence",

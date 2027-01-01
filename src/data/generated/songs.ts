@@ -84,9 +84,9 @@ export const songs: SongSummary[] = [
     description: "Lillith tells Rubella to shut her eyes and think of anything she likes, just not a flamingo. A beach has a flamingo on it. So does the bus, the soup and the moon. In the end Rubella thinks very hard about a potato, and it works, until she says so.",
     episode: "building",
     slot: "Kitchen table in 6-C · joke anthem (modern electronic)",
-    tags: ["building", "rubella", "lillith", "hardgroove", "techno", "flamingo", "potato", "conundrum", "thinking", "non-wordy", "kid-silly", "joke-anthem", "140bpm"],
+    tags: ["building", "rubella", "lillith", "hardgroove", "techno", "flamingo", "potato", "conundrum", "thinking", "non-wordy", "kid-silly", "joke-anthem", "134bpm"],
     instrumental: false,
-    status: "ready-to-generate",
+    status: "generated",
     sourceFile: "Anything_but_a_Flamingo.md",
   },
   {

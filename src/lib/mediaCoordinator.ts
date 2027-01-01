@@ -46,6 +46,8 @@ export interface MediaCoordinator {
   ): void;
   deactivate(id: string): void;
   getActiveId(): string | undefined;
+  /** Pauses whichever player is active, for a link that starts sound somewhere else. */
+  pauseActive(): void;
   /** Lock-screen play/pause state for the active id; ignored for any other id. */
   setPlaybackState(id: string, state: 'playing' | 'paused'): void;
   /** New track details for the active id (the queue moved on while paused). */
@@ -174,6 +176,9 @@ export function createMediaCoordinator(): MediaCoordinator {
     },
     getActiveId() {
       return activeId;
+    },
+    pauseActive() {
+      activeControls?.pause();
     },
     setPlaybackState(id, state) {
       if (id !== activeId || !hasMediaSession()) return;

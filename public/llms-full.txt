@@ -42,7 +42,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 ## Search and catalog graph
 
 - **Search**: https://ford442.github.io/weeks_on_fire/show/search/?q=<terms> (also the header search, `/` or Ctrl/⌘-K). Indexes titles, tags, summaries and linked character names across every catalog; lyrics and Grok prompts are not indexed.
-- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 366 records and 152 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
+- **Graph**: https://ford442.github.io/weeks_on_fire/catalog-graph.json — 368 records and 155 typed links. Node keys are `<type>:<id>` (types: song, cutaway, scene, still, episode, character, cartoon, sequence). Edge `rel`: `song` (scored by), `character` (has on screen), `episode` (belongs to), `promotion` (cartoon promoted to cutaway), `insert` (cuts in), `related` (sequence goes with cutaway).
 - Links are authored as ids in `content/` (`characterIds`, `episodeId`, `promotedFromCartoonId` / `promotedToCutawayId`, `sequenceInsertIds`, `relatedCutawayIds`) and Timeline `scenes.json` refs; codegen fails on an unknown id.
 
 ## Episode index
@@ -260,6 +260,7 @@ Crawlers that do not execute JavaScript still receive a content-rich HTML shell 
 | through-the-lace | Through the Lace | Rock | Lace Waterfall |
 | tiny-horse | Tiny Horse | Dance & disco | Musical cutaway |
 | top-of-the-tree | Top of the Tree | Dance & disco | Building cast |
+| total-continuity | Total Continuity | Rock | Musical cutaway |
 | triphthong-table | Triphthong Table | Cabaret & chamber | Musical cutaway |
 | turn-the-rope | Turn the Rope | Dance & disco | Building cast |
 | twenty-four-doors | Twenty-Four Doors | Techno & house | Building cast |
@@ -309,6 +310,7 @@ Markdown sources live under https://github.com/ford442/weeks_on_fire/tree/main/s
 ## Cutaways & suggestions
 
 - **911 for the Wrong Shade of Blue** (911-wrong-shade) — Karen reports existential zoning. Operator asks if anyone is bleeding. “Democracy is bleeding, Steven.” Transfer loop until pizza arrives.
+- **Anything but a Flamingo** (anything-but-a-flamingo) — Lillith tells Rubella to shut her eyes and think of anything she likes, just not a flamingo. The beach has one on it. So do the bus, the soup and the moon. Then they start turning up in the kitchen, and they only move when nobody is talking. In the end Rubella thinks very hard about a potato, and it works, until she says so.
 - **Big City** (big-city) — Lace Waterfall, Rubella and Lillith's band, travel to a gig in Glamora with gigantic 1980s metal hair already done: airport security, plane, bus terminal, bus roof hatch, taxi sunroof, freight elevator. Nothing fits. They're late; the house guitarist (Kenji, not in the band) covers the solo until the hair comes through the curtain and they walk on to play the rest of Big City. On the final chorus their hair rises through the club skylight and joins the hair-tower skyline. Kenji speaks the tag twice from the wings. Product off-screen. Not the Ultra Screech ad. Alternate arc kept: The Appointment Day.
 - **Cat POV** (cat-pov) — No dialog. The Episode 3 black cat walks Halloween, watches the laser lawn, clocks the Pizza Guy from ankle height, and is still on the driveway when the purple light becomes décor.
 - **Choose Your Basalt** (choose-your-basalt) — Dead-pan educational cabaret duet: Lillith and Rubella classify lava types in their gothic living room, then the floor opens onto magma. Ends with “That’s nature for us” / “Science.” before a Twilight Time trance smash-cut.
@@ -474,6 +476,7 @@ The card. Just the card. Something is behind the card.
 
 ### Unscheduled
 
+- **Anything but a Flamingo** (anything-but-a-flamingo) — https://ford442.github.io/weeks_on_fire/show/suggestions/anything-but-a-flamingo/
 - **Big City** (big-city) — https://ford442.github.io/weeks_on_fire/show/suggestions/big-city/
 - **Cat POV** (cat-pov) — https://ford442.github.io/weeks_on_fire/show/suggestions/cat-pov/
 - **Gallery Fog / Caffeinated Melon** (gallery-fog) — https://ford442.github.io/weeks_on_fire/show/suggestions/gallery-fog/

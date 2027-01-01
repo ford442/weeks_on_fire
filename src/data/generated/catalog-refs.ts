@@ -163,6 +163,7 @@ export const songRefs: CatalogRef[] = [
   { id: "through-the-lace", title: "Through the Lace" },
   { id: "tiny-horse", title: "Tiny Horse" },
   { id: "top-of-the-tree", title: "Top of the Tree" },
+  { id: "total-continuity", title: "Total Continuity" },
   { id: "triphthong-table", title: "Triphthong Table" },
   { id: "turn-the-rope", title: "Turn the Rope" },
   { id: "twenty-four-doors", title: "Twenty-Four Doors" },
@@ -186,6 +187,7 @@ export const songRefs: CatalogRef[] = [
 
 export const cutawayRefs: CatalogRef[] = [
   { id: "911-wrong-shade", title: "911 for the Wrong Shade of Blue" },
+  { id: "anything-but-a-flamingo", title: "Anything but a Flamingo" },
   { id: "big-city", title: "Big City" },
   { id: "cat-pov", title: "Cat POV" },
   { id: "choose-your-basalt", title: "Choose Your Basalt" },

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "tracks": [
+    {
+      "id": "daisy-bell",
+      "title": "Daisy Bell",
+      "url": "Daisy_Bell.mp3"
+    },
+    {
+      "id": "everythings-made-for-love",
+      "title": "Everything's Made for Love",
+      "url": "Everything_s_Made_for_Love.mp3"
+    },
+    {
+      "id": "everythings-made-for-love-a-cappella",
+      "title": "Everything's Made for Love (A Cappella)",
+      "url": "Everything_s_Made_for_Love_a_capella.mp3"
+    },
+    {
+      "id": "everythings-made-for-love-synth",
+      "title": "Everything's Made for Love (Synth)",
+      "url": "Everything_s_Made_for_Love_synth.mp3"
+    },
+    {
+      "id": "halloween-snake-battle",
+      "title": "Halloween Snake Battle",
+      "url": "Halloween_Snake_Battle_001.mp3"
+    },
+    {
+      "id": "im-the-rainbow-fog",
+      "title": "I'm the Rainbow Fog",
+      "url": "I_m_the_Rainbow_Fog.mp3"
+    },
+    {
+      "id": "les-ondes-courtes",
+      "title": "Les Ondes Courtes",
+      "url": "Les_Ondes_Courtes.mp3"
+    },
+    {
+      "id": "monster-mash-finale",
+      "title": "The Monster Mash (Finale)",
+      "url": "The_Monster_Mash_Finale.mp3"
+    },
+    {
+      "id": "twilight-time",
+      "title": "Twilight Time",
+      "url": "Twilight_Time.mp3"
+    },
+    {
+      "id": "ultra-screech",
+      "title": "Ultra Screech (Glam-Sham-Poo)",
+      "url": "glam-sham-poo.mp3"
+    },
+    {
+      "id": "whatever-lets-us-be",
+      "title": "Whatever Lets Us Be",
+      "url": "Whatever_Lets_Us_Be.mp3"
+    }
+  ]
+}

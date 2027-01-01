@@ -7,6 +7,7 @@ import { useSongRecord, type Song, type SongSummary } from '../data/songs';
 import RelatedLinks from './RelatedLinks';
 import SongAudioPlayer from './SongAudioPlayer';
 import StatusBadge from './StatusBadge';
+import VisualizerLink from './VisualizerLink';
 
 interface SongDetailProps {
   /** The bundled summary renders at once; prompts and lyrics arrive with the full record. */
@@ -35,7 +36,12 @@ export default function SongDetail({ song, copiedKey, onCopy }: SongDetailProps)
         <p className="mt-3 text-sm leading-6 text-zinc-300">{song.description}</p>
       </div>
 
-      {song.audioFile && <SongAudioPlayer audioFile={song.audioFile} title={song.title} />}
+      {song.audioFile && (
+        <div className="space-y-3">
+          <SongAudioPlayer audioFile={song.audioFile} title={song.title} />
+          <VisualizerLink song={song} />
+        </div>
+      )}
 
       <RelatedLinks type="song" id={song.id} />
 

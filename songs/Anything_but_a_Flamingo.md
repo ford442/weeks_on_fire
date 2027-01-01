@@ -7,10 +7,10 @@ subgenre: "Hardgroove techno (one loop you can't get out of your head)"
 description: "Lillith tells Rubella to shut her eyes and think of anything she likes, just not a flamingo. A beach has a flamingo on it. So does the bus, the soup and the moon. In the end Rubella thinks very hard about a potato, and it works, until she says so."
 episode: "building"
 slot: "Kitchen table in 6-C · joke anthem (modern electronic)"
-tags: [building, rubella, lillith, hardgroove, techno, flamingo, potato, conundrum, thinking, non-wordy, kid-silly, joke-anthem, 140bpm]
+tags: [building, rubella, lillith, hardgroove, techno, flamingo, potato, conundrum, thinking, non-wordy, kid-silly, joke-anthem, 134bpm]
 instrumental: false
 audioFile: null
-status: ready-to-generate
+status: generated
 ---
 STYLE:
 
@@ -93,57 +93,64 @@ The video is **"Anything but a Flamingo"**, a new stills-to-video packet: one ki
 
 ### Card
 
-- **id:** anything-but-a-flamingo · **world:** the kitchen in 6-C and the inside of Rubella's head, which leaks. One world. · **length:** 2:58.3 (104 bars at 140 BPM, 1 bar = 1.714 s), song length = picture length
+- **id:** anything-but-a-flamingo · **world:** the kitchen in 6-C and the inside of Rubella's head, which leaks. One world. · **length:** 2:37.5 as recorded (134 BPM, 1 bar = 1.79 s), song length = picture length. The STYLE block asks for 140 and the plan was 2:58.3; the recording wins.
 - **laugh:** She's trying not to think about a flamingo, so everything she thinks of has a flamingo in it, even the potato.
-- **drop:** **multiplies** at 0:41.1 (every thought so far steps out into the kitchen) · **transforms** at 2:17.1 (the potato puts down two long pink legs and stands up).
+- **drop:** **multiplies** at 0:44.4 (every thought so far steps out into the kitchen) · **transforms** at 2:14.1 (the potato puts down two long pink legs and stands up).
 - **end reaction:** one flamingo shuts its eyes, and a very small Rubella appears on the table, on one leg. The flamingo opens one eye. Spent once.
 - **hook = title:** "Anything but a flamingo".
 - **do-not:** nobody says "don't think about it", nobody says how thinking works, and Lillith never admits it was a mean thing to say. Rubella's eyes stay shut from bar 2 to the end. The flamingos are calm and real, not cartoon; they stand, and look at her. Nobody shoos one.
-- **promote?** In the catalog as a song (owner asked for four joke/conundrum songs, 2026-12-28). The picture is not a cutaway yet. Status `ready-to-generate`.
+- **promote?** In the catalog as a song (owner asked for four joke/conundrum songs, 2026-12-28). Take generated 2026-12-30; the master is on Drive, not in the repo. Picture is a cutaway since 2027-01-01: [`content/cutaways/anything-but-a-flamingo.json`](../content/cutaways/anything-but-a-flamingo.json), prompts in [`prompts/anything-but-a-flamingo-segments.md`](../prompts/anything-but-a-flamingo-segments.md).
 
 ### Who says what
 
 - **Lillith (bright):** every suggestion, the hook lines, "Anything, anything", "Just a horse" the first time, "Who's on the horse", "Big potato" the first time, "You can open your eyes".
 - **Rubella (dry):** "Closed", "Fine", every one-word answer, both lines after the silence, and "No". 35 different words in the whole lyric.
 
-### Video use map
+### Video use map (measured from the take)
 
-- **Grid (bars, start):** intro 8 (0:00.0) · verse 1 16 (0:13.7) · chorus 1 16 (0:41.1) · verse 2 16 (1:08.6) · chorus 2 8 (1:36.0) · break 16 (1:49.7) · final chorus 16 (2:17.1) · outro 8 (2:44.6) · end 2:58.3.
-- **Pattern:** a thought every four bars (6.9 s): suggestion, a full-frame plate of the thing with nothing wrong in it, one bar of hope, then the flamingo and the word. Choruses back in the kitchen, on the hold.
-- **The horse:** the longest wait in verse 2. The horse is on its own for four whole bars. The camera is too close, and then it isn't.
-- **Written silence:** 2:03.4–2:10.3 (6.9 s, four bars) after the second "Big potato". An empty kitchen and a potato. Never scored. "There" comes in on bar 77 and the last line ends exactly on the drop at 2:17.1.
-- **Mouths:** Rubella **on** for every answer outside the choruses; eyes never open. Lillith **on** in the intro, break and outro; **off** elsewhere (her suggestions play over the thought plates).
-- **Picture sound:** one flamingo foot on lino, a spoon in soup, the fridge hum in the silence.
-- **Clips:** Grok Imagine 15 s clips trimmed to eight-bar blocks (13.7 s) and 10 s clips trimmed to four-bar blocks (6.9 s), chained last frame to first in the kitchen. Angle A: locked, straight on to the table, both chairs, the window. Mute all Imagine audio.
+- **Grid:** every time here comes from the recording, not the 140 BPM plan. Line edges are good to about 0.05 s.
+- **Kick in:** 0:11.3–0:32.4 · 0:44.4–0:58.5 · 1:03.7–1:19.2 · 1:34.0–1:58.8 · 2:14.1–2:20.9. **Kick out:** the intro, all four hooks and the outro. The hook is sung bare and the groove lands after it, not under it.
+- **The movement rule:** kick in, the flamingos may walk, calmly, on the beat. Kick out and somebody talking, every one of them is perfectly still, even mid-step. Kick out and nobody talking, they move: one more, or the same one closer. Nobody on screen ever says so.
+- **Gaps they move in:** 0:35.1–0:36.3 · 0:38.7–0:39.9 · 0:40.7–0:42.1 · 0:59.5–1:01.0 · 1:25.2–1:26.1 · 1:28.9–1:29.7 · 1:30.8–1:31.9 · 1:59.4–2:01.7 · 2:05.0–2:06.2 · 2:08.7–2:09.8 · 2:11.0–2:12.0 · 2:25.0–2:33.3.
+- **Pattern:** a thought every two bars (3.6 s): a plate of the thing with nothing wrong in it, then the flamingo on the word, about two seconds in.
+- **The horse:** still the longest wait. Close from 1:13.6, the pull back starts on the second "Just a horse", the rider lands on "Flamingo" at 1:19.5.
+- **Silence:** the planned four bars after "Big potato" are not in the take. The one true silence is 1:20.0–1:21.7, straight after "Flamingo" on the horse. Never scored. The potato's own twitches in the last bare hook do the job of the missing four bars.
+- **Instrumental (not in the plan):** 1:34.0–1:47.4. The commute, then the bad disguises, which set up the potato.
+- **Mouths:** Rubella **on** for "Closed", "Fine", "Potato", "Big potato", "There", the potato line and "No"; eyes never open after 0:02.8. Lillith **on** in the intro, "Think of a potato", the first "Big potato" and "You can open your eyes"; **off** elsewhere (her suggestions and the hook play over the picture).
+- **Last word:** "No" is 2:33.3–2:33.7. The garbled word after it is a generation fault, not a line. Cut the music at 2:33.73, where nothing else is playing, and leave silence to the end.
+- **Picture sound:** one flamingo foot on lino, a spoon in soup. Nothing at all in the 1:20 silence.
+- **Clips:** Grok Imagine 6 / 10 / 15 s clips trimmed to the cut sheet, chained last frame to first in the kitchen. Angle A: locked, straight on to the table. Mute all Imagine audio.
 
 ### Drop map
 
-| # | Time | Section | Picture | Change |
+Segment letters match the prompts file.
+
+| Seg | Time | Section | Picture | Change |
 |---|---|---|---|---|
-| 1 | 0:00.0–0:13.7 | Intro | A. A small kitchen at night. Rubella with a mug, Lillith opposite with her chin on her hands. Rubella shuts her eyes. | none |
-| 2 | 0:13.7–0:41.1 | Verse 1 | A perfect empty beach; one flamingo walks in. A night bus; every seat empty but one. A bowl of tomato soup; a pink neck comes up out of it like a periscope. Plain white nothing; four of them. | one a thought |
-| 3 | 0:41.1–1:08.6 | **Chorus: DROP** | A. The kitchen is full. They come out of the cupboards, the fridge and the sink, each still wet, sandy or holding a bus ticket, and stand on one leg. | **multiplies** |
-| 4 | 1:08.6–1:22.3 | Verse 2, lines 1–2 | The moon, grey and silent. Over the edge of a crater, one pink head. | one more |
-| 5 | 1:22.3–1:36.0 | Verse 2, lines 3–8 | A brown horse in a field, close. Just a horse. Slowly wider. There are pink feet in the stirrups. | wrong rider |
-| 6 | 1:36.0–1:49.7 | Chorus | A. Forty-seven flamingos, one horse in the doorway. Lillith passes Rubella the sugar between necks. | fuller |
-| 7 | 1:49.7–2:17.1 | Break | "Potato." One by one the flamingos are gone. The potato is on the table, bigger each time it's said, until it fills the wall. **Silence.** Rubella, eyes shut, very nearly pleased. "There." | empties |
-| 8 | 2:17.1–2:44.6 | **Final Chorus: DROP** | On the beat the potato unfolds two long pink legs, then a neck, and stands up through the ceiling light. The wall behind it goes, and there is the beach, the bus, the moon and the horse, pink to the horizon. | **transforms** |
-| 9 | 2:44.6–end | Outro | A. Packed. "You can open your eyes." "No." The nearest flamingo watches her, thinks about it, and shuts its own. | end reaction |
+| A–B | 0:00.0–0:16.7 | Intro, kick in | A small kitchen at night. Rubella shuts her eyes. The kick arrives as rings in her mug. | none |
+| C–F | 0:16.7–0:32.4 | Verse 1 | A perfect empty beach; one walks in. An empty night bus; one seat is taken. Tomato soup; a pink neck comes up like a periscope. Plain white nothing; four of them. | one a thought |
+| G | 0:32.4–0:44.4 | Bare hook | The kitchen. One flamingo, three gaps: in the doorway, behind her chair, an inch from her ear. | sneaks |
+| H | 0:44.4–0:58.5 | **Groove: DROP** | They come out of the cupboards, the fridge and the sink, sandy, wet or holding a bus ticket, and stand on one leg. | **multiplies** |
+| I–J | 0:58.5–1:09.1 | Bare hook, groove | The whole room takes one step closer, together. She has a sip; every head follows the mug up, and down. | closer |
+| K–L | 1:09.1–1:21.7 | Verse 2 | The moon, one pink head over a crater. A brown horse, close. Just a horse. Slowly wider. There are pink feet in the stirrups. **Silence.** | wrong rider |
+| M | 1:21.7–1:34.0 | Bare hook | Forty-seven flamingos, one horse in the doorway. Lillith passes the sugar between necks. One of them has its beak in the mug. | fuller |
+| N–O | 1:34.0–1:48.9 | Instrumental | The commute: the bus crosses the moon, the horse waits at the stop, the sea is soup. Then the kitchen looks empty, except the fridge has legs. | hides |
+| P–Q | 1:48.9–1:59.4 | Break | "Potato." Just a potato, bigger each time it's said, until it fills the wall. Rubella, eyes shut, very nearly pleased. "There." | empties |
+| R | 1:59.4–2:14.1 | Bare hook | The potato twitches in the gaps. In the last one, a pink foot comes out from under it. | uh-oh |
+| S | 2:14.1–2:20.9 | **Final groove: DROP** | The potato unfolds two long pink legs, then a neck, and stands up past the lamp. The wall goes, and there is the beach, the bus, the moon and the horse, pink to the horizon. | **transforms** |
+| T–U | 2:20.9–end | Outro | Packed. "You can open your eyes." They all lean in and wait for eight seconds. "No." The nearest flamingo watches her, thinks about it, and shuts its own. | end reaction |
 
 ### Shot seeds
 
-1. **Close your eyes (row 1; 15 s trimmed to 13.7 s).** Start still: *Photoreal cinematic 16:9, locked straight-on view of a small old apartment kitchen at night, a plain table under one warm lamp, a window, a fridge, wooden cupboards; on the right Rubella, a glamorous, exhausted woman with long dark hair and blood-red lipstick in a modern black lace long-sleeve evening dress, a plain dark work coat over it, World's Okayest Tenant mug three-quarters full in one hand, eyes closed, expression of patient resignation, no corset, no century costume; on the left Lillith, a glamorous woman with long dark hair in a modern black lace dress, flawless never-smudged mascara and a bright, conspiratorial half-smile, safety glasses pushed up into her hair, a soldering iron in a hip pocket, chin on her hands; no text, no logos.* Motion: Lillith leans in and speaks; Rubella does not move.
-2. **The soup (row 2; 10 s trimmed to 6.9 s).** Start still: *close, straight-down three-quarter view of a plain white bowl of smooth tomato soup on a dark table, a spoon beside it, steam, nothing else.* Motion: hold for three seconds; the soup bulges in the middle and a pink flamingo head and neck rises slowly out of it, dry, and looks at the camera's left.
-3. **The horse (row 5; 15 s trimmed to 13.7 s).** Start still: *close side view of a calm brown horse's head and neck in a green field in soft light, filling the frame, reins loose.* Motion: a slow steady pull back shows the saddle, then two thin pink legs with feet in the stirrups, then a flamingo sitting upright with the reins under one wing, looking straight ahead.
-4. **The potato stands up (rows 7–8; two chained 15 s clips, the legs landing on frame one of the second).** Start still: *the same kitchen from the same angle, empty and still, one gigantic brown potato on the table reaching almost to the ceiling, Rubella beside it with her eyes closed and the very start of a satisfied expression, Lillith looking at the potato.* Motion: two long bright pink legs drop out from under the potato, a pink neck unfolds from the top, and it stands up through the lamp; the back wall falls away outward to a beach covered in flamingos to the horizon.
+All 21 start stills, last frames and motion prompts are in [`prompts/anything-but-a-flamingo-segments.md`](../prompts/anything-but-a-flamingo-segments.md). Generate first: the kitchen (A), the soup (E), the horse and rider (L), the giant potato (R), the last shot (U).
 
 ### Callbacks and locks
 
-- **Forty-seven:** the flamingos in the kitchen in row 6. Nobody counts them.
-- **World's Okayest Tenant mug as the scene's clock:** three-quarters full at the start. A flamingo is drinking from it by row 6 and it is empty in row 9.
-- **Written silences ("Nothing happening, extremely well"):** four bars, timed, a potato.
+- **Forty-seven:** the flamingos in the kitchen in M. Nobody counts them.
+- **World's Okayest Tenant mug as the scene's clock:** three-quarters full at the start, half after J. A flamingo is drinking from it in M and it is empty in T.
+- **Written silences ("Nothing happening, extremely well"):** 1.75 s, timed, a flamingo on a horse.
 - **Rubella never flinches:** neither when it stands up nor when the wall goes.
 - Dedupe: no flamingo lead anywhere in `songs/`, `ideas/` or `content/cartoons/`; there is one in the *After You* zoo queue. *The Elephant in the Room* is a thing nobody will mention; here somebody mentions it first. *The Cold Side* also goes somewhere new on every beat with her eyes shut and ends on a bird in 6-C, so there is no bed, pillow or penguin here. *Laundry Is a Building* is an insistence, not a thought.
-- Original lyrics, spoken words and section tags only. Not generated yet.
+- Original lyrics, spoken words and section tags only. The LYRICS block is the text that was sent; the take runs the hooks bare and shorter.
 
 Farm: songs → #18/#33, picture pairing → #22, never #42

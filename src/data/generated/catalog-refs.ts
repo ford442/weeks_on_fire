@@ -187,6 +187,7 @@ export const songRefs: CatalogRef[] = [
 
 export const cutawayRefs: CatalogRef[] = [
   { id: "911-wrong-shade", title: "911 for the Wrong Shade of Blue" },
+  { id: "anything-but-a-flamingo", title: "Anything but a Flamingo" },
   { id: "big-city", title: "Big City" },
   { id: "cat-pov", title: "Cat POV" },
   { id: "choose-your-basalt", title: "Choose Your Basalt" },

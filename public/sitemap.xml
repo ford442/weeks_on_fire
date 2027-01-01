@@ -2356,6 +2356,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ford442.github.io/weeks_on_fire/show/suggestions/anything-but-a-flamingo/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ford442.github.io/weeks_on_fire/show/suggestions/big-city/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

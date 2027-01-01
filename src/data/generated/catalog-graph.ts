@@ -205,6 +205,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:you-are-here", type: "song", id: "you-are-here", title: "You Are Here", path: "/show/songs/you-are-here" },
     { key: "song:zero-g-click", type: "song", id: "zero-g-click", title: "Zero-G Click", path: "/show/songs/zero-g-click" },
     { key: "cutaway:911-wrong-shade", type: "cutaway", id: "911-wrong-shade", title: "911 for the Wrong Shade of Blue", path: "/show/suggestions/911-wrong-shade" },
+    { key: "cutaway:anything-but-a-flamingo", type: "cutaway", id: "anything-but-a-flamingo", title: "Anything but a Flamingo", path: "/show/suggestions/anything-but-a-flamingo" },
     { key: "cutaway:big-city", type: "cutaway", id: "big-city", title: "Big City", path: "/show/suggestions/big-city" },
     { key: "cutaway:cat-pov", type: "cutaway", id: "cat-pov", title: "Cat POV", path: "/show/suggestions/cat-pov" },
     { key: "cutaway:choose-your-basalt", type: "cutaway", id: "choose-your-basalt", title: "Choose Your Basalt", path: "/show/suggestions/choose-your-basalt" },
@@ -397,6 +398,9 @@ export const catalogGraph: CatalogGraph = {
   edges: [
     { from: "cutaway:911-wrong-shade", to: "episode:04", rel: "episode" },
     { from: "cutaway:911-wrong-shade", to: "song:call-forty-seven", rel: "song" },
+    { from: "cutaway:anything-but-a-flamingo", to: "character:lillith", rel: "character" },
+    { from: "cutaway:anything-but-a-flamingo", to: "character:rubella", rel: "character" },
+    { from: "cutaway:anything-but-a-flamingo", to: "song:anything-but-a-flamingo", rel: "song" },
     { from: "cutaway:big-city", to: "character:kenji-shred-sato", rel: "character" },
     { from: "cutaway:big-city", to: "character:lillith", rel: "character" },
     { from: "cutaway:big-city", to: "character:rubella", rel: "character" },

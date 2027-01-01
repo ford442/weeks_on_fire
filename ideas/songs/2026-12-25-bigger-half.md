@@ -32,23 +32,7 @@ notes: "Draft 2 of the 2026-12-25 set. Register: anthem, kid-silly picture with 
 
 ## Styles
 
-```
-Global Metadata
-bpm is 176. key is A, and scale is major. Mariachi / Rotterdam Gabber. A huge, proud, joyful anthem played completely straight. 4/4, tempo locked, no drift, no key change. About two minutes forty-nine seconds. Loud, bright, wide mix, with a dry vocal sitting clearly on top. Music only.
-
-Vocal Details
-Use the Rubella voice. Low, dry, slightly raspy, close to the mic. Flat, calm and unhurried over very fast music, phrasing at half speed. No vibrato, no belting, no ad-libs, no shouts. One voice only, no choir, no backing singers, no male voice. The breakdown and the last line are spoken. The quiet lines are even closer and plainer, never tearful.
-
-Arrangement
-Intro, 8 bars: trumpets in thirds play a proud fanfare over vihuela strums, then the distorted gabber kick crashes in.
-Verses, 16 bars: guitarron bass line, crisp vihuela strumming, a lighter kick, short violin answers between vocal lines.
-Pre-chorus, 8 bars: violins climb, the kick doubles, a snare roll builds.
-Choruses, 16 bars: full distorted four-on-the-floor kick, wide hoover stabs, trumpets in thirds on the main hook, violins soaring above, chantable vocal hook.
-Breakdown, 8 bars: kick out, guitarron and one muted trumpet strolling politely under two spoken lines.
-Last chorus, first 8 bars: everything vanishes. One softly picked vihuela and the voice, nothing else. Small, plain and warm.
-Last chorus, next 16 bars: the full band and the gabber kick slam back on the downbeat, the biggest section of the song, with an extra trumpet harmony.
-Outro, 4 bars: a classic two-chord trumpet ending, a dead stop, one spoken line, end. No fade.
-```
+Styles: Mariachi colliding with Rotterdam gabber, 176 BPM locked, A major, 4/4, about two minutes forty-nine, no tempo drift, no key change, a huge, proud, joyful anthem played completely straight, loud, bright, wide mix with a dry vocal sitting clearly on top, trumpets in thirds, singing violins, crisp vihuela strumming, a fat guitarron bass line, a distorted four-on-the-floor gabber kick, wide hoover stabs, eight-bar intro of a proud trumpet fanfare over vihuela strums then the gabber kick crashing in, sixteen-bar verses on guitarron and vihuela with a lighter kick and short violin answers between vocal lines, eight-bar pre-choruses with climbing violins, doubling kick and a snare roll, sixteen-bar choruses with full distorted kick, hoover stabs, trumpets in thirds on the main hook, violins soaring above and a chantable vocal hook, an eight-bar breakdown with the kick out, guitarron and one muted trumpet strolling politely under two spoken lines, then eight bars where everything vanishes except one softly picked vihuela and the voice, small, plain and warm, then the full band and gabber kick slam back on the downbeat for sixteen bars, the biggest section, with an extra trumpet harmony, a four-bar outro with a classic two-chord trumpet ending, a dead stop and one spoken line, no fade, one female lead only, the Rubella voice, low, dry, slightly raspy, close-mic, flat, calm and unhurried over very fast music, phrasing at half speed, the quiet lines even closer and plainer, never tearful, no vibrato, no belting, no ad-libs, no shouts, no choir, no backing singers, no male voice, music only
 
 ## Lyrics
 
@@ -163,22 +147,7 @@ Here, have the bigger half of this
 ## MiniMax paste
 
 ```
-Styles:
-Global Metadata
-bpm is 176. key is A, and scale is major. Mariachi / Rotterdam Gabber. A huge, proud, joyful anthem played completely straight. 4/4, tempo locked, no drift, no key change. About two minutes forty-nine seconds. Loud, bright, wide mix, with a dry vocal sitting clearly on top. Music only.
-
-Vocal Details
-Use the Rubella voice. Low, dry, slightly raspy, close to the mic. Flat, calm and unhurried over very fast music, phrasing at half speed. No vibrato, no belting, no ad-libs, no shouts. One voice only, no choir, no backing singers, no male voice. The breakdown and the last line are spoken. The quiet lines are even closer and plainer, never tearful.
-
-Arrangement
-Intro, 8 bars: trumpets in thirds play a proud fanfare over vihuela strums, then the distorted gabber kick crashes in.
-Verses, 16 bars: guitarron bass line, crisp vihuela strumming, a lighter kick, short violin answers between vocal lines.
-Pre-chorus, 8 bars: violins climb, the kick doubles, a snare roll builds.
-Choruses, 16 bars: full distorted four-on-the-floor kick, wide hoover stabs, trumpets in thirds on the main hook, violins soaring above, chantable vocal hook.
-Breakdown, 8 bars: kick out, guitarron and one muted trumpet strolling politely under two spoken lines.
-Last chorus, first 8 bars: everything vanishes. One softly picked vihuela and the voice, nothing else. Small, plain and warm.
-Last chorus, next 16 bars: the full band and the gabber kick slam back on the downbeat, the biggest section of the song, with an extra trumpet harmony.
-Outro, 4 bars: a classic two-chord trumpet ending, a dead stop, one spoken line, end. No fade.
+Styles: Mariachi colliding with Rotterdam gabber, 176 BPM locked, A major, 4/4, about two minutes forty-nine, no tempo drift, no key change, a huge, proud, joyful anthem played completely straight, loud, bright, wide mix with a dry vocal sitting clearly on top, trumpets in thirds, singing violins, crisp vihuela strumming, a fat guitarron bass line, a distorted four-on-the-floor gabber kick, wide hoover stabs, eight-bar intro of a proud trumpet fanfare over vihuela strums then the gabber kick crashing in, sixteen-bar verses on guitarron and vihuela with a lighter kick and short violin answers between vocal lines, eight-bar pre-choruses with climbing violins, doubling kick and a snare roll, sixteen-bar choruses with full distorted kick, hoover stabs, trumpets in thirds on the main hook, violins soaring above and a chantable vocal hook, an eight-bar breakdown with the kick out, guitarron and one muted trumpet strolling politely under two spoken lines, then eight bars where everything vanishes except one softly picked vihuela and the voice, small, plain and warm, then the full band and gabber kick slam back on the downbeat for sixteen bars, the biggest section, with an extra trumpet harmony, a four-bar outro with a classic two-chord trumpet ending, a dead stop and one spoken line, no fade, one female lead only, the Rubella voice, low, dry, slightly raspy, close-mic, flat, calm and unhurried over very fast music, phrasing at half speed, the quiet lines even closer and plainer, never tearful, no vibrato, no belting, no ad-libs, no shouts, no choir, no backing singers, no male voice, music only
 
 Lyrics:
 [Intro]

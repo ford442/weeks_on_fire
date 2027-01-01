@@ -31,7 +31,9 @@ Images cost no credits; they have a daily limit. Flow's help does not say how ma
 
 1. Make the voices, the characters and the room (next three sections).
 2. Make **Board11** and run **clip 13, then clip 11**. This is the test. If a woman with a television for a head isn't someone you'd like to meet, fix Board11 before going on.
-3. Clips 12 and 10.
+   - **If you already have a good clip 11** (owner has one, 2027-01-01), keep it and make clips 12 and 13 only. Check that it holds four silent seconds and that Rubella, seated, says "Ice skating." Use its still as the `SelviTV` reference, never Selvi's close-up or full-body stills. If it was made outside Flow, remake it here or re-record the lines across all three clips so the voices match.
+   - **This test is the gate.** Nothing else is made until clips 11 to 13 land.
+3. Clip 10, and clip 12 if it isn't done.
 4. Clips 1 to 9, in order. Clips 2, 7, 9 and 12 start from the clip before, so choose that take first.
 
 **Chaining:** save the last clean frame of the chosen take as an image and name it as shown (`Last01`, `Last06` and so on). Cut on the trim point, not on the frame after it.

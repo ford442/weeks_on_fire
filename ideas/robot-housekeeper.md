@@ -15,6 +15,7 @@ Rubella and Lillith hire a humanoid housekeeper from a workshop in Chennai. She 
 - **She is staff, not property.** Salary, hours, Sundays off. She chose them. Nobody owns her, sells her or switches her off.
 - **Nobody explains her.** No power source, no inventor scene, no "she's a robot."
 - **The film stays off screen.** No film title, character name, song, costume or line, on screen or in dialogue.
+- **She leaves for good** (owner, 2027-01-01). After *Notice* she is never back in the building: no visit, no cameo, no second Selvi. The coda on TV is the last we see of her. The gags air before Scene 4.
 - **No romance, no villain.** Her best night is loud. It is never frightening.
 
 ## Film to ours
@@ -639,8 +640,7 @@ All `promote?: no`. All one world, the building. Each is one clip.
 ## Open owner questions
 
 1. **The door list.** The bible says Rubella has never told Lillith it exists. Here Selvi knows the numbers because she timed the doors herself, and Lillith is out of the room. Is that an acceptable spend? If not, cut Scene 2 from "They can't wait by the elevator" to the chair, and change "How long is this one?" in Scene 4.
-2. **Does she come back?** Written so she doesn't. If she's wanted as a regular, hold Scene 4 for a finale and give her a bible sheet.
-3. **A Tamil reader.** Before anything is generated, can someone who speaks Tamil check the name, the drape of the sari and the voice casting?
+2. **A Tamil reader.** Before anything is generated, can someone who speaks Tamil check the name, the drape of the sari and the voice casting?
 
 ## Shoot first
 

@@ -107,6 +107,8 @@ Drop `--dry-run` once the plan reads right, then commit the mp3, the markdown, t
 Audio by hand: put the mp3 in `songs/` and set `audioFile` to its filename. It is served at
 `audio/<slug>.mp3` (punctuation becomes `_`, e.g. `Everything's+Made+for+Love_.mp3` →
 `audio/Everything_s_Made_for_Love.mp3`); codegen fails if two files would share a slug.
+Codegen also lists it in `public/audio/index.json`, from which the Project M kiosk plays it
+([docs/VISUALIZER.md](../docs/VISUALIZER.md)).
 
 No edits to `src/data/songs.ts` are required.
 

@@ -19,18 +19,25 @@ export interface WhatsNewEntry {
 /** Newest first. */
 export const whatsNew: WhatsNewEntry[] = [
   {
-    kind: "song",
+    kind: "suggestion",
     id: "anything-but-a-flamingo",
     title: "Anything but a Flamingo",
     blurb: "Lillith tells Rubella to shut her eyes and think of anything she likes, just not a flamingo.",
-    added: "2026-12-28",
+    added: "2027-01-01",
   },
   {
     kind: "song",
-    id: "dont-look-down",
-    title: "Don't Look Down",
-    blurb: "Rubella is hanging out the washing and walks straight off the edge of the roof.",
-    added: "2026-12-28",
+    id: "total-continuity",
+    title: "Total Continuity",
+    blurb: "This is our place, this is our time, in total continuity.",
+    added: "2026-12-31",
+  },
+  {
+    kind: "song",
+    id: "big-shiny",
+    title: "Big Shiny",
+    blurb: "Nobody comes to the disco, so the disco ball falls off its chain and rolls away.",
+    added: "2026-12-30",
   },
   {
     kind: "suggestion",
@@ -38,13 +45,6 @@ export const whatsNew: WhatsNewEntry[] = [
     title: "One Head Short",
     blurb: "A border collie herds tumbleweeds into a small round corral, perfectly, and leaves the one real sheep outside the rail.",
     added: "2026-12-25",
-  },
-  {
-    kind: "suggestion",
-    id: "leave-the-wedge",
-    title: "Leave the Wedge",
-    blurb: "A small rubber doorstop holds the laundry-corridor door open.",
-    added: "2026-12-24",
   },
   {
     kind: "sequence",

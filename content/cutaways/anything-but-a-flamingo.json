@@ -1,0 +1,58 @@
+{
+  "id": "anything-but-a-flamingo",
+  "added": "2027-01-01",
+  "kind": "musical",
+  "title": "Anything but a Flamingo",
+  "status": "ready-to-generate",
+  "runtime": "2:37.5",
+  "episode": "Musical Cutaway / Building cast",
+  "characterIds": ["rubella", "lillith"],
+  "songId": "anything-but-a-flamingo",
+  "songTitle": "Anything but a Flamingo",
+  "summary": "Lillith tells Rubella to shut her eyes and think of anything she likes, just not a flamingo. The beach has one on it. So do the bus, the soup and the moon. Then they start turning up in the kitchen, and they only move when nobody is talking. In the end Rubella thinks very hard about a potato, and it works, until she says so.",
+  "visualArc": "Kitchen in 6-C, eyes shut → one flamingo per thought → one creeps in during the gaps between the lines → the kick lands and the cupboards empty → just a horse → packed wall to wall → a commute across the moon, then bad disguises → one potato, bigger and bigger → it stands up and the wall falls → \"You can open your eyes.\" \"No.\"",
+  "tags": [
+    "musical",
+    "building",
+    "rubella",
+    "lillith",
+    "hardgroove",
+    "flamingo",
+    "potato",
+    "conundrum",
+    "kid-silly",
+    "wrong-scale",
+    "things-that-keep-happening",
+    "stills-to-video",
+    "generate-first",
+    "farm-22"
+  ],
+  "generationDefaults": {
+    "image": {
+      "model": "grok-imagine-image-2.0",
+      "aspectRatio": "16:9",
+      "resolution": "2k",
+      "quality": "medium",
+      "n": 1,
+      "responseFormat": "url"
+    },
+    "video": {
+      "aspectRatio": "16:9",
+      "resolution": "720p",
+      "durationSec": 6
+    }
+  },
+  "segmentGeneration": {
+    "anything-but-a-close-your": { "video": { "durationSec": 15 } },
+    "anything-but-g-not-while": { "video": { "durationSec": 15 } },
+    "anything-but-h-they-live": { "video": { "durationSec": 15 } },
+    "anything-but-l-just-a": { "video": { "durationSec": 10 } },
+    "anything-but-m-forty-seven": { "video": { "durationSec": 15 } },
+    "anything-but-n-the-commute": { "video": { "durationSec": 10 } },
+    "anything-but-o-good-disguises": { "video": { "durationSec": 10 } },
+    "anything-but-r-it-s": { "video": { "durationSec": 15 } },
+    "anything-but-s-it-stands": { "video": { "durationSec": 10 } },
+    "anything-but-t-open-your": { "video": { "durationSec": 15 } }
+  },
+  "segmentsSource": "prompts/anything-but-a-flamingo-segments.md"
+}

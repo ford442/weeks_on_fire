@@ -644,4 +644,4 @@ All `promote?: no`. All one world, the building. Each is one clip.
 
 ## Shoot first
 
-**Scene 1, clips 11 to 13** (Stills C and D): the worn TV and the couch. It is one room and three people, and it tells you whether Selvi works. If she's funny with no face, she's funny. Cheapest single clip: `run-a-bath`. Hardest: the giant's hand in Scene 3. Test Still D before committing to that scene.
+**Scene 1, clips 11 to 13** (Stills C and D): the worn TV and the couch. Paste-ready prompts: [`prompts/robot-housekeeper-tv-motion.md`](../prompts/robot-housekeeper-tv-motion.md). It is one room and three people, and it tells you whether Selvi works. If she's funny with no face, she's funny. Cheapest single clip: `run-a-bath`. Hardest: the giant's hand in Scene 3. Test Still D before committing to that scene.

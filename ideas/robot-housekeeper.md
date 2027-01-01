@@ -637,11 +637,14 @@ All `promote?: no`. All one world, the building. Each is one clip.
 - ***The Back of the Line*** ([`six-talk-scenes`](six-talk-scenes-2026-12-28.md)) is a line of people that joins itself. Space from Scene 2.
 - **Volume:** one Selvi scene per episode, in order. The season has one wordy episode; four in a row would be a second.
 
-## Open owner questions
+## Settled
 
-1. **The door list.** The bible says Rubella has never told Lillith it exists. Here Selvi knows the numbers because she timed the doors herself, and Lillith is out of the room. Is that an acceptable spend? If not, cut Scene 2 from "They can't wait by the elevator" to the chair, and change "How long is this one?" in Scene 4.
-2. **A Tamil reader.** Before anything is generated, can someone who speaks Tamil check the name, the drape of the sari and the voice casting?
+- **The door list stays in Scenes 2 and 4** (owner, 2027-01-01). Selvi timed the doors herself, Rubella never tells Lillith, and Lillith is out of the room for the exchange, so the bible rule holds. It is Scene 2's quiet turn (a shared habit, no romance), and it anchors "How long is this one?" / "I never timed this one" in Scene 4.
+
+## Open owner question
+
+1. **A Tamil reader.** Before any more Selvi clips are made, a person who speaks Tamil checks the name, the drape of the sari and the voice casting.
 
 ## Shoot first
 
-**Scene 1, clips 11 to 13** (Stills C and D): the worn TV and the couch. Paste-ready prompts: [`prompts/robot-housekeeper-tv-motion.md`](../prompts/robot-housekeeper-tv-motion.md). All of Scene 1 for Google Flow, with characters, voices and boards: [`prompts/robot-housekeeper-flow.md`](../prompts/robot-housekeeper-flow.md). It is one room and three people, and it tells you whether Selvi works. If she's funny with no face, she's funny. Cheapest single clip: `run-a-bath`. Hardest: the giant's hand in Scene 3. Test Still D before committing to that scene.
+**Scene 1, clips 11 to 13** (Stills C and D): the worn TV and the couch. Paste-ready prompts: [`prompts/robot-housekeeper-tv-motion.md`](../prompts/robot-housekeeper-tv-motion.md). All of Scene 1 for Google Flow, with characters, voices and boards: [`prompts/robot-housekeeper-flow.md`](../prompts/robot-housekeeper-flow.md). It is one room and three people, and it tells you whether Selvi works. If she's funny with no face, she's funny. **This is the gate** (owner, 2027-01-01): the gags, the giant hand and the mosquitoes wait until clips 12 and 13 land. Cheapest single clip: `run-a-bath`. Hardest: the giant's hand in Scene 3. Test Still D before committing to that scene.

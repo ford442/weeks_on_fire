@@ -62,6 +62,7 @@ import { buildWhatsNew } from './whats-new';
 import { syncOutputs, syncOwnedDirectory } from './output';
 import { buildCutawayRecords, buildSongRecords } from './records';
 import { assertDistinctAudioNames } from './audio-names';
+import { emitKioskSongs } from './kiosk-songs';
 import { syncSongPeaks } from './song-peaks';
 import { ARTWORK_QUERY, resolveSongArtwork } from './song-artwork';
 import { computeStillPlaceholders } from './still-placeholders';
@@ -202,6 +203,15 @@ async function main() {
     });
   }
 
+  syncOutputs(
+    join(repoRoot, 'public/audio'),
+    { 'index.json': emitKioskSongs(songs) },
+    {
+      check: checkMode,
+      label: 'public/audio',
+      fixHint: 'Run npm run codegen and commit the changes.',
+    },
+  );
   syncOwnedDirectory(join(repoRoot, 'public/personalities'), emitPersonaFiles(personas), {
     check: checkMode,
     label: 'public/personalities',

@@ -23,6 +23,7 @@ import FilterSelect, { allValue } from './FilterSelect';
 import SongAudioPlayer from './SongAudioPlayer';
 import SongDetail from './SongDetail';
 import StatusBadge from './StatusBadge';
+import VisualizerLink from './VisualizerLink';
 import WorkspaceLayout from './WorkspaceLayout';
 import WindowedListMore from './WindowedListMore';
 
@@ -231,6 +232,7 @@ export default function Songs() {
                 >
                   Instrumental
                 </FilterToggle>
+                <VisualizerLink />
                 <p className="ml-auto text-sm tabular-nums text-zinc-400" aria-live="polite">
                   {filtered.length} of {songs.length}
                 </p>
@@ -245,6 +247,7 @@ export default function Songs() {
                     return (
                       <li
                         key={song.id}
+                        className="flex items-center"
                         style={{ contentVisibility: 'auto', containIntrinsicSize: 'auto 48px' }}
                       >
                         <button
@@ -253,7 +256,7 @@ export default function Songs() {
                           onPointerEnter={() => prefetchSong(song.id)}
                           onFocus={() => prefetchSong(song.id)}
                           aria-current={isSelected ? 'true' : undefined}
-                          className={`flex w-full items-center gap-3 border-l-2 px-4 py-2.5 text-left text-sm transition focus:outline-none focus:ring-2 focus:ring-inset focus:ring-orange-300 ${
+                          className={`flex min-w-0 flex-1 items-center gap-3 border-l-2 px-4 py-2.5 text-left text-sm transition focus:outline-none focus:ring-2 focus:ring-inset focus:ring-orange-300 ${
                             isSelected
                               ? 'border-orange-400 bg-orange-500/10'
                               : 'border-transparent hover:bg-zinc-900'
@@ -282,6 +285,9 @@ export default function Songs() {
                             )}
                           </span>
                         </button>
+                        <span className="w-10 shrink-0">
+                          {song.audioFile && <VisualizerLink song={song} compact />}
+                        </span>
                       </li>
                     );
                   })}

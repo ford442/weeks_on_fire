@@ -32,7 +32,7 @@ Dedupe: no `under the pool` title anywhere; the only other pool song is *Last Do
 (walrus, kid, the water leaves). Here the water stays up and the city gets wet.
 
 `laugh:` The pool floats over her head like a roof, so when it pours on the whole city she's the only one who stays dry.
-`drop:` **Falls.** At 00:20.00 rain falls on the whole city and rooftop in sheets; the floating pool fills up and gets thicker.
+`drop:` **Falls.** At 00:20.00 rain falls on the whole city in sheets; the floating pool stays up, and she stays dry under it.
 `end reaction:` Vivienne, 00:26.00: one drip forms on the pool's underside and she moves her flute three inches to catch it. Spent once.
 `do-not:` let her sit, look up, look surprised, or look at camera; let the water fall on her; make the sign the joke (it is background); set the flute down; put any other cast in frame; explain the water.
 `promote?:` no.
@@ -42,7 +42,8 @@ Dedupe: no `under the pool` title anywhere; the only other pool song is *Last Do
 - **Frame targets:** mm:ss.ff at **24 fps**.
 - **Target length:** 00:28.12 picture (28.5s). Song is 26.0s at 120 BPM, 4/4, one bar = 2.0s,
   13 bars, hard stop at 00:26.00; picture runs 2.5s past on room tone.
-- **Clips (chained; last frame of N = start still of N+1):**
+- **Clips (A, B and C are chained: last frame of N = start still of N+1. C to D is a hard cut;
+  D has its own start still, below):**
   - **A: 10s, used whole** (00:00.00–00:10.00). **Static camera, locked tripod.** Night rooftop,
     the pool sheet hovering three feet over the empty basin, city reflected in it. Vivienne
     stands in the dry basin under it, flute in hand. Pendant catches the caustic light once.
@@ -51,11 +52,11 @@ Dedupe: no `under the pool` title anywhere; the only other pool song is *Last Do
     poolside-bar TV in the back, out of focus, plays a station ident. Distant lightning at
     00:18.00, no thunder yet.
   - **C: 6s, trims to 5.0** (00:20.00–00:25.00). **Drop, camera moves.** Slow crane up and back:
-    rain hits the whole skyline, the rooftop, the cabanas, every lounge chair, in sheets. The
-    hovering pool drinks it and gets visibly deeper; it does not fall. The crane settles back
-    down to a locked medium of Vivienne, dry. Trim the head, never the silence before it.
-  - **D: 6s, trims to 3.5** (00:25.00–00:28.12). **Static camera, locked tripod.** One fat drop
-    forms on the underside above her. At 00:26.00 she moves the flute three inches without
+    rain falls on the whole city in sheets while the floating pool stays up, unchanged, and
+    Vivienne stays dry under it. Ends on that wide. Trim the head, never the silence before it.
+  - **D: 6s, trims to 3.5** (00:25.00–00:28.12). **Hard cut in, on its own start
+    still. Static camera, locked tripod.** Locked medium of Vivienne, dry. One fat drop forms
+    on the underside above her. At 00:26.00 she moves the flute three inches without
     looking up; at 00:26.12 the drop lands in the flute. She holds. Lipstick print on the rim.
 - **Pattern:** continuous lounge bed on the stillness, verse-on-the-stillness, chorus on the rain.
 - **Breaks:**
@@ -87,6 +88,21 @@ palette: black, ivory, one blood-red accent. Heels on every surface, including g
 and rubble; holding a champagne flute, standing, expression of complete unbothered boredom,
 static camera, locked tripod, cinematic, Grok Imagine style"
 
+## Start still (clip D, hard cut)
+
+"Photoreal film still, 2.39:1, night luxury hotel rooftop, locked medium shot, standing in a dry
+pale-blue tiled basin a woman: Jet-black hair, blunt and architectural — a severe cut or a severe
+updo, never "styled"; Heavy, precise black eyeliner and smoky shadow that reads as armor, not
+glamour; Blood-red lipstick that transfers to every glass and is never reapplied on camera; Sharp
+cheekbones; a silver pendant that catches every available light source; Black lace dress,
+expensive, with small deliberate damage — a cigarette burn, a tear at the hem; Monochrome
+palette: black, ivory, one blood-red accent. Heels on every surface, including grass, gravel,
+and rubble; completely dry, holding a champagne flute with a red lipstick print on the rim, eyes
+level, expression of complete unbothered boredom, the smooth underside of a floating sheet of
+dark pool water just above her head like a ceiling, one small bead of water beginning to form on
+it, heavy rain falling in sheets on the city skyline behind her, no rain on her, static camera,
+locked tripod, cinematic, Grok Imagine style"
+
 ## Drop map (picture time = song time, 24 fps)
 
 | time | bar | picture | sound / voice |
@@ -96,8 +112,8 @@ static camera, locked tripod, cinematic, Grok Imagine style"
 | 00:12.00–00:18.00 | 7–9 | B. Bar TV in the back; lightning at 00:18.00. | Pre-Chorus, title twice; band out on "pool". |
 | 00:18.00–00:20.00 | 10 | B. Still. | **Written silence.** Filter hum only. |
 | 00:20.00 | 11 b1 | **DROP. Falls.** Rain on the whole city. C begins. | Full band, breakbeat in, Chorus. |
-| 00:20.00–00:24.00 | 11–12 | C. Crane up and back; the pool gets deeper. | Chorus. |
-| 00:24.00–00:26.00 | 13 | C→D. Locked medium; a drop forms. | Outro: title once. Hard stop 00:26.00. |
+| 00:20.00–00:24.00 | 11–12 | C. Crane up and back; rain on the whole city, the pool still up, Vivienne dry under it. | Chorus. |
+| 00:24.00–00:26.00 | 13 | C holds the wide to 00:25.00. Hard cut to D: locked medium, a drop forms. | Outro: title once. Hard stop 00:26.00. |
 | 00:26.00–00:28.12 | — | D. Flute moves three inches; catch 00:26.12; hold. | Rain and one drip. Cut 00:28.12. |
 
 ## Callbacks spent

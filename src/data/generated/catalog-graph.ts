@@ -72,6 +72,7 @@ export const catalogGraph: CatalogGraph = {
     { key: "song:first-light-salt-flats", type: "song", id: "first-light-salt-flats", title: "First Light Salt Flats", path: "/show/songs/first-light-salt-flats" },
     { key: "song:flying-south", type: "song", id: "flying-south", title: "Flying South", path: "/show/songs/flying-south" },
     { key: "song:from-the-west", type: "song", id: "from-the-west", title: "From the West", path: "/show/songs/from-the-west" },
+    { key: "song:full-frontal-infronome", type: "song", id: "full-frontal-infronome", title: "Full Frontal Infronome", path: "/show/songs/full-frontal-infronome" },
     { key: "song:g-train-fluorescent", type: "song", id: "g-train-fluorescent", title: "G Train Fluorescent", path: "/show/songs/g-train-fluorescent" },
     { key: "song:ghost-in-the-reverb", type: "song", id: "ghost-in-the-reverb", title: "Ghost in the Reverb", path: "/show/songs/ghost-in-the-reverb" },
     { key: "song:gingerbread-rave", type: "song", id: "gingerbread-rave", title: "Gingerbread Rave", path: "/show/songs/gingerbread-rave" },

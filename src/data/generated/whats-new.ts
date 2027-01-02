@@ -19,6 +19,13 @@ export interface WhatsNewEntry {
 /** Newest first. */
 export const whatsNew: WhatsNewEntry[] = [
   {
+    kind: "song",
+    id: "full-frontal-infronome",
+    title: "Full Frontal Infronome",
+    blurb: "You're not an enemy anymore, or a frienemy, you're just in fron'o'me.",
+    added: "2027-01-02",
+  },
+  {
     kind: "suggestion",
     id: "anything-but-a-flamingo",
     title: "Anything but a Flamingo",
@@ -31,13 +38,6 @@ export const whatsNew: WhatsNewEntry[] = [
     title: "Total Continuity",
     blurb: "This is our place, this is our time, in total continuity.",
     added: "2026-12-31",
-  },
-  {
-    kind: "song",
-    id: "big-shiny",
-    title: "Big Shiny",
-    blurb: "Nobody comes to the disco, so the disco ball falls off its chain and rolls away.",
-    added: "2026-12-30",
   },
   {
     kind: "suggestion",

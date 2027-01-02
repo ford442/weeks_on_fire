@@ -162,7 +162,9 @@ export async function startCutawayCapture({
   try {
     graph.pause();
     graph.setLoop(false);
-    graph.seek(0);
+    const start = clip?.startSec ?? 0;
+    const end = clip?.endSec ?? Infinity;
+    graph.seek(start);
     removals.push(graph.addTrack(compositorTrack(canvas, timeline, shots, motion)));
     if (song) removals.push(graph.addTrack(mediaElementTrack(song.element)));
     take = startCanvasTake(canvas, { audioTracks: song?.tracks, onError });
@@ -175,8 +177,10 @@ export async function startCutawayCapture({
   let ended = false;
   const unsubscribe = graph.subscribe((snapshot) => {
     take.setPaused(!snapshot.playing || snapshot.held);
-    if (!ended && !snapshot.playing && snapshot.timeSec >= snapshot.durationSec - 1e-3) {
+    const limit = clip?.endSec ?? snapshot.durationSec;
+    if (!ended && snapshot.timeSec >= limit - 1e-3) {
       ended = true;
+      graph.pause();
       onEnd();
     }
   });

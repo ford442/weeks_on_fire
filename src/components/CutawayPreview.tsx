@@ -378,6 +378,14 @@ export default function CutawayPreview({
             Record
           </button>
         )}
+        <ClipCutterButton
+          sourceId={cutaway.id}
+          durationSec={timeline.durationSec}
+          onCut={(spec) => {
+            // TODO: wire to startCutawayCapture with the spec
+            console.log('cut clip', spec);
+          }}
+        />
         <p className="ml-auto flex items-center gap-2 font-mono text-xs text-zinc-400">
           <span
             title={

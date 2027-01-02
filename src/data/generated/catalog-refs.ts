@@ -51,6 +51,7 @@ export const songRefs: CatalogRef[] = [
   { id: "first-light-salt-flats", title: "First Light Salt Flats" },
   { id: "flying-south", title: "Flying South" },
   { id: "from-the-west", title: "From the West" },
+  { id: "full-frontal-infronome", title: "Full Frontal Infronome" },
   { id: "g-train-fluorescent", title: "G Train Fluorescent" },
   { id: "ghost-in-the-reverb", title: "Ghost in the Reverb" },
   { id: "gingerbread-rave", title: "Gingerbread Rave" },

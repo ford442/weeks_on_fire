@@ -108,10 +108,12 @@ export function compositorTrack(
   timeline: CutawayTimeline,
   shots: readonly CompositorShot[],
   motion: boolean,
+  framing: 'fit' | 'cover' = 'fit',
+  focal?: { x: number; y: number },
 ): PlaybackTrack {
   const ctx = canvas.getContext('2d', { alpha: false });
   if (!ctx) throw new Error('This browser has no 2D canvas.');
-  const draw = (timeSec: number) => drawCutawayFrame(ctx, timeline, shots, timeSec, { motion });
+  const draw = (timeSec: number) => drawCutawayFrame(ctx, timeline, shots, timeSec, { motion, framing, focal });
   return { transport: ({ timeSec }) => draw(timeSec), frame: ({ timeSec }) => draw(timeSec) };
 }
 
@@ -165,7 +167,7 @@ export async function startCutawayCapture({
     const start = clip?.startSec ?? 0;
     const end = clip?.endSec ?? Infinity;
     graph.seek(start);
-    removals.push(graph.addTrack(compositorTrack(canvas, timeline, shots, motion)));
+    removals.push(graph.addTrack(compositorTrack(canvas, timeline, shots, motion, clip?.aspect === '9:16' ? 'cover' : 'fit')));
     if (song) removals.push(graph.addTrack(mediaElementTrack(song.element)));
     take = startCanvasTake(canvas, { audioTracks: song?.tracks, onError });
   } catch (error) {

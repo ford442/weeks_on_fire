@@ -56,6 +56,9 @@ export interface CompositorShot {
 export interface FrameOptions {
   /** Ken Burns and animated whip fields. Off under `prefers-reduced-motion`. */
   motion: boolean;
+  /** 'fit' letterboxes; 'cover' crops around focal. Default fit. */
+  framing?: 'fit' | 'cover';
+  focal?: { x: number; y: number };
 }
 
 export interface Rect {
@@ -70,6 +73,20 @@ export function fitRect(image: StillImage, width: number, height: number): Rect 
   const scale = Math.min(width / image.width, height / image.height);
   const fitted = { width: image.width * scale, height: image.height * scale };
   return { x: (width - fitted.width) / 2, y: (height - fitted.height) / 2, ...fitted };
+}
+
+/** Cover-crop: scale to fill, then crop around a focal point (0..1). */
+export function coverRect(
+  image: StillImage,
+  width: number,
+  height: number,
+  focal: { x: number; y: number } = { x: 0.5, y: 0.5 },
+): Rect {
+  const scale = Math.max(width / image.width, height / image.height);
+  const scaled = { width: image.width * scale, height: image.height * scale };
+  const x = Math.min(Math.max(width / 2 - scaled.width * focal.x, width - scaled.width), 0);
+  const y = Math.min(Math.max(height / 2 - scaled.height * focal.y, height - scaled.height), 0);
+  return { x, y, ...scaled };
 }
 
 /** The zoompan window at `progress` (0..1): zoom and the visible region's top-left, in frame px. */
@@ -105,7 +122,7 @@ export function drawCutawayFrame(
   if (span && shot) {
     const localSec = Math.max(0, timeSec - span.startSec);
     if (shot.image) {
-      drawStill(ctx, shot.image, motion ? autoPan(span.index) : null, progress);
+      drawStill(ctx, shot.image, motion ? autoPan(span.index) : null, progress, framing ?? 'fit', focal);
     } else if (shot.whip) {
       drawWhip(ctx, shot.whip, motion ? localSec : null);
     } else {
@@ -120,9 +137,11 @@ function drawStill(
   image: CanvasImageSource & StillImage,
   pan: Pan | null,
   progress: number,
+  framing: 'fit' | 'cover' = 'fit',
+  focal?: { x: number; y: number },
 ): void {
   const { width, height } = ctx.canvas;
-  const box = fitRect(image, width, height);
+  const box = framing === 'cover' ? coverRect(image, width, height, focal) : fitRect(image, width, height);
   if (pan) {
     const view = panWindow(pan, progress, width, height);
     ctx.setTransform(view.zoom, 0, 0, view.zoom, -view.x * view.zoom, -view.y * view.zoom);

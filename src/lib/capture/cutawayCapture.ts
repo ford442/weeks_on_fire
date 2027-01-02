@@ -6,6 +6,8 @@ import { drawCutawayFrame, type CompositorShot } from './compositor';
 import type { ColorWhipDialect } from '../colorWhip';
 import type { CutawayTimeline } from '../cutawayTimeline';
 import type { TakeResult } from './recorder';
+import type { ClipSpec } from './clipSpec';
+import { sizeForAspect } from './clipSpec';
 
 /**
  * Records a cutaway preview: the stills compositor and the song, both driven by the preview's own
@@ -121,6 +123,8 @@ export interface CutawayCaptureOptions {
   /** The cutaway's song, when it has audio. */
   audioUrl?: string;
   motion: boolean;
+  /** Optional clip range and aspect. Defaults to full 16:9 1280×720. */
+  clip?: Pick<ClipSpec, 'startSec' | 'endSec' | 'aspect'>;
   /** The take reached the end of the cut. */
   onEnd: () => void;
   onError: (message: string) => void;
@@ -144,11 +148,13 @@ export async function startCutawayCapture({
   shots,
   audioUrl,
   motion,
+  clip,
   onEnd,
   onError,
 }: CutawayCaptureOptions): Promise<CutawayCapture> {
-  canvas.width = CAPTURE_SIZE.width;
-  canvas.height = CAPTURE_SIZE.height;
+  const size = clip ? sizeForAspect(clip.aspect) : CAPTURE_SIZE;
+  canvas.width = size.width;
+  canvas.height = size.height;
   const song = audioUrl ? await songSource(audioUrl) : null;
 
   let take: CanvasTake;

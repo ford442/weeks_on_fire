@@ -8,13 +8,20 @@ export interface RecordingFormat {
   extension: 'webm' | 'mp4';
 }
 
-/** Best first. WebM is the target; MP4 is for Safari, whose MediaRecorder has no WebM. */
-const VIDEO_TYPES = ['video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm', 'video/mp4'];
+/** Prefer MP4 when supported (social platforms, Safari), then WebM. */
+const VIDEO_TYPES = [
+  'video/mp4;codecs=avc1.42E01E,mp4a.40.2',
+  'video/mp4',
+  'video/webm;codecs=vp9',
+  'video/webm;codecs=vp8',
+  'video/webm',
+];
 const AUDIO_VIDEO_TYPES = [
+  'video/mp4;codecs=avc1.42E01E,mp4a.40.2',
+  'video/mp4',
   'video/webm;codecs=vp9,opus',
   'video/webm;codecs=vp8,opus',
   'video/webm',
-  'video/mp4',
 ];
 
 export const DEFAULT_CAPTURE_FPS = 30;
